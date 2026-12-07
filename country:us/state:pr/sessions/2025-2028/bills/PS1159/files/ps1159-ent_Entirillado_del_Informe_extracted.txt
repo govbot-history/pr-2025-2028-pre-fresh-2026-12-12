@@ -1,0 +1,263 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1159
+24 de marzo de 2026
+Presentado por la señora Pérez Soto
+Referido a
+LEY
+Para crear la “Ley del Registro Obligatorio de Caballos de Puerto Rico”, con el propósito
+de establecer un registro digital obligatorio de todos los caballos en Puerto Rico;
+disponer la implantación de un sistema de identificación mediante microchip;
+establecer un mecanismo uniforme para identificar la titularidad de caballos en caso
+de accidentes o incidentes en las vías públicas; facultar a la Oficina Estatal para el
+Control de Animales (OECA), adscrita al Departamento de Salud, a administrar
+dicho registro en colaboración con el Puerto Rico Innovation and Technology
+Service (PRITS); y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+En Puerto Rico, la presencia de caballos en vías públicas y zonas urbanas o rurales
+representa un riesgo real a la seguridad vial y a la integridad física de conductores,
+peatones y del propio animal. Los accidentes provocados por caballos sueltos o no
+identificados dificultan la determinación de responsabilidad, lo que genera
+incertidumbre jurídica y limita la capacidad del Estado para atender adecuadamente
+estos eventos.
+Actualmente, no existe un sistema uniforme, centralizado y obligatorio que
+permita identificar de manera inmediata al propietario de un caballo involucrado en un
+
+2
+accidente o incidente. Esta ausencia de mecanismos efectivos de identificación impide
+adjudicar responsabilidades, obstaculiza la intervención de las autoridades y debilita la
+política pública de seguridad vial.
+Esta Ley establece un registro obligatorio de todos los caballos en Puerto Rico,
+incluyendo aquellos pertenecientes a criadores, centros ecuestres y propietarios
+individuales. Como parte esencial de este registro, se dispone la implantación de un
+sistema de identificación mediante microchip, que permitirá a las autoridades acceder de
+forma rápida y confiable a la información del propietario.
+Asimismo, se crea una plataforma digital administrada por la Oficina Estatal para
+el Control de Animales (OECA), en colaboración con el Puerto Rico Innovation and
+Technology Service (PRITS), que será accesible exclusivamente a las autoridades
+pertinentes, incluyendo el Departamento de Seguridad Pública y la Policía de Puerto
+Rico.
+Esta Asamblea Legislativa reconoce que la efectividad del Registro dependerá de una
+implantación ordenada, proporcional y compatible con la capacidad operacional de las entidades
+concernidas. Por ello, esta Ley incorpora parámetros dirigidos a delimitar las funciones de la
+Oficina Estatal para el Control de Animales, del Puerto Rico Innovation and Technology Service,
+del Negociado de la Policía de Puerto Rico, de los municipios y de cualquier otra entidad que
+participe en su ejecución. Asimismo, el Registro se concibe como una herramienta gubernamental
+de acceso restringido, dirigida exclusivamente a fines oficiales, investigativos, administrativos o
+adjudicativos relacionados con accidentes, incidentes o situaciones que involucren caballos.
+Mediante esta medida, se fortalece la capacidad del Gobierno de Puerto Rico para
+atender incidentes relacionados con caballos, promover la responsabilidad de los
+propietarios y salvaguardar la seguridad en las vías públicas.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. - Título
+
+3
+1 Esta Ley se conocerá como “Ley del Registro Obligatorio de Caballos de Puerto
+2 Rico”.
+3 Artículo 2. - Política Pública
+4 Se establece como política pública del Gobierno de Puerto Rico promover la
+5 seguridad vial mediante la identificación adecuada de los caballos y la determinación
+6 clara de la titularidad de estos, con el fin de adjudicar responsabilidades en casos de
+7 accidentes o incidentes en las vías públicas.
+8 Artículo 3. - Creación del Registro
+9 Se crea el Registro Obligatorio de Caballos de Puerto Rico, el cual será
+10 administrado por la Oficina Estatal para el Control de Animales (OECA), adscrita al
+11 Departamento de Salud.
+12 Dicho registro será de carácter obligatorio para todos los caballos en Puerto Rico,
+13 incluyendo aquellos pertenecientes a criadores, centros ecuestres y propietarios
+14 individuales.
+15 La Oficina Estatal para el Control de Animales podrá implantar el Registro de manera
+16 progresiva y escalonada, mediante reglamentación, tomando en consideración la realidad
+17 operacional de criadores, centros ecuestres, operaciones comerciales, usos agrícolas y propietarios
+18 individuales de pequeña escala. Dicha implantación deberá promover el cumplimiento efectivo de
+19 esta Ley sin imponer cargas desproporcionadas o irrazonables a pequeños propietarios rurales o
+20 agrícolas.
+21 Artículo 4. - Plataforma Digital
+
+4
+1 La OECA, en colaboración con el Puerto Rico Innovation and Technology Service
+2 (PRITS), deberá desarrollar y mantener una plataforma digital para el registro de
+3 caballos.
+4 Esta plataforma será accesible exclusivamente al Departamento de Seguridad
+5 Pública, la Policía de Puerto Rico, y a cualquier otra entidad gubernamental que la OECA
+6 determine mediante reglamento.
+7 La información contenida en el registro no será de acceso público.
+8 La Oficina Estatal para el Control de Animales, adscrita al Departamento de Salud, será
+9 la entidad administradora del Registro Obligatorio de Caballos de Puerto Rico y tendrá a su cargo
+10 la recopilación, validación, actualización, manejo y custodia de la información contenida en dicho
+11 Registro.
+12 El Puerto Rico Innovation and Technology Service colaborará con la Oficina Estatal para
+13 el Control de Animales en el desarrollo, revisión, seguridad, interoperabilidad, mantenimiento y
+14 cumplimiento con los estándares tecnológicos aplicables a la plataforma digital del Registro,
+15 conforme a su ley habilitadora y a la disponibilidad de recursos. Dicha colaboración no convertirá
+16 al Puerto Rico Innovation and Technology Service en administrador sustantivo del Registro ni en
+17 la entidad responsable de validar la información registrada.
+18 La plataforma digital será accesible exclusivamente a la Oficina Estatal para el Control de
+19 Animales, al Negociado de la Policía de Puerto Rico y a cualquier otra entidad gubernamental que
+20 la Oficina Estatal para el Control de Animales determine mediante reglamento, únicamente para
+21 fines oficiales, investigativos, administrativos o adjudicativos relacionados con accidentes,
+22 incidentes o situaciones que involucren caballos.
+
+5
+1 La información contenida en el Registro no será de acceso público y deberá manejarse
+2 conforme a las normas de confidencialidad, seguridad de la información y protección de datos
+3 personales aplicables al Gobierno de Puerto Rico.
+4 Artículo 5. - Requisitos del Registro
+5 Todo propietario deberá registrar cada caballo bajo su titularidad e incluir, como
+6 mínimo, la siguiente información:
+7 (a) Nombre del ejemplar;
+8 (b) Número de microchip;
+9 (c) Fotografía del caballo;
+10 (d) Ubicación donde se mantiene el animal;
+11 (e) Nombre completo del propietario;
+12 (f) Dirección física y postal del propietario;
+13 (g) Número de teléfono de contacto;
+14 (h) Historial veterinario básico.
+15 La Oficina Estatal para el Control de Animales establecerá mediante reglamento el alcance
+16 del historial veterinario básico requerido, el cual deberá limitarse a la información estrictamente
+17 necesaria para cumplir los propósitos de esta Ley. La recopilación de información bajo este Artículo
+18 deberá observar criterios de necesidad, pertinencia, confidencialidad y protección de datos
+19 personales.
+20 Artículo 6. - Identificación mediante Microchip
+21 Todo caballo deberá contar con un microchip como método de identificación
+22 permanente.
+
+6
+1 El número de microchip será el identificador principal en el Registro y permitirá a
+2 las autoridades determinar la titularidad del animal.
+3 El costo relacionado a la adquisición, implantación y mantenimiento del microchip
+4 requerido por esta Ley será asumido en su totalidad por el propietario del animal.
+5 Ninguna agencia, instrumentalidad pública o entidad del Gobierno de Puerto Rico
+6 estará obligada a sufragar dichos costos, salvo que mediante reglamento se disponga lo
+7 contrario en casos específicos o programas especiales.
+8 La Oficina Estatal para el Control de Animales (OECA) podrá, mediante
+9 reglamentación, establecer mecanismos para facilitar el cumplimiento con este requisito,
+10 incluyendo acuerdos colaborativos con médicos veterinarios u otras entidades
+11 autorizadas.
+12 Previo a la imposición de sanciones administrativas por incumplimiento inicial con el
+13 requisito de microchip, la Oficina Estatal para el Control de Animales deberá promover orientación
+14 pública, periodos razonables de cumplimiento y mecanismos de facilitación para propietarios,
+15 incluyendo acuerdos colaborativos con médicos veterinarios, organizaciones ecuestres, municipios,
+16 entidades sin fines de lucro u otras entidades autorizadas. La reglamentación podrá establecer
+17 consideraciones particulares para pequeños propietarios rurales o agrícolas, siempre que ello no
+18 menoscabe el propósito de seguridad vial y determinación de titularidad establecido en esta Ley.
+19 Artículo 7. - Transferencia de Titularidad
+20 En caso de venta, cesión o transferencia de un caballo, el propietario y el nuevo
+21 adquirente estarán obligados a notificar y actualizar la información en el Registro dentro
+22 del término que se establezca mediante reglamento.
+
+7
+1 Artículo 8. - Uso del Registro en Casos de Accidentes
+2 En caso de que un caballo esté involucrado en un accidente o incidente, el
+3 Departamento de Seguridad Pública, el Negociado de la Policía de Puerto Rico y la OECA
+4 podrán acceder al Registro para identificar al propietario mediante el microchip del
+5 animal.
+6 Dicha información podrá ser utilizada para fines investigativos, administrativos y
+7 adjudicativos conforme a derecho.
+8 En caso de que un caballo esté involucrado en un accidente, incidente o situación que
+9 requiera intervención oficial en una vía pública, el Negociado de la Policía de Puerto Rico y la
+10 Oficina Estatal para el Control de Animales podrán acceder al Registro para identificar al
+11 propietario mediante el microchip del animal.
+12 El Negociado de la Policía de Puerto Rico tendrá la función operacional correspondiente en
+13 los casos de accidentes, incidentes o intervenciones en vías públicas, conforme a sus facultades
+14 legales en materia de seguridad pública, tránsito, investigación y cumplimiento de ley. La Oficina
+15 Estatal para el Control de Animales mantendrá su función administrativa y sustantiva sobre el
+16 Registro y sobre los asuntos relacionados con control de animales, conforme a la reglamentación
+17 aplicable.
+18 Cualquier otra entidad gubernamental solo podrá acceder a la información contenida en el
+19 Registro cuando esté expresamente autorizada mediante reglamento, acuerdo interagencial o
+20 protocolo aprobado por la Oficina Estatal para el Control de Animales, y únicamente para fines
+21 oficiales relacionados con la implementación de esta Ley.
+
+8
+1 La información obtenida del Registro podrá ser utilizada para fines investigativos,
+2 administrativos y adjudicativos conforme a derecho, y no podrá divulgarse públicamente salvo
+3 autorización expresa de ley, orden judicial o procedimiento legal aplicable.
+4 Artículo 9. - Reglamentación
+5 La Oficina Estatal para el Control de Animales (OECA) adoptará la
+6 reglamentación necesaria para la implementación de esta Ley dentro de un término de
+7 seis (6) meses desde su aprobación.
+8 Dicha reglamentación incluirá, sin limitarse a:
+9 (a) Procedimientos de registro;
+10 (b) Protocolos de acceso a la información;
+11 (c) Procedimientos de transferencia de titularidad;
+12 (d) La imposición de multas y sanciones administrativas por incumplimiento,
+13 incluyendo, pero sin limitarse a, la falta de registro, la omisión de información requerida,
+14 o el suministro de información falsa.
+15 La Oficina Estatal para el Control de Animales adoptará la reglamentación necesaria para
+16 la implementación de esta Ley dentro de un término de seis (6) meses contados a partir de su
+17 aprobación. Para la adopción de dicha reglamentación, la Oficina Estatal para el Control de
+18 Animales consultará al Puerto Rico Innovation and Technology Service en cuanto a los aspectos
+19 tecnológicos de la plataforma digital y al Negociado de la Policía de Puerto Rico en cuanto a los
+20 protocolos operacionales aplicables a accidentes, incidentes o intervenciones oficiales en las vías
+21 públicas.
+
+9
+1 La reglamentación deberá delimitar las funciones de la Oficina Estatal para el Control de
+2 Animales, del Puerto Rico Innovation and Technology Service, del Negociado de la Policía de
+3 Puerto Rico, de los municipios y de cualquier otra entidad pública o privada que participe en la
+4 implementación de esta Ley. Dicha delimitación deberá distinguir entre la administración
+5 sustantiva del Registro, el desarrollo y mantenimiento tecnológico de la plataforma digital, el
+6 acceso restringido a la información, la intervención operacional en casos de accidentes o incidentes,
+7 y los mecanismos de colaboración interagencial.
+8 Dicha reglamentación incluirá, sin limitarse a:
+9 (a) Los procedimientos de registro, actualización y validación de la información;
+10 (b) Las fases o etapas de implantación del Registro, incluyendo periodos razonables de
+11 orientación y cumplimiento;
+12 (c) Los protocolos de acceso restringido a la información contenida en el Registro;
+13 (d) Los estándares de seguridad, confidencialidad, interoperabilidad y protección de datos
+14 personales aplicables a la plataforma digital;
+15 (e) Los procedimientos para la transferencia de titularidad, venta, cesión o cambio de
+16 ubicación del caballo;
+17 (f) Los mecanismos de colaboración con médicos veterinarios, organizaciones ecuestres,
+18 entidades sin fines de lucro, municipios y otras entidades autorizadas;
+19 (g) La participación colaborativa y voluntaria de los municipios, sin que ello se interprete
+20 como una obligación fiscal, administrativa u operacional compulsoria para estos;
+21 (h) Los mecanismos de orientación pública y asistencia para facilitar el cumplimiento por
+22 parte de propietarios;
+
+10
+1 (i) La imposición de multas y sanciones administrativas por incumplimiento, incluyendo,
+2 pero sin limitarse a, la falta de registro, la omisión de información requerida, el suministro de
+3 información falsa, la reincidencia o la negligencia reiterada;
+4 (j) Criterios proporcionales para distinguir entre errores u omisiones subsanables,
+5 incumplimientos iniciales, reincidencia, negligencia reiterada y abandono; y
+6 (k) Cualquier otro asunto necesario para la implementación efectiva de esta Ley.
+7 Artículo 10. - Colaboración Interagencial
+8 La OECA podrá establecer acuerdos colaborativos con el Departamento de
+9 Seguridad Pública, la Policía de Puerto Rico, los municipios y otras entidades
+10 gubernamentales para el cumplimiento de esta Ley.
+11 La Oficina Estatal para el Control de Animales podrá establecer acuerdos colaborativos con
+12 el Negociado de la Policía de Puerto Rico, el Puerto Rico Innovation and Technology Service, los
+13 municipios, médicos veterinarios, organizaciones ecuestres, entidades sin fines de lucro y otras
+14 entidades gubernamentales o privadas autorizadas, para facilitar la implementación de esta Ley.
+15 La participación de los municipios será de naturaleza colaborativa y voluntaria. Nada de
+16 lo dispuesto en esta Ley se interpretará como una obligación de los municipios de asignar fondos,
+17 crear oficinas, contratar personal, adquirir equipo, asumir funciones operacionales permanentes o
+18 sufragar costos relacionados con la creación, mantenimiento o administración del Registro.
+19 Los acuerdos colaborativos que se suscriban al amparo de este Artículo deberán establecer
+20 claramente las funciones de cada parte, los recursos disponibles, los protocolos de coordinación, las
+21 responsabilidades operacionales y los mecanismos de protección de la información a la que se tenga
+22 acceso.
+
+11
+1 Artículo 11. - Vigencia
+2 Esta Ley comenzará a regir seis (6) meses después de su aprobación.
+3 Esta Ley comenzará a regir inmediatamente después de su aprobación para fines de la
+4 adopción de reglamentación, desarrollo de la plataforma digital, establecimiento de acuerdos
+5 colaborativos y planificación administrativa necesaria para su implementación.
+6 No obstante, las disposiciones relativas al registro compulsorio, la implantación obligatoria
+7 del microchip y la imposición de multas o sanciones administrativas serán exigibles transcurridos
+8 ciento ochenta (180) días contados a partir de la aprobación de la reglamentación requerida en el
+9 Artículo 9 de esta Ley.

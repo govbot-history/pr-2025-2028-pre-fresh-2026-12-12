@@ -1,0 +1,861 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1594
+20 de octubre de 2026
+Presentado por el señor Rivera Schatz
+(Por Petición de la Federación de Alcaldes de Puerto Rico
+y de la Federación de Legisladores Municipales de Puerto Rico)
+Referido a
+LEY
+Para enmendar el inciso (a) del Artículo 1.037, el Artículo 1.048, el inciso (j) del
+Artículo 2.005, el inciso (a)(10) del Artículo 2.018, el Artículo 2.038, el inciso (e)
+del Artículo 2.040 y los Artículos 2.059 y 4.008; y añadir un nuevo inciso (o) al
+Artículo 2.036 de la Ley 107-2020, según enmendada, conocida como “Código
+Municipal de Puerto Rico”; a los fines de establecer normas mínimas y
+uniformes de procedimiento parlamentario para las Legislaturas Municipales;
+precisar el comienzo y la terminación de sus sesiones ordinarias; integrar los
+informes anuales de los directores de unidades administrativas al informe del
+Alcalde sobre las finanzas y actividades administrativas del Municipio;
+modernizar los procesos de adquisición municipales en el caso de alimentos;
+flexibilizar la distribución de la jornada regular de trabajo de los empleados
+municipales; permitir la publicación del aviso a persona desconocida sobre la
+intención de declarar una propiedad como estorbo público en una plataforma
+digital o red social de alto alcance público; enmendar el inciso (6) de la Sección
+5(a) de la Ley de 12 de marzo de 1903, según enmendada, conocida como “Ley
+General de Expropiación Forzosa”; a fin de aclarar y agilizar los procedimientos
+municipales de expropiación de estorbos públicos, eliminando el depósito o
+pago previo de la justa compensación como condición para la investidura del
+título y disponiendo que la resolución u orden judicial que inviste el título
+
+2
+constituye título suficiente para su inscripción en el Registro de la Propiedad; y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Las Legislaturas Municipales constituyen la Rama Legislativa de los gobiernos
+municipales y tienen la responsabilidad de ejercer el poder legislativo sobre los asuntos
+locales que el ordenamiento jurídico les ha delegado. El adecuado ejercicio de esa función
+requiere procedimientos parlamentarios que permitan organizar los trabajos, proteger el
+derecho de participación de sus integrantes, facilitar la deliberación y asegurar que las
+decisiones del Cuerpo respondan a procesos ordenados, transparentes y democráticos.
+El Artículo 1.048 del Código Municipal de Puerto Rico reconoce expresamente la
+importancia del procedimiento parlamentario y requiere que cada Legislatura Municipal
+adopte un reglamento dirigido a garantizar un ordenamiento lógico y confiable de sus
+trabajos. Asimismo, dispone que dicho reglamento debe asegurar a todos sus miembros
+la oportunidad de participar de la investigación, análisis y discusión de los asuntos
+sometidos a la consideración del Cuerpo.
+No obstante, el texto vigente regula de manera específica solamente determinadas
+materias parlamentarias, entre ellas las cuestiones de orden, las cuestiones de privilegio,
+la cuestión previa y la interpretación del reglamento. Otros procedimientos que surgen
+ordinariamente durante la consideración de legislación municipal permanecen sujetos
+casi exclusivamente a lo que disponga individualmente el reglamento de cada Legislatura
+Municipal o a la autoridad parlamentaria adoptada por cada Cuerpo.
+Uno de los propósitos principales de esta Ley es promover un mayor grado de
+uniformidad en el procedimiento parlamentario de las Legislaturas Municipales de
+Puerto Rico. Aunque cada Legislatura Municipal conserva la facultad de adoptar su
+propio reglamento interno, resulta conveniente que determinados principios y
+procedimientos parlamentarios esenciales sean comunes a todos los cuerpos legislativos
+municipales. De esta manera, se procura reducir interpretaciones contradictorias, brindar
+mayor certeza a los Legisladores Municipales en el ejercicio de sus funciones y establecer
+
+3
+un marco parlamentario básico y uniforme, sin menoscabar la autonomía reglamentaria
+que corresponde a cada Legislatura Municipal.
+Esta realidad puede provocar diferencias innecesarias en asuntos que inciden
+directamente sobre derechos parlamentarios fundamentales. Procedimientos tan
+comunes como enmendar una medida, referir un asunto a comisión, limitar el tiempo de
+debate, retirar una moción, suspender determinadas reglas procedimentales o apelar una
+decisión de la Presidencia deben contar con unos principios mínimos y uniformes
+establecidos en ley.
+La intención de esta legislación, sin embargo, no es convertir el Código Municipal
+en un tratado de procedimiento parlamentario ni imponer sobre las Legislaturas
+Municipales el grado de formalidad propio de cuerpos legislativos de gran composición.
+Las Legislaturas Municipales son, por su naturaleza, cuerpos deliberativos de
+composición reducida. Esa característica permite y aconseja procedimientos más ágiles y
+menos formalistas, siempre que dicha flexibilidad no menoscabe el derecho de
+participación de sus integrantes, la protección de las minorías, la capacidad de la mayoría
+para decidir los asuntos y el deber de mantener orden, decoro e integridad en los
+procedimientos legislativos.
+Las reglas contenidas en Robert’s Rules of Order Newly Revised y otras autoridades
+reconocidas en materia parlamentaria responden a principios desarrollados durante
+décadas para armonizar esos intereses. Entre ellos se encuentran el derecho de la mayoría
+a decidir, el derecho de la minoría a ser escuchada, el derecho de cada miembro a
+participar en igualdad de condiciones y la necesidad de que ningún procedimiento
+parlamentario sea utilizado para frustrar injustificadamente la voluntad del Cuerpo o
+impedir una deliberación razonable.
+Esta Ley adopta solamente aquellas normas esenciales que resultan
+particularmente útiles para el funcionamiento cotidiano de una Legislatura Municipal.
+Deliberadamente se excluyen otros procedimientos propios de sistemas parlamentarios
+más formalistas que pueden ser atendidos adecuadamente mediante el reglamento
+interno o la autoridad parlamentaria supletoria adoptada por cada Legislatura.
+
+4
+Asimismo, se revisa la figura de la Cuestión Previa. El Código vigente establece
+que esta puede utilizarse para terminar el debate y requiere que sea secundada por dos
+Legisladores Municipales, pero no establece expresamente una votación cualificada para
+su aprobación. Debido a que la aprobación de una Cuestión Previa tiene el efecto
+inmediato de privar a los miembros de continuar debatiendo el asunto, resulta apropiado
+exigir el voto afirmativo de dos terceras partes de los miembros presentes. De esta manera
+se protege adecuadamente el derecho deliberativo del Cuerpo y se evita que una mayoría
+simple pueda cerrar prematuramente el debate.
+Igualmente, se reconoce que limitar o extender el debate y suspender
+determinadas reglas parlamentarias afecta derechos de participación y, por ello, se
+establece para tales actuaciones una votación cualificada.
+La presente legislación mantiene amplia autonomía reglamentaria en cada
+Legislatura Municipal. Los reglamentos internos podrán desarrollar estos
+procedimientos, siempre que no sean incompatibles con las disposiciones mínimas
+establecidas por ley. Para aquellos asuntos no contemplados expresamente, continuará
+disponible la utilización de decisiones anteriores del Cuerpo, precedentes legislativos, la
+práctica parlamentaria y el manual o autoridad parlamentaria adoptada por cada
+Legislatura Municipal.
+Mediante estas enmiendas se procura alcanzar un balance adecuado: uniformidad
+en las garantías fundamentales, sencillez en el procedimiento y flexibilidad suficiente
+para que cada Legislatura Municipal pueda conducir eficazmente sus propios trabajos.
+El Artículo III, Sección 10, de la Constitución de Puerto Rico reconoce el carácter
+continuo de la Asamblea Legislativa y dispone que sus sesiones ordinarias comenzarán
+anualmente a partir del segundo lunes de enero, dejando a la ley la determinación de su
+duración. Este diseño distingue entre el período legislativo y las reuniones que cada
+cámara celebra dentro de él. La presente medida adopta esa distinción como criterio de
+claridad institucional en el ámbito municipal, sin pretender trasladar automáticamente a
+las Legislaturas Municipales las disposiciones constitucionales aplicables al Senado y a la
+Cámara de Representantes.
+
+5
+Actualmente, el Artículo 1.037 del Código Municipal identifica fechas para los
+períodos ordinarios, pero su formulación ha permitido interpretaciones dispares sobre la
+apertura y clausura de las sesiones. En algunos municipios, la apertura formal se produce
+semanas después de la fecha indicada por ley; en otros, se declara concluido el período
+antes de su fecha de terminación. Esa diversidad de prácticas introduce incertidumbre
+sobre el calendario legislativo y dificulta la planificación uniforme de los trabajos
+municipales.
+Por ello, esta Ley precisa que la primera sesión ordinaria comenzará el segundo
+lunes de enero y concluirá el 30 de junio, mientras que la segunda comenzará el tercer
+lunes de agosto y concluirá el martes previo al tercer jueves de noviembre. Las fechas
+regirán uniformemente para todas las Legislaturas Municipales, sin menoscabar su
+potestad para escoger los días de reunión dentro de esos períodos ni alterar el máximo
+de treinta días de reuniones por sesión. El inicio legal de un período no debe confundirse
+con la obligación de celebrar una reunión del Pleno ese mismo día.
+La certeza sobre los términos de las sesiones y la uniformidad de las garantías
+parlamentarias persiguen un mismo fin: que las decisiones municipales se adopten
+mediante procedimientos previsibles, transparentes y respetuosos de la mayoría, la
+minoría y cada legislador. La autonomía municipal se fortalece cuando se ejerce dentro
+de un marco normativo claro, y no cuando la ambigüedad permite prácticas divergentes
+sobre aspectos fundamentales de la función legislativa.
+La revisión del Artículo 2.005 responde a otra necesidad de coordinación
+administrativa. Actualmente, cada director de unidad administrativa debe rendir un
+informe anual al Alcalde, quien a su vez debe remitirlo a la Legislatura Municipal para
+su lectura en sesión ordinaria. Esta obligación puede fragmentar la información de
+gestión y duplicar trámites frente al informe municipal que corresponde presentar al
+Alcalde al amparo del Artículo 1.019 (j). La enmienda conserva el deber de cada director
+de documentar sus resultados, necesidades y proyecciones, pero dispone que el Alcalde
+integre esa información en su informe sobre las finanzas y actividades administrativas
+del Municipio. Así se procura una rendición de cuentas articulada y útil, sin suprimir el
+
+6
+acceso a los informes de los directores cuando sean solicitados conforme a derecho y sin
+menoscabar las facultades fiscalizadoras de la Legislatura Municipal ni el deber de los
+funcionarios de suministrar información conforme a derecho.
+Así también, mediante la presente Ley se aclara y reafirma el régimen especial
+aplicable a las expropiaciones de propiedades declaradas estorbos públicos al amparo de
+la Ley 107-2020, según enmendada. En particular, se establece con mayor claridad que,
+en estos procedimientos, una vez el Tribunal expide la resolución que inviste el título de
+dominio a favor del municipio, dicho título queda investido de manera definitiva, sin que
+sea necesario consignar previamente la justa compensación para que el municipio pueda
+adquirir e inscribir la propiedad o ejercer su posesión sobre esta de conformidad con la
+Ley 114-2024 y la Ley 97-2025. Esta aclaración resulta necesaria ante interpretaciones
+judiciales recientes que han condicionado la efectividad de la expropiación a la
+consignación previa de la totalidad de la justa compensación, incluso en casos en los que
+el Tribunal ya ha investido el título a favor del municipio y ninguno de los demandados
+ha comparecido al procedimiento conforme a la Regla 58.5 de Procedimiento Civil. Dicha
+interpretación no armoniza con el propósito ni con el texto expreso del Artículo 2.018 del
+Código Municipal, que establece expresamente que el municipio no está obligado a
+consignar cantidad alguna al momento de presentar la demanda y que dicha obligación
+surge cuando el demandado comparece ante el Tribunal conforme al procedimiento
+establecido.
+Por lo tanto, el propósito de esta Ley es dejar claramente establecido que la
+consignación de la justa compensación no constituye un requisito previo para la
+investidura del título en los procedimientos de expropiación de estorbos públicos. La
+compensación correspondiente continúa plenamente protegida, pues será fijada por el
+Tribunal mediante sentencia y podrá ser reclamada por las personas que acrediten su
+derecho dentro del término establecido por el Código Municipal, incluyendo los intereses
+que correspondan. De igual forma, esta Ley reconoce que el procedimiento dispuesto en
+el Artículo 2.018 responde a la naturaleza particular de los estorbos públicos y a la
+necesidad de atender con prontitud propiedades abandonadas, deterioradas o en
+
+7
+condiciones que representan un riesgo para la seguridad, la salud y el bienestar de las
+comunidades. Exigir la consignación de fondos públicos antes de que exista una persona
+con derecho a reclamarlos puede retrasar innecesariamente el proceso y desvirtuar el
+propósito de la ley.
+Por ello, se reafirma que el régimen establecido en el Código Municipal constituye
+un procedimiento especial que prevalece sobre las disposiciones generales de la Ley
+General de Expropiación Forzosa y aquellas reglas procesales que resulten incompatibles
+con dicho régimen. Asimismo, se elimina del Artículo 2.018 la referencia a que la
+investidura del título se realiza “provisionalmente”, por ser contraria al carácter absoluto
+de la investidura que el propio estatuto dispone. Con estas enmiendas se procura brindar
+certeza jurídica a los municipios, al Registro de la Propiedad y a las personas que puedan
+tener algún derecho sobre las propiedades expropiadas, evitar controversias innecesarias
+sobre títulos que ya han sido investidos e inscritos y permitir que los municipios
+continúen atendiendo con mayor agilidad el problema de los estorbos públicos. Todo ello
+se hace sin menoscabar el derecho constitucional de toda persona a recibir una justa
+compensación por la propiedad expropiada. En función de lo anterior, mediante esta
+legislación expresamos la intención de que las disposiciones relativas a la expropiación
+de propiedades declaradas estorbo público de esta Ley, sean aplicables a los
+procedimientos de expropiación de estorbos públicos pendientes ante cualquier foro a la
+fecha de vigencia, siempre que no haya recaído una determinación final y firme. A su
+vez, esta enmienda elimina la referencia exclusiva a la notificación de intensión de estorbo
+público a persona desconocida mediante periódicos impresos y permite utilizar medios
+digitales de amplio alcance para publicar los avisos requeridos, cónsono con la Ley 44-
+2021.
+Asimismo, la experiencia de los municipios ante el Registro de la Propiedad ha
+revelado otra fuente de dilación que esta Ley atiende de manera expresa, a los fines de la
+consecución de la política pública de la restauración de las comunidades, según
+consignada por el legislador en el Artículo 4.007 del Código Municipal de Puerto Rico.
+Al presentarse para inscripción la resolución u orden del Tribunal que inviste el título a
+
+8
+favor del municipio, junto con el correspondiente mandamiento, algunos Registradores
+han exigido documentos ajenos al expediente judicial, tales como evidencia de las
+notificaciones cursadas a los titulares durante el procedimiento administrativo de
+declaración de estorbo público, constancias del trámite ante el Oficial Examinador o
+acreditación de la consignación o pago de la justa compensación. Tales requerimientos
+varían de una sección registral a otra, por lo que un mismo tipo de título recibe un
+tratamiento distinto según el Registro donde se presente, en detrimento de la certeza
+jurídica y de la uniformidad que debe caracterizar la función registral. El Artículo 229 de
+la Ley 210-2015, según enmendada, conocida como “Ley del Registro de la Propiedad
+Inmobiliaria del Estado Libre Asociado de Puerto Rico”, limita la calificación de los
+documentos expedidos por la autoridad judicial a la jurisdicción del tribunal, la
+naturaleza y efectos de la resolución, su producción en el juicio correspondiente y la
+observancia de los trámites esenciales para su validez, las formalidades extrínsecas del
+documento y los antecedentes del Registro, y solo permite requerir documentos
+complementarios cuando sean necesarios para calificar el documento principal. Los
+trámites esenciales a los que se refiere dicho artículo son los del propio procedimiento
+judicial en que se expide el título, cualquiera que sea la vía de adquisición que el Código
+Municipal provea, cuya observancia corresponde verificar al Tribunal que expide el
+título. La declaración administrativa de estorbo público, con sus notificaciones y vistas,
+constituye un procedimiento previo, distinto e independiente del procedimiento judicial
+mediante el cual el municipio adquiere el título, que concluye con una determinación
+administrativa final y firme antes de que el municipio acuda al Tribunal por cualquiera
+de las vías de adquisición que provee el Código Municipal. Esa determinación no se
+reabre ni se revisa en la etapa judicial, ni constituye un documento complementario
+necesario para calificar la resolución que expide el título. Por tanto, al exigir constancia
+de dicho procedimiento o de la consignación de la justa compensación, el Registrador
+excede el ámbito de la calificación registral y reabre, en sede registral, una etapa
+administrativa ya concluida y firme. Dado que el Artículo 232 de la Ley 210-2015 reconoce
+al Registrador autonomía en su facultad calificadora, corresponde a esta Asamblea
+
+9
+Legislativa, mediante disposición expresa de ley, fijar el alcance de esa calificación para
+este tipo de título. Por ello, esta Ley dispone que la resolución u orden mediante la cual
+el Tribunal expide el título constituye, por sí sola, título suficiente para su inscripción a
+favor del municipio, sin que el Registrador pueda exigir documento adicional ni
+constancia de consignación o pago alguno de la justa compensación, y que su calificación
+registral se limitará a lo dispuesto en el Artículo 229 de la Ley 210-2015, sin que ello
+incluya la revisión del procedimiento administrativo de declaración de estorbo público.
+De esta forma se garantiza un trámite registral uniforme en todas las secciones del
+Registro de la Propiedad, se evita que la inscripción de títulos válidamente investidos
+quede supeditada a requisitos no contemplados en ley y se asegura que el régimen
+especial del Código Municipal produzca sus efectos plenos en el Registro, en armonía
+con la enmienda que esta Ley introduce a la Sección 5(a)(6) de la Ley General de
+Expropiación Forzosa.
+En función de la política pública declarada en el Código Municipal de Puerto Rico,
+es necesario continuar fortaleciendo la autonomía municipal y promover procesos de
+adquisición más ágiles, transparentes, uniformes y competitivos, que permitan a los
+municipios responder de manera efectiva a las necesidades de sus comunidades. Los
+procesos de adquisición de bienes, servicios, obras y suministros deben procurar el uso
+eficiente de los recursos públicos, sin menoscabar los principios de competencia,
+transparencia y responsabilidad fiscal que rigen la gestión municipal. Por tal razón,
+mediante la presente Ley se enmiendan varias disposiciones de la Ley 107, supra,
+relacionadas con los procesos administrativos de adquisición. Entre las enmiendas se
+encuentra establecer mecanismos más ágiles y efectivos para la adquisición de alimentos,
+drogas y medicamentos, reconociendo que estos bienes son esenciales para la prestación
+de servicios a poblaciones vulnerables y que los procesos de subasta formal pueden
+ocasionar retrasos o resultar en ofertas que no respondan razonablemente a las
+necesidades municipales. Por ello, se excluyen dichas adquisiciones de los procesos de
+subasta pública y administrativa, sujeto a la obtención de tres (3) cotizaciones cuando el
+pago por caso exceda de diez mil (10,000) dólares y a la selección de la oferta más
+
+10
+conveniente para el interés municipal y manteniendo la norma que las adquisiciones
+sufragadas con fondos federales se regirán por la reglamentación federal aplicable. De
+igual forma, se enmienda el Artículo 2.038 para aumentar el reembolso de dieta
+correspondiente a los miembros de la Junta de Subasta que no sean funcionarios o
+empleados municipales ni de una agencia pública, estableciendo una cantidad mayor de
+cincuenta dólares ($50.00) o aquella que determine la Legislatura Municipal mediante
+ordenanza.
+Por su parte, es necesario proveer a los gobiernos municipales mayor eficiencia en
+cuanto la organización de la jornada de trabajo de sus empleados, de manera que puedan
+responder de forma más eficiente a las necesidades particulares de los servicios que
+ofrecen a la ciudadanía. Por tal razón, mediante la presente Ley se enmienda el Artículo
+2.059 de la Ley 107, supra, para disponer que la jornada regular de trabajo no excederá de
+cuarenta (40) horas semanales y permitir su distribución en jornadas diarias de hasta diez
+(10) horas. Esto permitirá a los municipios establecer, mediante la reglamentación
+correspondiente, los itinerarios que mejor respondan a las necesidades de cada
+dependencia, incluyendo, cuando resulte conveniente, jornadas de cuatro (4) días de diez
+(10) horas. Esta flexibilidad podrá aplicarse a las áreas operacionales y administrativas
+de los gobiernos municipales, sin requerir un mismo horario para todas las dependencias
+ni que todos los empleados trabajen diez (10) horas diarias. La presente enmienda busca
+mejorar la programación de los trabajos, optimizar el uso de los recursos humanos,
+facilitar la continuidad de los servicios y promover una atención más ágil y eficiente a la
+ciudadanía. Asimismo, se mantienen las disposiciones relativas al periodo de alimentos,
+la compensación extraordinaria por los servicios prestados en exceso de la jornada
+regular establecida por el municipio y los demás derechos laborales reconocidos en el
+Artículo 2.059 de la Ley 107-2020, según enmendada. En consecuencia, esta Ley provee a
+los municipios una herramienta adicional para organizar sus jornadas laborales de
+manera flexible y eficiente, atendiendo las necesidades de cada servicio y fortaleciendo
+la prestación de los servicios públicos.
+
+11
+Como bien se indica en la Exposición de Motivos de la Ley 107, supra, “la Asamblea
+Legislativa ha continuado ampliando el grado de autonomía y de gobierno propio de los
+municipios, con el fin de incrementar sus facultades y así éstos puedan atender
+cabalmente sus responsabilidades”. Así también, es menester reiterar que a menos que se
+disponga por ley lo contrario, toda lista de poderes conferidos a los municipios contenida
+en el Código Municipal de Puerto Rico, con respecto a las facultades de los municipios y
+las actividades objeto de clarificación, se interpretará como números apertus, lo que
+siempre ha sido la intención legislativa.
+Por lo cual, cónsono con lo anterior es necesario que continuemos fomentando la
+autonomía municipal y velar porque los procesos se desarrollen de manera ordenada y
+armoniosa, en beneficio de los municipios y de la ciudadanía, reconociendo y
+promoviendo la autonomía municipal en el ejercicio de sus poderes jurídicos, económicos
+y administrativos sobre los asuntos relativos al bienestar general de sus habitantes. En
+consonancia con esta política pública, resulta fundamental establecer mecanismos
+administrativos y fiscales adecuados que permitan a los municipios contar con las
+herramientas necesarias para cumplir con el interés público y ofrecer a la ciudadanía un
+gobierno efectivo, eficiente y responsivo a sus necesidades y aspiraciones.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.—Se enmienda el inciso (a) del Artículo 1.037 de la Ley 107-2020, según
+2 enmendada, para que lea como sigue:
+3 “Artículo 1.037 — Sesiones de la Legislatura Municipal
+4 …
+5 (a) Sesiones ordinarias —
+6 La Legislatura Municipal[,] mantendrá [abierta] abiertos dos (2) períodos de
+7 sesiones ordinarias cada año, pudiendo reunirse hasta un máximo de treinta (30)
+
+12
+1 días por cada sesión, para atender los asuntos traídos ante su consideración. La
+2 primera sesión ordinaria [se mantendrá abierta desde] comenzará el segundo lunes
+3 de enero [hasta] de cada año y concluirá el 30 de junio[; y la] del mismo año. La
+4 segunda sesión ordinaria [se mantendrá abierta desde] comenzará el tercer lunes
+5 de agosto [hasta] y concluirá el martes[,] previo al tercer jueves del mes de
+6 noviembre del mismo año. Las fechas de comienzo y terminación aquí establecidas regirán
+7 de manera uniforme para todas las Legislaturas Municipales, sin perjuicio de su facultad
+8 para determinar los días en que celebrarán sus reuniones dentro de dichos períodos. La
+9 Legislatura Municipal establecerá en su reglamento interno, los procedimientos
+10 necesarios para la celebración de sus sesiones ordinarias y extraordinarias, de
+11 conformidad con este Artículo.
+12 …
+13 (b) …”
+14 Sección 2.—Se enmienda el Artículo 1.048 de la Ley 107-2020, según enmendada,
+15 para que lea como sigue:
+16 “Artículo 1.048 — Procedimiento Parlamentario en las Sesiones e
+17 Interpretación del Reglamento
+18 Cada Legislatura Municipal adoptará un reglamento con el propósito de
+19 garantizar el ordenamiento lógico [y confiable en lo que respecta al
+20 procedimiento parlamentario], confiable y democrático de los procedimientos
+21 parlamentarios en sus Sesiones. El Reglamento deberá asegurar a todos sus
+22 miembros [la] una oportunidad razonable de participar de la investigación, análisis
+
+13
+1 [y], deliberación, discusión y votación de los asuntos que se encuentren ante la
+2 consideración del Cuerpo.
+3 En la aplicación de las normas de procedimiento parlamentario se reconocerá la
+4 naturaleza deliberativa y de composición reducida de las Legislaturas Municipales. Los
+5 procedimientos se administrarán de manera práctica y flexible, evitando formalismos
+6 innecesarios, pero garantizando en todo momento los derechos de la mayoría, de la minoría
+7 y de cada Legislador Municipal individualmente.
+8 El Reglamento de la Legislatura Municipal deberá contener, como mínimo,
+9 las siguientes disposiciones de carácter parlamentario:
+10 [(a) Cuestiones de Orden - Una cuestión de orden es aquella moción que se
+11 presenta por un Legislador, en la cual se plantea algún aspecto relativo a la
+12 aplicación, cumplimiento o interpretación del reglamento. La cuestión de orden
+13 se someterá al Presidente, quien deberá resolverla de inmediato. No obstante,
+14 de entenderlo necesario, el Presidente podrá reservar su decisión sobre tal
+15 cuestión de orden, pero deberá emitirla no más tarde de la próxima sesión que
+16 celebre luego haya sido ésta sometida. Este término podrá extenderse por
+17 mayoría de los miembros presentes a solicitud del Presidente.]
+18 [Cuando se presente una cuestión de orden, el Presidente no permitirá
+19 ningún debate al respecto. No obstante, de entenderlo necesario, el Presidente
+20 podrá conceder la palabra a cualquier Legislador para que se exprese en pro o
+21 en contra de los méritos de la cuestión de orden planteada. La etapa de turnos
+
+14
+1 terminará a discreción del Presidente y cada turno individualmente no podrá
+2 exceder de cinco (5) minutos.]
+3 [La decisión del Presidente con respecto a una cuestión de orden será
+4 apelable al Cuerpo. La apelación será solicitada por el Legislador que hizo el
+5 planteamiento de orden, quien la deberá someter tan pronto se conozca la
+6 decisión. La apelación se resolverá sin debate.]
+7 (a) Cuestiones de Orden.—Una cuestión de orden es aquella mediante la cual un Legislador
+8 Municipal plantea algún aspecto relativo a la aplicación, cumplimiento o interpretación
+9 del reglamento, de este Código o de las reglas parlamentarias aplicables.
+10 La cuestión de orden se someterá al Presidente, quien deberá resolverla de
+11 inmediato. No obstante, cuando la naturaleza del planteamiento lo requiera, el Presidente
+12 podrá reservar su decisión, pero deberá emitirla no más tarde de la próxima sesión que
+13 celebre el Cuerpo. Este término podrá extenderse por mayoría de los miembros presentes a
+14 solicitud del Presidente.
+15 No habrá debate sobre una cuestión de orden. No obstante, el Presidente podrá
+16 permitir expresiones breves cuando entienda que estas son necesarias para resolver
+17 adecuadamente el planteamiento.
+18 La decisión del Presidente podrá ser apelada al Cuerpo conforme al inciso (i) de este
+19 Artículo.
+20 [(b) Cuestiones de Privilegio – Existen dos (2) tipos de planteamientos de
+21 privilegio, el privilegio del Cuerpo y privilegio personal. El privilegio del
+22 Cuerpo incluye aquellas cuestiones que se plantean al Cuerpo sobre los hechos
+
+15
+1 o expresiones que afectan los derechos, la dignidad, el decoro, la seguridad y la
+2 severidad de la Legislatura Municipal, así como la integridad de sus
+3 procedimientos. El privilegio personal incluye aquellas cuestiones que se
+4 plantean al Cuerpo para señalar hechos o expresiones que afectan los derechos,
+5 la reputación o la conducta oficial de los Legisladores Municipales,
+6 individualmente, en su capacidad representativa o como miembro del Cuerpo.]
+7 [El Legislador hará primeramente una exposición sucinta indicando en
+8 qué consiste el privilegio. De permitírselo el Presidente, explicará entonces en
+9 detalle el planteamiento en un período que no excederá de diez (10) minutos, a
+10 menos que el Cuerpo, por mayoría de los presentes, acuerde extenderle dicho
+11 término, que no podrá exceder cinco (5) minutos.]
+12 [El Presidente podrá resolver, luego de la exposición sucinta o al
+13 terminarse el planteamiento en detalle, que dicha cuestión constituye o no
+14 privilegio personal o del Cuerpo. La decisión del Presidente podrá ser apelada
+15 al Cuerpo, pero la apelación se votará sin debate, debiendo ser resuelta por la
+16 mayoría de los miembros presentes.]
+17 [En los casos en que el Presidente o la Legislatura Municipal determine
+18 que el planteamiento envuelve una cuestión de privilegio personal o del
+19 Cuerpo, se considerarán las medidas o remedios necesarios para corregir o evitar
+20 que tal situación persista en sus efectos o que la misma vuelva a repetirse.]
+21 [Las cuestiones de privilegio personal o del Cuerpo tendrán preferencia
+22 sobre los demás asuntos, excepto: en el pase de lista; cuando se esté
+
+16
+1 considerando el acta de la sesión anterior; cuando el Secretario esté cumpliendo
+2 con funciones de lectura de documentos y calendarios; cuando se haya
+3 presentado una moción para recesar o levantar la sesión; cuando se esté votando,
+4 hasta conocerse el resultado de la votación; y cuando esté planteada la cuestión
+5 previa.]
+6 (b) Cuestiones de Privilegio.—Existirán cuestiones de privilegio del Cuerpo y cuestiones
+7 de privilegio personal.
+8 El privilegio del Cuerpo comprenderá aquellas situaciones que afecten los derechos,
+9 dignidad, decoro, seguridad, autoridad o integridad de la Legislatura Municipal o de sus
+10 procedimientos.
+11 El privilegio personal comprenderá aquellas situaciones que afecten los derechos,
+12 reputación o conducta oficial de un Legislador Municipal en su capacidad representativa o
+13 como miembro del Cuerpo.
+14 El Legislador hará inicialmente una exposición sucinta de la cuestión planteada.
+15 De permitírselo el Presidente, podrá explicarla en detalle por un término que no excederá
+16 de diez (10) minutos, salvo que el Cuerpo, por mayoría de los presentes, autorice una
+17 extensión que no excederá de cinco (5) minutos adicionales.
+18 El Presidente determinará si el planteamiento constituye una cuestión de privilegio.
+19 Su determinación podrá ser apelada al Cuerpo. Cuando se determine que existe una
+20 cuestión de privilegio personal o del Cuerpo, podrán considerarse las medidas o remedios
+21 necesarios para corregir la situación o evitar su repetición.
+
+17
+1 (c) Moción Principal.—Una moción principal será aquella mediante la cual un Legislador
+2 Municipal propone que el Cuerpo adopte una determinada acción, decisión o expresión
+3 sobre un asunto que se encuentre legítimamente dentro de su consideración.
+4 Presentada y reconocida una moción por la Presidencia, esta quedará ante la
+5 consideración del Cuerpo conforme a las disposiciones del Reglamento. La moción principal
+6 será debatible y susceptible de enmienda, salvo que por su naturaleza, por disposición de
+7 este Código, de otra ley o del Reglamento, corresponda un tratamiento distinto. Ninguna
+8 regla relacionada con la presentación o consideración de una moción deberá aplicarse de
+9 manera que prive injustificadamente a un Legislador Municipal de presentar asuntos
+10 legítimamente relacionados con las funciones del Cuerpo.
+11 (d) Referido a Comisión.—Mientras un asunto se encuentre pendiente ante el Cuerpo,
+12 cualquier Legislador Municipal podrá proponer que este sea referido o devuelto a una
+13 comisión permanente o especial para su estudio, evaluación o recomendación.
+14 Asimismo, el Presidente de la Legislatura Municipal podrá referir directamente a
+15 una comisión permanente o especial cualquier proyecto de ordenanza, resolución u otro
+16 asunto sometido a la consideración del Cuerpo cuando determine que dicho referido
+17 promueve la economía procesal, facilita el análisis adecuado del asunto o contribuye al
+18 trámite ordenado y eficiente de los trabajos legislativos. El referido podrá incluir
+19 instrucciones específicas a la comisión, así como un término razonable para rendir su
+20 informe. El referido dispuesto por el Presidente no constituirá una determinación sobre los
+21 méritos del asunto ni impedirá su posterior consideración por el Pleno. El referido o
+22 devolución a comisión no implicará el rechazo del asunto, y este podrá regresar
+
+18
+1 posteriormente a la consideración del Pleno conforme a las disposiciones de este Código y
+2 del Reglamento.
+3 (e) Limitación o Extensión del Debate.—El Cuerpo podrá limitar o extender el debate sobre
+4 cualquier asunto mediante una moción presentada a esos efectos.
+5 La moción podrá establecer, entre otros mecanismos, la duración de los turnos, el
+6 número de intervenciones, el tiempo total destinado al debate o el momento en que este
+7 deberá concluir. Debido a que esta moción modifica los derechos ordinarios de deliberación
+8 de los miembros, requerirá para su aprobación el voto afirmativo de dos terceras (2/3) partes
+9 de los miembros presentes. La moción para limitar o extender el debate no será debatible.
+10 [(c) Cuestión Previa - La Cuestión Previa es una moción que se utiliza para
+11 terminar un debate en el Cuerpo y traer sin dilación ante el mismo el asunto
+12 inmediato que estaba siendo debatido, para que éste sea votado finalmente sin
+13 más discusión. La Cuestión Previa podrá plantearse en cualquier momento en
+14 el transcurso de un debate sobre un asunto. Esta moción deberá ser secundada
+15 por dos (2) Legisladores.]
+16 [Al plantearse la Cuestión Previa, el Presidente la someterá a votación sin
+17 debate alguno. Si la determinación del Cuerpo fuere afirmativa, cesará de
+18 inmediato todo debate del asunto que está en discusión y se someterá el asunto
+19 a votación. En caso de que la determinación fuere negativa en cuanto a la
+20 aprobación de la cuestión previa, esta no podrá plantearse nuevamente en
+21 relación con el mismo asunto y continuará el debate hasta que finalicen todos
+22 los turnos.]
+
+19
+1 (f) Cuestión Previa.—La Cuestión Previa es una moción dirigida a terminar
+2 inmediatamente el debate sobre el asunto pendiente y someterlo a votación sin discusión
+3 adicional. Podrá plantearse mientras se encuentre pendiente un asunto debatible. La
+4 Cuestión Previa requerirá ser secundada y no será debatible ni susceptible de enmienda.
+5 Para su aprobación será necesario el voto afirmativo de dos terceras (2/3) partes de los
+6 miembros presentes.
+7 Aprobada la Cuestión Previa, cesará inmediatamente el debate y el Presidente
+8 procederá a someter a votación el asunto o asuntos sobre los cuales esta haya sido ordenada.
+9 Si la Cuestión Previa fuese derrotada, continuará el debate conforme al orden y
+10 procedimiento establecido por el Reglamento.
+11 (g) Retiro o Modificación de una Moción.—El proponente de una moción podrá retirarla o
+12 modificarla libremente antes de que esta haya sido puesta formalmente ante la
+13 consideración del Cuerpo por la Presidencia.
+14 Una vez la moción se encuentre ante el Cuerpo, su retiro o modificación estará
+15 sujeto al consentimiento del Cuerpo conforme al procedimiento establecido en el
+16 Reglamento. Cuando no exista objeción, el Presidente podrá declarar retirada o modificada
+17 la moción sin necesidad de votación formal.
+18 (h) Suspensión de las Reglas.—La Legislatura Municipal podrá suspender temporalmente
+19 una disposición de su Reglamento exclusivamente cuando esta sea de naturaleza
+20 parlamentaria o procedimental y su suspensión no infrinja este Código, otra ley, derechos
+21 fundamentales de sus miembros ni requisitos esenciales para la validez de sus actuaciones.
+
+20
+1 No podrán suspenderse disposiciones impuestas por ley, requisitos de quorum,
+2 votaciones cualificadas establecidas por ley, derechos fundamentales de participación ni
+3 disposiciones cuya finalidad sea proteger derechos que excedan la voluntad inmediata de
+4 los miembros presentes.
+5 La suspensión de las reglas requerirá el voto afirmativo de dos terceras (2/3) partes
+6 de los miembros presentes.
+7 (i) Apelación de las Decisiones de la Presidencia.—Todo Legislador Municipal afectado por
+8 una decisión parlamentaria de la Presidencia podrá apelar inmediatamente dicha
+9 determinación ante el Cuerpo. Presentada oportunamente la apelación, el Presidente
+10 expondrá sucintamente la decisión recurrida y someterá al Cuerpo si esta deberá sostenerse.
+11 La apelación será resuelta por mayoría de los miembros presentes.
+12 El Reglamento determinará aquellas apelaciones que, por su naturaleza, podrán ser
+13 objeto de debate y aquellas que deberán resolverse sin debate, de conformidad con los
+14 principios generalmente reconocidos de procedimiento parlamentario.
+15 (j) Receso y Levantamiento de la Sesión.—La Legislatura Municipal podrá acordar un
+16 receso temporal de sus trabajos mediante moción presentada a esos efectos. Asimismo,
+17 podrá acordar el levantamiento de una reunión cuando hayan concluido los trabajos o
+18 cuando el Cuerpo determine que estos deberán continuar en otra fecha o reunión, sujeto a
+19 las disposiciones de este Código relativas a la duración de las sesiones ordinarias y
+20 extraordinarias. El Reglamento establecerá el procedimiento aplicable a ambas mociones,
+21 procurando que su consideración sea sencilla y expedita.
+
+21
+1 (k) Participación de la Presidencia.—En atención a la composición reducida de las
+2 Legislaturas Municipales, el Presidente podrá participar en la discusión y deliberación de
+3 los asuntos ante el Cuerpo en igualdad de condiciones con los demás Legisladores
+4 Municipales, sin que para ello sea indispensable abandonar la Presidencia.
+5 Cuando participe activamente en el debate, deberá preservar el orden de los trabajos
+6 y garantizar igual oportunidad de participación a los demás miembros. La facultad
+7 dispuesta en este inciso no alterará las obligaciones del Presidente al resolver cuestiones de
+8 orden, interpretar el Reglamento o ejercer cualquier otra función que requiera
+9 imparcialidad en la conducción de los procedimientos.
+10 [(d) Interpretación del Reglamento - El Presidente de la Legislatura Municipal
+11 velará por el cumplimiento de las disposiciones de reglamento. A esos fines,
+12 tendrá la facultad exclusiva de interpretarlo y aplicarlo de manera justa y liberal,
+13 tomando como marco decisorio el orden, la dignidad, el decoro, la integridad
+14 del Cuerpo y todos sus procedimientos. En aquellos casos en que se susciten
+15 cuestiones que no hayan sido previstas en el reglamento, el Presidente podrá
+16 utilizar, entre otros, pero sin limitarse, los siguientes criterios:]
+17 [(i) Decisiones anteriores de la Legislatura Municipal.]
+18 [(ii) Decisiones del Senado, o de la Cámara de Representantes, sobre
+19 asuntos de igual o similar naturaleza.]
+20 [(iii) La Regla correspondiente del Manual de Práctica Parlamentaria que
+21 el Cuerpo determine en su Reglamento.]
+22 [(iv) Resolver de conformidad con el uso y la costumbre de la práctica.]
+
+22
+1 (l) Interpretación del Reglamento y Autoridad Parlamentaria Supletoria.—El Presidente
+2 de la Legislatura Municipal velará por el cumplimiento de las disposiciones del Reglamento
+3 y tendrá la facultad de interpretarlo y aplicarlo de manera justa y liberal, tomando como
+4 criterios decisorios el orden, la dignidad, el decoro, la participación efectiva de los miembros
+5 y la integridad de los procedimientos del Cuerpo.
+6 Cuando surja una cuestión no prevista expresamente en este Código o en el
+7 Reglamento, el Presidente podrá considerar, entre otros:
+8 (1) Decisiones anteriores de la Legislatura Municipal.
+9 (2) Decisiones o precedentes parlamentarios del Senado de Puerto Rico o de la
+10 Cámara de Representantes de Puerto Rico sobre asuntos de naturaleza igual o
+11 similar.
+12 (3) La autoridad o manual de procedimiento parlamentario adoptado por la
+13 Legislatura Municipal mediante su Reglamento.
+14 (4) Los usos, prácticas y costumbres parlamentarias reconocidas.
+15 Las disposiciones de cualquier autoridad parlamentaria adoptada por la Legislatura
+16 Municipal tendrán carácter supletorio y nunca prevalecerán sobre este Código, otras leyes
+17 aplicables o el Reglamento debidamente aprobado por el Cuerpo.”
+18 Sección 3.—Se enmienda el inciso (j) del Artículo 2.005 de la Ley 107-2020, según
+19 enmendada, para que lea como sigue:
+20 “Artículo 2.005 — Deberes Generales de los Directores de Unidades
+21 Administrativas
+22 …
+
+23
+1 (a) …
+2 …
+3 (j) Rendir un informe anual al Alcalde[, quien lo enviará a la Legislatura
+4 Municipal para la lectura por el Secretario de la misma en sesión ordinaria.
+5 Dicho informe] que incluirá los logros en el desarrollo de los planes y programas,
+6 las proyecciones de [las unidades administrativas] la unidad administrativa y las
+7 áreas o aspectos que requieren ser fortalecidos para lograr tales proyecciones. El
+8 Alcalde utilizará la información contenida en dichos informes para preparar el informe
+9 completo de las finanzas y actividades administrativas del Municipio al 30 de junio del año
+10 fiscal precedente, conforme a lo dispuesto en el inciso (j) del Artículo 1.019 de este Código.”
+11 Sección 4.- Se enmienda el inciso (a)(10) del Artículo 2.018 de la Ley 107-2020, según
+12 enmendada, para que lea como sigue:
+13 “Artículo 2.018.- Adquisición de Bienes por Expropiación Forzosa.
+14 (a) ...
+15 (1) ...
+16 ...
+17 (10) Investidura de Título y Posesión Material.- Tan pronto el Municipio
+18 expropiante radique la Petición de Expropiación junto a la Declaración para la
+19 Adquisición y Entrega Material de la Propiedad, conforme a este Código y a la
+20 Regla 58.3 de las Reglas de Procedimiento Civil de Puerto Rico, el Tribunal
+21 expedirá en un término jurisdiccional de cinco (5) días el título absoluto de
+22 dominio de dicha propiedad, o cualquier derecho o interés menor en la misma,
+
+24
+1 según quede especificado en la declaración, quedará investido en el Municipio
+2 expropiante, y tal propiedad deberá considerarse como expropiada y
+3 adquirida para el uso del Municipio que hubiese requerido la expropiación, y
+4 el derecho a justa compensación por la misma quedará investido en la persona
+5 o personas a quienes corresponda. La resolución u orden mediante la cual el
+6 Tribunal expida el título constituirá título suficiente para su inscripción en el Registro
+7 de la Propiedad a favor del Municipio, sin que el Registrador de la Propiedad pueda
+8 exigir documento adicional ni constancia de consignación o pago alguno de la justa
+9 compensación. La calificación registral de dicha resolución u orden se limitará a lo
+10 dispuesto en el Artículo 229 de la Ley 210-2015, según enmendada, conocida como
+11 “Ley del Registro de la Propiedad Inmobiliaria del Estado Libre Asociado de Puerto
+12 Rico”, sin que ello incluya la revisión del procedimiento administrativo de declaración
+13 de estorbo público ni de las notificaciones cursadas en este, cuya determinación es final
+14 y firme y no es objeto de revisión en el procedimiento judicial en que se expide el título
+15 ni en sede registral. Desde ese instante el Tribunal podrá fijar el término y las
+16 condiciones bajo las cuales los poseedores de los bienes expropiados deberán
+17 entregar la posesión material de los mismos al demandante. En las
+18 expropiaciones de propiedades declaradas estorbos públicos bajo cualquier
+19 disposición de expropiación provista en este Código, el Municipio no vendrá
+20 obligado a consignar dinero alguno sobre la expropiación al radicar la
+21 demanda ni al dictarse la sentencia que fije la justa compensación. Dicha obligación
+22 comenzará únicamente al momento en que él o los demandados comparezcan
+
+25
+1 al tribunal según lo establecido en la Regla 58.5 de Procedimiento Civil de
+2 Puerto Rico y acrediten su derecho a la justa compensación. Una vez el tribunal
+3 emita una sentencia estableciendo en ella la justa compensación, cualquier
+4 persona que tenga derecho a esta, tendrá tres años para reclamarla. Mientras
+5 ninguna persona comparezca y acredite su derecho, el Municipio no vendrá obligado a
+6 consignar cantidad alguna, y la justa compensación fijada devengará los intereses que
+7 correspondan hasta la fecha de su consignación. Transcurrido dicho término, la
+8 acción para reclamar la cuantía determinada por el tribunal estará prescrito,
+9 según se establece en el Artículo 4.012A de este Código.
+10 Los reclamos respecto al fin público y a la justa compensación que presente
+11 la parte demandada en su contestación, no impedirán que el municipio
+12 expropiante obtenga [provisionalmente] el título y la posesión material de la
+13 propiedad. Disponiéndose, que ningún recurso de apelación, ni ninguna fianza
+14 o garantía que pudiese prestarse, ni ninguna sentencia u orden que fije la justa
+15 compensación, podrá tener el efecto de evitar o demorar la adquisición o
+16 investidura del título de las propiedades por y en el municipio que hubiese
+17 requerido la expropiación, y su entrega material al mismo. En estas
+18 expropiaciones, la sentencia que fije la justa compensación no podrá condicionar,
+19 suspender ni dejar sin efecto la investidura del título, su inscripción en el Registro de la
+20 Propiedad ni la posesión material del Municipio, y lo dispuesto en este inciso prevalecerá
+21 sobre cualquier disposición en contrario de la Ley de 12 de marzo de 1903, según
+
+26
+1 enmendada, conocida como “Ley General de Expropiación Forzosa”, y de las Reglas de
+2 Procedimiento Civil de Puerto Rico.
+3 ...
+4 (11) ...
+5 ...
+6 (b) ...”
+7 Sección 5. – Se añade un nuevo inciso (o) al Artículo 2.036 de la Ley 107-2020, según
+8 enmendada, para que lea como sigue:
+9 “Artículo 2.036 — Compras Excluidas de Subasta Pública
+10 No será necesario el anuncio y celebración de subasta para la compra de bienes
+11 muebles y servicios en los siguientes casos:
+12 (a) …
+13 …
+14 (n)…
+15 (o) Se excluye del proceso de subasta pública y subasta administrativa toda compra de
+16 alimentos, drogas y medicamentos, cuales constituyen un servicio básico y esencial a
+17 la comunidad y para los programas municipales que administran servicios a población
+18 de adultos mayores; personas indigentes o deambulantes; programas dirigidos a la
+19 niñez y otros programas análogos. Los alimentos, drogas y medicamentos serán
+20 adquiridos por el Municipio a través de una orden de compra y no será requisito realizar
+21 un procedimiento de solicitud de cotizaciones, presentación de propuestas, u otro tipo
+22 de competencia. Cuando el total del pago por caso exceda de diez mil (10,000) dólares,
+
+27
+1 será requisito la obtención de tres (3) cotizaciones y se adjudicará la compra al
+2 proveedor, cuya licitación sea más conveniente para el interés municipal. A los fines de
+3 este inciso, las compras de alimentos, drogas y medicamentos deberán realizarse
+4 conforme a criterios de planificación adecuada, capacidad presupuestaria y sana
+5 administración, evitando su fragmentación cuando respondan a una misma necesidad,
+6 programa o actividad municipal, de manera que no se utilicen múltiples adquisiciones,
+7 a menor costo, con el fin de evadir la aplicación del requisito de cotizaciones aquí
+8 dispuesto. Para la adquisición de alimentos, drogas y medicamentos a ser sufragados
+9 con fondos federales, regirá la regulación federal aplicable.”
+10 Sección 6. – Se enmienda el Artículo 2.038 de la Ley 107-2020, según enmendada, para
+11 que lea como sigue:
+12 “Artículo 2.038 — Junta de Subasta
+13 Todo municipio constituirá y tendrá una Junta de Subastas de la cual no podrá ser
+14 miembro ni presidente ningún Alcalde, y ningún miembro de la Legislatura Municipal. La
+15 Junta de Subastas constará de cinco (5) miembros. Cuatro (4) de los miembros serán
+16 funcionarios o empleados municipales nombrados por el Alcalde y confirmados por la
+17 Legislatura Municipal. Un quinto miembro, será un residente de dicho municipio de
+18 probada reputación moral, quién será nombrado por el Alcalde y confirmado por la
+19 Legislatura Municipal, el cual no podrá ser funcionario municipal ni tener ningún vínculo
+20 contractual con el municipio.
+21 …
+
+28
+1 El miembro de la Junta de Subasta que no sea funcionario, empleado municipal o
+2 de una agencia pública, podrá recibir en calidad de reembolso, una dieta no [mayor]
+3 menor de cincuenta (50) dólares por cada día que asista a las reuniones de la Junta o aquella
+4 cantidad que fije la Legislatura Municipal mediante ordenanza al efecto. El municipio podrá
+5 sufragar los costos de capacitación y adiestramiento del miembro que no es funcionario
+6 o empleado, en temas relacionados a sus funciones en la Junta de Subastas.
+7 … “
+8 Sección 7. – Se enmienda el inciso (e) y el subinciso (1) del Artículo 2.040 de la Ley
+9 107-2020, según enmendada, para que lea como sigue:
+10 “Artículo 2.040 — Funciones y Deberes de la Junta
+11 La Junta entenderá y adjudicará todas las subastas que se requieran por ley,
+12 ordenanza o reglamento y en los contratos de arrendamiento de cualquier propiedad
+13 mueble o inmueble y de servicios, tales como servicios de vigilancia, mantenimiento de
+14 equipo de refrigeración y otros.
+15 (a)…
+16 …
+17 (e) Adjudicación de Subastas en momentos de emergencia o desastre -
+18 En momentos en que surjan emergencias o desastres declarados por el
+19 Presidente de Estados Unidos, el Gobernador de Puerto Rico o el Alcalde, en los
+20 que el procedimiento de subasta pública ponga en riesgo la salud o la seguridad
+21 de las personas interesadas en participar en la subasta, la adjudicación de las subastas
+22 se llevarán a cabo de la siguiente manera:
+
+29
+1 1. Se publicará un anuncio de subasta en un periódico de circulación general,
+2 con al menos [quince (15)] diez (10) días de anticipación a la fecha de la
+3 apertura de los pliegos. En el mismo, el municipio establecerá las directrices
+4 generales, requisitos de participación y métodos de pago para los
+5 interesados en licitar sus ofertas.
+6 2. …
+7 … “
+8 Sección 8.— Se enmienda el Artículo 2.059 de la Ley 107-2020, según enmendada,
+9 para que lea como sigue:
+10 “Artículo 2.059 — Jornada de Trabajo y Asistencia
+11 El Municipio administrará lo relativo al horario, a la jornada de trabajo y a la
+12 asistencia de los empleados, conforme a la reglamentación que adopte. [La jornada
+13 regular no excederá de ocho (8) horas diarias ni de cuarenta (40) horas semanales.] La
+14 jornada regular de trabajo no excederá de cuarenta (40) horas semanales y podrá distribuirse en
+15 horarios diarios que no excederán de diez (10) horas por día de trabajo. Se concederá a todo
+16 empleado una hora para tomar alimentos durante su jornada regular diaria. No obstante,
+17 mediante acuerdo escrito entre el empleado y la autoridad nominadora, la hora de tomar
+18 alimento puede reducirse a media (1/2) hora. El periodo de alimentos comenzará a
+19 disfrutar luego de concluida la tercera y media (3ra y ½) hora de trabajo del empleado y
+20 nunca luego de la quinta (5ta) hora de trabajo consecutivo.
+21 Cuando los empleados presten servicios en exceso de la jornada de trabajo diario
+22 o semanal establecida por el Municipio, en sus días de descanso, en cualquier día feriado
+
+30
+1 o en cualquier día que se suspendan los servicios por resolución municipal, sujeto a lo
+2 dispuesto en el Artículo 2.057 (a), tendrán derecho a recibir licencia compensatoria a
+3 razón de tiempo y medio o pago en efectivo, según dispuesto en la Ley Federal de
+4 Normas Razonables del Trabajo de 1938, según enmendada. Se podrá exceptuar de esta
+5 disposición a los empleados que realicen funciones de naturaleza profesional,
+6 administrativa o ejecutiva.
+7 A partir del 1 de julio de 2022, el ingreso devengado por concepto de las horas
+8 extras trabajadas por un miembro de la Policía Municipal, según este funcionario es
+9 definido en el Artículo 3.026 de esta Ley, no estará incluido en el ingreso bruto y estará
+10 exento de tributación. Esta exclusión no aplica a empleados civiles adscritos a la Policía
+11 Municipal.”
+12 Sección 9.- Se enmienda el Artículo 4.008 de la Ley 107-2020, según enmendada, para
+13 que lea como sigue:
+14 “Artículo 4.008 — Identificación de Estorbos Públicos
+15 Los municipios realizarán los estudios que fueren necesarios, dentro de sus límites,
+16 para identificar las propiedades inmuebles deshabitadas y abandonadas que por sus
+17 condiciones deban ser calificadas como estorbos públicos. Los municipios podrán
+18 incursionar o entrar en cualquier sitio que sospeche detrimental con el fin de realizar
+19 inspecciones.
+20 Concluido los estudios, procederá a identificar como posible estorbo público toda
+21 estructura o solar que sea declarado como tal, según definido en este Código.
+
+31
+1 Notificará a los propietarios que consten inscritos en el Registro de la Propiedad o en
+2 el Centro de Recaudación de Ingresos Municipales (CRIM), poseedores y personas con
+3 interés, personalmente o por correo certificado, de su intención de declarar la propiedad
+4 como estorbo público. Además, deberá advertirles de su derecho a solicitar una vista
+5 donde podrán oponerse a la declaración de la propiedad como estorbo público. Para la
+6 notificación deberá cumplirse sustancialmente con el proceso de diligenciamiento, según
+7 establecido en la Regla 4 de las Reglas de Procedimiento Civil de 2009, según
+8 enmendadas. En caso de ignorarse el paradero de tales personas o en la situación de
+9 propiedades no inscritas, tanto en el Registro de la Propiedad como en el CRIM, el
+10 municipio lo certificará y procederá a notificar a “persona desconocida”, se publicará un
+11 aviso en un (1) periódico [impreso] de circulación general o regional o [uno (1) digital de
+12 conformidad con las ordenanzas del municipio] en una Plataforma Digital o Red Social de
+13 Alto Alcance Público y sin que medie orden judicial previa.
+14 Luego de la notificación o publicación del aviso, el propietario, poseedor o persona
+15 con interés, tendrá treinta (30) días, contados desde la notificación, para oponerse a la
+16 declaración de la propiedad como estorbo público, y solicitar vista ante un Oficial
+17 Examinador, para presentar la prueba testifical, documental o pericial que estime
+18 conveniente.
+19 Sección 10.- Se enmienda el inciso (6) de la Sección 5(a) de la Ley de 12 de marzo de
+20 1903, según enmendada, para que lea como sigue:
+21 “Sección 5(a).- Declaración de adquisición; investidura del título y derecho a
+22 compensación.
+
+32
+1 ...
+2 (1) ...
+3 ...
+4 (6) En los casos en que el municipio decide expropiar estorbos públicos mediante
+5 el procedimiento sumario establecido en el Artículo 4.012A o mediante el
+6 procedimiento establecido en el inciso (a)(10) del Artículo 2.018 de la Ley 107-2020,
+7 según enmendada, procederá conforme al procedimiento allí establecido. En
+8 tales casos no le será exigible el depósito a que se refiere esta Sección como condición para
+9 la investidura del título, ni la consignación o el pago de la justa compensación como
+10 condición para su inscripción, posesión o traspaso, y la sentencia que fije la justa
+11 compensación no podrá condicionar, suspender ni dejar sin efecto dicha investidura.
+12 ...”
+13 Sección 11.- Aplicación a procedimientos pendientes.
+14 Las disposiciones de la Sección 4 de esta Ley, en cuanto enmiendan el inciso (a)(10)
+15 del Artículo 2.018 de la Ley 107-2020, según enmendada, y las disposiciones de la Sección
+16 10 de esta Ley, en cuanto enmiendan el inciso (6) de la Sección 5(a) de la Ley de 12 de
+17 marzo de 1903, según enmendada, serán aplicables a todo procedimiento de expropiación
+18 forzosa de una propiedad declarada estorbo público que se encuentre pendiente ante
+19 cualquier foro a la fecha de vigencia de esta Ley y en el cual no haya recaído una
+20 determinación final y firme.
+21 Sección 12. – Separabilidad
+22 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+
+33
+1 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+2 fuera anulada o declarada inconstitucional; o se declare inconsistente con la Ley Pública
+3 114-187, conocida como “Puerto Rico Oversight, Management, and Economic Stability
+4 Act”, o con cualquier plan fiscal o plan de ajuste certificado a su amparo por un tribunal
+5 con jurisdicción y competencia, la resolución, dictamen o sentencia a tal efecto dictada no
+6 afectará, perjudicará ni invalidará el remanente de esta Ley.
+7 El efecto de dicha resolución, dictamen o sentencia quedará limitado a la cláusula,
+8 párrafo, subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsección,
+9 título, capítulo, subcapítulo, acápite o parte de la misma que así hubiere sido anulada o
+10 declarada inconstitucional o inconsistente. Si la aplicación a una persona o a una
+11 circunstancia de cualquier parte de esta Ley fuera invalidada o declarada
+12 inconstitucional, la resolución, dictamen o sentencia a tal efecto dictada no afectará ni
+13 invalidará la aplicación del remanente de esta Ley a aquellas personas o circunstancias
+14 en que se pueda aplicar válidamente.
+15 Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que los tribunales
+16 hagan cumplir las disposiciones y la aplicación de esta Ley en la mayor medida posible,
+17 aunque se deje sin efecto, anule, invalide, perjudique o declare inconstitucional alguna
+18 de sus partes, o aunque se deje sin efecto, invalide o declare inconstitucional su aplicación
+19 a alguna persona o circunstancia.
+20 Sección 13. – Vigencia
+21 Esta Ley comenzará a regir inmediatamente después de su aprobación.

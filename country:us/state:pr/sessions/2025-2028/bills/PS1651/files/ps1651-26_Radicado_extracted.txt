@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1651
+17 de noviembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a:
+LEY
+Para crear la “Ley de Transparencia en las Transacciones de Bienes Digitales”, a los fines
+de exigir que los vendedores informen de manera clara, previa y separada cuando una
+transacción anunciada como compra concede únicamente una licencia de acceso o uso
+sujeta a restricciones; establecer exclusiones, facultades de fiscalización, procedimientos de
+implementación y salvaguardas de derechos; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Las transacciones electrónicas se han convertido en un componente habitual de la vida
+comercial de Puerto Rico. Películas, libros electrónicos, videojuegos, aplicaciones,
+contenido descargable y otros bienes digitales son ofrecidos al público mediante
+mecanismos de pago que con frecuencia emplean expresiones como «comprar», «adquirir»
+o «ser propietario». Para un consumidor razonable, dichas expresiones pueden transmitir
+la expectativa de que, una vez satisfecha la contraprestación, conservará el acceso al
+contenido en términos equivalentes a los de la adquisición ordinaria de un bien.
+Sin embargo, determinadas operaciones digitales no transfieren la titularidad del
+contenido ni garantizan acceso permanente. El contrato puede conferir solamente una
+licencia de uso, condicionada a un servicio de autenticación, a la continuidad de acuerdos
+entre distribuidores y titulares de derechos o a restricciones contractuales que el
+comprador no conoce hasta después de completar la transacción. La controversia no reside
+en la legitimidad de las licencias, indispensables en múltiples mercados de tecnología y
+entretenimiento, sino en que su naturaleza sea presentada de manera comprensible antes
+del desembolso.
+La Ley Núm. 5 de 23 de abril de 1973, según enmendada, conocida como «Ley
+Orgánica del Departamento de Asuntos del Consumidor», faculta al Departamento de
+1
+
+Asuntos del Consumidor a proteger a los consumidores frente a prácticas engañosas. El
+Código Civil de Puerto Rico de 2020, Ley 55-2020, según enmendada, reconoce, además,
+principios aplicables a la formación y ejecución de relaciones contractuales de consumo.
+No obstante, estas protecciones generales pueden complementarse con un deber
+informativo ajustado a la naturaleza particular de los bienes digitales y al significado
+comercial de las expresiones que sugieren compra definitiva.
+California aprobó en 2024 la Assembly Bill 2426, incorporada a la sección 17500.6 de
+su Business and Professions Code, para exigir divulgaciones cuando una operación
+comercial anunciada como compra concede una licencia digital. Ese modelo permite
+reconocer distinciones relevantes entre una suscripción expresamente anunciada como
+temporal, una licencia revocable y la disponibilidad permanente de un archivo para su
+utilización fuera de línea. La experiencia comparada demuestra que el objetivo puede
+lograrse mediante información previa y visible, sin pretender que la legislación local
+sustituya el régimen federal de derechos de autor.
+Esta Asamblea Legislativa considera necesario establecer reglas de divulgación
+proporcionadas y tecnológicamente neutrales. La información esencial debe estar
+disponible antes de que el consumidor confirme el pago; debe distinguirse de los términos
+extensos que acompañan a la operación; y debe describir, en lenguaje sencillo, si el acceso
+puede cesar unilateralmente por circunstancias contractuales o por la pérdida de derechos
+del proveedor. Cuando la transacción permita descargar una copia funcional y conservarla
+de manera permanente sin autenticación o conexión externa, no se justifica imponer
+idéntico aviso.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como la «Ley de Transparencia en las Transacciones de Bienes
+3 Digitales».
+4 Artículo 2.- Definiciones.
+5 Para fines de esta Ley, los siguientes términos tendrán el significado que se expresa a
+6 continuación:
+2
+
+1 (a) Bien digital: obra, aplicación, videojuego, libro electrónico, grabación audiovisual,
+2 contenido descargable u otro contenido intangible ofrecido mediante transmisión
+3 electrónica para el uso personal del consumidor, incluido el contenido adicional de
+4 aplicaciones y videojuegos.
+5 (b) Consumidor: persona natural que adquiere un bien digital primordialmente para
+6 fines personales, familiares o domésticos y no para reventa comercial.
+7 (c) Licencia digital: autorización contractual para acceder o utilizar un bien digital sin
+8 transferencia de la titularidad de los derechos de propiedad intelectual que lo amparan.
+9 (d) Vendedor: persona que controla la oferta y el cobro de una transacción por un bien
+10 digital dirigida comercialmente a consumidores localizados en Puerto Rico, incluyendo al
+11 operador de una plataforma cuando sea quien presenta la oferta al consumidor y procesa
+12 su aceptación.
+13 (e) Divulgación clara y destacada: aviso que, por su ubicación, contraste, tamaño y
+14 redacción, pueda distinguirse razonablemente del resto de las condiciones antes del pago.
+15 Artículo 3.- Divulgación previa de licencias revocables.
+16 Cuando un vendedor ofrezca un bien digital mediante expresiones como «comprar»,
+17 «adquirir», «compra» u otras que razonablemente sugieran propiedad permanente, y el
+18 consumidor reciba únicamente una licencia cuyo acceso pueda revocarse por razones
+19 distintas de un incumplimiento atribuible al consumidor, el vendedor deberá informar de
+20 manera clara y destacada, antes de la confirmación del pago:
+21 (a) que la operación concede una licencia de acceso o uso y no la propiedad intelectual
+22 sobre el contenido;
+23 (b) las restricciones materiales de duración, transferencia, descarga y utilización fuera
+3
+
+1 de línea, cuando existan;
+2 (c) si el acceso puede cesar debido a la pérdida de derechos de distribución, cierre de
+3 la plataforma u otras condiciones contractuales identificables; y
+4 (d) el medio sencillo y permanente para consultar los términos completos de la licencia
+5 antes de aceptar la transacción.
+6 Artículo 4.- Confirmación y constancia de la transacción.
+7 El vendedor podrá obtener del consumidor un reconocimiento afirmativo y separado
+8 del aviso exigido por el Artículo 3. En todo caso, incluirá en el comprobante electrónico de
+9 la transacción o en una comunicación accesible al consumidor un resumen o enlace
+10 persistente a las condiciones materiales divulgadas. El uso de una casilla general para
+11 aceptar indiscriminadamente todas las condiciones del servicio no sustituirá, por sí solo,
+12 la divulgación previa requerida.
+13 Artículo 5.- Exclusiones.
+14 Las obligaciones del Artículo 3 no aplicarán:
+15 (a) a suscripciones identificadas inequívocamente como acceso durante el término
+16 contratado;
+17 (b) a bienes digitales distribuidos gratuitamente;
+18 (c) a operaciones que permitan obtener, al momento del pago, una copia funcional para
+19 utilización permanente fuera de línea cuya continuidad no dependa de una autorización
+20 revocable por el vendedor; ni
+21 (d) a contratos empresariales negociados individualmente fuera de una transacción de
+22 consumo.
+23 La excepción se interpretará conforme a la naturaleza real de la operación y no
+4
+
+1 únicamente a su denominación.
+2 Artículo 6.- Plataformas e información de terceros.
+3 Cuando una plataforma no controle la presentación final de la oferta, la obligación
+4 corresponderá al vendedor que formalice la transacción. Las responsabilidades de cada
+5 intermediario se determinarán según su control efectivo sobre los avisos y el pago. No
+6 podrá eludirse esta Ley mediante cambios nominales que mantengan una representación
+7 equivalente de compra permanente.
+8 Artículo 7.- Fiscalización y remedios.
+9 El Departamento de Asuntos del Consumidor fiscalizará esta Ley conforme a las
+10 facultades de la Ley Núm. 5 de 23 de abril de 1973 y los procedimientos aplicables. Podrá
+11 requerir evidencia de las divulgaciones, ordenar la corrección de avisos y conceder los
+12 remedios legalmente autorizados con notificación, vista y revisión judicial. Se preservan
+13 las acciones contractuales del consumidor.
+14 Artículo 8.- Reglamentación e implementación.
+15 El Departamento de Asuntos del Consumidor adoptará, dentro de ciento ochenta (180)
+16 días posteriores a la aprobación de esta Ley, reglamentación sobre contenido, ubicación y
+17 accesibilidad de los avisos. Podrá reconocer medios equivalentes de cumplimiento,
+18 observando la Ley 38-2017, según enmendada.
+19 Artículo 9.- Compatibilidad jurídica y alcance territorial.
+20 Esta Ley regirá ofertas dirigidas comercialmente a consumidores en Puerto Rico con
+21 conexión suficiente con esta jurisdicción. Se interpretará conforme a la legislación federal
+22 sobre derechos de autor y comercio interestatal; no transferirá propiedad intelectual,
+23 exigirá secretos comerciales ni impedirá licencias legítimas debidamente divulgadas.
+5
+
+1 Artículo 10.- Separabilidad.
+2 Si alguna disposición de esta Ley o su aplicación a una persona o circunstancia fuere
+3 declarada inválida por tribunal competente, tal declaración no afectará las demás
+4 disposiciones ni aplicaciones que puedan subsistir independientemente.
+5 Artículo 11.- Vigencia.
+6 Esta Ley comenzará a regir a los doscientos setenta (270) días después de su
+7 aprobación. Su aplicación será prospectiva respecto de transacciones perfeccionadas a
+8 partir de esa fecha.
+6

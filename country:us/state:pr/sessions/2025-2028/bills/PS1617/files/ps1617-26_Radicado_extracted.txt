@@ -1,0 +1,643 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1617
+3 de noviembre de 2026
+Presentado por la señora Santiago Negrón y el señor González Costa
+Referido a la Comisión de
+LEY
+Para crear la “Ley para Uniformar y Fortalecer la Contratación de Servicios Profesionales
+en el Gobierno de Puerto Rico”; enmendar los Artículos 2, 3, 4, 24, 31, 32, 34, 47, 48 y
+51 de la Ley 73-2019, según enmendada, conocida como la “Ley de la Administración
+de Servicios Generales para la Centralización de las Compras del Gobierno de Puerto
+Rico de 2019”; ampliar los procesos de adquisición de servicios profesionales
+mediante solicitudes de propuestas y solicitudes de cualificaciones; establecer las
+entidades sujetas y exentas; definir los términos “cabildero” y “representante
+técnico”; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La contratación gubernamental compromete fondos que pertenecen al pueblo de
+Puerto Rico y debe realizarse con el mayor rigor, planificación y responsabilidad. El
+Artículo VI, Sección 9 de la Constitución de Puerto Rico dispone que los fondos públicos
+solo pueden utilizarse para fines públicos y por autoridad de ley. Para cumplir con ese
+mandato, los procesos de adquisición deben asegurar competencia justa, criterios
+conocidos de antemano, evaluación objetiva y un expediente que permita fiscalizar la
+decisión.
+La Ley Núm. 73-2019 centralizó en la Administración de Servicios Generales
+(ASG) las compras de bienes, obras y servicios no profesionales de las entidades
+
+2
+gubernamentales. Así mismo, la ley mantiene fuera de la administración centralizada a
+entidades clasificadas como exentas y permite que los municipios adopten
+voluntariamente el sistema. Además, los métodos de solicitud de propuestas (RFP, por
+sus siglas en inglés) y solicitud de cualificaciones (RFQ, por sus siglas en inglés) están
+definidos para bienes, obras y servicios no profesionales; no establecen un procedimiento
+centralizado equivalente para adquirir servicios profesionales.
+Las Guías Generales de Contratación del Gobierno de Puerto Rico de la Oficina
+del Contralor explican que, bajo el marco vigente que describen, la contratación de
+servicios profesionales no requiere en todos los casos un método competitivo por
+mandato de la Ley 237-2004, mientras que la Orden Ejecutiva 2021-029 y la Carta Circular
+013-2021 de la Oficina de Gerencia y Presupuesto establecieron requisitos de proceso
+abierto, competitivo y público para contrataciones que alcanzan $250,000 o más en un
+año fiscal. Ese marco deja procedimientos distintos según la cuantía, la entidad y las
+reglas aplicables. Esta Asamblea entiende necesario establecer por ley un procedimiento
+uniforme, administrado por la ASG, que cubra las solicitudes de propuestas (RFP) y las
+solicitudes de cualificaciones (RFQ) de servicios profesionales y fortalezca la competencia
+y la rendición de cuentas.
+Controversias recientes relacionadas con adquisiciones de energía para la
+Autoridad de Energía Eléctrica, servicios de cuidado para un adulto mayor gestionado
+desde el Departamento de Salud, una propuesta de programa educativo tramitada por el
+Departamento de la Familia y un proceso de requerimiento de propuestas de servicios
+profesionales en el Departamento de Desarrollo Económico y Comercio han generado
+cuestionamientos sobre la evaluación de las cualificaciones y capacidad de los
+proponentes, la intervención de terceros y la documentación de las decisiones. Estos
+asuntos, con circunstancias y estados distintos, ilustran la importancia de contar con
+procesos uniformes y verificables.
+Un análisis recogido en medios de comunicación sobre la contratación
+gubernamental en Puerto Rico presenta las preocupaciones expresadas por expertos
+acerca de la fragmentación de las normas que rigen estos procesos y la dificultad de
+
+3
+aplicarlas de manera uniforme. También reseña un análisis de más de 400 auditorías
+realizado por Sembrando Sentido, que identificó entre las deficiencias recurrentes los
+expedientes incompletos, la manipulación de procesos para evitar la competencia y las
+fallas en la evaluación y adjudicación. El artículo recoge, además, la advertencia de que
+delegar etapas de evaluación y adjudicación a entidades privadas puede debilitar la
+fiscalización y la transparencia. A la vez, señala que cambiar los métodos de contratación
+no será suficiente si las reglas pueden manipularse o no se fiscalizan. Estas observaciones
+apoyan la necesidad de combinar un procedimiento uniforme con controles y decisiones
+documentadas.
+Por ello, este proyecto propone establecer un proceso centralizado para adquirir
+servicios profesionales mediante requerimientos de propuestas o de cualificaciones, con
+criterios divulgados, participación técnica de la entidad solicitante y constancia escrita de
+las recomendaciones y fundamentos de adjudicación. Estas medidas fortalecerán la
+competencia, la transparencia y la fiscalización del uso de fondos públicos.
+Los informes oficiales también reflejan deficiencias más amplias. La Oficina del
+Contralor informó que ASES pagó más de $34 millones por contratos profesionales y
+consultivos nulos y que no se llevó a cabo un proceso abierto, competitivo y público para
+ciertas contrataciones. La Oficina del Inspector General identificó, en una investigación
+sobre servicios profesionales en la Junta Reglamentadora del Servicio Público, falta de
+criterios uniformes, documentación insuficiente, posibles conflictos y contratos sin
+evidencia de competencia. En el ámbito municipal, la Oficina del Contralor concluyó que
+Adjuntas otorgó cuatro contratos por $176,584.66 sin solicitar el mínimo de tres
+cotizaciones requerido, lo que limitó la competencia.
+Esta Ley no sustituye la pericia de la agencia o del municipio que necesita el
+servicio. Por el contrario, incorpora uno o dos representantes de esa entidad, con
+conocimiento especializado, a un comité técnico de evaluación. Estos representantes
+deberán documentar sus recomendaciones, proteger la información confidencial y
+divulgar cualquier conflicto de intereses o inhibirse cuando corresponda. La Junta de
+
+4
+Subastas conservará la autoridad para adjudicar los procesos de requerimientos de
+propuestas y de requerimientos de cualificaciones de servicios profesionales.
+Esta Ley reduce al mínimo las exenciones institucionales que permiten a agencias,
+corporaciones públicas, instrumentalidades y municipios apartarse del sistema
+centralizado. La aplicación uniforme alcanzará también a las corporaciones municipales.
+La ASG deberá atender las reglas federales que rijan el uso de fondos federales y
+documentar cualquier procedimiento específico que exija el derecho federal. Se
+conservan únicamente las excepciones de adquisición que la ley permita, con justificación
+escrita, evaluación caso a caso y controles contra el fraccionamiento de contratos.
+Con esta medida, la Asamblea Legislativa establece una estructura de adquisición
+que combina administración central, conocimiento técnico de la entidad solicitante y una
+decisión final documentada. La uniformidad propuesta procura fortalecer la
+competencia, proteger los fondos públicos y facilitar que la ciudadanía y los foros
+revisores puedan examinar por qué se seleccionó a un proveedor.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. – Título.
+2 Esta Ley se conocerá como la “Ley para Uniformar y Fortalecer la Contratación de
+3 Servicios Profesionales en el Gobierno de Puerto Rico”.
+4 Sección 2. – Se enmienda el Artículo 2 de la Ley 73-2019, según enmendada, para
+5 que lea como sigue:
+6 “Artículo 2. — Declaración de Política Pública.
+7 [Esta Ley persigue la optimización del nivel de efectividad y
+8 eficiencia de la gestión gubernamental, la agilización de los procesos de
+9 adquisición de bienes y servicios mediante el uso de avances
+10 tecnológicos, la reducción del gasto público, la asignación estratégica de
+
+5
+1 recursos y la simplificación de los reglamentos que regulan las
+2 adquisiciones del Gobierno de Puerto Rico. Esta Ley otorga a la ASG las
+3 herramientas necesarias para agilizar los procesos estableciendo nuevos
+4 métodos que gobernarán las adquisiciones de bienes y servicios no
+5 profesionales por parte del Gobierno de Puerto Rico. Además, para
+6 atender la actual ineficiencia y falta de transparencia en el proceso de
+7 compras, esta Ley simplifica la estructura reglamentaria de manera que
+8 estimula la participación de nuevos licitadores lo cual será especialmente
+9 beneficioso para permitirle a los pequeños y medianos negocios competir
+10 por uno de los principales clientes de la economía de Puerto Rico: el
+11 Gobierno y sus instrumentalidades. Además, las nuevas herramientas
+12 que provee esta Ley redundarán en una fiscalización más efectiva del
+13 proceso de compras.]
+14 Esta Ley persigue optimizar la efectividad y eficiencia de la gestión
+15 gubernamental; agilizar y uniformar los procesos de adquisición de bienes, obras y
+16 servicios mediante el uso de avances tecnológicos; reducir el gasto público; asignar
+17 estratégicamente los recursos; y simplificar los reglamentos que regulan las
+18 adquisiciones del Gobierno de Puerto Rico. La Administración de Servicios Generales
+19 establecerá y administrará los procesos de adquisición de bienes, obras, servicios no
+20 profesionales y servicios profesionales para las entidades obligadas a realizar sus
+21 adquisiciones a través de la Administración. Las Entidades Exentas podrán realizar
+22 sus adquisiciones fuera de la Administración, pero deberán observar los métodos y
+23 procedimientos establecidos en esta Ley. La política pública será promover la
+
+6
+1 competencia justa, el acceso equitativo de proveedores, la evaluación basada en
+2 criterios divulgados, la selección del mejor valor para el interés público y la
+3 fiscalización efectiva del proceso de adquisición.
+4 En la adquisición de servicios profesionales, la evaluación reconocerá la
+5 naturaleza especializada del servicio y considerará, además del costo, la preparación,
+6 experiencia, metodología, calidad y capacidad del proponente para cumplir el alcance
+7 de trabajo. La entidad que necesita el servicio participará en la evaluación técnica
+8 mediante representantes técnicos especializados, sin menoscabar la autoridad
+9 adjudicativa de la Junta de Subastas de la Administración o del organismo
+10 adjudicativo competente de la Entidad Exenta que tramite la adquisición fuera de la
+11 Administración”
+12 Sección 3. – Se enmienda el Artículo 3 de la Ley 73-2019, según enmendada, para
+13 que lea como sigue:
+14 “Artículo 3. — Alcance.
+15 [Las disposiciones de esta Ley regirán los procesos de compras y
+16 subastas de bienes, obras y servicios no profesionales en todas las
+17 Entidades Gubernamentales y las Entidades Exentas. La Rama Judicial, la
+18 Asamblea Legislativa, la Universidad de Puerto Rico y los municipios
+19 podrán, de forma voluntaria, adoptar los procesos de compras y subastas
+20 de bienes, obras y servicios aquí establecidos, a través de la Administración
+21 de Servicios Generales.
+22 Las Entidades Gubernamentales, según definidas en esta Ley,
+23 realizarán todas las compras y subastas de bienes, obras y servicios no
+
+7
+1 profesionales a través de la Administración de Servicios Generales, sin
+2 excepción alguna.
+3 En el caso de Entidades Exentas, según definidas en esta Ley, no
+4 estarán obligadas a realizar sus compras y subastas de bienes, obras y
+5 servicios no profesionales a través de la Administración de Servicios
+6 Generales, mientras se encuentre en vigencia el Plan Fiscal
+7 correspondiente, sin embargo, vendrán obligadas a adoptar los métodos de
+8 licitación y compras excepcionales y a seguir los procedimientos aquí
+9 establecidos al momento de realizar sus compras y subastas de bienes,
+10 obras y servicios no profesionales. Una vez culmine la vigencia del Plan
+11 Fiscal correspondiente, si aplica, serán consideradas como Entidades
+12 Gubernamentales, según definidas en esta Ley, y vendrán obligadas a
+13 realizar sus compras a través de la Administración.
+14 La Rama Judicial, los municipios, la Universidad de Puerto Rico y la
+15 Asamblea Legislativa podrán, de forma voluntaria, adoptar los métodos de
+16 licitación y compras excepcionales y a seguir los procesos de compras y
+17 subastas de bienes, obras y servicios aquí establecidos, a través de la
+18 Administración de Servicios Generales. Además, podrán de forma
+19 voluntaria, realizar las compras y subastas de bienes, obras y servicios no
+20 profesionales a través de la Administración de Servicios Generales.
+21 Aquellos departamentos, agencias, dependencias e
+22 instrumentalidades públicas pertenecientes a la Rama Ejecutiva que
+23 participen en un contrato de Alianza, según definido en la Ley 29-2009,
+
+8
+1 según enmendada, estarán exentos de la aplicabilidad de las disposiciones
+2 de esta Ley, únicamente en cuanto a los asuntos integrados en el Contrato
+3 de Alianza en cuestión.
+4 Se exceptúa de la aplicación de esta Ley cualquier Contrato de
+5 Operación y Mantenimiento con un operador privado que no constituya un
+6 Contrato de Alianza Público Privada, o cualquier negocio jurídico análogo
+7 a los establecidos en la Ley 29-2019, según enmendada. Cualquier operador
+8 privado a quien el gobierno haya otorgado un Contrato de Operación y
+9 Mantenimiento no vendrá obligado a realizar sus compras a través de la
+10 Administración. No obstante, dicho operador privado podrá realizar sus
+11 compras de manera voluntaria, a través de la Administración de Servicios
+12 Generales.
+13 Todas las compras de recuperación y reconstrucción de Puerto Rico
+14 realizadas por cualquier entidad exenta, serán realizadas a través de la
+15 Administración de Servicios Generales.
+16 La Administración tendrá la obligación de proveer y administrar
+17 todos los servicios auxiliares establecidos en el Capítulo III de esta Ley.]
+18 Las disposiciones de esta Ley regirán los procesos de adquisición de bienes,
+19 obras, servicios no profesionales y servicios profesionales de todas las Entidades
+20 Gubernamentales y Entidades Exentas, según definidas en esta Ley. Las entidades
+21 que no sean Entidades Exentas realizarán sus adquisiciones a través de la
+22 Administración de Servicios Generales, conforme a los métodos y procedimientos
+23 establecidos en esta Ley y en los reglamentos promulgados a su amparo. Las
+
+9
+1 Entidades Exentas estarán sujetas a esta Ley y podrán realizar sus compras y
+2 subastas fuera de la Administración únicamente en los términos dispuestos en el
+3 siguiente párrafo.
+4 En el caso de las Entidades Exentas, según definidas en esta Ley, no estarán
+5 obligadas a realizar sus compras y subastas de bienes, obras, servicios no profesionales
+6 y servicios profesionales a través de la Administración de Servicios Generales. No
+7 obstante, vendrán obligadas a adoptar los métodos de licitación y compras
+8 excepcionales y a seguir los procedimientos aquí establecidos al momento de realizar
+9 sus compras y subastas de bienes, obras, servicios no profesionales y servicios
+10 profesionales.
+11 Cuando una ley o reglamentación federal exija un procedimiento distinto o
+12 requisitos adicionales, la Administración o la Entidad Exenta que realice la
+13 adquisición fuera de la Administración aplicará los requisitos federales pertinentes y
+14 hará constar por escrito, en el expediente de la adquisición, la disposición que requiere
+15 el procedimiento distinto y la forma en que se cumplió con ella. La aplicación de
+16 requisitos federales no constituirá una exención institucional de esta Ley.
+17 Las exenciones dispuestas en este Artículo no alterarán la aplicación de las
+18 leyes y reglamentos federales ni eximirán a las Entidades Exentas de aplicar los
+19 métodos de licitación, las compras excepcionales y los procedimientos establecidos en
+20 esta Ley.”
+21 Sección 4. – Se enmienda el Artículo 4 de la Ley 73-2019, según enmendada, para
+22 que lean como sigue:
+23 “Artículo 4. — Definiciones.
+
+10
+1 …
+2 (p) Entidad Exenta: Entidad Gubernamental que no viene obligada a
+3 realizar sus compras a través de la Administración [ya sea por razón
+4 de operar bajo dispuesto en un plan fiscal vigente o por tratarse de
+5 entidades fiscalizadoras de la integridad del servicio y la eficiencia
+6 gubernamental]. Para propósitos de esta Ley, se considerarán
+7 entidades exentas las siguientes: Oficina de Ética Gubernamental,
+8 Oficina del Inspector General de Puerto Rico, Comisión Estatal de
+9 Elecciones, [Autoridad de Asesoría Financiera y Agencia Fiscal de
+10 Puerto Rico, Banco Gubernamental de Fomento para Puerto Rico,
+11 Autoridad para las Alianzas Público Privadas de Puerto Rico,
+12 Autoridad para el Financiamiento de la Infraestructura de Puerto
+13 Rico, Autoridad de Acueductos y Alcantarillados, Autoridad de
+14 Energía Eléctrica, Autoridad de Carreteras y Transportación,]
+15 Corporación del Proyecto ENLACE del Caño Martín Peña, la
+16 Corporación Pública para la Supervisión de Seguros de Cooperativas
+17 de Puerto Rico, programas e instalaciones de la Administración de
+18 Servicios Médicos de Puerto Rico, el Centro Médico, el Hospital
+19 Cardiovascular, el Hospital Universitario de Adultos, el Hospital
+20 Pediátrico Universitario, el Hospital Universitario Dr. Ramón Ruiz
+21 Arnau, los Centros de Diagnóstico y Tratamiento e instalaciones de
+22 discapacidad intelectual adscritos al Departamento de Salud, el
+
+11
+1 Hospital Industrial y dispensarios regionales e intermedios[,] de la
+2 Corporación del Fondo del Seguro del Estado, [la Autoridad
+3 Metropolitana de Autobuses, la Autoridad de Edificios Públicos y la
+4 Oficina del (de la) Gobernador(a)] y la Universidad de Puerto Rico.
+5 (q) Entidad Gubernamental: Significará dependencia y departamento de
+6 la Rama Ejecutiva y toda corporación pública del Gobierno de Puerto
+7 Rico[.], así como cualquier entidad pública creada por ley que realice
+8 adquisiciones con fondos públicos, sujeto a la exención dispuesta en el
+9 Artículo 3 de esta Ley.
+10 …
+11 (kk) Cabildero: Persona natural o jurídica que, por sí o por medio de otra persona,
+12 actuando en representación de un cliente, proponente o parte interesada,
+13 procura comunicarse con una persona que intervenga en una adquisición
+14 pública con el propósito de influir en la cualificación, evaluación, puntuación,
+15 selección o adjudicación de una propuesta o cualificación. No incluye las
+16 comunicaciones presentadas a través de los canales oficiales establecidos en la
+17 convocatoria y permitidas conforme a los procedimientos aplicables.
+18 (ll) Representante Técnico: Persona designada por escrito por una Entidad
+19 Gubernamental o Entidad Exenta que solicita servicios profesionales, que
+20 posee conocimiento, experiencia o preparación especializada en la materia
+21 objeto de la adquisición y que forma parte del Comité Evaluador para
+
+12
+1 examinar y puntuar las propuestas y documentar sus recomendaciones, sin
+2 ejercer la autoridad de adjudicación final por razón de esa designación.”
+3 Sección 5. – Se enmienda el Artículo 24 de la Ley 73-2019, según enmendada, para
+4 que lea como sigue:
+5 “Artículo 24. — Adquisiciones por la Administración.
+6 [En aras de lograr ahorros considerables en el proceso de compras
+7 se establece la centralización de las compras gubernamentales. La
+8 Administración será el único ente autorizado a realizar y negociar la
+9 adquisición de bienes, obras y servicios no profesionales para las
+10 Entidades Gubernamentales, según definidas en la presente Ley,
+11 conforme los métodos de licitación y compras excepcionales aquí
+12 establecidos. Todas las entidades gubernamentales, independientemente
+13 la fuente de fondos para la adquisición (locales o federales), adquirirán
+14 todos los bienes, obras y servicios no profesionales a través de la
+15 Administración. En aquellas circunstancias donde la ley o
+16 reglamentación federal requiera otro procedimiento al esbozado en esta
+17 Ley, la Administración seguirá dicho procedimiento; si fuere el caso, la
+18 Administración emitirá una declaración escrita a la Junta de Subastas y a
+19 la Junta Revisadora, o a ambas, describiendo las leyes o reglamentos
+20 federales aplicables para la adquisición correspondiente.
+21 En aras de uniformar los procesos de compras en el Gobierno, en
+22 el caso de Entidades Exentas, según definidas en esta Ley, no estarán
+23 obligadas a realizar sus compras y subastas de bienes, obras y servicios
+
+13
+1 no profesionales a través de la Administración de Servicios Generales,
+2 mientras se encuentre en vigencia el plan fiscal correspondiente, sin
+3 embargo, vendrán obligadas a adoptar los métodos de licitación y
+4 compras excepcionales y a seguir los procedimientos aquí establecidos al
+5 momento de realizar sus compras y subastas de bienes, obras y servicios
+6 no profesionales. Una vez culmine la vigencia del plan fiscal
+7 correspondiente, serán consideradas como Entidades Gubernamentales,
+8 según definidas en esta Ley, y vendrán obligadas a realizar sus compras
+9 a través de la Administración.
+10 La Rama Judicial, los municipios, la Universidad de Puerto Rico y
+11 la Asamblea Legislativa podrán, de forma voluntaria, adoptar los
+12 métodos de licitación y compras excepcionales y a seguir los procesos de
+13 compras y subastas de bienes, obras y servicios aquí establecidos, a través
+14 de la Administración de Servicios Generales. Además, podrán de forma
+15 voluntaria, realizar las compras y subastas de bienes, obras y servicios no
+16 profesionales a través de la Administración de Servicios Generales.
+17 Aquellos departamentos, agencias, dependencias e
+18 instrumentalidades públicas pertenecientes a la Rama Ejecutiva que
+19 participen en un contrato de Alianza, según definido en la Ley 29-2009,
+20 según enmendada, estarán exentos de la aplicabilidad de las
+21 disposiciones de esta Ley, únicamente en cuanto a los asuntos integrados
+22 en el Contrato de Alianza en cuestión.
+
+14
+1 La Administración podrá hacer extensivo mediante acuerdo entre
+2 las partes, cualquiera de los Servicios Auxiliares contenidos en el
+3 Capítulo III de la presente Ley a aquellos municipios que así lo soliciten;
+4 también a la Rama Judicial, la Universidad de Puerto Rico y a la
+5 Asamblea Legislativa.]
+6 La Administración será el único ente autorizado para administrar y
+7 negociar, conforme a esta Ley, la adquisición de bienes, obras, servicios no
+8 profesionales y servicios profesionales para las Entidades Gubernamentales que no
+9 sean Entidades Exentas. Las Entidades Exentas podrán realizar fuera de la
+10 Administración las adquisiciones autorizadas, sujetas a los métodos y
+11 procedimientos establecidos en esta Ley.
+12 La Administración, y toda Entidad Exenta que realice adquisiciones fuera
+13 de ella, cumplirá con las leyes y reglamentos federales aplicables cuando la
+14 adquisición se sufrague total o parcialmente con fondos federales. Cuando esos
+15 requisitos requieran una desviación de los procedimientos locales, la entidad que
+16 tramite la adquisición identificará por escrito la autoridad federal aplicable y
+17 conservará la justificación en el expediente de adquisición.
+18 Ninguna Entidad Gubernamental que no sea Entidad Exenta podrá realizar
+19 por cuenta propia una adquisición cubierta por esta Ley, salvo que la
+20 Administración autorice por escrito una excepción permitida en el Artículo 34. La
+21 autorización identificará la base legal, los hechos que la justifican, la entidad
+22 responsable de cada etapa y los controles que aplicarán. Las Entidades Exentas
+23 podrán autorizar las compras excepcionales que realicen fuera de la Administración
+
+15
+1 mediante el funcionario u organismo que corresponda conforme a sus leyes
+2 orgánicas y procedimientos, con justificación escrita incorporada al expediente.
+3 Cuando una Entidad Exenta realice una adquisición fuera de la
+4 Administración, la Junta de Subastas de la Administración no tendrá jurisdicción
+5 sobre la adjudicación. Esta corresponderá al organismo adjudicativo competente de
+6 la Entidad Exenta, que cumplirá con los métodos, criterios, controles y requisitos
+7 de documentación establecidos en esta Ley. La Entidad Exenta podrá solicitar
+8 voluntariamente a la Administración que administre cualquier adquisición, en
+9 cuyo caso aplicarán los procedimientos de la Administración.”
+10 Sección 6. – Se enmienda el Artículo 31 de la Ley 73-2019, según enmendada, para
+11 que lea como sigue:
+12 “Artículo 31. — Métodos de Licitación.
+13 Los procedimientos de compras y subastas de bienes, obras y
+14 servicios no profesionales serán realizados utilizando uno de los siguientes
+15 métodos de licitación:
+16 (a) Compra Informal
+17 …
+18 (b) Subasta Informal.
+19 …
+20 c) Subasta Formal.
+21 …
+
+16
+1 [d) Solicitud de Propuestas y/o Solicitud de Propuestas Selladas y/o
+2 Request for Proposal (RFP).
+3 Método de licitación a ser utilizado para adquirir bienes, obras y
+4 servicios no profesionales que admite la negociación entre el oferente y la
+5 Administración, mientras se evalúan las propuestas recibidas. El RFP
+6 permite la compra negociada y confiere a los licitadores la oportunidad de
+7 revisar y modificar sus ofertas antes de la adjudicación de la buena pro; la
+8 Administración podrá solicitar de los licitadores la presentación de su
+9 mejor y final oferta. El RFP debe contener los parámetros que se utilizarán
+10 para la adjudicación del contrato. Es decir, los requerimientos, los
+11 términos y las condiciones, así como los factores que han de considerarse
+12 en la evaluación para la adjudicación de la subasta. La fase de negociación
+13 no creará un derecho adquirido entre las partes.
+14 Bajo este método de licitación será denominado Solicitud de
+15 Propuestas cuando el costo de los bienes, obras y servicios no
+16 profesionales no excede la cuantía de doscientos cincuenta mil dólares
+17 ($250,000.00) y la adjudicación es realizada por la Administración Auxiliar
+18 de Adquisiciones con la aprobación del Administrador. La Invitación será
+19 emitida por la Administración Auxiliar de Adquisiciones.
+20 Bajo este método de licitación será denominado Solicitud de
+21 Propuestas Selladas cuando el costo de los bienes, obras y servicios no
+22 profesionales excede la cuantía de doscientos cincuenta mil dólares
+
+17
+1 ($250,000.00) y la adjudicación es realizada por la Junta de Subastas. La
+2 Invitación será emitida por la Junta de Subastas.
+3 e) Solicitud de Cualificaciones y/o Request for Qualifications
+4 (RFQ)
+5 Método de licitación a ser utilizado cuando se trate de la
+6 adquisición de bienes, obras o servicios especializados, que involucran
+7 asuntos altamente técnicos y complejos, mediante el cual se solicita a
+8 proponentes potenciales que sometan sus cualificaciones para participar
+9 en un proceso de licitación mediante Solicitud de Cualificaciones
+10 (conocida en inglés como Request for Qualifications). Este mecanismo
+11 consistirá en un proceso dual; en la primera fase, se cualificarán los
+12 proponentes; en la segunda fase, se adjudicará la propuesta. La Invitación
+13 correspondiente, así como la evaluación y la adjudicación será realizada
+14 por la Junta de Subastas, sin importar el costo de los bienes, obras y
+15 servicios especializados.}
+16 (d) Solicitud de Propuestas y Solicitud de Propuestas Selladas (RFP).
+17 Método competitivo que permite evaluar y negociar propuestas conforme a los
+18 requisitos, términos, condiciones y criterios de adjudicación divulgados en la
+19 convocatoria. La Administración podrá solicitar a los proponentes finalistas que
+20 revisen sus ofertas y presenten su mejor y final oferta. La negociación no creará un
+21 derecho adquirido antes de la adjudicación y formalización del contrato.
+22 La solicitud de propuestas (RFP) podrá utilizarse para adquirir bienes, obras,
+23 servicios no profesionales y servicios profesionales. En la adquisición de servicios
+
+18
+1 profesionales, la convocatoria describirá el problema o necesidad, el alcance del
+2 trabajo, los productos esperados, los requisitos profesionales y técnicos, la duración,
+3 el presupuesto estimado, los criterios de evaluación y la ponderación asignada a cada
+4 criterio. La evaluación considerará las cualificaciones, experiencia, metodología,
+5 equipo de trabajo, capacidad, calidad técnica y costo, según la naturaleza del servicio.
+6 El precio no será el único criterio ni tendrá que ser el factor de mayor peso. La
+7 Administración o la Entidad Exenta que administre el proceso emitirá la
+8 convocatoria.
+9 Para adquisiciones sujetas al umbral de la Administración Auxiliar de
+10 Adquisiciones, la ASG podrá emitir una solicitud de propuestas (RFP). Para
+11 adquisiciones que excedan dicho umbral, emitirá una solicitud de propuestas
+12 Selladas. Las Entidades Exentas aplicarán los mismos umbrales y requisitos al
+13 administrar directamente los procesos que la ley les permite realizar fuera de la ASG.
+14 (e) Solicitud de Cualificaciones (RFQ). Se utilizará cuando la adquisición de
+15 bienes, obras o servicios especializados requiera cualificaciones, experiencia o
+16 capacidades altamente técnicas. El proceso tendrá dos etapas: (1) evaluación y
+17 cualificación de proponentes conforme a requisitos y criterios divulgados; y (2)
+18 solicitud y evaluación de propuestas entre las personas cualificadas. En las
+19 solicitudes de cualificaciones (RFQ) de servicios profesionales, la Junta de Subastas
+20 de la Administración dirigirá y adjudicará el proceso cuando se tramite ante la ASG.
+21 Cuando una Entidad Exenta tramite el proceso fuera de la Administración, la
+22 evaluación y adjudicación corresponderán a su organismo adjudicativo competente,
+23 conforme a esta Ley.
+
+19
+1 (f) Criterios de evaluación. Ninguna entidad podrá utilizar criterios que no
+2 se hayan incluido en la convocatoria. La Administración o la Entidad Exenta
+3 conservará en el expediente los formularios o tablas para evaluar y puntuar las
+4 propuestas, las recomendaciones y la justificación de la adjudicación.”
+5 Sección 7. – Se añade un nuevo párrafo al Artículo 32 de la Ley 73-2019, según
+6 enmendada, para que lea como sigue:
+7 “El Administrador…
+8 …
+9 …
+10 …
+11 …
+12 …
+13 En toda adquisición de servicios profesionales mediante solicitud de
+14 propuestas (RFP) o solicitud de cualificaciones (RFQ), la convocatoria y el aviso de
+15 adjudicación identificarán los criterios de evaluación y su ponderación. El aviso de
+16 adjudicación expondrá los fundamentos de la decisión y resumirá la evaluación
+17 técnica y económica de las propuestas, incluyendo las razones para aceptar o
+18 rechazar las recomendaciones del Comité Evaluador. El expediente estará
+19 disponible para revisión una vez se notifique la adjudicación, sujeto a las leyes que
+20 protegen información confidencial, secretos comerciales, datos personales y otra
+21 información legalmente privilegiada. La confidencialidad no podrá utilizarse para
+22 ocultar la identidad del proponente seleccionado, los criterios aplicados, la
+
+20
+1 puntuación final ni los fundamentos de la adjudicación. En los procesos llevados a
+2 cabo fuera de la Administración por una Entidad Exenta, el aviso será emitido por
+3 el organismo adjudicativo competente de dicha entidad.”
+4 Sección 8. – Se añade un párrafo al Artículo 34 de la Ley 73-2019, según
+5 enmendada, para que lea como sigue:
+6 “Se conocerán…
+7 …
+8 Las disposiciones de este Artículo aplicarán también a los servicios
+9 profesionales. La adquisición de servicios profesionales sin solicitud de propuestas
+10 (RFP) o solicitud de cualificaciones (RFQ) requerirá una solicitud escrita de la
+11 entidad solicitante y autorización previa de la Administración, cuando el proceso
+12 se tramite ante esta, o del funcionario u organismo competente de la Entidad
+13 Exenta, cuando lo realice fuera de la Administración. La solicitud identificará la
+14 necesidad, el alcance y costo estimado del servicio, la excepción jurídica invocada,
+15 las gestiones realizadas para determinar que procede la excepción y la duración
+16 limitada de la contratación. La autorización se evaluará caso a caso y se incorporará
+17 al expediente. No constituirá fundamento suficiente la mera conveniencia, la
+18 preferencia por un proveedor, la relación previa con este o la falta de planificación.
+19 Se prohíbe fraccionar contratos, servicios, fases o cuantías con el propósito de evadir
+20 el proceso competitivo.”
+21 Sección 9. Se enmienda el Artículo 47 de la Ley 73-2019, según enmendada, para
+22 añadir los siguientes párrafos:
+
+21
+1 “Se crea…
+2 …
+3 …
+4 …
+5 La Administración constituirá un Comité Evaluador para cada solicitud de
+6 propuesta (RFP) o solicitud de cualificaciones (RFQ) de servicios profesionales que
+7 tramite. La Entidad Exenta que realice una adquisición fuera de la Administración
+8 constituirá un Comité Evaluador para ese proceso. El Comité evaluará las
+9 propuestas conforme a los criterios y ponderaciones publicados en la convocatoria
+10 y presentará a la Junta de Subastas de la Administración o al organismo
+11 adjudicativo competente de la Entidad Exenta, según corresponda, un informe
+12 escrito con los formularios o tablas de evaluación y puntuación, la recomendación
+13 de adjudicación y los fundamentos de la recomendación. El organismo adjudicativo
+14 podrá apartarse de la recomendación únicamente mediante determinación escrita
+15 que explique las razones y se apoye en el expediente.
+16 El Comité incluirá uno (1) o dos (2) representantes técnicos designados por
+17 escrito por la Entidad Gubernamental o Entidad Exenta que solicita el servicio.
+18 Cada representante técnico deberá poseer conocimiento, experiencia o preparación
+19 en el área especializada objeto de la adquisición. La entidad solicitante podrá
+20 recomendar personas adicionales como asesoras técnicas, sujeto a la aprobación de
+21 la Administración o del funcionario u organismo competente de la Entidad Exenta,
+22 según corresponda.
+
+22
+1 Antes de recibir propuestas o información no pública, cada integrante del
+2 Comité deberá suscribir una declaración de confidencialidad y una certificación de
+3 ausencia de conflicto de intereses. El integrante notificará inmediatamente
+4 cualquier conflicto real, potencial o aparente y se inhibirá de participar cuando
+5 corresponda. La Administración documentará toda inhibición y designará una
+6 persona sustituta con cualificaciones equivalentes.
+7 Durante el periodo comprendido entre la publicación de la convocatoria y la
+8 notificación final de la adjudicación, ningún cabildero ni persona que actúe por
+9 cuenta de un proponente podrá intervenir directa o indirectamente ante la Junta de
+10 Subastas, el Comité Evaluador, la Administración o el personal de la entidad
+11 solicitante con el propósito de influir en la cualificación, evaluación, puntuación o
+12 adjudicación, salvo mediante los canales oficiales establecidos en la convocatoria.
+13 Toda comunicación sustantiva recibida por dichos canales se incorporará al
+14 expediente y se atenderá conforme a las reglas divulgadas a todos los proponentes.
+15 La Administración o la Entidad Exenta, según corresponda, documentará
+16 cualquier contacto no autorizado y podrá descalificar al proponente cuando, luego
+17 de ofrecer a las partes afectadas la oportunidad de expresarse, determine por escrito
+18 que la intervención constituyó una infracción material de esta prohibición.
+19 Los representantes técnicos participarán en la evaluación y podrán formular
+20 recomendaciones; no serán miembros de la Junta de Subastas ni tendrán voto en la
+21 adjudicación final, salvo que la persona forme parte, por separado y conforme a
+22 derecho, del organismo adjudicativo competente de una Entidad Exenta. La Junta
+23 de Subastas de la Administración o el organismo adjudicativo competente de la
+
+23
+1 Entidad Exenta conservará la autoridad adjudicativa y cumplirá con las normas
+2 éticas, de confidencialidad y de inhibición aplicables.”
+3 Sección 10. – Se enmienda el Artículo 48 de la Ley 73-2019, según enmendada, para
+4 que lea como sigue:
+5 “Artículo 48. — Composición de la Junta de Subastas.
+6 La Junta de Subastas estará compuesta por: un (1) Presidente y
+7 cuatro (4) miembros asociados. El Gobernador designará tres (3) miembros
+8 de la Junta y escogerá, de entre sus miembros, la persona que habrá de
+9 presidir la misma. Los restantes dos (2) miembros asociados serán
+10 designados uno por el Presidente de la Cámara de Representantes de
+11 Puerto Rico y otro miembro por el Presidente del Senado de Puerto Rico.
+12 Para la confirmación de los tres (3) miembros nominados por el (la)
+13 Gobernador(a) a esta Junta de Subastas será necesario el consejo y
+14 consentimiento de la Cámara de Representantes y del Senado de Puerto
+15 Rico.
+16 A solicitud de la Entidad Gubernamental, Entidad Exenta o
+17 municipio para el cual se lleve a cabo una subasta, solicitud de propuestas
+18 (RFP) o solicitud de cualificaciones (RFQ) de servicios no profesionales, se
+19 incorporará un (1) representante adicional a la Junta de Subastas en
+20 representación de dicho organismo el cual tendrá voz, pero no voto. En las
+21 solicitudes de propuestas (RFP) y de solicitudes de cualificaciones (RFQ) de
+22 servicios profesionales, la participación de los representantes técnicos en el Comité
+
+24
+1 Evaluador se regirá por el Artículo 47. Cuando una Entidad Exenta tramite el
+2 proceso fuera de la Administración, la participación de sus representantes se regirá
+3 por las disposiciones de esta Ley y sus normas internas compatibles con ella. La
+4 participación como representante de una entidad no relevará a la persona del
+5 cumplimiento de las reglas de conflicto de intereses, confidencialidad e inhibición.
+6 …”
+7 Sección 11. – Se enmienda el Artículo 51 de la Ley 73-2019, según enmendada, para
+8 que lea como sigue:
+9 “Artículo 51. — Facultades y Deberes de la Junta de Subastas.
+10 La Junta de Subastas tendrá las siguientes facultades y deberes:
+11 a) …;
+12 b) evaluar y adjudicar propuestas y/o subastas sobre toda compra o
+13 contratación cuyo costo estimado exceda la cantidad de doscientos
+14 cincuenta mil dólares ($250,000.00) o según sea modificada por el
+15 Administrador, conforme a lo dispuesto en esta Ley;
+16 No obstante, cualquier límite de cuantía establecido para otros métodos de
+17 adquisición, la Junta de Subastas evaluará y adjudicará todas las solicitudes de
+18 propuestas (RFP), las Solicitudes de Propuestas Selladas y las solicitudes de
+19 cualificaciones (RFQ) de servicios profesionales que se tramiten a través de la
+20 Administración, independientemente de su costo estimado.
+21 Cuando una Entidad Exenta realice el proceso fuera de la Administración,
+22 la evaluación y adjudicación corresponderán a su organismo adjudicativo
+
+25
+1 competente, que emitirá una determinación final y una notificación fundamentada
+2 conforme a esta Ley.
+3 c) …
+4 …
+5 i) …
+6 La junta…”
+7 Sección 12. – Reglamentación y transición.
+8 La Administración de Servicios Generales aprobará o enmendará los reglamentos
+9 necesarios para implantar esta Ley dentro de los ciento ochenta (180) días siguientes a su
+10 aprobación, conforme a las disposiciones de la Ley Núm. 38-2017, según enmendada,
+11 conocida como la Ley de Procedimiento Administrativo Uniforme. Asimismo,
+12 establecerá formularios uniformes para solicitar servicios profesionales, presentar las
+13 declaraciones de conflictos de intereses y confidencialidad, preparar los informes del
+14 Comité Evaluador y emitir las notificaciones de adjudicación, así como formularios o
+15 tablas para evaluar y puntuar las propuestas.
+16 Los procesos de adquisición iniciados antes de la fecha de vigencia de esta Ley se
+17 completarán conforme a las normas vigentes al momento de su convocatoria. Todo
+18 proceso iniciado a partir de esa fecha se regirá por esta Ley. La selección de una propuesta
+19 no autorizará el comienzo de los servicios ni obligará fondos públicos hasta que se
+20 obtengan las aprobaciones aplicables y se formalice por escrito el contrato
+21 correspondiente.
+22 Sección 13.- Supremacía.
+
+26
+1 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición de ley,
+2 reglamento o norma que no estuviere en armonía con ellas.
+3 Sección 14. – Cláusula de Separabilidad
+4 Si alguna de las disposiciones de la presente Ley fuere declarada inconstitucional,
+5 las restantes disposiciones se mantendrán en vigor.
+6 Sección 15. - Vigencia
+7 Esta Ley comenzará a regir inmediatamente luego de su aprobación.

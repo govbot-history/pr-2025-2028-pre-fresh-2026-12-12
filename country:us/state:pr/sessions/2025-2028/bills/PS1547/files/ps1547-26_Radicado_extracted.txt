@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1547
+15 de octubre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para enmendar el Artículo 1001 de la Ley 55-2020, según enmendada, conocida como
+“Código Civil de Puerto Rico”, a los fines de aclarar los efectos del derecho real de
+prenda; disponer que la retención de la cosa dada en prenda sólo podrá mantenerse
+hasta el pago del crédito garantizado por dicha prenda; eliminar la extensión
+automática de la retención a deudas posteriores no garantizadas expresamente;
+requerir pacto expreso por escrito del deudor y del dueño de la prenda, en su caso,
+para extender la garantía a obligaciones futuras, posteriores o adicionales; y para otros
+fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El derecho real de prenda permite asegurar el cumplimiento de una obligación
+mediante la entrega de un bien mueble al acreedor o a un tercero designado. Esa garantía,
+sin embargo, debe conservar su naturaleza accesoria. La prenda existe para asegurar el
+crédito pactado o las obligaciones que las partes hayan identificado válidamente como
+garantizadas. Por tanto, la retención de la cosa dada en prenda debe estar vinculada al
+crédito que justificó su constitución.
+El Artículo 1001 vigente del Código Civil dispone que el acreedor prendario puede
+retener la cosa hasta que se le pague el crédito. No obstante, su segundo párrafo permite
+que, si mientras retiene la prenda el deudor contrae otra deuda exigible antes de pagar la
+primera, el acreedor pueda prorrogar la retención hasta que se satisfagan ambos créditos,
+
+2
+aunque no se haya estipulado la sujeción de la prenda a la seguridad de la segunda
+deuda. Esa formulación permite una extensión automática de la garantía a una obligación
+posterior que no fue objeto del pacto original.
+La prenda es una garantía real de base convencional y el acreedor recibe o conserva
+la cosa porque existe una obligación garantizada. Si esa obligación se satisface, la
+justificación jurídica de la retención desaparece, salvo que las partes hayan pactado
+válidamente que la misma cosa también garantiza otra deuda. Permitir que el acreedor
+retenga el bien por una deuda posterior no garantizada expresamente altera la relación
+entre obligación garantizada, consentimiento y posesión de la cosa.
+La enmienda aquí aprobada elimina esa retención automática. En adelante, si el
+deudor contrae una deuda posterior mientras la prenda se encuentra en poder del
+acreedor o de un tercero, esa nueva obligación no quedará garantizada por la prenda ni
+permitirá prorrogar la retención de la cosa, salvo pacto expreso por escrito del deudor y
+del dueño de la prenda, en su caso. Esta precisión es necesaria porque el dueño de la cosa
+dada en prenda puede ser una persona distinta del deudor. En tal supuesto, no basta el
+consentimiento del deudor para gravar o mantener retenido un bien ajeno por una
+obligación posterior.
+La medida también responde a principios constitucionales de debido proceso de
+ley federal. En Fuentes v. Shevin, 407 U.S. 67 (1972), el Tribunal Supremo de Estados
+Unidos resolvió que la privación significativa de bienes muebles en posesión de una
+persona activa garantías de debido proceso de ley, aun cuando la controversia sea entre
+partes privadas y el acreedor alegue un derecho de reposición. El Tribunal Supremo
+federal recalcó que una privación temporera de propiedad sigue siendo una privación
+constitucionalmente relevante y que, en ausencia de circunstancias extraordinarias, debe
+existir una oportunidad de ser oído antes de que se prive a una persona de la posesión
+de sus bienes.
+Bajo esa lógica, el Código Civil no debe presumir que el deudor o el dueño de la
+prenda consintió a que el bien garantice deudas posteriores por el mero hecho de que el
+acreedor ya tenga posesión de la cosa. Si las partes desean que la prenda garantice
+
+3
+obligaciones futuras, posteriores o adicionales, pueden pactarlo, pero ese pacto debe ser
+escrito y debe identificar las obligaciones garantizadas o los criterios para determinarlas.
+Esa regla protege al deudor, al dueño de la prenda y a terceros, sin impedir acuerdos
+comerciales legítimos.
+Al mismo tiempo, esta Ley preserva los remedios del acreedor. La eliminación de
+la retención automática no extingue la deuda posterior ni impide que el acreedor ejercite
+acciones personales o de cobro conforme a derecho. Lo único que impide es que una
+prenda constituida para un crédito determinado se transforme, por ministerio de ley y
+sin pacto, en garantía de otra obligación.
+Con esta enmienda, la Asamblea Legislativa armoniza el Artículo 1001 con la
+naturaleza accesoria de la prenda, fortalece la seguridad jurídica en las garantías
+mobiliarias y reduce el riesgo de privaciones posesorias no consentidas. La regla
+propuesta mantiene la utilidad económica de la prenda, pero exige precisión contractual
+cuando se pretenda extenderla a obligaciones distintas de la originalmente garantizada.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 1001 de la Ley 55-2020, según enmendada,
+2 conocida como “Código Civil de Puerto Rico”, para que lea como sigue:
+3 “Artículo 1001. — Efectos.
+4 El derecho real de prenda faculta al acreedor para retener la cosa en su poder o en
+5 el de la tercera persona a quien haya sido entregada, hasta que se le pague el crédito
+6 garantizado por la prenda.
+7 Si mientras retiene la prenda, el deudor contrae con él otra deuda exigible antes de
+8 haber pagado la primera, el acreedor [puede prorrogar la retención hasta que se le
+9 satisfagan ambos créditos, aunque no se haya estipulado la sujeción de la prenda a
+10 la seguridad de la segunda deuda] no podrá prorrogar la retención ni extender los efectos
+
+4
+1 de la prenda a esa deuda posterior, salvo pacto expreso por escrito del deudor y del dueño de la
+2 prenda, en su caso.
+3 El pacto que extienda la prenda a obligaciones futuras, posteriores o adicionales deberá
+4 identificar las obligaciones garantizadas o los criterios para determinarlas. Una vez satisfecho
+5 el crédito garantizado por la prenda, el acreedor deberá restituir la cosa al deudor o al dueño de
+6 la prenda, según corresponda, sin perjuicio de las acciones personales que procedan respecto de
+7 cualquier otra obligación conforme a la ley.”
+8 Sección 2. — Separabilidad.
+9 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, artículo, inciso,
+10 subinciso, sección o parte de esta Ley fuere declarada nula, inválida o inconstitucional
+11 por un tribunal con jurisdicción competente, dicha determinación no afectará,
+12 menoscabará ni invalidará las restantes disposiciones de esta Ley.
+13 El efecto de tal determinación quedará limitado exclusivamente a la cláusula,
+14 párrafo, subpárrafo, oración, palabra, artículo, inciso, subinciso, sección o parte
+15 específica que hubiese sido declarada nula, inválida o inconstitucional. Las demás
+16 disposiciones continuarán en pleno vigor y efecto, siempre que puedan ejecutarse de
+17 manera independiente y conforme a la intención legislativa.
+18 Sección 3. — Vigencia.
+19 Esta Ley entrará en vigor inmediatamente después de su aprobación.

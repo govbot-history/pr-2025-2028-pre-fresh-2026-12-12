@@ -1,0 +1,849 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1615
+2 de noviembre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para enmendar los Artículos 3, 4, 5, 6, 7, 8, 9 y 13 de la Ley 97-2018, según enmendada,
+conocida como “Carta de Derechos de las Personas que tienen el Síndrome de Down”,
+a los fines de ampliar sus definiciones; fortalecer los derechos, apoyos necesarios y
+acomodos razonables reconocidos a las personas con Síndrome de Down; establecer
+responsabilidades afirmativas del Departamento de Salud, el Departamento de
+Educación, la Administración de Rehabilitación Vocacional, el Departamento del
+Trabajo y Recursos Humanos y el Departamento de Recreación y Deportes; robustecer
+los mecanismos de cumplimiento, legitimación activa, remedios y penalidades; y para
+otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Ley 97-2018, según enmendada, conocida como “Carta de Derechos de las
+Personas con Síndrome de Down”, constituyó un paso importante en el reconocimiento
+de la dignidad, igualdad y protección especial que merece esta población en Puerto Rico.
+Sin embargo, la experiencia acumulada desde su aprobación demuestra la necesidad de
+actualizar sus disposiciones para que los derechos allí reconocidos no permanezcan como
+declaraciones generales.
+
+2
+El Síndrome de Down continúa siendo una de las condiciones genéticas de mayor
+relevancia para la política pública de salud, educación, empleo y servicios sociales. El
+Departamento de Salud de Puerto Rico mantiene datos oficiales sobre casos y prevalencia
+de Síndrome de Down en nacimientos ocurridos en Puerto Rico entre 2001 y 2021, lo que
+demuestra la importancia de contar con información confiable para planificar servicios,
+identificar brechas de acceso y orientar la asignación de recursos públicos.1
+La literatura médica reciente confirma que las personas con Síndrome de Down
+requieren una atención de salud continua, interdisciplinaria y sensible a las necesidades
+de cada etapa de vida. La American Academy of Pediatrics ha enfatizado que la
+supervisión de salud de niños y adolescentes con Síndrome de Down debe atender no
+solo el diagnóstico genético, sino también las condiciones médicas asociadas, el
+desarrollo, la familia y los apoyos necesarios durante el ciclo de vida.2 A su vez, los
+Centers for Disease Control and Prevention reconocen que la expectativa de vida de las
+personas con Síndrome de Down ha aumentado significativamente, lo que hace
+indispensable que las leyes no se limiten a la niñez, sino que atiendan la adultez, la vida
+independiente, el empleo, la vivienda, la salud preventiva y el envejecimiento.3
+Asimismo, la evidencia científica respalda la importancia de la intervención
+temprana y de los servicios terapéuticos, educativos y familiares durante las primeras
+etapas del desarrollo. Una revisión sistemática y meta-análisis publicada en 2024
+concluyó que los programas de intervención temprana tienen efectos positivos de
+magnitud moderada sobre destrezas y capacidades de niños con necesidades del
+desarrollo.4 En igual dirección, estudios recientes sobre desarrollo, educación y servicios
+1 Véase Departamento de Salud de Puerto Rico / Instituto de Estadísticas de Puerto Rico, Prevalencia de
+Síndrome de Down en Puerto Rico 2001-2021.
+https://www.estadisticas.pr.gov/productos/prevalencia-de-sindrome-de-down-en-puerto-rico.
+2 Véase Marilyn J. Bull et al., Health Supervision for Children and Adolescents With Down Syndrome,
+149 Pediatrics e2022057010 (2022),
+https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-
+Children-and-Adolescents.
+3 Centers for Disease Control & Prevention, Living with Down Syndrome, CDC (Nov. 22, 2024).
+https://www.cdc.gov/birth-defects/living-with-down-syndrome/index.html
+4 Ramón Gómez-Cotilla, María de los Ángeles López-de-Uralde-Selva & Luis Valero-Aguayo, Efficacy of
+Early Intervention Programmes: Systematic Review and Meta-Analysis, 30 Psicología Educativa 1 (2024).
+
+3
+en niños con Síndrome de Down resaltan la necesidad de comprender las trayectorias de
+desarrollo, los servicios recibidos y las necesidades conductuales, educativas y
+terapéuticas en esta población.
+En el ámbito educativo, la investigación contemporánea destaca la importancia de
+la inclusión, la planificación individualizada, los apoyos necesarios, los servicios
+relacionados y la participación familiar. Un estudio de 2024 sobre aspiraciones parentales
+encontró que las familias valoran la educación regular e inclusiva como un medio
+importante para el desarrollo académico, social y comunitario de los niños con Síndrome
+de Down.5 Estos hallazgos justifican fortalecer las obligaciones del Departamento de
+Educación en torno al ambiente menos restrictivo posible, el Programa Educativo
+Individualizado, la transición a la vida adulta, los acomodos razonables, la asistencia
+tecnológica, la comunicación efectiva y la coordinación interagencial.
+La inclusión laboral también debe ocupar un lugar central en la política pública.
+Resulta necesario reforzar los deberes de la Administración de Rehabilitación Vocacional
+y del Departamento del Trabajo y Recursos Humanos para promover empleo apoyado,
+transición a la adultez, adiestramiento, incentivos, orientación a patronos, acomodos
+razonables y seguimiento posterior a la colocación laboral.
+Esta Ley tiene el propósito de actualizar la Carta de Derechos de las Personas con
+Síndrome de Down para ampliar sus definiciones, robustecer los derechos reconocidos,
+fortalecer las responsabilidades afirmativas del Departamento de Salud, el Departamento
+de Educación, la Administración de Rehabilitación Vocacional, el Departamento del
+Trabajo y Recursos Humanos y el Departamento de Recreación y Deportes, y establecer
+mecanismos más efectivos de cumplimiento. Con ello, se promueve una política pública
+centrada en la dignidad humana, la inclusión, los apoyos necesarios, los acomodos
+razonables, la vida independiente, la transición a la adultez, el empleo apoyado, la
+https://journals.copmadrid.org/psed/art/psed2024a1
+5 S. Er-rida et al., Inclusive Education: Exploring Parental Aspirations for Children with Down Syndrome
+in Regular Schools, 17 Open Psychology Journal e18743501311174 (2024).
+HTML:
+https://openpsychologyjournal.com/VOLUME/17/ELOCATOR/e18743501311174/FULLTEXT/
+
+4
+participación recreativa y comunitaria, la protección de información confidencial y la
+exigibilidad real de los derechos de las personas con Síndrome de Down en Puerto Rico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 3 de la Ley 97-2018, según enmendada,
+2 conocida como “Carta de Derechos de las Personas con Síndrome de Down”, para que
+3 lea como sigue:
+4 “Artículo 3. — Definiciones.
+5 Para fines de esta Ley, los siguientes términos tendrán el significado que a continuación se
+6 expresa:
+7 a. Acomodo razonable. — significa toda modificación, ajuste, adaptación o medida
+8 necesaria y adecuada que no imponga una carga indebida y que tenga el propósito de
+9 garantizar a la persona con Síndrome de Down el goce y ejercicio efectivo de sus
+10 derechos en igualdad de condiciones, incluyendo, sin limitarse a, el acceso a servicios de
+11 salud, educación, empleo, vivienda, transportación, recreación, procesos
+12 administrativos y procedimientos judiciales.
+13 b. Agencia concernida. — significa todo departamento, agencia, corporación pública,
+14 municipio, instrumentalidad, dependencia gubernamental o entidad pública que tenga
+15 deberes, programas, servicios, fondos, reglamentos o responsabilidades relacionadas con
+16 la implementación, protección, fiscalización o cumplimiento de los derechos reconocidos
+17 en esta Ley.
+18 c. Apoyos necesarios. — significa los servicios, ayudas, modificaciones, asistencias,
+19 intervenciones, tecnologías, terapias, recursos humanos, recursos educativos, recursos
+
+5
+1 comunitarios o medidas individualizadas que permitan a la persona con Síndrome de
+2 Down ejercer sus derechos, participar plenamente en la sociedad, recibir servicios
+3 adecuados y desarrollar al máximo su autonomía, dignidad, inclusión e independencia.
+4 d. Cuidador, familiar encargado o persona de apoyo. — significa toda persona natural que,
+5 por razón de vínculo familiar, designación legal, relación de hecho, autorización expresa
+6 o participación habitual en el cuidado, asistencia o acompañamiento, apoye a una
+7 persona con Síndrome de Down en el acceso a servicios, toma de decisiones, tratamiento,
+8 educación, empleo o vida comunitaria, sin menoscabar la voluntad, preferencias y
+9 derechos de la persona con Síndrome de Down.
+10 e. Empleo apoyado. — significa el conjunto de servicios, adiestramientos, acomodos,
+11 acompañamientos, supervisión, asistencia técnica y apoyos continuos dirigidos a
+12 facilitar que una persona con Síndrome de Down obtenga, mantenga y progrese en un
+13 empleo remunerado, competitivo, integrado o adecuado a sus capacidades e intereses.
+14 f. Información confidencial. — significa toda información médica, genética, educativa,
+15 social, familiar, económica, administrativa o personal de una persona con Síndrome de
+16 Down recopilada, custodiada o utilizada por cualquier entidad pública o privada, la cual
+17 deberá manejarse de manera confidencial y no podrá divulgarse ni utilizarse para fines
+18 discriminatorios o contrarios a esta Ley.
+19 g. Persona con Síndrome de Down. — significa toda persona con Síndrome de Down,
+20 independientemente de su edad, nivel de funcionalidad, grado de apoyo requerido,
+21 condición de salud, capacidad jurídica, condición socioeconómica o cualquier otra
+22 circunstancia personal, familiar o social.
+
+6
+1 h. Servicios relacionados. — significa aquellos servicios terapéuticos, clínicos, educativos,
+2 sociales, ocupacionales, psicológicos, de rehabilitación, transportación, asistencia
+3 tecnológica, orientación familiar, apoyo conductual, transición, empleo apoyado o
+4 cualquier otro servicio necesario para atender las necesidades particulares de la persona
+5 con Síndrome de Down.
+6 i. [1)] Síndrome de Down. — [significará la alteración genética causada por la
+7 triplicación del material genético correspondiente al cromosoma 21] significa
+8 la condición genética causada por la presencia total o parcial de una copia adicional del
+9 cromosoma 21. Esta definición se interpretará de manera amplia a la luz de la evolución
+10 de la medicina y no podrá utilizarse para limitar, restringir o condicionar los derechos,
+11 servicios, apoyos, beneficios o protecciones reconocidos en esta Ley.
+12 j. Transición a la vida adulta. — significa el proceso coordinado, individualizado y
+13 progresivo mediante el cual se planifican y proveen servicios, apoyos y oportunidades
+14 dirigidos a facilitar la integración de la persona con Síndrome de Down a la educación
+15 postsecundaria, el empleo, la vida independiente, la participación comunitaria, la
+16 vivienda, la salud, la recreación y el ejercicio pleno de sus derechos civiles.
+17 k. Vida independiente. — significa el derecho de la persona con Síndrome de Down a
+18 participar en la toma de decisiones sobre su vida, recibir apoyos adecuados, integrarse a
+19 la comunidad, desarrollar destrezas de autonomía personal y vivir con el mayor grado
+20 posible de independencia, conforme a sus capacidades, preferencias, voluntad y
+21 necesidades.
+
+7
+1 Sección 2.- Se enmienda el Artículo 4 de la Ley 97-2018, según enmendada,
+2 conocida como “Carta de Derechos de las Personas con Síndrome de Down”, para que
+3 lea como sigue:
+4 “Artículo 4. — Derechos y Responsabilidades.
+5 Las personas [que tienen] con Síndrome de Down gozarán de todos los derechos
+6 consignados en la Constitución de Puerto Rico y en las leyes y reglamentos que les
+7 sean aplicables. Estos derechos se interpretarán de manera amplia, liberal y conforme al
+8 principio de dignidad humana, inclusión, igualdad, autonomía, vida independiente y no
+9 discriminación. En específico, tendrán derecho a:
+10 (a) [el] El disfrute de una vida plena, digna y libre de discrimen, en condiciones que
+11 faciliten su integración, participación y permanencia efectiva en la sociedad;
+12 (b) [una] Una educación pública, gratuita y apropiada, en el ambiente menos
+13 restrictivo posible, especialmente diseñada de acuerdo [a] con las necesidades
+14 individuales de las personas con Síndrome de Down y con todos los servicios
+15 relacionados [e indispensables], apoyos necesarios, acomodos razonables, asistencia
+16 tecnológica, transportación, terapias y demás medidas indispensables para su desarrollo
+17 académico, social, emocional, funcional y comunitario;
+18 (c) [los] Los cuidados de salud adecuados [para su condición, promoviendo],
+19 continuos, accesibles, coordinados y libres de discrimen, dirigidos a promover su salud física,
+20 intelectual y emocional, incluyendo servicios preventivos, diagnósticos, terapéuticos,
+21 habilitativos, rehabilitativos, nutricionales, genéticos, psicológicos y cualquier otro servicio
+22 relacionado que resulte necesario conforme a sus circunstancias individuales;
+
+8
+1 (d) [el] El acceso efectivo a la educación, capacitación, servicios de rehabilitación y
+2 [la] preparación para el empleo, incluyendo planificación individualizada, transición a la
+3 vida adulta, desarrollo de destrezas de vida independiente, orientación vocacional, empleo
+4 apoyado, prácticas de trabajo, adiestramientos y acomodos razonables;
+5 (e) [la] La protección del Estado ante cualquier manifestación de maltrato,
+6 negligencia, explotación, abandono, trato degradante, abuso físico o sexual, emocional,
+7 económico, institucional o cualquier otra conducta que menoscabe su dignidad, seguridad,
+8 salud o bienestar;
+9 (f) [recibir] Recibir los apoyos necesarios para el proceso de búsqueda e
+10 identificación de empleo, una vez [el ciudadano cumpla con la mayoría de edad] la
+11 persona alcance la mayoría de edad, sin que ello impida la prestación de servicios de transición,
+12 orientación vocacional o preparación laboral antes de la mayoría de edad;
+13 (g) [que las entidades gubernamentales ofrezcan la posibilidad de empleo, de
+14 acuerdo a los intereses y capacidades de la persona y con los apoyos necesarios.] Que
+15 las entidades gubernamentales, corporaciones públicas, municipios e instrumentalidades del
+16 Estado promuevan, identifiquen y ofrezcan oportunidades reales de empleo, internado,
+17 adiestramiento, empleo apoyado y experiencia ocupacional, de acuerdo con los intereses,
+18 capacidades, preferencias y necesidades de la persona con Síndrome de Down, y con los apoyos
+19 necesarios y acomodos razonables que correspondan;
+20 (h) Participar, conforme a su voluntad, preferencias y nivel de apoyo requerido, en las
+21 decisiones relacionadas con su salud, educación, empleo, vivienda, servicios, vida comunitaria
+
+9
+1 y demás asuntos que afecten su persona, sin menoscabo de los mecanismos de apoyo,
+2 representación o asistencia que correspondan;
+3 (i) Recibir información clara, accesible, comprensible y adecuada a su edad, grado de
+4 madurez, capacidad de comprensión y necesidades particulares, incluyendo formatos alternos,
+5 lenguaje sencillo, asistencia de comunicación o cualquier otro apoyo necesario para ejercer sus
+6 derechos;
+7 (j) Que su información médica, genética, educativa, social, familiar, económica y personal
+8 sea tratada como información confidencial, y que no sea divulgada, utilizada o compartida para
+9 fines discriminatorios, comerciales o contrarios a esta Ley;
+10 (k) Acceder a servicios públicos y privados en igualdad de condiciones, incluyendo servicios
+11 de salud, educación, recreación, deporte, cultura, transportación, vivienda, seguridad,
+12 tribunales, empleo y participación comunitaria, mediante los apoyos necesarios y acomodos
+13 razonables que correspondan;
+14 (l) Recibir servicios coordinados entre las agencias concernidas, de forma que la persona
+15 con Síndrome de Down y su cuidador, familiar encargado o persona de apoyo no tengan que
+16 gestionar de manera fragmentada, repetitiva o irrazonablemente onerosa los servicios
+17 reconocidos en esta Ley;
+18 (m) Contar con un plan de transición a la vida adulta, cuando aplique, que atienda
+19 educación postsecundaria, empleo, salud, transportación, vivienda, recreación, vida
+20 independiente, participación comunitaria y apoyos continuos;
+21 (n) Presentar, por sí, por conducto de su representante legal, cuidador, familiar encargado,
+22 persona de apoyo o entidad autorizada, querellas, solicitudes, reclamaciones o recursos
+
+10
+1 administrativos y judiciales para exigir el cumplimiento de los derechos reconocidos en esta Ley
+2 o cualquier legislación que le beneficie;
+3 (o) Ser tratada en todo momento con respeto a su dignidad, intimidad, autonomía, voluntad,
+4 preferencias, seguridad y derecho a una vida libre de exclusión, segregación o trato institucional
+5 innecesario.
+6 Las agencias concernidas tendrán la responsabilidad afirmativa de adoptar reglamentos,
+7 protocolos, formularios, procedimientos internos, adiestramientos y mecanismos de
+8 coordinación interagencial necesarios para garantizar el cumplimiento efectivo de los derechos
+9 reconocidos en este Artículo. Ninguna agencia concernida podrá denegar, retrasar o
+10 condicionar un servicio por ausencia de coordinación interna, falta de reglamento, criterios
+11 administrativos no publicados o por la necesidad de apoyos necesarios o acomodos razonables.
+12 Sección 3.- Se enmienda el Artículo 5 de la Ley 97-2018, según enmendada, conocida
+13 como “Carta de Derechos de las Personas con Síndrome de Down”, para que lea como
+14 sigue:
+15 “Artículo 5. — Obligaciones y responsabilidades del Departamento de Salud.
+16 El Departamento de Salud establecerá los mecanismos necesarios, en
+17 coordinación con las agencias [concernientes] concernidas, los municipios, las entidades
+18 privadas contratadas, las organizaciones sin fines de lucro, los cuidadores, familiares
+19 encargados o personas de apoyo y las organizaciones comunitarias, con el fin de proveer
+20 asistencia a las personas [que tengan] con Síndrome de Down [y carezcan de alguno
+21 o todos los beneficios esbozados a continuación] para garantizar el acceso efectivo,
+
+11
+1 continuo, coordinado y no discriminatorio a los derechos, servicios, apoyos necesarios,
+2 acomodos razonables y protecciones reconocidos en esta Ley.
+3 El Departamento de Salud tendrá la responsabilidad afirmativa de coordinar, fiscalizar,
+4 publicar y mantener accesibles los programas, protocolos, formularios, criterios de elegibilidad,
+5 rutas de referido, directorios de servicios y procedimientos de querella relacionados con las
+6 personas con Síndrome de Down. La ausencia de reglamento, protocolo interno, coordinación
+7 interagencial o disponibilidad administrativa no podrá utilizarse como fundamento para
+8 denegar, retrasar o condicionar servicios esenciales.
+9 A tal efecto, tomará las medidas correspondientes en las siguientes áreas, sin
+10 que se entiendan como una limitación:
+11 (a) atención médica, psicológica y social, incluyendo evaluaciones preventivas, diagnóstico,
+12 seguimiento clínico, servicios de salud mental, orientación familiar, manejo de caso y referidos
+13 coordinados a especialistas;
+14 (b) rehabilitación en el área de la comunicación y [compresión] comprensión del
+15 lenguaje, incluyendo terapias del habla y lenguaje, sistemas aumentativos o alternativos de
+16 comunicación, asistencia tecnológica y otros apoyos necesarios para facilitar la comunicación
+17 efectiva;
+18 (c) los cuidados de salud adecuados [para su condición, promoviendo] y continuos,
+19 accesibles, integrados y libres de discrimen, dirigidos a promover su salud física, intelectual
+20 y emocional, incluyendo servicios preventivos, diagnósticos, terapéuticos, nutricionales,
+21 genéticos, psicológicos y cualquier otro servicio relacionado que resulte necesario conforme a
+22 sus circunstancias individuales;
+
+12
+1 (d) el acceso efectivo a la educación, capacitación, [los] servicios de rehabilitación y
+2 [la] preparación para la vida adulta [y la preparación para el empleo y su transición],
+3 incluyendo transición a la vida adulta, vida independiente, educación postsecundaria,
+4 preparación para el empleo, empleo apoyado, vivienda asistida, participación comunitaria y
+5 coordinación con las agencias concernidas;
+6 (e) la protección del Gobierno ante cualquier manifestación de maltrato, maltrato
+7 institucional, negligencia, negligencia institucional [o], explotación, abandono, abuso
+8 físico, sexual, emocional, económico, trato degradante o trata humana. Disponiéndose, que
+9 de suscitarse una situación de maltrato, maltrato institucional, negligencia,
+10 negligencia institucional [o] , explotación, abandono, abuso, trato degradante o trata
+11 humana en la que se vea involucrada una persona [que tenga el] con Síndrome de
+12 Down, esta quedará cobijada por las protecciones, derechos, procedimientos y
+13 remedios establecidos por el Departamento de la Familia y el Departamento de
+14 Educación, hasta la edad de veintiún (21) años, inclusive, sin perjuicio de otras
+15 protecciones, procedimientos, remedios y causas de acción que tuviere a su haber. En
+16 el caso de personas mayores de veintiún (21) años, el Departamento de Salud coordinará los
+17 referidos, investigaciones, servicios protectores, apoyos necesarios y remedios correspondientes
+18 con las agencias concernidas, incluyendo aquellas con competencia sobre adultos, personas con
+19 diversidad funcional, salud mental, seguridad pública, vivienda y justicia;
+20 (f) transporte accesible, coordinado y adecuado para facilitar el acceso a servicios médicos,
+21 terapéuticos, educativos, ocupacionales, recreativos, comunitarios y de vida independiente;
+
+13
+1 (g) formación y educación continua de personal especializado para la orientación,
+2 tratamiento, atención, comunicación, inclusión y rehabilitación de las personas [que
+3 tienen] con Síndrome de Down, incluyendo a profesionales de la salud, personal
+4 administrativo, proveedores contratados, manejadores de caso, personal de servicio directo y
+5 cualquier otra persona que participe en la prestación de servicios;
+6 (h) facilitar equipo, asistencia tecnológica, materiales educativos, recursos terapéuticos y
+7 apoyo técnico a entidades sin fines de lucro que le [brinde] brinden servicios a dicha
+8 población;
+9 (i) programas educativos dirigidos a orientar a la comunidad sobre la condición de
+10 Síndrome de Down, con el fin de fomentar su integración, inclusión, participación,
+11 respeto a la dignidad, igualdad de oportunidades y vida independiente en la sociedad;
+12 (j) iniciar, promover y coordinar proyectos de vivienda asistida para que los adultos
+13 puedan vivir de forma independiente, semi-independiente y con los apoyos de
+14 vivienda asistida cuando lo necesiten, incluyendo servicios terapéuticos, apoyos
+15 comunitarios, adiestramiento en destrezas de vida independiente y coordinación con programas
+16 de vivienda, salud, empleo y asistencia social; y
+17 (k) creará, mantendrá actualizado y manejará un [registro de personas con Síndrome
+18 Down] Registro de Personas con Síndrome de Down, con el fin de llevar estadísticas
+19 oficiales [y crear un perfil de los casos que existen en Puerto Rico con esta condición.
+20 Al final de cada año fiscal, le someterá un informe al Instituto de Estadísticas de
+21 Puerto Rico para su análisis estadístico y publicación correspondiente.] identificar
+22 necesidades de servicios, orientar la política pública, planificar recursos, evaluar brechas de
+
+14
+1 acceso y crear un perfil agregado de los casos existentes en Puerto Rico. El Registro será
+2 confidencial. La información recopilada será utilizada únicamente para fines estadísticos,
+3 salubristas, programáticos y de política pública, y no podrá divulgarse, venderse, transferirse
+4 ni utilizarse para discriminar, excluir, limitar beneficios o afectar adversamente a una persona
+5 con Síndrome de Down. El Departamento de Salud adoptará mecanismos de consentimiento
+6 informado, acceso, corrección, actualización, seguridad, auditoría y manejo confidencial de la
+7 información. Al final de cada año fiscal, someterá un informe al Instituto de Estadísticas de
+8 Puerto Rico para su análisis estadístico y publicación correspondiente en formato agregado,
+9 anónimo y no identificable.
+10 El Departamento de Salud designará una unidad, oficina, programa o funcionario
+11 responsable de coordinar la implementación de este Artículo. Dicha unidad tendrá, como
+12 mínimo, la responsabilidad de orientar a las familias, recibir solicitudes de servicios, coordinar
+13 referidos, mantener directorios actualizados de proveedores, dar seguimiento a casos, identificar
+14 barreras de acceso y preparar informes anuales de cumplimiento.
+15 El Departamento de Salud será responsable, además, de ofrecer los servicios de
+16 intervención temprana para la población con Síndrome de Down entre las edades de
+17 0 a 3 años. Estos incluirán, sin que se entienda como una limitación, servicios de
+18 terapias necesarias para el desarrollo y aprendizaje, terapias del habla y lenguaje,
+19 ocupacionales, [sicológicas] psicológicas, físicas, visuales y auditivas, servicios de
+20 evaluación interdisciplinaria, orientación a cuidadores, familiares encargados o personas de
+21 apoyo, manejo de caso, asistencia tecnológica, nutrición, servicios de trabajo social y referidos
+22 a otros especialistas o programas públicos y privados disponibles.
+
+15
+1 De igual forma, y en consonancia con las disposiciones que anteceden, el
+2 Departamento de Salud establecerá una clínica externa permanente, dirigida a
+3 [proveerle] proveer todos los servicios necesarios e indispensables para la cabal
+4 atención y tratamiento de las personas de cero (0) [año] años en adelante, con la
+5 condición de [Síndrome Down] Síndrome de Down. La clínica externa permanente podrá
+6 operar mediante centros regionales, clínicas satélites, acuerdos colaborativos, servicios móviles,
+7 telemedicina o cualquier otro mecanismo que garantice acceso razonable y efectivo a la
+8 población en todas las regiones de Puerto Rico. Entre los servicios a ofrecerse, se incluirán
+9 sin que se entienda como una limitación, los antes mencionados servicios de terapias
+10 para el desarrollo y aprendizaje, terapias del habla y lenguaje, ocupacionales,
+11 [sicológicas] psicológicas, físicas, visuales y auditivas; pruebas genéticas, neurología,
+12 inmunología, gastroenterología y nutrición; además, las pruebas referidas
+13 médicamente y los servicios terapéuticos con enfoque remediativo para vida
+14 independiente o vivienda asistida para adultos mayores de 21 años.
+15 La clínica externa permanente deberá contar con protocolos de evaluación inicial,
+16 seguimiento periódico, referidos a especialistas, coordinación con aseguradoras, coordinación
+17 con el plan de salud del Gobierno de Puerto Rico, mecanismos de orientación a familias y
+18 cuidadores, procedimientos de querellas, criterios de prioridad clínica y métricas de
+19 cumplimiento. El Departamento publicará anualmente información agregada sobre servicios
+20 ofrecidos, tiempo promedio de espera, regiones atendidas, número de personas servidas,
+21 referidos realizados, barreras identificadas y medidas correctivas adoptadas, sin divulgar
+22 información confidencial o identificable.
+
+16
+1 Los fondos necesarios para crear y operar, permanentemente, la clínica [eterna]
+2 externa, provendrán de los recaudos que ingresen por los servicios prestados, la
+3 facturación al seguro de salud provisto a través del Gobierno de Puerto Rico por virtud
+4 de la Ley 72-1993, según enmendada, conocida como “Ley de la Administración de
+5 Seguros de Salud de Puerto Rico (ASES)” y a las aseguradoras, organizaciones de
+6 servicios de salud constituidas, planes de seguros y asociaciones con fines no
+7 pecuniarios, que suscriben seguros de servicios de salud en Puerto Rico, conforme lo
+8 establecido en los artículos 10 y 11 de esta Ley, así como de fondos estatales, fondos
+9 federales, asignaciones legislativas, subvenciones, donativos, acuerdos colaborativos, contratos
+10 de servicios y cualesquiera otras fuentes de financiamiento legalmente disponibles. La falta de
+11 recaudos por servicios prestados no eximirá al Departamento de Salud de planificar,
+12 presupuestar, solicitar fondos, coordinar recursos y adoptar las medidas necesarias para
+13 cumplir con las obligaciones impuestas por esta Ley.
+14 El Departamento de Salud adoptará o enmendará la reglamentación necesaria para
+15 implantar este Artículo, incluyendo protocolos de coordinación interagencial, confidencialidad
+16 del Registro, criterios de referido, estándares mínimos de la clínica externa permanente,
+17 procedimientos de querella, mecanismos de seguimiento y métricas de cumplimiento. Dichos
+18 reglamentos, protocolos y formularios deberán estar disponibles al público en lenguaje claro y
+19 en formatos accesibles.”
+20 Sección 4.- Se enmienda el Artículo 6 de la Ley 97-2018, según enmendada, conocida
+21 como “Carta de Derechos de las Personas con Síndrome de Down”, para que lea como
+22 sigue:
+
+17
+1 “Artículo 6. — Obligaciones y responsabilidades del Departamento de Educación.
+2 El Departamento de Educación tendrá la responsabilidad de establecer e implementar,
+3 directamente, o en colaboración con otras entidades públicas o privadas, todos los
+4 mecanismos que estén a su alcance y aquellos que resulten necesarios conforme a las leyes
+5 y reglamentos de educación especial, acomodo razonable, igualdad de acceso, no discriminación
+6 e inclusión educativa, para que:
+7 (a) La familia, la comunidad, los programas de cuidado y desarrollo y la escuela
+8 pública puedan identificar y desarrollar experiencias y oportunidades de aprendizaje
+9 para la formación integral, inclusiva, funcional, social, emocional, académica y comunitaria
+10 de las personas [que tienen] con Síndrome de Down;
+11 (b) Los programas educativos contemplen en su currículo las necesidades [especiales]
+12 individuales de las personas con Síndrome de Down, incluyendo alternativas de
+13 ubicación escolar [menos restrictivas] en el ambiente menos restrictivo posible, en los
+14 casos en que sea necesario; los servicios de un asistente; una educación
+15 individualizada mediante el Programa Educativo Individualizado, que incluya desde la
+16 niñez el desarrollo de destrezas adaptativas para la vida independiente en aquellos
+17 casos en que sea necesario [o se realicen acomodos que permitan su educación, en
+18 grupos más pequeños]; servicios relacionados; apoyos necesarios; acomodos razonables;
+19 asistencia tecnológica; métodos alternos o aumentativos de comunicación; estrategias de
+20 inclusión; ajustes curriculares; y, cuando proceda, grupos más pequeños u otras medidas
+21 individualizadas que permitan su acceso efectivo a la educación;
+
+18
+1 (c) Se desarrollen programas que aseguren el bienestar, seguridad y salud de las
+2 personas [que tienen] con Síndrome de Down mediante la creación de ambientes
+3 apropiados tales como: áreas seguras, buen trato interpersonal y servicios de
+4 enfermería, programas de desarrollo de destrezas adaptativas para la vida
+5 independiente, que se inserten en la formación educativa de niños y jóvenes con la
+6 condición, entre otros, incluyendo protocolos contra el acoso escolar, maltrato, negligencia,
+7 trato degradante, exclusión, segregación injustificada, uso inadecuado de restricciones físicas o
+8 aislamiento, y cualquier otra práctica que menoscabe la dignidad, seguridad o bienestar del
+9 estudiante;
+10 (d) Se desarrollen programas específicos de atención temprana e intervención educativa
+11 temprana durante los primeros seis (6) años de vida, tratamientos educativos o
+12 terapéuticos diseñados para prevenir o mejorar posibles alteraciones o deficiencias ya
+13 existentes entre la población [de] con Síndrome de Down, sin perjuicio de los servicios de
+14 intervención temprana que correspondan al Departamento de Salud u otras agencias
+15 concernidas conforme a esta Ley;
+16 (e) [Capacitar] Se capacite, de forma inicial y continua, a los maestros de Educación
+17 Especial, maestros de educación regular, directores escolares, trabajadores sociales, consejeros
+18 profesionales, psicólogos escolares, enfermeros escolares, asistentes de servicios, personal de
+19 transportación, personal administrativo, terapeutas ocupacionales, patólogos del habla y
+20 lenguaje, entre otros, en el diseño y creación de objetivos y metas funcionales para la
+21 población [de] con Síndrome de Down , así como en inclusión educativa, acomodos
+22 razonables, apoyos necesarios, comunicación efectiva, manejo conductual positivo, asistencia
+
+19
+1 tecnológica, transición a la vida adulta, vida independiente y respeto a la dignidad y autonomía
+2 del estudiante;
+3 (f) Se garantice la exposición a experiencias reales de empleo dentro y fuera del
+4 escenario escolar y a otras actividades que promuevan una adecuada transición a la
+5 adultez, incluyendo, pero no limitándose a, actividades requeridas para el
+6 mantenimiento del hogar, actividades de cuidado propio y cuidado de otros en el
+7 hogar y actividades en diversos contextos de la comunidad [(ej. comercios,
+8 recreativos, transportación, entre otros), incluyendo empleo.] , incluyendo comercios,
+9 espacios recreativos, transportación, servicios comunitarios, escenarios ocupacionales,
+10 educación postsecundaria, empleo apoyado, internados, prácticas supervisadas y otras
+11 experiencias de participación comunitaria;
+12 (g) Se prepare, revise y ejecute un plan de transición a la vida adulta para cada estudiante con
+13 Síndrome de Down, cuando aplique, conforme a su edad, nivel de desarrollo, voluntad,
+14 preferencias, intereses, capacidades y apoyos necesarios. Dicho plan deberá atender, entre otros
+15 asuntos, educación postsecundaria, empleo, empleo apoyado, rehabilitación vocacional,
+16 transportación, vivienda, salud, vida independiente, participación comunitaria y coordinación
+17 con las agencias concernidas;
+18 (h) Se garantice la participación efectiva de la persona con Síndrome de Down, sus padres,
+19 tutor, encargado, cuidador, familiar encargado o persona de apoyo en los procesos de
+20 evaluación, ubicación, revisión del programa educativo, servicios relacionados, acomodos
+21 razonables y transición a la vida adulta, conforme a la voluntad, preferencias y necesidades del
+22 estudiante;
+
+20
+1 (i) Se provean materiales, métodos de enseñanza, evaluaciones, comunicaciones, formularios,
+2 notificaciones y procedimientos en formatos accesibles, lenguaje claro y mecanismos adecuados
+3 de comunicación, incluyendo sistemas alternos o aumentativos de comunicación cuando sean
+4 necesarios;
+5 (j) Se establezcan procedimientos de coordinación interagencial con el Departamento de Salud,
+6 el Departamento de la Familia, la Administración de Rehabilitación Vocacional, el
+7 Departamento del Trabajo y Recursos Humanos, los municipios y demás agencias concernidas,
+8 para evitar duplicidad, fragmentación, retrasos o denegación de servicios necesarios para el
+9 estudiante con Síndrome de Down;
+10 (k) Se recopilen y publiquen datos sobre servicios educativos, servicios relacionados, acomodos
+11 razonables, querellas, tiempos de espera, ubicación educativa, transición a la vida adulta,
+12 transportación, personal adiestrado y barreras de acceso, con el fin de evaluar el cumplimiento
+13 de este Artículo; y
+14 (l) Se adopten protocolos uniformes para atender solicitudes de servicios, revisiones de
+15 ubicación, acomodos razonables, servicios relacionados, transportación, asistencia tecnológica,
+16 querellas y situaciones de maltrato, negligencia, acoso, exclusión o trato discriminatorio.
+17 El Departamento de Educación será responsable, además, en coordinación con
+18 el Coordinador de Servicios del Departamento de Salud, de ofrecer los servicios de
+19 [intervención temprana] educación, intervención, apoyo, transición y servicios relacionados
+20 para la población con [el] Síndrome de Down entre las edades de tres (3) a veintiún
+21 (21) años. Estos incluirán, sin que se entienda como una limitación, servicios de
+22 terapias necesarias para el desarrollo y aprendizaje, terapia ocupacional, del habla y
+
+21
+1 lenguaje, [sicológicas] psicológicas, físicas, visuales y auditivas, asistencia tecnológica,
+2 servicios de trabajo social, consejería, orientación familiar, transportación, apoyo conductual
+3 positivo, servicios de transición a la vida adulta, empleo apoyado, servicios de comunicación
+4 efectiva, desarrollo de destrezas adaptativas y cualquier otro servicio relacionado que sea
+5 necesario para garantizar una educación pública, gratuita, apropiada, inclusiva y en el
+6 ambiente menos restrictivo posible.
+7 El Departamento de Educación no podrá denegar, retrasar, suspender o condicionar
+8 servicios educativos, servicios relacionados, apoyos necesarios o acomodos razonables por falta
+9 de coordinación interna, ausencia de personal, falta de reglamento, criterios administrativos no
+10 publicados, controversias entre agencias o dificultades de contratación. En tales casos, vendrá
+11 obligado a documentar la necesidad, proveer una alternativa razonable y efectiva, y tomar las
+12 medidas correctivas necesarias para garantizar la continuidad de los servicios.
+13 El Departamento de Educación adoptará o enmendará la reglamentación, cartas
+14 circulares, manuales, protocolos, formularios y procedimientos internos necesarios para
+15 implantar este Artículo. Dichos documentos deberán estar disponibles al público en lenguaje
+16 claro y en formatos accesibles.”
+17 Sección 5.- Se enmienda el Artículo 7 de la Ley 97-2018, según enmendada,
+18 conocida como “Carta de Derechos de las Personas con Síndrome de Down”, para que
+19 lea como sigue:
+20 “Artículo 7. — Obligaciones y responsabilidades de la Administración de
+21 Rehabilitación Vocacional.
+
+22
+1 La Administración de Rehabilitación Vocacional establecerá los mecanismos,
+2 en coordinación con las agencias [concernientes] concernidas, los municipios, entidades
+3 públicas y privadas, patronos, instituciones educativas, organizaciones sin fines de lucro,
+4 cuidadores, familiares encargados o personas de apoyo y las organizaciones comunitarias,
+5 para fomentar el desarrollo integral de las personas [que tienen] con Síndrome de
+6 Down, con el objetivo primordial de asegurar su integración exitosa a la fuerza laboral,
+7 logrando que [estos sean autosuficientes y tengan una vida independiente] puedan
+8 ejercer el mayor grado posible de autonomía, vida independiente, participación comunitaria,
+9 inclusión laboral y estabilidad económica, conforme a sus capacidades, intereses, preferencias,
+10 voluntad y apoyos necesarios.
+11 La Administración de Rehabilitación Vocacional tendrá la responsabilidad afirmativa
+12 de identificar, evaluar, orientar, preparar, adiestrar, ubicar y dar seguimiento a las personas
+13 con Síndrome de Down que soliciten o necesiten servicios vocacionales, de transición, empleo
+14 apoyado, acomodos razonables o apoyos necesarios para obtener, mantener, retener o progresar
+15 en un empleo. Ningún servicio podrá ser denegado, retrasado o condicionado por razón de
+16 diagnóstico, nivel de funcionalidad, necesidad de apoyo, prejuicio sobre productividad, falta de
+17 coordinación interagencial o ausencia de criterios administrativos publicados.
+18 La Administración de Rehabilitación Vocacional deberá ofrecer los siguientes
+19 servicios a la población con Síndrome de Down:
+20 (a) Ofrecer servicios a las personas [que tienen] con Síndrome de Down para
+21 que puedan prepararse, obtener, retener [o] mantener o progresar en un empleo
+
+23
+1 remunerado, competitivo, apoyado o adecuado a sus capacidades, intereses, preferencias y
+2 necesidades;
+3 (b) Orientar a las personas con Síndrome de Down y a sus familiares, cuidadores,
+4 encargados o personas de apoyo, utilizando un equipo interdisciplinario de profesionales,
+5 en el cual se destaca el Consejero en Rehabilitación Vocacional (CRV) , sobre derechos,
+6 servicios disponibles, elegibilidad, acomodos razonables, empleo apoyado, adiestramientos,
+7 alternativas de empleo, transición a la vida adulta, vida independiente, beneficios públicos,
+8 transportación, asistencia tecnológica y remedios disponibles;
+9 (c) Explorar la disponibilidad de servicios comparables y beneficios en otros
+10 programas y agencias de la comunidad, sin que dicha exploración pueda utilizarse para
+11 retrasar, denegar o interrumpir servicios necesarios cuando la Administración de
+12 Rehabilitación Vocacional tenga responsabilidad de proveerlos o coordinarlos;
+13 (d) Coordinar servicios con Programas de Rehabilitación de la Comunidad,
+14 entidades educativas, patronos, organizaciones sin fines de lucro, municipios, agencias
+15 concernidas y proveedores de servicios relacionados, con el fin de evitar duplicidad,
+16 fragmentación o interrupción de servicios;
+17 (e) Desarrollar proyectos de comunidad dirigidos al adiestramiento y empleo
+18 de jóvenes y adultos con Síndrome de Down, incluyendo programas de empleo apoyado,
+19 internados, experiencias ocupacionales, mentorías, adiestramientos en destrezas laborales,
+20 orientación a patronos, desarrollo de microempresas, autoempleo, cooperativismo, destrezas de
+21 vida independiente y participación comunitaria[.];
+
+24
+1 (f) Preparar, en coordinación con la persona con Síndrome de Down, su familia,
+2 cuidador, encargado o persona de apoyo, un plan individualizado de servicios vocacionales que
+3 atienda sus intereses, capacidades, preferencias, metas de empleo, apoyos necesarios, acomodos
+4 razonables, transportación, asistencia tecnológica, adiestramientos, servicios relacionados y
+5 seguimiento posterior a la colocación laboral;
+6 (g) Coordinar con el Departamento de Educación los servicios de transición a la vida
+7 adulta para estudiantes con Síndrome de Down, incluyendo evaluación vocacional, orientación
+8 ocupacional, experiencias reales de empleo, prácticas supervisadas, destrezas de entrevista,
+9 preparación de resumé, hábitos laborales, manejo de beneficios, transportación y exposición a
+10 escenarios laborales dentro y fuera de la escuela;
+11 (h) Proveer o coordinar empleo apoyado cuando la persona con Síndrome de Down
+12 requiera acompañamiento, supervisión, asistencia técnica, adiestramiento en el lugar de
+13 empleo, apoyo conductual positivo, orientación al patrono o seguimiento continuo para obtener,
+14 retener o progresar en un empleo;
+15 (i) Orientar y asistir a los patronos públicos y privados sobre inclusión laboral,
+16 acomodos razonables, apoyos necesarios, incentivos disponibles, eliminación de barreras,
+17 comunicación efectiva, trato digno, supervisión adecuada y prácticas no discriminatorias hacia
+18 personas con Síndrome de Down;
+19 (j) Coordinar con el Departamento del Trabajo y Recursos Humanos, los municipios,
+20 corporaciones públicas, agencias gubernamentales y entidades privadas la identificación de
+21 oportunidades reales de empleo, internado, adiestramiento, aprendizaje práctico, empleo
+22 transicional y empleo apoyado para personas con Síndrome de Down;
+
+25
+1 (k) Proveer seguimiento posterior a la colocación laboral por el término que resulte
+2 necesario, de acuerdo con las circunstancias particulares de la persona con Síndrome de Down,
+3 para promover estabilidad, retención, progreso ocupacional, solución de conflictos, ajustes de
+4 acomodos razonables y continuidad de apoyos necesarios;
+5 (l) Recopilar y publicar anualmente, en formato agregado y no identificable, datos sobre
+6 solicitudes recibidas, servicios prestados, personas servidas, planes individualizados aprobados,
+7 colocaciones laborales, retención de empleo, servicios de empleo apoyado, tiempos de espera,
+8 querellas, barreras de acceso y medidas correctivas adoptadas; y
+9 (m) Adoptar o enmendar reglamentos, manuales, protocolos, formularios, guías y
+10 procedimientos internos para implantar este Artículo, incluyendo criterios de elegibilidad,
+11 referido, evaluación, plan individualizado, empleo apoyado, coordinación interagencial,
+12 seguimiento, querellas y remedios. Dichos documentos deberán estar disponibles al público en
+13 lenguaje claro y en formatos accesibles.
+14 La Administración de Rehabilitación Vocacional deberá coordinar sus servicios con las
+15 demás agencias concernidas de manera que la persona con Síndrome de Down no tenga que
+16 gestionar de forma fragmentada, repetitiva o irrazonablemente onerosa los servicios necesarios
+17 para su desarrollo vocacional, empleo apoyado, vida independiente y transición a la adultez.”
+18 Sección 6.- Se enmienda el Artículo 8 de la Ley 97-2018, según enmendada, conocida
+19 como “Carta de Derechos de las Personas con Síndrome de Down”, para que lea como
+20 sigue:
+21 “Artículo 8. — Obligaciones y responsabilidades del Departamento del Trabajo y de
+22 Recursos Humanos.
+
+26
+1 El Departamento del Trabajo y de Recursos Humanos ofrecerá adiestramientos
+2 a las personas con Síndrome de Down con el fin de que puedan integrarse a la
+3 sociedad, obtener un empleo adecuado y mantenerse empleados para su
+4 independencia económica y desarrollo laboral, conforme a sus capacidades, intereses,
+5 preferencias, voluntad, apoyos necesarios y acomodos razonables. Dichos adiestramientos
+6 podrán incluir, sin que se entienda como una limitación, destrezas ocupacionales, preparación
+7 para entrevistas, redacción de resumé, hábitos de trabajo, comunicación efectiva, derechos
+8 laborales, seguridad ocupacional, manejo de beneficios, destrezas de vida independiente,
+9 emprendimiento, cooperativismo, autoempleo y transición a la vida adulta.
+10 El Departamento del Trabajo y de Recursos Humanos tendrá la responsabilidad
+11 afirmativa de promover la inclusión laboral de las personas con Síndrome de Down en el sector
+12 público y privado, incluyendo oportunidades de empleo remunerado, empleo apoyado,
+13 internados, experiencias ocupacionales, prácticas supervisadas, aprendizaje en el empleo,
+14 adiestramientos subvencionados y programas de retención laboral. Ninguna iniciativa al
+15 amparo de este Artículo podrá utilizarse para justificar trabajo no remunerado, condiciones
+16 laborales inferiores, trato discriminatorio o exclusión de las protecciones laborales.
+17 Disponiéndose además, que [ofrecerán] ofrecerá seminarios dirigidos a educar
+18 a los empleados y contratistas de aquellas entidades o compañías que proveen empleo
+19 a personas con Síndrome de Down, sobre la referida condición y la inclusión de estas
+20 [al trabajo] en el empleo , incluyendo temas de acomodo razonable, apoyos necesarios,
+21 comunicación efectiva, supervisión adecuada, trato digno, prevención de discrimen,
+
+27
+1 hostigamiento, acoso laboral, seguridad ocupacional, retención de empleo y desarrollo
+2 profesional.
+3 Asimismo, promoverá en coordinación con las agencias [concernientes]
+4 concernidas, la Rama Legislativa, la Administración de Rehabilitación Vocacional, el
+5 Departamento de Educación, los municipios, corporaciones públicas, patronos privados,
+6 organizaciones sin fines de lucro y entidades comunitarias, iniciativas dirigidas al desarrollo
+7 e implementación de incentivos para aquellas empresas que [proveen] provean empleo
+8 a personas [que tengan] con Síndrome de Down.
+9 El Departamento del Trabajo y de Recursos Humanos deberá, además:
+10 (a) Crear y mantener un programa de orientación a patronos públicos y privados sobre
+11 la contratación, retención, supervisión, acomodos razonables, apoyos necesarios y desarrollo
+12 profesional de personas con Síndrome de Down;
+13 (b) Coordinar con la Administración de Rehabilitación Vocacional la identificación de
+14 personas con Síndrome de Down interesadas en empleo, empleo apoyado, adiestramiento,
+15 internado, práctica supervisada, autoempleo o transición a la vida adulta;
+16 (c) Promover acuerdos colaborativos con patronos, municipios, entidades educativas,
+17 organizaciones comunitarias y entidades sin fines de lucro para desarrollar oportunidades
+18 reales de empleo, adiestramiento, mentoría, empleo apoyado y retención laboral;
+19 (d) Identificar sectores económicos, ocupaciones, programas de adiestramiento y
+20 oportunidades laborales compatibles con distintos niveles de apoyo, destrezas, intereses y
+21 preferencias de las personas con Síndrome de Down;
+
+28
+1 (e) Desarrollar materiales educativos en lenguaje claro y formatos accesibles sobre
+2 derechos laborales, acomodos razonables, discrimen en el empleo, seguridad ocupacional,
+3 salario, jornada, licencias y remedios administrativos;
+4 (f) Establecer mecanismos de referido, orientación y acompañamiento para que las
+5 personas con Síndrome de Down, sus cuidadores, familiares encargados o personas de apoyo
+6 puedan presentar reclamaciones relacionadas con discrimen, denegación de acomodos
+7 razonables, hostigamiento, explotación laboral, represalias, condiciones inseguras o cualquier
+8 violación de derechos laborales;
+9 (g) Promover incentivos programáticos, de reconocimiento público o de asistencia
+10 técnica para patronos que recluten, adiestren, acomoden, retengan y promuevan personas con
+11 Síndrome de Down;
+12 (h) Velar por que los incentivos o programas promovidos al amparo de este Artículo no
+13 sustituyan la obligación del patrono de cumplir con las leyes laborales, de seguridad
+14 ocupacional, salario mínimo, acomodo razonable, no discriminación y demás protecciones
+15 aplicables;
+16 (i) Publicar anualmente información sobre adiestramientos ofrecidos, patronos
+17 orientados, personas servidas, colocaciones laborales, retención de empleo, incentivos
+18 promovidos, querellas recibidas, barreras identificadas y medidas correctivas adoptadas; y
+19 (j) Adoptar o enmendar reglamentos, manuales, guías, formularios, protocolos y
+20 procedimientos internos necesarios para implantar este Artículo. Dichos documentos deberán
+21 estar disponibles al público en lenguaje claro y en formatos accesibles.
+
+29
+1 El Departamento del Trabajo y de Recursos Humanos coordinará sus servicios con las
+2 demás agencias concernidas de manera que la persona con Síndrome de Down no tenga que
+3 gestionar de forma fragmentada, repetitiva o irrazonablemente onerosa los servicios necesarios
+4 para su inclusión laboral, empleo apoyado, desarrollo profesional, vida independiente y
+5 transición a la adultez.”
+6 Sección 7.- Se enmienda el Artículo 9 de la Ley 97-2018, según enmendada, conocida
+7 como “Carta de Derechos de las Personas con Síndrome de Down”, para que lea como
+8 sigue:
+9 “Artículo 9. — Obligaciones y responsabilidades del Departamento de Recreación y
+10 Deportes.
+11 El Departamento de Recreación y Deportes, en coordinación con las otras agencias
+12 [concernientes] concernidas, los municipios, el Departamento de Educación, el
+13 Departamento de Salud, organizaciones deportivas, entidades recreativas, organizaciones sin
+14 fines de lucro, cuidadores, familiares encargados o personas de apoyo y las organizaciones
+15 comunitarias, ofrecerá oportunidades de participación en sus programas deportivos y
+16 de recreación con asistencia y acomodos necesarios, tales como: campamentos de
+17 verano, talleres de destrezas sociales, clínicas deportivas, competencias [especiales]
+18 inclusivas, adaptadas o especializadas, y educación física [adaptados] adaptada a la
+19 población de personas con Síndrome de Down.
+20 El Departamento de Recreación y Deportes tendrá la responsabilidad afirmativa de
+21 promover la inclusión recreativa, deportiva, cultural, física y comunitaria de las personas con
+22 Síndrome de Down, mediante programas accesibles, seguros, integrados, adaptados y
+
+30
+1 adecuados a sus edades, capacidades, intereses, preferencias, voluntad, apoyos necesarios y
+2 acomodos razonables. Ninguna persona con Síndrome de Down podrá ser excluida de un
+3 programa recreativo o deportivo por razón de su diagnóstico, necesidad de apoyo, nivel de
+4 funcionalidad, requerimiento de acomodo razonable o ausencia de personal adiestrado.
+5 El Departamento de Recreación y Deportes deberá establecer e implementar,
+6 directamente, o a través de otras entidades públicas o privadas, los mecanismos que
+7 estén a su alcance y aquellos que resulten necesarios conforme a esta Ley, para que las
+8 personas [que tienen] con Síndrome de Down puedan disfrutar de espacios para el
+9 libre movimiento y experiencias activas y pasivas de juego, al igual que acceso y
+10 contacto con la naturaleza, en ambientes de [familias] familia y de comunidad [y para
+11 su cuidado, desarrollo y educación], dirigidos a su cuidado, desarrollo, salud, recreación,
+12 inclusión, socialización, bienestar emocional, actividad física, participación comunitaria y vida
+13 independiente.
+14 El Departamento de Recreación y Deportes deberá, además:
+15 (a) Diseñar, promover y mantener programas deportivos, recreativos, culturales, de
+16 actividad física, juego, campamentos, clínicas, competencias, actividades al aire libre y
+17 experiencias comunitarias accesibles para personas con Síndrome de Down de todas las edades;
+18 (b) Proveer apoyos necesarios y acomodos razonables para garantizar la participación
+19 efectiva de las personas con Síndrome de Down, incluyendo asistencia de personal, ajustes de
+20 reglas, modificación de equipos, instrucciones visuales o simplificadas, tiempos adicionales,
+21 acompañamiento, supervisión adecuada, asistencia tecnológica y mecanismos alternos de
+22 comunicación;
+
+31
+1 (c) Capacitar de forma inicial y continua al personal deportivo, recreativo,
+2 administrativo, voluntario, contratista y de servicio directo sobre Síndrome de Down,
+3 inclusión, comunicación efectiva, trato digno, apoyos necesarios, acomodos razonables,
+4 seguridad, prevención de lesiones, manejo de emergencias y participación comunitaria;
+5 (d) Coordinar con el Departamento de Educación la disponibilidad de educación física
+6 adaptada, actividades extracurriculares inclusivas, competencias escolares, programas de
+7 verano, clínicas deportivas y experiencias recreativas que complementen el desarrollo
+8 educativo, social y funcional de los estudiantes con Síndrome de Down;
+9 (e) Coordinar con el Departamento de Salud protocolos de seguridad, evaluación de
+10 riesgos, primeros auxilios, respuesta a emergencias y medidas preventivas en actividades
+11 deportivas, recreativas o al aire libre en las que participen personas con Síndrome de Down;
+12 (f) Promover la participación de las familias, cuidadores, familiares encargados o
+13 personas de apoyo en actividades recreativas y deportivas, sin que ello sustituya la obligación
+14 del Departamento de proveer los apoyos necesarios para la participación de la persona con
+15 Síndrome de Down;
+16 (g) Asegurar que las instalaciones, parques, canchas, centros recreativos, campamentos,
+17 materiales, equipos, comunicaciones, formularios y procesos de inscripción sean accesibles,
+18 seguros y adecuados para la participación de personas con Síndrome de Down;
+19 (h) Desarrollar campañas educativas dirigidas a la comunidad sobre inclusión
+20 recreativa y deportiva, trato digno, respeto a la diversidad funcional, prevención de discrimen
+21 y participación plena de las personas con Síndrome de Down;
+
+32
+1 (i) Establecer mecanismos de querella, orientación y remedio para atender denegaciones
+2 de participación, falta de acomodos razonables, exclusión, trato discriminatorio, maltrato,
+3 negligencia, acoso o condiciones inseguras en programas o instalaciones recreativas y
+4 deportivas;
+5 (j) Recopilar y publicar anualmente datos sobre programas ofrecidos, personas servidas,
+6 regiones atendidas, instalaciones accesibles, personal adiestrado, acomodos provistos, querellas
+7 recibidas, barreras identificadas y medidas correctivas adoptadas; y
+8 (k) Adoptar o enmendar reglamentos, manuales, protocolos, guías, formularios y
+9 procedimientos internos necesarios para implantar este Artículo. Dichos documentos deberán
+10 estar disponibles al público en lenguaje claro y en formatos accesibles.
+11 El Departamento de Recreación y Deportes coordinará sus servicios con las demás
+12 agencias concernidas de manera que la persona con Síndrome de Down no tenga que gestionar
+13 de forma fragmentada, repetitiva o irrazonablemente onerosa los apoyos necesarios para su
+14 participación deportiva, recreativa, comunitaria y familiar.”
+15 Sección 8.- Se enmienda el Artículo 13 de la Ley 97-2018, según enmendada, conocida
+16 como “Carta de Derechos de las Personas con Síndrome de Down”, para que lea como
+17 sigue:
+18 “Artículo 13. — Causas de Acción Civil y Penal; remedios; legitimación activa;
+19 penalidades.
+20 Las violaciones a las obligaciones estipuladas en esta Ley por parte de las agencias y
+21 funcionarios gubernamentales, así como por cualquier persona o entidad privada,
+22 constituirán causa de acción en daños y perjuicios y estarán sujetas a toda causa de
+
+33
+1 acción civil o penal que conlleve tales violaciones, según el ordenamiento jurídico
+2 vigente. La causa de acción reconocida en este Artículo será independiente, acumulativa y no
+3 excluyente de cualquier otro remedio disponible bajo el ordenamiento jurídico de Puerto Rico o
+4 de los Estados Unidos.
+5 Toda persona con Síndrome de Down cuyos derechos hayan sido violados podrá
+6 presentar una acción civil, administrativa o cualquier recurso extraordinario que proceda,
+7 incluyendo, sin que se entienda como una limitación, injunction, sentencia declaratoria,
+8 mandamus, interdicto, orden de cumplimiento, revisión judicial, daños y perjuicios, remedios
+9 en equidad, medidas provisionales, costas, gastos y honorarios de abogado.
+10 También tendrán legitimación activa para reclamar el cumplimiento de esta Ley, en
+11 beneficio de la persona con Síndrome de Down, sus padres, tutor, encargado, cuidador, familiar
+12 encargado, persona de apoyo, representante legal, defensor judicial, entidad sin fines de lucro
+13 que le preste servicios o cualquier persona o entidad autorizada conforme a derecho, siempre
+14 que dicha gestión no sea contraria a la voluntad, preferencias, dignidad o mejor interés de la
+15 persona con Síndrome de Down.
+16 Ninguna agencia concernida, funcionario público, contratista, proveedor, asegurador,
+17 organización de servicios de salud, patrono, institución educativa, entidad recreativa, entidad
+18 privada o persona natural podrá tomar represalias, discriminar, intimidar, amenazar,
+19 coaccionar, suspender servicios, alterar beneficios, cancelar cubierta, excluir, despedir,
+20 disciplinar o afectar adversamente a una persona con Síndrome de Down, o a su familiar,
+21 cuidador, encargado, persona de apoyo o representante, por haber solicitado servicios, requerido
+
+34
+1 acomodos razonables, presentado una querella, participado como testigo, reclamado derechos o
+2 ejercido cualquier remedio reconocido por Ley.
+3 Cuando el tribunal determine que se ha violado esta Ley, podrá conceder, según
+4 corresponda, órdenes de hacer o no hacer, restitución de servicios, implantación de acomodos
+5 razonables, prestación inmediata de servicios, revisión de protocolos, adiestramientos
+6 obligatorios, medidas de seguimiento, daños, costas, gastos, honorarios de abogado y cualquier
+7 otro remedio adecuado para vindicar los derechos reconocidos en esta Ley.
+8 El tribunal concederá el pago de costas y honorarios de abogado a favor de la
+9 parte promovente que prevalezca en su reclamo de acción civil bajo este Artículo, sin
+10 necesidad de probar la temeridad o frivolidad de la otra parte.
+11 Las agencias concernidas deberán establecer procedimientos administrativos accesibles,
+12 expeditos y uniformes para recibir, investigar y resolver querellas relacionadas con violaciones
+13 a esta Ley. Dichos procedimientos deberán incluir, como mínimo, mecanismos de orientación,
+14 presentación de querellas, notificación a las partes, términos razonables de investigación,
+15 medidas provisionales cuando exista riesgo de daño, determinación escrita, remedios
+16 correctivos y derecho a revisión conforme al ordenamiento jurídico vigente. La existencia de un
+17 procedimiento administrativo no impedirá que la persona afectada acuda al tribunal cuando
+18 proceda un remedio judicial extraordinario o urgente.
+19 Toda organización de seguros de salud o asegurador, contratado o en acuerdo
+20 para proveer servicios médicos en Puerto Rico, sea por compañías, individuos o
+21 entidades locales o extranjeras, que viole lo dispuesto en el Artículo 11 de esta Ley será
+22 sancionada con una penalidad que [nunca será mayor de] no será menor de cinco mil
+
+35
+1 dólares ($5,000) ni mayor de cincuenta mil dólares ($50,000), a discreción del tribunal.
+2 Para fijar la penalidad, se considerará la gravedad de la violación, el daño causado, la duración
+3 del incumplimiento, la reincidencia, la cantidad de personas afectadas, la capacidad económica
+4 de la entidad infractora y las medidas correctivas adoptadas.”
+5 Sección 9. — Separabilidad.
+6 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, artículo, inciso,
+7 subinciso, sección o parte de esta Ley fuere declarada nula, inválida o inconstitucional
+8 por un tribunal con jurisdicción competente, dicha determinación no afectará,
+9 menoscabará ni invalidará las restantes disposiciones de esta Ley.
+10 El efecto de tal determinación quedará limitado exclusivamente a la cláusula,
+11 párrafo, subpárrafo, oración, palabra, artículo, inciso, subinciso, sección o parte
+12 específica que hubiese sido declarada nula, inválida o inconstitucional. Las demás
+13 disposiciones continuarán en pleno vigor y efecto, siempre que puedan ejecutarse de
+14 manera independiente y conforme a la intención legislativa.
+15 Sección 10. — Vigencia.
+16 Esta Ley entrará en vigor inmediatamente después de su aprobación.

@@ -1,0 +1,830 @@
+Title: 
+Official Title: 
+Source: versions - 1er Informe Comisión rendido con enmiendas
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ORIGINAL
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1359
+INFORME POSITNO
+i
+de noviembre de 2026
+AL SENADO DE PUERTO RICO:
+La Comisión de Seguridad Pública y Asuntos del Veterano del Senado de Puerto
+Rico, previo estudio y consideración del Proyecto del Senado 1359, recomienda a este Alto
+Cuerpo su aprobación, con las enmiendas contenidas en el entirillado electrónico que se
+acompaña.
+ALCANCE DE LA MEDIDA
+El Proyecto del Senado 1359 (en adelante, P. del S. 1359), según presentado, tiene
+como propósito crear la "Ley de Brazaletes de Identificación y Respuesta Rápida para
+Personas en Riesgo de Extravío", a los fines de establecer un programa voluntario de
+identificación mediante brazaletes con código QR; disponer la custodia del registro por
+la Policía de Puerto Rico; establecer criterios de participación, protección de datos,
+coordinación interagencial y municipal, protocolos de respuesta e implementación; y
+para otros fines relacionados.
+ANÁLISIS DE LA MEDIDA
+Surge de la Exposición de Motivos que cada vez son más visibles los casos de
+adultos mayores que se desorientan y de personas con Alzheimer u otras demencias,
+autismo, discapacidad intelectual o condiciones neurológicas que, al ser encontradas, no
+pueden decir quiénes son ni a quién llamar. Para reducir el tiempo que se pierde en
+identificarlas, la medida propone un brazalete sencillo y de bajo costo, con un código QR
+0 número único, que permita a quien encuentre a la persona contactar de inmediato a su
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+Página 2
+cuidador, a la Policía o al 9-1-1. La autora aclara que no se trata de un sistema de vigilancia
+ni de rastreo obligatorio, que el programa será voluntario y protegerá la privacidad, y que
+complementa, sin sustituir, la Alerta Silver y los esfuerzos existentes para personas con
+Alzheimer.
+La parte decretativa crea una ley de veinticuatro artículos. Declara la política
+pública y prohíbe usar el programa para vigilancia generalizada o discrimen (Artículo 2);
+crea el Programa bajo la administración de la Policía de Puerto Rico, que custodiaría un
+registro confidencial (Artículos 3 y 7); define las personas elegibles y el consentimiento
+informado (A rtículos 4 y 5); dispone que el brazalete básico no tendrá geolocalización y
+limita la información accesible mediante el código QR a la mínima necesaria (Artículos 6
+y 8); regula la inscripción, el costo -gratuito para poblaciones prioritarias, con un costo
+nominal para quienes puedan pagarlo- y la implantación inicial en noventa (90) dfas
+(Artículos 9 a 11); y dispone sobre la coordinación con municipios y otras entidades, los
+protocolos de respuesta, los deberes de los cuidadores, las prohibiciones, la protección de
+datos, la orientación pública, la reglamentación en ciento ochenta (180) días, el informe
+anual, la interpretación, la separabilidad y la vigencia (Artículos 12 a 24).
+RESUMEN DE COMENTARIOS
+La Comisión de Seguridad Pública y Asuntos del Veterano, como parte del estudio
+y evaluación del P. del S. 1359, solicitó memoriales explicativos a las siguientes agencias
+o entidades: Departamento de la Familia, la Oficina del Procurador del Ciudadano
+(Ombudsman), la Asociación de Alzheimer de Puerto Rico, el Departamento de Salud, la
+Puerto Rico Innovation and Technology Service, el Departamento de Seguridad Pública,
+la Oficina de Servicios Legislativos, la Defensoría de las Personas con Impedimentos, el
+Negociado de Sistemas de Emergencias 9-1-1, la Oficina del Procurador de las Personas
+de Edad Avanzada y la Policía de Puerto Rico. Al momento de la redacción de este
+informe las siguientes entidades no habían entregado sus posturas acerca de la medida:
+Defensoría de Personas con Impedimentos, Negociado de Emergencias 9-1-1, Oficina del
+Procurador de Edad Avanzada y Policía de Puerto Rico.
+A continuación, presentamos de forma sintetizada las expresiones emitidas por las
+agencias o entidades que presentaron sus comentarios, señalando particularmente sus
+recomendaciones.
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+3
+Página
+DEPARTAMENTO DE LA FAMILIA
+El Departamento de la Familia favoreció la medida, sujeto a sus recomendaciones.
+Destacó, entre sus ventajas, que permite intervenir antes de una desaparición formal,
+reduce el tiempo de respuesta, amplía la protección más allá de las personas con
+Alzheimer, fortalece la coordinación interagencial, protege la privacidad y tiene un bajo
+costo frente a los dispositivos con geolocalización. Hizo referencia a la UMP A del DSP y
+le dio deferencia en cuanto a ese programa. No obstante, señaló que la medida no
+identifica una partida presupuestaria y, como alternativa de financiamiento, propuso que
+la Oficina del Procurador de las Personas de Edad Avanzada, como agencia
+administradora de los fondos federales de la Older Americans Act, evalúe subasignar
+fondos para beneficiar a los adultos mayores participantes.
+OFICINA DEL PROCURADOR DEL CIUDADANO (OMBUDSMAN)
+La Oficina del Procurador del Ciudadano se pronunció a favor de la medida, por
+tratarse de una herramienta preventiva, sencilla y voluntaria, y citó como referencia un
+programa similar del Condado de Harris, Texas. Recomendó: (1) aplicar los más altos
+estándares de seguridad a la información recopilada y considerar su participación, por
+conducto de su Procuraduría Especializada en Sistemas de Seguridad de Bancos de
+Información Gubernamentales, ante incidentes de seguridad; (2) proveer el brazalete
+básico gratuitamente a toda persona elegible, sin importar su capacidad económica; (3)
+disponer la notificación de todo incidente de seguridad que comprometa la información
+personal; (4) considerar, de forma opcional, dispositivos de alerta con botón de
+emergencia; y (5) aclarar que, en el caso de menores, la decisión corresponde
+exclusivamente a quien ostente la patria potestad, la tutela o la custodia legal.
+ASOCIACIÓN DE ALZHEIMER DE PUERTO RICO
+La Asociación de Alzheimer de Puerto Rico apoyó los fines de la medida, por
+ampliar la protección a personas cuya condición no es un trastorno neurocognitivo
+mayor, pero condicionó su apoyo a que se armonice con el P. de la C. 1277, que propone
+un sistema de identificación especializada para personas con trastornos neurocognitivos
+en la licencia o tarjeta de identificación y un identificador visual complementario.
+Advirtió el riesgo de dos sistemas de identificación y dos protocolos policiales paralelos,
+de una doble carga administrativa para las familias y de competencia por fondos, y
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+Página4
+recomendó cláusulas de complementariedad, interoperabilidad entre registros, un
+protocolo policial unificado, elegibilidad sin certificaciones duplicadas y coordinación
+presupuestaria.
+DEPARTAMENTO DE SALUD
+El Departamento de Salud endosó la medida, con recomendaciones. Informó que
+su Registro de Casos de Alzheimer y otras Demencias acumula 68,513 casos únicos entre
+2008 y 2025; que en 2024 el Alzheimer fue la cuarta causa de muerte en Puerto Rico, con
+2,996 fallecimientos; y que, según la red de vigilancia de los Centros para el Control y la
+Prevención de Enfermedades, uno de cada 31 niños de 8 años fue identificado con
+trastorno del espectro autista en 2022. No obstante, observó que el programa propuesto
+es similar al brazalete de geolocalización de la UMP A, por lo que consideró
+imprescindible incorporar al DSP en la discusión para evitar duplicidad.
+PUERTO RICO INNOVATION AND TECHNOLOGY SERVICE
+La Puerto Rico Innovation and Technology Service (PRITS) explicó que puede
+brindar asistencia técnica en el diseño, la seguridad y la interoperabilidad de la
+plataforma, pero que la necesidad y viabilidad del programa corresponden al DSP y a la
+Policía, a quienes dio deferencia. Informó que la UMP A comenzó en septiembre de 2024
+como programa piloto, con la entrega gratuita de 200 brazaletes con geolocalización y una
+inversión aproximada de $225,000, en diez municipios. Señaló que, aunque ambos
+modelos difieren y atienden poblaciones distintas, requieren procesos similares de
+inscripción, registro y respuesta, por lo que recomendó que, de legislarse, el programa se
+integre con la UMP A y con las plataformas, registros y protocolos del DSP, para evitar
+sistemas paralelos, y que se identifique una fuente de financiamiento sostenible.
+DEPARTAMENTO DE SEGURIDAD PÚBLICA
+El DSP no recomendó la aprobación de la medida según presentada. Explicó que
+la UMPA ofrece monitoreo continuo, las 24 horas, mediante brazaletes con
+geolocalización y geocercas que alertan al cuidador cuando la persona sale de un área
+segura; que ejecuta un plan de expansión para impactar a mil pacientes; y que evalúa
+
+Irúorme Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+Página 5
+integrar la plataforma al sistema de despacho asistido por computadora {CAD) del 9-1-1.
+Informó que, al crear la UMPA , consideró un brazalete con código QR, pero optó por la
+geolocalización por su mayor utilidad, y destacó que el brazalete de la medida depende
+de que alguien encuentre a la persona.
+El DSP reconoció que la medida incluye a una población más amplia, lo que
+considera importante desde la perspectiva de seguridad pública, pero advirtió que crear
+otro programa bajo la Policía, con su propio registro, inscripción y protocolos, duplicaría
+esfuerzos y gastos y causaría confusión sobre qué brazalete usar, dónde inscribirse y qué
+sistema consultar en una emergencia. Por ello, recomendó ampliar la UMP A para que
+atienda a las demás personas incluidas en la medida, aprovechando su plataforma, su
+experiencia y sus recursos.
+OFICINA DE SERVICIOS LEGISLATIVOS
+La Oficina de Servicios Legislativos (OSL) concluyó que no existe impedimento
+legal para la aprobación de la medida. Explicó que el programa incide sobre el derecho a
+la intimidad, tanto en la protección de los datos como en la autonomía para decidir, y que
+se justifica por el interés apremiante del Estado en proteger la vida y la seguridad,
+siempre que la intervención se limite a lo necesario. Subrayó que la voluntariedad exige
+que el consentimiento provenga de una persona jurídicamente facultada: los mayores de
+edad se presumen capaces, aunque pertenezcan a las poblaciones elegibles; si su
+capacidad ha sido limitada judicialmente, corresponde al tutor; y en el caso de menores
+no emancipados, a quien ejerce la patria potestad o la tutela. Concluyó que las
+salvaguardas de la medida limitan la intrusión en la intimidad y que esta complementa
+los planes de alerta vigentes, y acompañó un borrador de entirillado con enmiendas.
+DISCUSIÓN Y ENMIENDAS
+Marco legal y programático vigente
+La Ley 20-2017, según enmendada, conocida como "Ley del Departamento de
+Seguridad Pública de Puerto Rico", agrupa en el Departamento de Seguridad Pública
+(DSP), entre otros componentes, al Negociado de Sistemas de Emergencias 9-1-1, que
+atiende y distribuye las llamadas de emergencia del público. Por su parte, la Ley 83-2025,
+conocida como "Ley de la Policía de Puerto Rico", separó a la Policía del DSP. En el plano
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+Página 6
+administrativo, desde 2024 el DSP opera la Unidad de Monitoreo para Pacientes de
+Alzheimer (UMPA ), que entrega gratuitamente brazaletes con geolocalización a personas
+con Alzheimer y alerta a sus cuidadores cuando salen de una zona segura. Además, según
+reseñó la Oficina de Servicios Legislativos, Puerto Rico cuenta con varios planes de alerta
+establecidos por ley -entre ellos, los planes AMBER, SILVER, ROSA y Ashanti- para
+responder a la desaparición de personas.
+Finalmente, el programa incide sobre el derecho a la intimidad que reconoce
+expresamente la Sección 8 del Articulo II de la Constitución, según la cual" [t]oda persona
+tiene derecho a protección de ley contra ataques abusivos a su honra, a su reputación y a
+su vida privada o familiar", así como sobre las normas de capacidad de obrar del Código
+Civil de Puerto Rico, que determinan quién puede consentir a la inscripción de una
+persona.
+La Comisión coincide con las entidades consultadas en que la medida atiende una
+necesidad real y humana: identificar con rapidez a personas vulnerables que se extravían
+y reunirlas con su familia. La Familia, la Oficina del Procurador del Ciudadano, la
+Asociación de Alzheimer y el Departamento de Salud la favorecieron, con
+recomendaciones o condiciones; la OSL no halló impedimento legal; PRITS dio deferencia
+y recomendó la integración con la UMP A; y el DSP no la recomendó según presentada,
+por duplicar la UMPA Las enmiendas del entirillado electrónico atienden esos
+planteamientos de la siguiente manera.
+Integración con la UMPA
+La Comisión comparte la preocupación del DSP, de PRITS y del Departamento de
+Salud: dos programas de brazaletes, con registros, inscripciones y protocolos distintos,
+confundirían a las familias y al personal de respuesta. Pero en lugar de descartar la
+medida, la Comisión acogió la propia recomendación del DSP de ampliar la UMPA para
+que atienda a la población más amplia que identifica el proyecto. Por ello, se enmendó la
+medida para que el Programa sea administrado por el DSP como una ampliación de la
+UMP A, con un solo registro, un solo proceso de inscripción y protocolos de respuesta
+uniformes, y para que la persona participante pueda recibir el brazalete básico con código
+QR o, cuando cualifique y haya disponibilidad, el brazalete con geolocalización, sin
+inscribirse por separado. Se dispuso, además, que el DSP procure integrar la plataforma
+al sistema CAD del 9-1-1. La Policía de Puerto Rico se mantiene como colaboradora
+esencial en los protocolos de respuesta, la orientación y el acceso autorizado a la
+información. Así se conserva el valor añadido del proyecto -un brazalete de bajo costo
+para personas que la UMPA no cubre- sin crear una estructura paralela.
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+Página 7
+Consentimiento y capacidad
+En atención a la OSL y a la Oficina del Procurador del Ciudadano, se precisó que
+la inscripción de un menor corresponde a quien ostente la patria potestad, la tutela o la
+custodia legal, atendiendo a su mejor interés; que la de un adulto cuya capacidad haya
+sido limitada judicialmente corresponde a su tutor, dentro de sus facultades conforme al
+Código Civil; y que pertenecer a una población elegible no supone, por sí solo, falta de
+capacidad. Para no excluir a adultos que no pueden manifestar su voluntad y no tienen
+tutor -situación frecuente en personas con demencia-, se permitió que el familiar o
+cuidador responsable solicite la inscripción conforme a las salvaguardas del reglamento,
+pero siempre prevalecerá la objeción de la propia persona.
+Costo y financiamiento
+Se acogió la recomendación de la Oficina del Procurador del Ciudadano de que el
+brazalete básico sea gratuito para toda persona participante, con prioridad para las de
+mayor necesidad, y se conservó la posibilidad de un costo nominal de reposición que no
+impida el acceso a quienes no pueden pagarlo. En atención a la Familia, se incluyeron
+entre las fuentes de financiamiento los fondos federales de la Older Americans Act que
+administra la Oficina del Procurador de las Personas de Edad Avanzada, y se dispuso
+que la implantación se realizará con cargo a los recursos disponibles y sin menoscabo de
+la operación de la UMP A. La Comisión toma conocimiento de que, conforme al Artículo
+S(a) de la Ley 1-2023, corresponde a la Oficina de Presupuesto de la Asamblea Legislativa
+determinar el impacto fiscal de la propuesta.
+Privacidad y seguridad de la información
+Se añadió el deber de notificar, conforme a la legislación aplicable sobre la
+seguridad de los bancos de información gubernamentales, todo incidente que
+comprometa la información personal, incluida la notificación a las personas afectadas, y
+se dispuso que la plataforma se ajuste a los parámetros tecnológicos de PRITS. Se
+conservaron las salvaguardas del proyecto que la OSL consideró adecuadas: la
+información mínima en el código QR, los niveles de acceso y las prohibiciones de uso
+indebido. Además, se permitió que los dispositivos de alerta con botón de emergencia,
+como los que sugirió la Oficina del Procurador del Ciudadano, se ofrezcan de forma
+opcional, con consentimiento separado, bajo las mismas condiciones que la
+geolocalización.
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Se ridad Pública y Asuntos del Veterano
+gu
+Página 8
+Armonización con otros sistemas de identificación
+Para atender a la Asociación de Alzheimer sin hacer referencia en ley a una medida
+que aún no ha sido aprobada, se dispuso que las personas que participen de la UMP A o
+cuenten con una identificación especializada para trastornos neurocognitivos expedida al
+amparo de otra ley serán elegibles sin una certificación adicional; que el DSP procurará
+la interoperabilidad del registro con cualquier sistema de identificación especializada que
+se establezca por ley, para que las familias no dupliquen trámites; que los protocolos de
+respuesta serán uniformes, de modo que el personal reciba una sola capacitación; y que
+nada en la ley limitará esos otros sistemas.
+Enmiendas técnicas
+Por último, se utilizó el nombre oficial del Negociado de Sistemas de Emergencias
+9-1-1, conforme a la Ley 20-2017; se dispuso que el informe anual se rinda por conducto
+de las Secretarías de ambos Cuerpos.
+IMPACTO FISCAL MUNICIPAL
+En cumplimiento con el Artículo 1.007 de la Ley 107-2020, según enmendada,
+conocida como "Código Municipal de Puerto Rico", la Comisión de Seguridad Pública y
+Asuntos del Veterano del Senado de Puerto Rico certifica que el P. del S. 1359 no impone
+una obligación económica en el presupuesto de los gobiernos municipales. La
+colaboración de los municipios en el Programa, incluida la adquisición o donación de
+brazaletes, es voluntaria.
+CONCLUSIÓN
+La Comisión de Seguridad Pública y Asuntos del Veterano evaluó el P. del S. 1359,
+el marco legal y programático vigente y los memoriales explicativos recibidos. La
+Comisión concluye que las enmiendas incorporadas atienden las principales
+preocupaciones planteadas durante el trámite legislativo, particularmente el riesgo de
+duplicidad programática, administrativa y presupuestaria señalado por el Departamento
+de Seguridad Pública. El texto del entirillado integra el nuevo mecanismo de
+identificación a la estructura de la UMPA , amplía la población elegible, establece
+salvaguardas de consentimiento, privacidad y seguridad de la información, y promueve
+protocolos uniformes de respuesta. En consecuencia, la Comisión entiende que la medida,
+
+Informe Positivo sobre el P. del S. 1359
+Comisión de Seguridad Pública y Asuntos del Veterano
+Página 9
+según enmendada, adelanta un interés público apremiante mediante un mecanismo
+voluntario, proporcional y administrativamente integrado.
+POR TODO LO ANTES EXPUESTO, la Comisión de Seguridad Pública y
+Asuntos del Veterano del Senado de Puerto Rico, previo estudio y consideración, tiene a
+bien presentar ante este Alto Cuerpo el Informe Positivo sobre el Proyecto del Senado
+1359, recomendando su aprobación con las enmiendas contenidas en el entirillado
+electrónico que se acompaña.
+Respetuosamente sometido,
+Hon. Gregorio B. Matías Rosario
+Presidente
+Comisión de Seguridad Pública y Asuntos del Veterano Senado
+de Puerto Rico
+
+(ENTIRILLADO ELECTÓNICO)
+GOBIERNO DE PUERTO RICO
+2()ma- Asamblea 3ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1359
+29 de junio de 2026
+Presentado por señora la Soto Aguilú
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para crear la "Ley de Brazaletes de Identificación y Respuesta Rápida para Personas en
+Riesgo de Extravío", a los fines de establecer un programa voluntario de
+identificación mediante brazaletes con código QR; dispoRer la custodia del registro
+por la Polida de Puerto Rieo;disponer su administración por el Departamento de
+Seguridad Pública como una ampliación de la Unidad de Monitoreo para Pacientes de
+Alzheimer (UMPA), en coordinación con la Policía de Puerto Rico; establecer criterios de
+participación, protección de datos, coordinación interagencial y municipal,
+protocolos de respuesta e implementación; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Gaaa Todo aviso de una persona desaparecida representa una carrera contra el
+tiempo. Para una familia, no hay angustia mayor que no saber dónde se encuentra un
+padre, una madre, un hijo, una hija, un abuelo, una persona con diversidad funcional o
+un ser querido que no puede comunicarse adecuadamente, orientarse o pedir ayuda. La
+incertidumbre sobre el paradero de un ser querido genera una profunda angustia en toda familia.
+Este sentimiento de agobio incrementa cuando la persona de arecida, por razón de su edad,
+sap
+condición o diversidad funcional, enfrenta dificultades para comunicarse e identificarse, reconocer
+su entorno, regresar a un lugar seguro o solicitar asistencia. La incertidumbre sobre el paradero
+de un ser querido genera una pro,funda angustia en toda familia. Este sentimiento de agobio
+
+2
+incrementa cuando la persona de arecida, por razón de su edad, condición o diversidad
+sap
+funcional, enfrenta dificultades para comunicarse e identificarse, reconocer su entorno, regresar a
+un lugar seguro o solicitar asistencia.
+La Isla enfrenta una realidad cada vez más visible: adultos mayores que se
+desorientan, personas con Alzheimer u otras demencias, personas con diversidad
+funcional no verbal, condiciones del neurodesarrollo, discapacidad intelectual,
+condiciones neurológicas o limitaciones cognitivas que aumentan el riesgo de extravío.
+Muchas veces estas personas son encontradas por ciudadanos, policías, comerciantes,
+guardias de seguridad, paramédicos o empleados municipales, pero no pueden decir
+quiénes son, dónde viven o a quién llamar.
+El tiempo que se pierde tratando de identificar a una persona vulnerable puede
+hacer la diferencia entre una intervención segura y una emergencia mayor. Una
+herramienta sencilla, económica y fácil de usar puede ayudar a reducir ese riesgo. Un
+brazalete plástico, de silicón u otro material resistente, con un código QR o número único,
+puede permitir que quien encuentre a la persona contacte rápidamente a su cuidador,
+familiar autorizado, la Policía de Puerto Rico o el Sistema de Emergencias 9-1-1.
+Esta pieza legislativa no propone un sistema de vigilancia ni un rastreo
+obligatorio. Tampoco impone relojes GPS ni dispositivos costosos. El programa que aquí
+se crea se basa en un brazalete de identificación y respuesta rápida, de bajo costo, que
+puede ser entregado gratuitamente a 11ersonas de mayor neeesidad o asWH.ido mediante
+aR: eosto nominal f)OF (lllienes 111:1edan 11agarloa toda persona participante, con prioridad para
+quienes tengan mayor necesidad. La intención es que el precio del brazalete no sea una
+barrera para proteger vidas.
+Ya existen esfuerzos valiosos dirigidos a personas con Alzheimer y mecanismos
+como la Alerta Silver para atender casos de desaparición. Sin embargo, no todas las
+situaciones requieren activar una alerta formal ni todas las personas en riesgo pertenecen
+a una sola categoría médica. Hay personas adultas mayores con deterioro cognitivo,
+
+3
+personas no verbales, personas con autismo, personas con condiciones de salud mental o
+neurológicas, y personas que, por su condición funcional, pueden extraviarse o no poder
+identificarse. En particular, desde el año 2024 el Departamento de Seguridad Pública apera la
+Unidad de Monitoreo para Pacientes de Alzheimer (UMPA), que provee brazaletes con
+geolocalización a personas con Alzheimer. Para evitar duplicidad de registros, inscripciones y
+protocolos, esta Leyi ntegra el brazalete de identificación a dicha estructura, de modo que una sola
+plataforma atienda tanto a las personas que requieren geolocalización como a la población más
+amplia en riesgo de extravío.
+Esta medida crea una política pública más amplia, preventiva y práctica. El
+brazalete puede actuar antes de que la situación se convierta en una desaparición formal.
+Si una persona es encontrada en una plaza, carretera, tienda, hospital, terminal, playa,
+urbanización o comunidad, el código QR puede facilitar el contacto inmediato con su
+cuidador o con una autoridad competente. Así se puede llevar a la persona a un lugar
+seguro o reunirla con su familia sin mayores dilaciones.
+El programa será voluntario y protegerá la privacidad. La información accesible
+mediante el código QR deberá limitarse a lo necesario para asistir a la persona. No debe
+exponerse públicamente información médica sensible, diagnósticos detallados ni datos
+que puedan colocarla en mayor vulnerabilidad. La Policia de Puerto Rico cus�odiílfáEl
+Departamento de Seguridad Pública custodiará el registro confidencial y, con apoyo
+tecnológico de las entidades correspondientes, deberá establecer niveles de acceso para
+que la información más sensible solo esté disponible para personal autorizado.
+La participación de los municipios será esencial. Muchos municipios ya realizan
+actividades comunitarias, ferias de servicios, programas para adultos mayores, oficinas
+de ayuda al ciudadano y esfuerzos dirigidos a personas con diversidad funcional. Esta
+medida permite integrar esos recursos a una política pública uniforme, para que la
+protección no dependa del municipio donde viva la persona ni de iniciativas aisladas.
+
+4
+La meta es sencilla y profundamente humana: que una persona vulnerable pueda
+ser identificada y asistida rápidamente; que una familia pueda recibir una llamada antes
+de vivir horas de incertidumbre; que un polida, paramédico, comerciante o ciudadano
+tenga una herramienta clara para ayudar; y que el Gobierno facilite una solución de bajo
+costo con alto impacto social.
+Con esta pieza legislativa, Puerto Rico adopta una respuesta preventiva, sensible
+y viable para proteger a personas en riesgo de extravío, desorientación o dificultad de
+comunicación. Una pulsera sencilla puede convertirse en un puente inmediato entre una
+persona vulnerable y su red de apoyo.
+DECRÉTA SE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Artículo 1.-Título.
+2 Esta Ley se conocerá como la "Ley de Brazaletes de Identificación y Respuesta
+3 Rápida para Personas en Riesgo de Extravío".
+4 Artículo 2.-Política pública.
+5 Será política pública del Gobierno de Puerto Rico establecer, promover e
+6 implementar un sistema voluntario de identificación y respuesta rápida para personas en
+7 riesgo de extravío, desorientación o dificultad de comunicación, mediante brazaletes con
+8 código QR, número único de identificación u otro mecanismo tecnológico seguro.
+9 El propósito de esta política pública será facilitar la identificación de la persona
+10 participante, contactar a su cuidador, familiar o representante autorizado, coordinar
+11 asistencia con la Polida de Puerto Rico, el Sistema de l!;mergeRCias 91 11el Negociado de
+12 Sistemas de Emergencias 9-1-1, personal de emergencias médicas, municipios u otras
+13 entidades pertinentes, y procurar su traslado o retomo a un lugar seguro.
+
+5
+1 Nada de lo dispuesto en esta Ley se interpretará como autorización para vigilancia
+2 generalizada, rastreo obligatorio, restricción indebida de movimiento, discrimen,
+3 estigmatización, intervención policial injustificada o divulgación no autorizada de
+4 información personal, médica o familiar.
+5 Artículo 3.-Creación del Programa.
+6 Se crea el Programa de Brazaletes de Identificación y Respuesta Rápida para
+7 Personas en Riesgo de Extravío.
+8 El Programa será administrado por la Policía de Pl:terio Rieo, <tUe teRdrá a su
+9 eaFgapor el Departamento de Seguridad Pública (en adelante, el Departamento), como una
+1 O ampliación de la Unidad de Monitoreo para Pacientes de Alzheimer (UMPA) o del programa que
+11 la sustituya. El Departamento tendrá a su cargo la custodia del registro confidencial de
+12 personas participantes, sin perjuicio de la coordinación que corresponda con el
+13 Departamento de Seguridad Pública, el Sistema de Emergencias 9-1-1, el Negociado del
+14 Cuerpo de Emergencias Médicas, el Departamento de Salud, el Departamento de la
+15 Familia, la Oficina del Procurador de las Personas de Edad Avanzada, la Defensoría de
+16 las Personas con Impedimentos, el Puerto Rico Innovation and Technology Service, los
+17 municipios y cualquier otra entidad pública o privada necesaria para su implementación.
+18 El Programa operará con un registro, un proceso de inscripción ypr otocolos de respuesta
+19 únicos, integrados a la plataforma de la UMPA . La persona participante podrá recibir el brazalete
+20 básico de identificación que dispone esta Ley o, cuando cualifique y h ay a disponibilidad, un
+21 brazalete con geolocalización de la UMPA, sin necesidad de inscribirse por separado. El
+
+6
+1 Departamento procurará la integración de dicha plataforma al sistema de despacho asistido por
+2 computadora (CAD) del Negociado de Sistemas de Emergencias 9-1-1.
+3 La Polieía de Pl:leffo RieoEl Departamento podrá utilizar estructuras, programas,
+4 plataformas o recursos existentes, incluyendo aquellos relacionados con personas
+5 desaparecidas, adultos mayores, personas con impedimentos cognitivos o iniciativas de
+6 identificación preventiva, siempre que sean compatibles con esta Ley.
+7 Artículo 4.-Personas elegibles.
+8 Podrán participar voluntariamente en el Programa las personas que, por razón de
+9 edad, condición, diversidad funcional, limitación cognitiva, condición neurológica,
+1 O condición de salud mental, condición del neurodesarrollo o dificultad de comunicación,
+11 se encuentren en riesgo de extravío, desorientación o incapacidad para identificarse.
+12 Serán elegibles, entre otras:
+13 (a) personas diagnosticadas con Alzheimer u otras demencias;
+14 (b) personas adultas mayores con deterioro cognitivo, fragilidad cognitiva,
+15 desorientación recurrente o condiciones asociadas al envejecimiento que aumenten el
+16 riesgo de extravío;
+17 (c) personas con diversidad funcional no verbal o con limitaciones significativas
+18 de comunicación;
+19 (d) personas con autismo u otra condición del neurodesarrollo que pueda afectar
+20 su orientación, comunicación o capacidad para identificarse;
+21 (e) personas con discapacidad intelectual o del desarrollo;
+
+7
+1 (f) personas con condiciones neurológicas, cognitivas o de salud mental que
+2 aumenten el riesgo de extravío, desorientación o dificultad para comunicar información
+3 básica;
+4 (g) personas que, por certificación médica, psicológica, funcional, educativa o
+5 profesional, requieran asistencia para identificarse, comunicarse, recibir ayuda o regresar
+6 a un lugar seguro; y
+7 (h) cualquier otra categoría compatible con los propósitos de esta Ley, conforme
+8 se establezca mediante reglamento.
+9 Las personas que participen de la UMPA, o que cuenten con una identificación
+1 O especializada para personas con trastornos neurocognitivos expedida al amparo de otra ley, serán
+11 elegibles al Programa sin necesidad de presentar una certificación adicional.
+12 Artículo 5.-Naturaleza voluntaria y consentimiento.
+13 La participación en el Programa será voluntaria.
+14 Cuando la persona tenga capacidad para consentir, su inscripción requerirá
+15 consentimiento informado. Cuando se trate de un menor de edad o de una persona que
+16 no pueda eonsent4r por sí fflisma, la iflSeripeión podrá ser solieitada por su padre, madre,
+17 tutor, eastodio, eneargado, eaidador aatori�ado, representante legal o persona
+18 respo'ASable de sa eaidado. Cuando se trate de un menor de edad no emancipado, la inscripción
+19 corresponderá a quien ostente la patria potestad, la tutela o la custodia legal, atendiendo a su meior
+20 interés. Cuando se trate de una persona mayor de edad cuya capacidad de obrar haya sido limitada
+21 iudicialmente, la inscripción corresponderá a su tutor, dentro de las facultades que le hayan sido
+22 conferidas conforme al Código Civil de Puerto Rico. Cuando una persona mayor de edad no pueda
+
+8
+1 manifestar su consentimiento y no tenga tutor, la inscripción podrá ser solicitada por el familiar o
+2 cuidador responsable de su cuidado, conforme a las salva ardas que disponga el reglamento; en
+gu
+3 todo caso, prevalecerá la obieción que manifieste la propia persona. La pertenencia a al na de las
+gu
+4 poblaciones elegibles no supone, por sí sola, la falta de capacidad para consentir.
+5 El consentimiento deberá informar, como mínimo:
+6 (a) la naturaleza voluntaria del Programa;
+7 (b) la información que será recopilada;
+8 (c) el uso del código QR o número único;
+9 (d) quién podrá acceder a la información;
+10 (e) los mecanismos para actualizar, limitar o cancelar la inscripción;
+11 (f) las protecciones de privacidad aplicables;
+12 (g) que el brazalete básico no constituye un dispositivo de geolocalización,
+13 vigilancia o rastreo activo; y
+14 (h) cualquier costo nominal o cargo de reposición que pueda aplicar.
+15 La persona participante, su representante legal o cuidador autorizado podrá
+16 solicitar la cancelación de la inscripción en cualquier momento, conforme al
+17 procedimiento que establezca la reglamentación.
+18 Artículo 6.-Brazalete de identificación.
+19 El brazalete provisto bajo esta Ley será un mecanismo de identificación y respuesta
+20 rápida. Podrá cons�tir en una pulsera plástica, de silicón, vinil, material resistente,
+21 tarjeta, medallón u otro mecanismo similar que contenga un código QR, número único
+
+9
+1 de identificación, teléfono de emergencia o instrucción básica para asistir a la persona
+2 participante.
+3 El brazalete deberá diseñarse de manera sencilla, durable, accesible, no
+4 estigmatizante, resistente al uso cotidiano y de bajo costo. La Folieia de Faerio RicoEl
+5 Departamento procurará modelos que permitan distribución amplia, fácil reposición y uso
+6 seguro por la población participante.
+7 El brazalete básico creado por esta Ley no implicará geolocalización, rastreo activo
+8 ni monitoreo electrónico continuo. Cualquier componente de geolocalización, o dispositivo
+9 de alerta con botón de emergencia, de existir o estar disponible bajo la UMPA u otro
+1 O programa, será opcional, requerirá consentimiento separado y se regirá por los requisitos
+11 legales y reglamentarios aplicables.
+12 Artículo 7.- Registro confidencial bajo custodia de la Policia de Paerio Ricodel
+13 Departamento.
+14 La Polida de Paerio RieoEl Departamento custodiará y administrará el Registro
+15 Confidencial de Brazaletes de Identificación y Respuesta Rápida, integrado a la plataforma
+16 de la UMPA.
+17 El Registro contendrá la información necesaria para identificar a la persona
+18 participante, asistirla en caso de extravío, contactar a su cuidador o persona autorizada,
+19 coordinar cofl el Sisteffta de �mergeRcias 91 1,coordinar con la Polida de Puerto Rico, el
+20 Negociado de Sistemas de Emergencias 9-1-1, emergencias médicas, municipios u otras
+21 entidades autorizadas, y documentar la vigencia del brazalete.
+
+1 La Poi-ida de P1:1effo Rico El D artamento podrá solicitar asistencia técnica al
+ep
+2 Puerto Rico Innovation and Technology Service para el diseño, seguridad,
+3 mantenimiento, interoperabilidad y administración tecnológica de la plataforma, pero la
+4 custodia operacional y la responsabilidad primaria del Registro correspondeFáH a la
+Polida de Pl:leFto Rico.corresponderán al D artamento. La plataforma se aiustará a los
+ep
+parámetros y especificaciones tecnológicas que establezca la Puerto Rico Innovation and
+Technology Service.
+8 El Registro deberá contar con medidas razonables de seguridad, confidencialidad,
+9 control de acceso, trazabilidad, autenticación y protección contra alteración, divulgación
+1 O no autorizada o uso indebido de datos.
+11 Artículo 8.-Información accesible mediante el código QR.
+12 El código QR o mecanismo tecnológico del brazalete permitirá acceder únicamente
+13 a la información mínima necesaria para asistir a la persona participante y contactar a su
+14 red de apoyo o autoridad competente.
+15 La información accesible podrá incluir:
+16 (a) nombre de la persona participante, o nombre y apellido inicial cuando así se
+17 determine por razones de privacidad;
+18 (b) número único del Programa;
+19 (c) nombre y teléfono de uno o más cuidadores, familiares, representantes o
+20 contactos autorizados;
+21 (d ) municipio o área general de residencia;
+
+11
+1 (e) instrucciones básicas de asistencia, tales como "persona no verbal", puede
+11
+2 desorientarse", "requiere contactar cuidador", "llamar al 9-1-1" , no dejar sola" u otra
+11
+3 instrucción similar;
+4 (f) indicación de lugar seguro de referencia, cuando haya sido autorizado y sea
+5 necesario para asistir a la persona;
+6 (g) información funcional mínima indispensable para una interacción segura; y
+7 (h) cualquier otra información mínima que autorice el reglamento para cumplir
+8 los propósitos de esta Ley.
+9 La dirección física exacta, diagnósticos médicos detallados, documentos clínicos,
+1 O medicamentos, historial de salud u otra información sensible no estará disponible de
+11 forma pública o irrestricta mediante el código QR. Dicha información solo podrá estar
+12 disponible para personal autorizado, ¡:,ersonal a1:1tori2:ado, la Policía de Puerto Rico, el
+13 Sistema de Bmergencias 91 1,personal autorizado del Departamento, la Polida de Puerto Rico,
+14 el Negodado de Sistemas de Emergendas 9-1-1, personal de emergencias médicas o entidades
+15 autorizadas, conforme a los niveles de acceso establecidos por reglamento.
+16 Artículo 9.-Solicitud e inscripción.
+17 La Polieía de P1:1erto RieoEl Departamento establecerá un procedimiento sencillo,
+18 accesible y uniforme para solicitar la inscripción al Programa.
+19 La solicitud podrá ser presentada por la persona interesada, su padre, madre,
+20 tutor, custodio, encargado, cuidador autorizado, representante legal o persona
+21 responsable de su cuidado, conforme a lo dispuesto en el Artículo 5 de esta Ley.
+22 La reglamentación podrá requerir, según corresponda:
+
+12
+1 (a) identificación de la persona participante;
+2 (b) información del cuidador, familiar o contacto autorizado;
+3 (c) certificación médica, psicológica, funcional, educativa, profesional o
+4 declaración jurada que acredite la condición o circunstancia que coloca a la persona en
+5 riesgo de extravío, desorientación o dificultad de comunicación;
+6 (d) consentimiento informado;
+7 (e) autorización para incluir la información mínima necesaria en el código QR o
+8 registro confidencial; y
+9 (f) cualquier otro documento razonable necesario para validar la participación.
+1 O La ausencia inicial de un documento no impedirá la orientación o preinscripción,
+11 siempre que la entrega del brazalete y activación del código QR queden sujetas a la
+12 validación de los requisitos establecidos.
+13 Artículo 10.-Costo, gratuidad y reposición.
+14 La Policía de Pt:1erto Rico proet:ll'afá Eft:1e el bi:amle�e básico sea gt'atai�o pafa
+15 pefSORaB indigeRffis,El Departamento procurará que el brazalete básico sea gratuito para toda
+16 persona participante, con prioridad para las personas indigentes,de bajos recursos, adultos
+17 mayores vulnerables, menores de edad elegibles, personas con diversidad funcional y
+18 cualquier otra población prioritaria que establezca la reglamentación.
+19 El Programa podrá permitir que la persona solicitante, su cuidador, representante,
+20 entidad privada, organización sin fines de lucro o municipio asuma el costo mínimo del
+21 brazalete, siempre que ello sea voluntario y no constituya requisito para excluir a
+22 personas con necesidad económica.
+
+13
+1 La Policía de Pt1erto RicoEl D artamento podrá establecer un costo nominal de
+ep
+2 reposición por pérdida, daño no justificado, duplicado o cambio de brazalete, siempre
+3 que dicho costo no impida el acceso de personas indigentes, de bajos recursos o con
+4 necesidad demostrada.
+5 El Programa podrá sufragarse mediante asignaciones legislativas, fondos
+6 estatales, fondos federales, incluidos los fondos que administre la Oficina del Procurador de las
+7 Personas de Edad Avanzada al amparo de la Older Americans Act para la población de adultos
+8 mayores, donativos, acuerdos colaborativos, alianzas público-privadas, aportaciones
+9 municipales, propuestas competitivas, auspicios permitidos por ley o cualquier otra
+1 O fuente legal disponible. La implantación del Programa se realizará con cargo a los recursos
+11 disponibles y sin menoscabo de la operación de la UMPA .
+12 Artículo 11.-Implementación inicial sin dilación.
+13 La Policía de PHerto RicoEl D artamento deberá iniciar la implementación del
+ep
+14 Programa dentro de un término no mayor de noventa (90) dfas contados a partir de la
+15 aprobación de esta Ley.
+16 Durante la etapa inicial, la Policía de Puerto Ricoel Departamento podrá utilizar
+17 formularios provisionales, plataformas existentes, , incluida la plataforma de la UMPA,
+18 acuerdos interagenciales, acuerdos municipales, códigos QR básicos, números únicos de
+19 identificación y procedimientos administrativos temporeros, siempre que se respeten las
+20 garantías de privacidad, consentimiento y seguridad dispuestas en esta Ley.
+
+14
+1 La adopción del reglamento final no será requisito para comenzar un proyecto
+2 inicial de inscripción y entrega de brazaletes, siempre que la .Peliáa ae P\:leffe Rieaj
+3 Departamento emita guías administrativas provisionales compatibles con esta Ley.
+4 Articulo 12.-Coordinación con municipios.
+5 Los municipios podrán colaborar eon la Poliefa Ele P\:leffo Rieocon el Departamento
+6 y con la Polida de Puerto Rico en la identificación de personas elegibles, campañas de
+7 orientación, actividades de inscripción, entrega de brazaletes, actualización de
+8 información y respuesta inicial cuando una persona participante sea encontrada
+9 desorientada o en aparente riesgo.
+1 O La .Poliéa Ele Pl:lerto RieeEl Departamento podrá formalizar acuerdos con
+11 municipios para establecer puntos de inscripción, actividades comunitarias de entrega de
+12 brazaletes, adiestramiento a policías municipales, oficinas de ayuda al ciudadano, centros
+13 de envejecientes, centros de servicios, programas de base comunitaria y otras
+14 dependencias municipales.
+15 Ningún municipio estará impedido de sufragar, adquirir o donar brazaletes
+16 compatibles con esta Ley, siempre que utilice el sistema de registro, código QR, número
+17 único o validación que establezca la Peliéa Ele P\:ler�o Rkoel Departamento para asegurar
+18 uniformidad y protección de datos.
+19 Artículo 13.-Coordinación con entidades públicas y privadas.
+20 La Poliefa Ele P\:leffo Riee eoordmará een elEl Departamento coordinará con la Policía
+21 de Puerto Rico, el con el Departamento de Salud, Departamento de la Familia, Oficina del
+22 Procurador de las Personas de Edad Avanzada, Defensoría de las Personas con
+
+15
+1 Impedimentos, Sist:ema de .BmergeReias 91 1,Negociado de Sistemas de Emergencias 9-1-1,
+2 Negociado del Cuerpo de Emergencias Médicas, hospitales, centros de cuidado, escuelas,
+3 organizaciones sin fines de lucro, entidades comunitarias, asociaciones profesionales y
+4 cualquier otra entidad pertinente para orientar, identificar poblaciones elegibles e
+implementar el Programa.
+La participación de entidades privadas o sin fines de lucro no les dará acceso
+irrestricto al Registro confidencial. Cualquier acceso deberá estar limitado al propósito
+8 autorizado, sujeto a acuerdos de confidencialidad, protocolos de seguridad y
+9 cumplimiento con la reglamentación aplicable.
+1 O El Departamento procurará la interoperabilidad del Registro con cualquier otro sistema de
+11 identificación especializada que se establezca -por leyp ara personas con trastornos neurocognitivos,
+12 de modo que una misma persona no tenga que duplicar trámites ni certificaciones.
+13 Artículo 14.-Protocolos de respuesta.
+14 La Policia de Pl:J:ert:o Rieo adopt:aráEl Departamento, en coordinación con la Polida de
+15 Puerto Rico, adoptará protocolos de respuesta para atender situaciones en las que una
+16 persona participante sea encontrada desorientada, extraviada, en aparente riesgo o con
+17 dificultad para comunicarse. Dichos protocolos serán uniformes para el Programa yl a UMPA,
+18 de modo que el personal de respuesta reciba una sola capacitación y un mismo protocolo
+19 operacional.
+20 Los protocolos deberán incluir, como rrúnimo:
+21 (a) pasos para escanear o validar el código QR;
+22 (b) forma de contactar al cuidador, familiar o persona autorizada;
+
+16
+1 (c) coordinació_n con el Sistema de Emergencias 9-1-1, Policía de Puerto Rico,
+2 policías municipales o emergencias médicas, cuando sea necesario;
+3 (d ) traslado a un lugar seguro, cuando proceda;
+4 (e) coordinación para reunir a la persona con su cuidador, familiar o representante
+5 autorizado;
+6 (f) protección de la dignidad, privacidad y seguridad de la persona participante;
+7 (g) prohibición de divulgar información innecesaria a terceros;
+8 (h) documentación mínima de la intervención, cuando sea realizada por personal
+9 autorizado; y
+1 O (i) coordinación con alertas o programas existentes, incluyendo Alerta Silver,
+11 Alerta Ashanti, UMPA u otros mecanismos aplicables.
+12 Articulo 15.-Uso por ciudadanos y deber de asistencia razonable.
+13 Cualquier persona que encuentre a una persona participante desorientada,
+14 extraviada o en aparente riesgo podrá escanear el código QR o llamar al número indicado
+15 en el brazalete con el único propósito de gestionar asistencia, contactar a la persona
+16 autorizada o alertar a las autoridades competentes.
+17 El acceso ciudadano a la información del brazalete no autorizará la divulgación,
+18 publicación, grabación, explotación, uso comercial o uso indebido de la información de
+19 la persona participante.
+20 Nada de lo dispuesto en esta Ley impondrá a un ciudadano particular el deber de
+21 transportar, custodiar o retener físicamente a la persona participante. En caso de duda,
+
+17
+1 riesgo o emergencia, deberá contactarse al Sistema de Emergencias 9-1-1, a la Policía de
+2 Puerto Rico o a la policía municipal correspondiente.
+3 Artículo 16.-Deberes de cuidadores o contactos autorizados.
+4 Los cuidadores, familiares, representantes o contactos autorizados deberán
+proveer información cierta y actualizada al Programa.
+Deberán notificar cualquier cambio de teléfono, dirección, lugar seguro de
+referencia, condición relevante, contacto de emergencia, cancelación de autorización,
+8 fallecimiento de la persona participante, pérdida del brazalete o cualquier otra
+9 circunstancia que afecte la utilidad del Registro.
+1 O El incumplimiento de este deber no dará lugar automáticamente a penalidad, pero
+11 podrá resultar en requerimiento de actualización, suspensión temporal del código QR o
+12 cancelación de la inscripción, conforme al reglamento.
+13 Artículo 17.-Prohibiciones.
+14 Queda prohibido:
+15 (a) utilizar la información del Programa para fines no autorizados por esta Ley;
+16 (b) divulgar información personal, médica, familiar o de contacto de una persona
+17 participante sin autorización o sin base legal;
+18 (c) utilizar el brazalete para discriminar, ridiculizar, excluir, restringir o
+19 estigmatizar a la persona participante;
+20 (d) utilizar el Programa como mecanismo de vigilancia generalizada o control de
+21 movimiento;
+
+18
+1 (e) alterar, falsificar, vender, transferir indebidamente o utilizar fraudulentamente
+2 un brazalete, número único o código QR del Programa;
+3 (f) acceder o intentar acceder sin autorización a la plataforma o Registro
+4 confidencial del Programa; y
+5 (g) condicionar servicios públicos, privados, educativos, médicos, recreativos o
+6 comunitarios al uso del brazalete, salvo que medie autorización expresa de ley.
+7 El reglamento establecerá consecuencias administrativas por incumplimiento,
+8 incluyendo cancelación de acceso, suspensión de credenciales, cancelación de inscripción,
+9 referidos administrativos o cualquier otro remedio permitido por ley, sin perjuicio de
+1 O responsabilidades civiles o penales que puedan surgir bajo otras disposiciones aplicables.
+11 Artículo 18.-Protección de datos y confidencialidad.
+12 La información recopilada bajo esta Ley será confidencial y solo podrá utilizarse
+13 para fines de identificación, asistencia, respuesta rápida, coordinación con cuidadores
+14 autorizados, activación de protocolos de seguridad, actualización del Registro y
+15 cumplimiento de esta Ley.
+16 La Policía ae Puef�O RieoEl Departamento, con apoyo técnico del Puerto Rico
+17 Innovation and Technology Service, deberá establecer medidas de seguridad para
+18 proteger los datos recopilados, incluyendo controles de acceso, autenticación,
+19 trazabilidad, protocolos de actualización, limitación de información pública y
+20 procedimientos para atender incidentes de seguridad.
+21 El Departamento notificará, confonne a la legislación aplicable sobre la seguridad de los
+22 bancos de infonnación gubernamentales, todo incidente de seguridad que comprometa la
+
+19
+1 confidencialidad, integridad o disponibilidad de la información personal recopilada baio esta Ley,
+2 incluida la notificación a las personas participantes afectadas o a sus representantes.
+3 La información recopilada no podrá venderse, alquilarse, transferirse para fines
+4 comerciales, utilizarse para campañas político-partidistas, ni compartirse con terceros no
+5 autorizados.
+6 Artículo 19.-Educación y orientación pública.
+7 La Polieía de Paerto RicoEl Departamento desarrollará campañas de orientación
+8 sobre el Programa, en coordinación con la Polida de Puerto Rico y con las agencias y
+9 municipios concernidos.
+1 O Las campañas deberán explicar el propósito del brazalete, la población elegible, el
+11 carácter voluntario del Programa, la forma de inscripción, las protecciones de privacidad,
+12 el costo mínimo o gratuito cuando proceda, y los pasos que debe seguir una persona que
+13 encuentre a un participante desorientado o en aparente riesgo.
+14 Artículo 20.-Reglamentación.
+15 La Poliáa de Paerto Rico, eR coordi:RaciéR coR elEl Departamento, en coordinación
+16 con la Policía de Puerto Rico, el Puerto Rico Innovation and Technology Service, el Sisteffla
+17 de �mergencia5 91 1,el Negociado de Sistemas de Emergencias 9-1-1, el Departamento de
+18 Salud, el Departamento de la Familia, la Oficina del Procurador de las Personas de Edad
+19 Avanzada, la Defensoría de las Personas con Impedimentos y los municipios, adoptará
+20 la reglamentación necesaria para implementar esta Ley dentro de ciento ochenta (180)
+21 días contados a partir de su aprobación.
+22 El reglamento deberá incluir, como núnimo:
+
+2
+3
+4
+8
+9
+11
+12
+1 3
+20
+(a) criterios de elegibilidad;
+(b) procedimiento de solicitud;
+(c) documentos requeridos;
+(d ) consentimiento informado;
+(e) estándares de privacidad;
+(f) contenido núnimo del código QR;
+(g) niveles de acceso a la información;
+(h) administración del Registro confidencial;
+(i) distribución, reposición y costo nominal de brazaletes;
+O) protocolos de respuesta;
+(k) acuerdos municipales;
+(1) educación pública;
+(m) seguridad tecnológica; y
+14 (n) mecanismos de supervisión y cumplimiento.
+15 Artículo 21.-Informe anual.
+16 La Pelicía de Puerta Rice feRdifá \:IR Wefffle an\:lal a la Asamblea Legislath•a,El
+17 Departamento rendirá un informe anual a la Asamblea Legislativa, por conducto de las Secretarías
+18 de ambos Cuerpos, no.más tarde del 31 de marzo de cada año, sobre la implementación del
+19 Programa durante el año natural anterior.
+20 El informe deberá incluir, sin divulgar información personal identificable:
+21 (a) número de personas inscritas;
+22 (b) brazaletes entregados;
+
+21
+1 (c) municipios participantes;
+2 ( d) actividades de orientación realizadas;
+3 (e) incidentes atendidos, cuando estén disponibles;
+4 (f) costos aproximados del Programa;
+5 (g) fuentes de financiamiento;
+6 (h) retos de implementación; y
+7 (i) recomendaciones para mejorar el Programa.
+8 Artículo 22.-Interpretación.
+9 Esta Ley se interpretará de manera amplia a favor de la protección, seguridad,
+1 O dignidad, autononúa e inclusión de las personas participantes.
+11 Nada de lo dispuesto en esta Ley limitará la activación de la Alerta Silver, Alerta
+12 Ashanti, Alerta Arnber, UMPA, sistemas de identificación especializada establecidos por otras
+13 � protocolos de personas desaparecidas, servicios de emergencia, recursos
+14 municipales o cualquier otro mecanismo de protección aplicable.
+15 Artículo 23.-Separabilidad.
+16 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+17 disposición, sección o parte de esta Ley fuere anulada o declarada inconstitucional por
+18 un tribunal competente, la resolución, dictamen o sentencia a tal efecto no afectará,
+19 perjudicará ni invalidará el remanente de esta Ley. El efecto de dicha sentencia quedará
+20 limitado a la cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo, disposición,
+21 sección o parte que así hubiere sido anulada o declarada inconstitucional.
+22 Artículo 24.-Vigencia.
+
+22
+1 :&ta Ley comenzará a regir inmediatamente después de su aprobación.

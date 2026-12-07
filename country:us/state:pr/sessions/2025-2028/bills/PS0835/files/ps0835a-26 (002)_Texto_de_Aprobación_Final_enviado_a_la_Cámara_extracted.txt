@@ -1,0 +1,207 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(5 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 2da. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 835
+30 de octubre de 2025
+Presentado por el señor Ríos Santiago
+Coautores los señores Reyes Berríos, Rosa Ramos; y la señora Soto Aguilú
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para enmendar los Artículos 1.02, 2.16, 3.05, 4.01, 4.03, 4.04 y 6.10 de la Ley 168-2019,
+conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de autorizar el uso
+y venta de los supresores de sonido, como medida de protección auditiva y de salud
+ocupacional; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El deporte del tiro ha ocupado un lugar importante en Puerto Rico, no solo como
+actividad recreativa y deportiva, sino también como disciplina de precisión y
+responsabilidad ciudadana. Miles de personas participan cada año en los polígonos
+autorizados, los cuales están diseñados para garantizar seguridad, supervisión y
+cumplimiento estricto con la Ley de Armas de Puerto Rico. Sin embargo, quienes
+practican este deporte están expuestos a niveles de ruido extremos que representan un
+riesgo considerable para la salud auditiva. Ante esta realidad, se hace necesario
+considerar medidas que reduzcan estos riesgos sin menoscabar la seguridad pública.
+Actualmente, la Ley de Armas de Puerto Rico de 2020, en su Artículo 2.16, prohíbe de
+manera absoluta a civiles la fabricación o hacer, fabricar, ofrecer, vender, alquilar, prestar,
+poseer, usar, traspasar, o importar supresores de sonido. Esta prohibición, aunque
+
+2
+concebida para evitar un posible uso indebido, no toma en cuenta el valor de estos
+dispositivos, como en los polígonos de tiro, donde podrían servir como herramienta de
+protección auditiva y salud ocupacional.
+La exposición prolongada al ruido de armas de fuego constituye un riesgo bien
+documentado para la audición. Organizaciones como la Asociación Americana del Habla,
+Lenguaje y Audición (ASHA, por sus siglas en inglés) han señalado que los disparos
+pueden generar niveles de presión sonora que oscilan entre 140 y 175 decibelios pico
+(dBP), con pistolas que alcanzan desde los 140 dBP y rifles de alto calibre que pueden
+superar los 175 dBP.1 Según la Administración de Seguridad y Salud Ocupacional
+(OSHA, por sus siglas en inglés) y el Instituto Nacional para la Seguridad y Salud
+Ocupacional (NIOSH, por sus siglas en inglés), cualquier exposición por encima de los
+140 dBP podría ocasionar daño coclear irreversible con tan solo un impacto. 2 La situación
+se agrava en los polígonos cerrados, donde las reverberaciones amplifican el efecto del
+disparo y aumentan la exposición acumulativa tanto de tiradores como de instructores,
+personal y espectadores. Distintos estudios han demostrado que alrededor de la mitad
+de los tiradores no utilizan protección auditiva de forma consistente, lo que incrementa
+el riesgo de daño permanente.
+En este contexto, los supresores de sonido constituyen una alternativa eficaz de
+mitigación. Si bien no eliminan por completo el riesgo auditivo, reducen la intensidad del
+disparo en un promedio de 17 a 26 decibelios. Esto significa que un disparo de 176 dB
+podría reducirse a aproximadamente 150 dB al usar munición de alta velocidad y hasta
+137 dB. Al combinarse con dispositivos de protección auditiva como: orejeras o tapones,
+la reducción es aún más significativa, lo que contribuye a disminuir la incidencia de
+daños permanentes en la salud auditiva. De hecho, ASHA ha respaldado la efectividad
+de este enfoque combinado, recomendando particularmente el uso de protectores
+1 https://www.asha.org/public/hearing/recreational-firearm-noise-exposure/
+2 https://www.osha.gov/otm/section-3-health-hazards/chapter-5
+
+3
+auditivos electrónicos que, además de bloquear impulsos dañinos, permiten la
+comunicación verbal entre participantes e instructores.
+Por estas razones, se propone la adopción de esta excepción en la legislación vigente.
+La autorización del uso de supresores no responde a un interés de flexibilizar las
+restricciones de armas, sino a una necesidad de salud pública y seguridad ocupacional.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el inciso (ll) del Artículo 1.02 de la Ley 168-2019, conocida
+2 como “Ley de Armas de Puerto Rico de 2020”, para que lea como sigue:
+3 “Artículo 1.02. — Definiciones.
+4 Para efectos de esta Ley, los siguientes términos tendrán el significado que a
+5 continuación se expresa:
+6 …
+7 (ll) “Supresor de sonido” — es cualquier artefacto, dispositivo o
+8 mecanismo para silenciar, amortiguar o disminuir el sonido de un arma de
+9 fuego, incluyendo cualquier combinación de partes, diseñado, rediseñados o
+10 destinados para su uso en el montaje o la fabricación, y/o cualquier parte
+11 destinada sólo para el uso a tales propósitos.”
+12 …”
+13 Sección 2.- Se enmienda el Artículo 2.16 de la Ley 168-2019, conocida como “Ley
+14 de Armas de Puerto Rico de 2020”, para que lea como sigue:
+
+4
+1 “Artículo 2.16. — Armas de Asalto Automáticas o Semiautomáticas y
+2 Ametralladoras, Supresor de sonido, Fabricación, Importación, Distribución, Venta,
+3 Posesión y Transferencia.
+4 (a) No se podrá fabricar o hacer fabricar, ofrecer, vender, alquilar, prestar,
+5 poseer, usar, traspasar o importar un Arma de Asalto Semiautomática. No
+6 obstante, esta prohibición no será de aplicación a:
+7 …
+8 (b) Las Armas de Asalto Semiautomáticas a que se refiere este Artículo son las
+9 siguientes:
+10 (1) …
+11 …
+12 (10) …
+13 Además, será considerada como un arma de asalto semiautomática:
+14 …
+15 (2) Una pistola semiautomática que pueda ser alimentada mediante
+16 retroalimentación por un abastecedor o receptáculo removible y que contenga
+17 más de dos (2) de las siguientes características:
+18 (i) …
+19 (ii) un cañón con rosca en su punta delantera capaz de aceptar
+20 una extensión al cañón, supresor de fuego (flash suppressor),
+
+5
+1 agarre para la mano al frente del arma o un supresor de
+2 sonido;
+3 (3) …
+4 (c) …
+5 …”
+6 Sección 3.- Se enmienda el Artículo 3.05 de la Ley 168-2019, conocida como “Ley
+7 de Armas de Puerto Rico de 2020”, para que lea como sigue:
+8 “Artículo 3.05. — Uso de Polígonos por Personas sin Licencia de Armas.
+9 Toda persona mayor de veintiún (21) años, que tenga y presente una
+10 identificación oficial con foto, podrá utilizar los polígonos sin necesidad de tener
+11 una licencia de armas vigente. Bajo ninguna circunstancia, se puede entender que
+12 una persona sin licencia de armas pueda poseer, portar, o transportar un arma de
+13 fuego y esto será una violación al Artículo 6.05 de esta Ley.
+14 Se autoriza a los armeros que tienen polígonos en sus facilidades, a que puedan
+15 alquilar armas de fuego, supresores de sonido y vender las correspondientes
+16 municiones, para el uso exclusivo en sus polígonos, a toda persona mayor de
+17 veintiún (21) años, que tenga y presente una identificación oficial con foto. Bajo
+18 ninguna circunstancia se permite que dichas armas de fuego, supresores de sonido
+19 y municiones sean retiradas del polígono por una persona sin licencia de armas.
+20 El armero deberá establecer los mecanismos de seguridad para velar por el fiel
+21 cumplimiento de este Artículo. Cualquier desviación por parte del armero a lo
+
+6
+1 aquí dispuesto, será una violación al Artículo 6.03 “Prohibición a la Venta de
+2 Armas de Fuego a Personas sin Licencia” y por parte de la persona sin licencia
+3 será una violación al Artículo 6.05 de esta Ley.
+4 …’’
+5 Sección 4.- Se enmienda el Artículo 4.01 de la Ley 168-2019, conocida como “Ley
+6 de Armas de Puerto Rico de 2020”, para que lea como sigue:
+7 “Artículo 4.01. — Licencia de Armero; Informes de Transacciones.
+8 (a) …
+9 (b) Toda transacción de armas de fuego, supresores de sonido y/o municiones
+10 realizada por un armero deberá ser inscrita en el Registro Electrónico. El
+11 Comisionado establecerá por reglamento, el procedimiento a seguir, en casos
+12 de fuerza mayor o que por razones no atribuibles al armero, este no tenga
+13 acceso al Registro Electrónico. Independientemente, el armero deberá
+14 actualizar la información a la mayor brevedad posible.
+15 …”
+16 Sección 5.- Se enmienda el Artículo 4.03 de la Ley 168-2019, conocida como “Ley
+17 de Armas de Puerto Rico de 2020”, para que lea como sigue:
+18 “Artículo 4.03. — Condiciones para Operaciones de Armeros; Constancias de
+19 Transacciones.
+
+7
+1 Una persona, natural o jurídica, a la cual se le hubiera expedido una licencia de
+2 armero podrá dedicarse a la venta de armas, municiones, supresores de sonido, o al
+3 negocio de armero, bajo las siguientes condiciones:
+4 (a) …
+5 (b) toda transacción de armas de fuego, supresores de sonido y/o municiones
+6 será anotada en el libro que para esos fines mantendrá el armero y notificada
+7 al Registro Electrónico. Todo Armero al que se le haya expedido una licencia
+8 bajo las disposiciones de este Capítulo, que deje de llevar las constancias y
+9 libros que aquí se exigen, incurrirá en delito menos grave, y convicto que
+10 fuere, se impondrá una pena de reclusión de seis (6) meses y una multa de
+11 cinco mil (5,000) dólares;
+12 …”
+13 Sección 6.- Se enmienda el Artículo 4.04 de la Ley 168-2019, conocida como “Ley
+14 de Armas de Puerto Rico de 2020”, para que lea como sigue:
+15 “Artículo 4.04. — Almacenamiento y Custodia de Armas de Fuego.
+16 Todo armero vendrá obligado a implementar las medidas de seguridad exigidas
+17 por esta Ley o por Reglamento para el almacenamiento o custodia de las armas de
+18 fuego, supresores de sonido y municiones. El Negociado de la Policía examinará cada
+19 seis (6) meses los locales de los armeros; a menos que exista motivos fundados o
+20 alguna querella radicada en donde podrán examinar el local sin tener que respetar el
+21 término anteriormente dispuesto, a los fines de:
+
+8
+1 (a) Realizar un inventario de las armas, supresores de sonido y municiones y
+2 comparar el mismo con el Registro Electrónico;
+3 (b) …
+4 (c) …
+5 De no cumplir con las medidas de seguridad exigidas, la persona con licencia
+6 de armero tendrá treinta (30) días para cumplir con las mismas o de lo contrario,
+7 deberá depositar las armas, supresores de sonido y municiones que posea para la
+8 venta, para su almacenamiento y custodia en la bóveda de otro armero o en el
+9 Depósito de Armas y Municiones del Negociado de la Policía de Puerto Rico,
+10 dentro del término que determine el Comisionado, en lo que corrigen la
+11 deficiencia.
+12 …”
+13 Sección 7.- Se enmienda el Artículo 6.10 de la Ley 168-2019, conocida como “Ley
+14 de Armas de Puerto Rico de 2020”, para que lea como sigue:
+15 “Artículo 6.10. — Posesión o Venta de Accesorios para Silenciar.
+16 Toda persona que no tenga licencia y tenga en su posesión, venda, tenga para
+17 la venta, preste, ofrezca, entregue o disponga de cualquier instrumento,
+18 dispositivo, artefacto o accesorio que silencie o reduzca el ruido del disparo de
+19 cualquier arma de fuego, incurrirá en delito grave, y convicta que fuere, será
+20 sancionada con pena de reclusión por un término fijo de doce (12) años, sin
+21 derecho a sentencia suspendida, o a disfrutar de los beneficios de algún programa
+
+9
+1 de desvío, o a cualquier alternativa a la reclusión reconocida en esta jurisdicción.
+2 De mediar circunstancias agravantes, la pena fija establecida podrá ser aumentada
+3 hasta un máximo de veinticuatro (24) años; de mediar circunstancias atenuantes,
+4 podrá ser reducida hasta un mínimo de seis (6) años.
+5 Sección 8.- Vigencia.
+6 Esta Ley entrará en vigor inmediatamente después de su aprobación.

@@ -1,0 +1,378 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(TEXTO DE APROBACIÓN FINAL POR LA CÁMARA)
+(28 DE SEPTIEMBRE DE 2026)
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma Asamblea 4ta. Sesión
+Legislativa O rdinaria
+SENADO DE PUERTO RICO
+P. de la C. 1334
+9 de julio de 2026
+Presentado por el representante Hernández Concepción
+y suscrito por los representantes Muriel Sánchez y Roque Gracia
+Referido a la Comisión de Transportación e Infraestructura
+LEY
+Para crear la “Ley de Transparencia, Modernización y Rendición de Cuentas de la
+Autoridad de Acueductos y Alcantarillados”, a los fines de establecer métricas
+mandatorias de respuesta para averías hidráulicas; disponer un mecanismo de
+crédito automático a los abonados afectados por interrupciones prolongadas del
+servicio; promover la modernización tecnológica de la infraestructura; autorizar
+convenios con los municipios para la atención de averías menores; establecer
+mecanismos de transparencia, fiscalización y rendición de cuentas; y para otros
+fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El acceso al agua potable y a un sistema eficiente de alcantarillado sanitario
+constituye un derecho fundamental para el bienestar, el desarrollo económico y la salud
+de todos los ciudadanos en Puerto Rico. La Autoridad de Acueductos y Alcantarillados
+es la entidad pública encargada de garantizar este servicio esencial. Sin embargo, las
+constantes averías hidráulicas, las interrupciones prolongadas en el suministro y la falta
+de una comunicación ágil y transparente sobre los tiempos de reparación continúan
+
+2
+afectando significativamente la calidad de vida de los abonados y la productividad
+comercial de la Isla.
+La infraestructura hídrica de Puerto Rico requiere una transformación profunda
+orientada hacia la resiliencia y la modernización tecnológica. Resulta imperativo
+implementar sistemas avanzados como sensores inteligentes, telemetría y mecanismos
+de mantenimiento predictivo que permitan detectar fugas y anomalías antes de que se
+conviertan en crisis operacionales mayores. Asimismo, es necesario democratizar y
+descentralizar la atención de incidencias menores mediante convenios de colaboración
+con los municipios, los cuales, por su proximidad a las comunidades, pueden actuar con
+mayor agilidad bajo la supervisión técnica de la Autoridad.
+A la par con la modernización técnica, esta Ley busca robustecer la gobernanza y
+la rendición de cuentas de la Autoridad de Acueductos y Alcantarillados. Establecer
+métricas mandatorias de respuesta ante averías y un sistema de créditos automáticos
+por interrupciones prolongadas protege el bolsillo del consumidor y crea un incentivo
+institucional directo para la eficiencia. Por todo lo anterior, esta Asamblea Legislativa
+considera urgente y meritoria su aprobación para asegurar un servicio hídrico
+transparente y moderno.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título Corto.
+2 Esta Ley se conocerá como la “Ley de Transparencia, Modernización y Rendición
+3 de Cuentas de la Autoridad de Acueductos y Alcantarillados”.
+4 Artículo 2.- Declaración de Política Pública.
+5 Es política pública del Gobierno de Puerto Rico garantizar un servicio de agua
+6 potable resiliente, eficiente y continuo mediante la modernización de la
+
+3
+1 infraestructura de acueductos y alcantarillados, la transparencia administrativa, la
+2 rendición de cuentas y la utilización de tecnología de vanguardia para prevenir
+3 averías y reducir las pérdidas de agua en todo el sistema de distribución.
+4 Artículo 3.- Métricas de Respuesta.
+5 a. Toda avería del sistema de acueductos y alcantarillados reportada deberá ser
+6 inspeccionada dentro de un término máximo de veinticuatro (24) horas e
+7 iniciarse las labores de mitigación o reparación dentro de las cuarenta y ocho
+8 (48) horas subsiguientes, salvo casos de fuerza mayor, emergencias
+9 oficialmente declaradas, eventos atmosféricos extraordinarios o impedimentos
+10 técnicos específicos.
+11 b. Cuando circunstancias de fuerza mayor, emergencias oficialmente declaradas,
+12 eventos atmosféricos extraordinarios o impedimentos técnicos específicos
+13 imposibiliten cumplir los términos establecidos en el inciso (a), la Autoridad
+14 de Acueductos y Alcantarillados documentará la(s) zona(s) afectada(s), la
+15 causa que imposibilita cumplir con los términos en el inciso (a), las medidas
+16 provisionales implementadas y el tiempo estimado de reparación. Entre los
+17 impedimentos técnicos específicos que podrían imposibilitar cumplir con los
+18 términos establecidos se encuentran: condiciones imprevistas del terreno,
+19 interferencias con otras utilidades, restricciones de seguridad, necesidad de
+20 piezas o necesidad de equipo especializado. De no ser posible culminar las
+21 labores de mitigación o reparación dentro del nuevo tiempo de reparación
+22 indicado, la Autoridad de Acueductos y Alcantarillados vendrá obligada a
+
+4
+1 documentar una nueva justificación indicando las razones de esta nueva
+2 solicitud y será requisito la validación de un funcionario operacional de
+3 mayor jerarquía. Esta nueva solicitud no constituirá una extensión
+4 automática.
+5 La imposibilidad de cumplimiento con los términos contemplados en el
+6 inciso (a) según fue documentado, será publicado en el portal de la Autoridad
+7 de Acueductos y Alcantarillados, una aplicación móvil, cuando exista, y otros
+8 medios de comunicación digital que garanticen el acceso oportuno a los
+9 abonados dentro de un periodo no mayor a doce (12) horas contadas desde
+10 que se determine la imposibilidad. En casos en los cuales:
+11 i. La mitigación o reparación iniciada no logre completarse en las cuarenta y
+12 ocho (48) horas, deberá realizarse la publicación antes del vencimiento de
+13 dicho término.
+14 ii. Si el estimado de mitigación o reparación no es posible de determinar al
+15 momento de la inspección, además de la información antes mencionada, la
+16 publicación deberá incluir la fecha y hora de la próxima actualización, que
+17 en ningún caso deberá exceder un periodo de doce (12) horas.
+18 iii. Cualquier dilación adicional en la mitigación o reparación deberá ser
+19 actualizada, documentada y publicada al menos cada doce (12) horas.
+20 Los términos contemplados en este inciso (b) en ningún caso
+21 constituirán por sí solos una prórroga o autorización a los términos
+22 contemplados en el inciso (a) para la inspección, mitigación o reparación.
+
+5
+1 La insuficiencia de personal, equipo o materiales no constituirá una
+2 dispensa general y requerirá un plan correctivo que establezca las medidas a
+3 implementarse, un calendario específico de ejecución y los funcionarios o
+4 unidades responsables de su cumplimiento, así como mecanismos para dar
+5 seguimiento a su progreso. Las excepciones a los términos operacionales no
+6 eliminarán los créditos que correspondan conforme a esta Ley.
+7 c. Toda interrupción del servicio de agua potable atribuible a la Autoridad de
+8 Acueductos y Alcantarillados que exceda las setenta y dos (72) horas
+9 consecutivas conllevará un crédito automático a favor del abonado
+10 equivalente al cuatro por ciento (4%) del cargo base mensual. Cada periodo
+11 adicional de veinticuatro (24) horas de interrupción de servicio de agua
+12 consecutivas conllevará un crédito adicional de cuatro por ciento (4%), hasta
+13 un máximo del cien por ciento (100%) de la facturación mensual del cargo
+14 base, sin necesidad de reclamación formal por parte del abonado afectado.
+15 Para fines de este inciso, el término cargo base es el componente fijo de la
+16 tarifa aplicable al abonado por el servicio afectado, excluidos cargos por
+17 consumo adicional, penalidades, balances anteriores y otros conceptos ajenos
+18 a dicho componente. La reglamentación que se adoptará conforme al Artículo
+19 9 de esta Ley, identificará su aplicación en las distintas categorías tarifarias y
+20 distinguirá los servicios de acueducto y alcantarillado.
+21 El crédito se aplicará sin reclamación formal por parte del abonado afectado y
+22 deberá reflejarse no más tarde de la segunda factura emitida al abonado luego
+
+6
+1 del restablecimiento del servicio. Este crédito se identificará con el periodo
+2 correspondiente a la falta de servicio, entiéndase de forma separada a la
+3 facturación corriente. La Autoridad determinará los abonados afectados
+4 mediante sus registros operacionales, reportes y demás información
+5 verificable, sin supeditar el crédito a la instalación de contadores inteligentes.
+6 El abonado podrá solicitar revisión de una omisión o del cálculo mediante los
+7 procedimientos de objeción de facturas aplicables. Se conservarán los ajustes o
+8 remedios más favorables reconocidos por leyes o reglamentos, sin duplicar
+9 créditos por el mismo concepto y período.
+10 Artículo 4.- Modernización Tecnológica.
+11 La Autoridad de Acueductos y Alcantarillados desarrollará y presentará a las
+12 Secretarías de ambos cuerpos de la Asamblea Legislativa, dentro de un término no
+13 mayor de ciento ochenta (180) días a partir de la aprobación de esta Ley, un Plan
+14 Estratégico de Modernización Tecnológica del sistema de acueductos y
+15 alcantarillados que incluya la instalación de sensores inteligentes, sistemas de
+16 telemetría avanzada, mantenimiento predictivo y la sustitución progresiva de los
+17 contadores tradicionales por sistemas digitales analíticos, priorizando el uso de
+18 fondos federales disponibles y elegibles conforme a sus condiciones de
+19 otorgamiento.
+20 El Plan integrará los proyectos existentes dirigidos a estos fines e identificará
+21 objetivos, etapas, fechas de ejecución, costos estimados, fuentes de fondos, unidades
+22 responsables e indicadores de resultado. Su elaboración incluirá consulta a los
+
+7
+1 municipios, la Federación de Alcaldes y la Asociación de Alcaldes, sin condicionar
+2 su presentación a que se reciban todas las respuestas. El término de ciento ochenta
+3 (180) días corresponde a la presentación del Plan y no a la culminación de todas las
+4 obras. Este Plan y sus revisiones, junto con informes trimestrales de avance serán
+5 publicados en el portal de la Autoridad de Acueductos y Alcantarillados, una
+6 aplicación móvil, cuando exista, y otros medios de comunicación digital que
+7 garanticen el acceso oportuno a los abonados.
+8 Artículo 5.- Sistema de Notificación y Transparencia sobre Abonados Afectados.
+9 La Autoridad de Acueductos y Alcantarillados establecerá, desarrollará y
+10 mantendrá un sistema tecnológico de información pública mediante el cual se
+11 informe a los abonados sobre toda interrupción del servicio de agua potable. El
+12 sistema ofrecerá actualizaciones en tiempo real cuando exista información
+13 automatizada disponible y, en los demás casos, actualizaciones verificadas al
+14 cambiar sustancialmente la condición del servicio o cada seis (6) horas mientras
+15 persista la interrupción. Cada actualización registrada en el sistema tecnológico de
+16 información pública a los abonados incluirá la fecha y hora en que se realiza la
+17 misma.
+18 Dicho sistema tecnológico de información pública a los abonados deberá incluir,
+19 como mínimo:
+20 a. El número total de abonados afectados por cada interrupción del servicio.
+21 b. El número de abonados que mantienen el servicio y el porcentaje que
+22 representan del total de clientes de la Autoridad.
+
+8
+1 c. La ubicación geográfica de las áreas afectadas, la causa conocida de la
+2 interrupción y el tiempo estimado para la restauración del servicio. Cuando se
+3 desconozca la causa o no sea posible determinar el estimado, así se indicará, junto
+4 con la fecha y hora previstas para la próxima actualización.
+5 d. Actualizaciones periódicas sobre el progreso de los trabajos de reparación
+6 hasta la completa normalización del servicio.
+7 e. La información deberá estar disponible al público mediante el portal
+8 electrónico oficial de la Autoridad, una aplicación móvil, cuando exista, y otros
+9 medios de comunicación digital que garanticen el acceso oportuno a los abonados.
+10 La Autoridad deberá mantener información precisa sobre el estado del sistema,
+11 utilizando métricas verificables y auditables, con el propósito de garantizar la
+12 transparencia, evitar información incompleta o potencialmente confusa e identificar
+13 y mantener informados a los abonados sobre el alcance efectivo de cada interrupción
+14 del servicio. La Autoridad de Acueductos y Alcantarillados proveerá acceso directo a
+15 los Municipios afectados mediante enlaces designados y mecanismos electrónicos de
+16 notificación, con la misma oportunidad con que la información verificada esté
+17 disponible para divulgación.
+18 La Autoridad enviará una notificación electrónica directa a los abonados
+19 afectados por una avería tan pronto identifique el área afectada, sin esperar a
+20 completar el diagnóstico o la reparación. La notificación se enviará mediante mensaje
+21 de texto, correo electrónico o notificación a su aplicación móvil, cuando exista;
+22 conforme al medio seleccionado por el abonado y a los datos de contacto
+
+9
+1 disponibles. No se requerirá que el abonado haya presentado una querella para
+2 recibirla.
+3 La notificación indicará la ubicación de la avería, su efecto sobre el servicio, la
+4 causa conocida, el tiempo estimado de restablecimiento y las medidas o
+5 instrucciones aplicables a los abonados. Cuando se desconozca la causa o el tiempo
+6 estimado, se expresará dicha circunstancia y se indicará cuándo se ofrecerá la
+7 próxima actualización. La Autoridad enviará actualizaciones cuando cambie
+8 sustancialmente la información, o cada seis (6) horas mientras persista la afectación
+9 del servicio, y al restablecerse este.
+10 La Autoridad mantendrá mecanismos gratuitos y accesibles para registrar y
+11 actualizar los datos de contacto y el medio de notificación de los abonados, y
+12 conservará constancia de los envíos. La publicación de avisos en el portal electrónico
+13 o en redes sociales no sustituirá la notificación directa. Cuando la Autoridad de
+14 Acueductos y Alcantarillados no disponga de datos de contacto utilizables o una
+15 falla de comunicaciones impida el envío, documentará la circunstancia, divulgará el
+16 aviso por los demás medios disponibles y efectuará el envío electrónico tan pronto
+17 sea posible.
+18 Artículo 6.- Transparencia.
+19 La Autoridad de Acueductos y Alcantarillados establecerá y mantendrá
+20 actualizado un Portal de Transparencia interactivo de acceso público, en que
+21 publicará mensualmente el tiempo promedio de reparación de averías, el inventario
+22 de averías abiertas y cerradas, las métricas de pérdidas de agua, el progreso de los
+
+10
+1 proyectos de infraestructura en curso, el desglose del uso de fondos federales y el
+2 nivel de cumplimiento general de las métricas operacionales establecidas por Ley.
+3 El Portal podrá integrarse con el sistema dispuesto en el Artículo 5. Los informes
+4 mensuales se publicarán dentro de los treinta (30) días siguientes al cierre del mes e
+5 incluirán, la región, casos recibidos, evaluados, mitigados y reparados; inventario
+6 pendiente; antigüedad promedio y mediana; porcentajes dentro y fuera de término;
+7 causas de atrasos; y medidas correctivas. El cumplimiento de una meta agregada no
+8 relevará a la Autoridad de atender los casos restantes.
+9 Para los proyectos de infraestructura se divulgarán ubicación, etapa, costo
+10 original y revisado, desembolsos, fuentes de fondos, calendario original y
+11 actualizado y razones de cambios. Se publicarán asimismo la cantidad de facturas
+12 ajustadas y el monto de los créditos por servicio deficiente. Los datos históricos se
+13 conservarán y estarán disponibles en formatos descargables, sujetos a las
+14 restricciones legales de confidencialidad.
+15 Artículo 7.- Convenios con Municipios.
+16 La Autoridad de Acueductos y Alcantarillados queda autorizada para suscribir
+17 convenios voluntarios de colaboración con los municipios para atender averías
+18 menores al amparo de los Artículos 6.033 y 6.034 de la Ley Núm. 107-2020, según
+19 enmendada, conocida como “Código Municipal de Puerto Rico”, y de las demás
+20 disposiciones aplicables. La responsabilidad primaria sobre la operación global,
+21 mantenimiento técnico y cumplimiento regulatorio del sistema hidráulico
+22 corresponderá en todo momento a la Autoridad de Acueductos y Alcantarillados. La
+
+11
+1 decisión de un municipio de no participar no afectará la prioridad ni la prestación de
+2 los servicios que le correspondan.
+3 Los convenios constarán por escrito y serán aprobados por el alcalde y el
+4 presidente ejecutivo de la Autoridad, o por sus respectivos delegados debidamente
+5 autorizados, conforme al Artículo 6.034 del Código Municipal. Se obtendrán las
+6 autorizaciones de la Legislatura Municipal y las demás aprobaciones que
+7 correspondan según la naturaleza de los actos o transacciones incluidas, cuando el
+8 Código Municipal u otra ley las requiera. Se cumplirán las formalidades de
+9 contratación, registro y remisión aplicables antes de ejecutar las prestaciones que
+10 legalmente las requieran.
+11 La contratación de trabajos de apoyo no transferirá por sí sola las competencias
+12 de la Autoridad. Cuando el alcance del acuerdo constituya una delegación de
+13 competencias, deberá cumplirse además con los requisitos y procedimientos del
+14 Capítulo II del Libro VI del Código Municipal que rijan esa delegación. La
+15 denominación del instrumento no dispensará dicho cumplimiento.
+16 Cada convenio deberá contener, como mínimo:
+17 a. El alcance de los trabajos autorizados, descripción de las averías menores
+18 comprendidas en el convenio, mecanismo de autorización y coordinación,
+19 supervisión técnica, documentación de los trabajos y responsabilidades por la
+20 restauración de pavimentos, aceras y demás áreas intervenidas.
+21 b. La compensación por personal, materiales, equipo, combustible, seguros y
+22 demás costos razonablemente necesarios para ejecutar los trabajos. Las tarifas se
+
+12
+1 acordarán previamente, cubrirán los costos reconocidos en el convenio y utilizarán
+2 como referencia los precios que la Autoridad paga por trabajos privados
+3 equivalentes, considerando alcance, condiciones y recursos provistos por cada parte.
+4 Se especificarán el costo de la actividad, la procedencia de los fondos y la forma y los
+5 términos de su transferencia, conforme al Artículo 6.034(b) del Código Municipal. La
+6 compensación a cargo de la Autoridad quedará pactada antes de encomendar los
+7 trabajos. Las obligaciones municipales estarán sujetas a las normas presupuestarias y
+8 de desembolso aplicables, y este Artículo no autorizará obligaciones o pagos
+9 contrarios a ellas. Sujeto a la disponibilidad de fondos legalmente utilizables para estos fines
+10 y al cumplimiento de los requisitos aplicables de contratación, certificación y desembolso, la
+11 Autoridad desembolsará al municipio, antes del inicio de los trabajos, un adelanto equivalente
+12 al cincuenta por ciento (50%) del costo pactado para los trabajos autorizados. El convenio
+13 establecerá los controles de desembolso, el uso autorizado del adelanto, la documentación de
+14 los gastos, la acreditación del adelanto contra las facturas y la liquidación final, incluida la
+15 devolución de todo saldo no utilizado o no justificado.
+16 c. La Autoridad de Acueductos y Alcantarillados tendrá un término máximo de
+17 sesenta (60) días calendario contados desde el recibo de las facturas completas y
+18 documentadas para efectuar el pago de los trabajos autorizados. Este término no
+19 dispensará los requisitos legales de contratación, registro, certificación y desembolso
+20 aplicables. La Autoridad notificará por escrito cualquier deficiencia u objeción
+21 específica dentro de quince (15) días de recibirlas. La controversia no suspenderá el
+22 pago de cantidades no objetadas. El convenio establecerá un procedimiento de
+
+13
+1 revisión y resolución de disputas, sin menoscabar los remedios disponibles conforme
+2 a derecho.
+3 d. En relación con las cubiertas de seguro y la distribución de responsabilidades
+4 por daños, así como las obligaciones de defensa o indemnización que cada parte esté
+5 legalmente facultada para asumir, se preservarán los requisitos de notificación,
+6 límites de responsabilidad, defensas y exclusiones de acciones contra los Municipios
+7 establecidos en los Artículos 1.051, 1.052 y 1.053 del Código Municipal, según
+8 correspondan. Este Artículo no constituirá una renuncia a esas protecciones ni
+9 autorizará indemnizaciones ilimitadas o responsabilidades que el municipio no
+10 pueda asumir por Ley. Las cláusulas de seguro y protección del personal deberán
+11 ajustarse al ordenamiento aplicable.
+12 e. La Autoridad de Acueductos y Alcantarillados procurará los recursos humanos
+13 necesarios y el adiestramiento técnico y los protocolos de seguridad, calidad de agua
+14 y manejo de instalaciones que proveerá antes de iniciar los trabajos. Cualquier
+15 destaque o traslado de personal se sujetará al Artículo 6.034(c) del Código Municipal
+16 y a las normas de recursos humanos aplicables, preservando los derechos adquiridos
+17 y beneficios correspondientes. Se especificarán el suministro o financiamiento del
+18 equipo especializado, la titularidad de los bienes y las condiciones de transferencia,
+19 custodia, conservación, uso, devolución y disposición, conforme al Artículo 6.034(d).
+20 No se encomendarán trabajos sin verificar previamente la capacidad técnica y los
+21 recursos necesarios. La Autoridad proveerá la asistencia técnica necesaria durante la
+22 ejecución de los trabajos. Cuando se requieran servicios especializados, el convenio
+
+14
+1 identificará la parte responsable de contratarlos y de sufragar su costo, conforme a los
+2 requisitos legales y reglamentarios aplicables. La Autoridad conservará la supervisión técnica
+3 y la responsabilidad primaria establecida en este Artículo.
+4 f. En cuanto a las prestaciones de cada parte, condiciones de ejecución, vigencia,
+5 terminación y liquidación de trabajos pendientes, así como las facultades de
+6 supervisión, examen y auditoría requeridas por los incisos (e) y (f) del Artículo 6.034
+7 del Código Municipal, la Autoridad conservará la supervisión técnica y podrá
+8 requerir información y la corrección de deficiencias. Los convenios se suscribirán sin
+9 menoscabo de las facultades municipales reconocidas en la Ley Núm. 107-2020,
+10 según enmendada, conocida como “Código Municipal de Puerto Rico”, y sin
+11 dispensar el cumplimiento de requisitos ambientales, sanitarios o de seguridad
+12 aplicables. Se publicarán los convenios y sus resultados, salvo información protegida
+13 por Ley. Este Artículo complementa el Código Municipal y no sustituye sus
+14 requisitos de contratación, manejo de fondos, recursos humanos, bienes, compras y
+15 subastas, cuando correspondan. La reglamentación de la Autoridad no podrá alterar
+16 las facultades del alcalde o de la Legislatura Municipal ni imponer la participación
+17 municipal.
+18 Artículo 8.- Comparecencia Legislativa.
+19 El presidente ejecutivo de la Autoridad de Acueductos y Alcantarillados radicará
+20 anualmente ante las Secretarias de ambos cuerpos de la Asamblea Legislativa de
+21 Puerto Rico un informe correspondiente al año fiscal anterior sobre el cumplimiento
+22 de las disposiciones de esta Ley, el estado de la infraestructura hídrica, los
+
+15
+1 indicadores de desempeño regional y el desglose del uso de los fondos públicos,
+2 estatales y federales, asignados a la Autoridad de Acueductos y Alcantarillados.
+3 El informe incluirá, por municipio y por convenio, un desglose de los convenios
+4 municipales vigentes durante el año fiscal informado, los trabajos efectuados, las facturas
+5 recibidas y sus importes, los adelantos desembolsados, los pagos efectuados y los balances
+6 pendientes al cierre de dicho año fiscal.
+7 Artículo 9.- Reglamentación.
+8 La Autoridad de Acueductos y Alcantarillados adoptará o enmendará la
+9 reglamentación interna necesaria para la plena ejecución de las disposiciones de esta
+10 Ley dentro de un término no mayor de ciento ochenta (180) días contados a partir de
+11 la aprobación de esta.
+12 Cuando la reglamentación propuesta incida sobre las competencias, los recursos o los
+13 procedimientos de los municipios, la Autoridad consultará a los municipios concernidos, a la
+14 Asociación de Alcaldes de Puerto Rico y a la Federación de Alcaldes de Puerto Rico antes de
+15 adoptarla o enmendarla y dentro del término dispuesto en este Artículo. La consulta tendrá
+16 carácter consultivo y la falta de respuesta no impedirá que la Autoridad cumpla con dicho
+17 término.
+18 Artículo 10.- Separabilidad.
+19 Si cualquier disposición, artículo, sección, inciso o parte de esta Ley fuese
+20 declarada nula o inconstitucional por un tribunal con jurisdicción competente, dicha
+21 sentencia no afectará, menoscabará ni invalidará las restantes disposiciones de esta
+22 Ley, las cuales continuarán en pleno vigor y efecto.
+
+16
+1 Artículo 11.- Vigencia.
+2 Esta Ley comenzará a regir inmediatamente después de su aprobación.

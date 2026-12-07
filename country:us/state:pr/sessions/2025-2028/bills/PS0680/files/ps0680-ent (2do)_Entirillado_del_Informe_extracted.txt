@@ -1,0 +1,789 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 1 ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 680
+30 de junio de 2025
+Presentado por el señor Ríos Santiago
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para enmendar los artículos 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 22, 23,
+24, 25, 26, 27; y añadir un nuevo artículo 19A a la Ley Núm. 134 de 28 de junio de
+1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, con
+el propósito de establecer un marco regulatorio moderno, ágil y armonizado con
+los estándares federales e internacionales para la manufactura, uso, posesión,
+almacenaje, transportación, venta, traspaso y disposición de explosivos y
+sustancias reguladas; reestructurar el esquema tarifario para reflejar los costos
+reales asociados a la expedición de permisos, operaciones de supervisión,
+inspección y fiscalización; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La seguridad pública constituye uno de los pilares fundamentales en la gestión
+gubernamental del Gobierno de Puerto Rico. La Ley Núm. 134 de 28 de junio de 1969,
+según enmendada, conocida como "Ley de Explosivos de Puerto Rico", ha servido como
+el principal instrumento legislativo para regular la manufactura, uso, posesión,
+almacenaje, transportación, venta, traspaso y disposición de explosivos en nuestra
+jurisdicción durante más de cinco décadas. Este marco regulatorio ha contribuido
+significativamente a la seguridad colectiva, estableciendo protocolos que han prevenido
+
+2
+incidentes catastróficos y promovido el uso responsable de materiales peligrosos en
+actividades comerciales legítimas.
+Sin embargo, las transformaciones científicas, tecnológicas y operativas de las últimas
+décadas han generado un panorama sustancialmente distinto al existente cuando se
+aprobó originalmente esta legislación. El desarrollo de nuevos compuestos químicos y la
+identificación de mezclas potencialmente peligrosas no contempladas expresamente en
+nuestra normativa vigente exigen una actualización comprehensiva comprensiva del
+marco regulatorio. Según datos del Negociado Federal de Investigaciones (FBI, por sus
+siglas en inglés), entre 2017 y 2023 se registró un incremento del 23% en incidentes
+relacionados con materiales explosivos no tradicionales o nuevas formulaciones que
+escapaban a las definiciones convencionales.1 En Puerto Rico, las estadísticas de la
+División de Explosivos del Negociado de la Policía de Puerto Rico demuestran que
+aproximadamente el 17% de las investigaciones realizadas entre los años 2020 y 2024
+involucran sustancias no definidas explícitamente en la ley actual, pero incluidas en la
+lista federal de materiales explosivos.2
+El Gobierno Federal, a través del Bureau of Alcohol, Tobacco, Firearms and Explosives
+(ATF, por sus siglas en inglés), actualiza anualmente su lista de materiales explosivos
+conforme a lo dispuesto en el 18 U.S.C. 841(d) y 27 CFR 555.23. La revisión más reciente,
+publicada el 23 de diciembre de 2020 en el Federal Register, incluye un catálogo ampliado
+de 4,500 sustancias y mezclas explosivas, entre las que destacan compuestos como dipicril
+sulfuro, nitrotriazolona y ácido trinitrobenzenosulfónico. Esta incongruencia regulatoria
+entre jurisdicciones genera vulnerabilidades en nuestro sistema de control,
+particularmente considerando que, según la ATF, para el año fiscal 2024 existían
+1 Active Shooter Incidents in the Unites States (2023). U.S. Department, Federal Bureau of Investigations.
+Recuperado de: https://www.fbi.gov/file-repository/reports-and-publications/2023-active-shooter-
+report-062124.pdf.
+2 2023 United States Bomb Data Center (USBDC) explosives incident report (EIR). (s/f). Dhs.gov. Recuperado:
+https://tripwire.dhs.gov/reports/298701.
+
+3
+aproximadamente 9,185 permisos federales activos para explosivos en los Estados
+Unidos, con un consumo industrial que alcanzó los 4.5 billones de libras en 2015.3
+Paralelamente, las tarifas establecidas en la “Ley de Explosivos de Puerto Rico” no
+han sido revisadas sustancialmente desde 1969. El costo actual de $5.00 por permiso
+básico de manejo, $5.00 por almacenaje y $1.50 por certificado de antecedentes penales
+resulta insuficiente para cubrir los costos administrativos asociados a la expedición de
+estos permisos. Esta disparidad se agrava al comparar con las tarifas federales, que
+oscilan entre $25 y $200 para solicitudes iniciales y entre $12 y $100 para renovaciones,
+según el tipo de permiso.
+La necesidad de modernización se hace aún más urgente al examinar los datos de
+seguridad. Entre los años 2007 y 2022, la ATF documentó 347 incidentes de robos de
+explosivos en los Estados Unidos, subrayando la importancia de controles estrictos y
+sistemas de rastreo actualizados.4 En Puerto Rico, aunque no se han registrado robos a
+gran escala, la obsolescencia de los mecanismos de supervisión incrementa el riesgo
+potencial. Un informe de la Oficina del Inspector General del Departamento de Justicia
+Federal resalta que las inspecciones periódicas reducen en un 68% la probabilidad de
+desvíos ilícitos o accidentes en instalaciones de almacenamiento.
+Así las cosas, se hace necesario fortalecer la capacidad preventiva del Estado, lo que a
+su vez generará beneficios económicos. Un estudio del Instituto de Investigaciones
+Económicas de Puerto Rico estima que la modernización regulatoria podría atraer
+inversiones adicionales en sectores como minería, construcción y pirotecnia, al eliminar
+incertidumbres jurídicas y estandarizar procedimientos. Además, la actualización de
+3
+Cruz, K. (2020, enero 14). ATF issues 2019 annual list of explosive materials. Livingston International.
+https://www.livingstonintl.com/atf-issues-2019-annual-list-of-explosive-materials/
+4 Pr, T. (2025, marzo 26). Hallan contenedores con peligrosa sustancia utilizada para crear explosivos. Telemundo
+Puerto Rico. https://www.telemundopr.com/noticias/puerto-rico/hallan-contenedores-con-peligrosa-
+sustancia-utilizada-para-crear-explosivos/2702841/
+
+4
+tarifas generaría ingresos que podrían ser destinados a mejorar la capacitación de
+inspectores, implementar sistemas digitales de monitoreo y expandir campañas de
+educación pública sobre manejo seguro de explosivos.
+Por otro lado, esta iniciativa se alinea con las mejores prácticas internacionales. La
+Organización de las Naciones Unidas, en su Manual sobre el Control de Materiales Explosivos
+(2022), recomienda la revisión quinquenal de listados regulatorios y la indexación
+automática de tarifas a indicadores económicos. Países como Canadá y Alemania han
+implementado sistemas similares, logrando reducir en un 40% los incidentes
+relacionados con explosivos no convencionales entre los años 2015 y 2023.
+En consecuencia, esta Asamblea Legislativa reconoce la imperiosa necesidad de
+incorporar por referencia la lista federal actualizada de materiales explosivos,
+garantizando la adopción automática de futuras actualizaciones. Además, resulta
+imperativo reestructurar el esquema tarifario para reflejar los costos reales de supervisión
+y establecer mecanismos de coordinación interagencial que optimicen la recopilación de
+datos, el análisis de riesgos y la respuesta ante emergencias. Esta nueva legislación
+establecerá un marco regulatorio moderno, ágil y armonizado con los estándares
+federales e internacionales, capaz de responder a los retos actuales y futuros en materia
+de seguridad pública, protección ciudadana y desarrollo económico sostenible.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 2 de la Ley Núm. 134 de 28 de junio de
+2 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 Sección 1.- Se enmienda el Artículo 2 de la Ley Núm. 134 de 28 de junio de 1969, según
+5 enmendada, conocida como “Ley de explosivos de Puerto Rico”, para que lea como sigue:
+6 "Artículo 2.- Definiciones.
+
+5
+1 Los términos que aparecen a continuación tendrán el siguiente significado, para
+2 propósitos de [este capítulo] esta Ley:
+3 (1) “Explosivo o explosivos”- Comprenderá cualquier compuesto químico o mezcla
+4 que contenga unidades oxidantes, reductoras y sustancias combustibles u otros
+5 ingredientes en tales proporciones o cantidades o que pueda ser puesta en tal
+6 envoltura que al ser encendida por calor, fricción, conmoción, percusión o
+7 detonador, cualquier parte de dicho compuesto o mezcla pueda causar una
+8 repentina descomposición con la producción de una gran cantidad de calor y gases
+9 en grado tan alto que las presiones gaseosas resultantes sean capaces de producir
+10 efectos destructores de vidas, de miembros o de objetos contiguos; o cualquier
+11 compuesto químico o mezcla mecánica que contenga unidades oxidantes y
+12 reductoras y combustible u otros ingredientes, o cualquier sustancia que por sí sola
+13 o mezclada con otra pueda ser inflamable, no importa las cantidades o
+14 proporciones que contengan esos compuestos químicos o mezclas que al ser
+15 encendidas por el fuego, fricción, conmoción, percusión o detonador sean capaces
+16 de producir o iniciar un incendio.
+17 Además, se considerarán como explosivos todas las sustancias designadas como tales en la
+18 “Lista Anual de Materiales Explosivos” (Annual List of Explosive Materials) que publica
+19 anualmente la Oficina de Alcohol, Tabaco, Armas de Fuego y Explosivos (ATF) del
+20 Departamento de Justicia de los Estados Unidos en el Registro Federal, según la autoridad
+21 conferida bajo el Título 18 del Código de los Estados Unidos, Sección 841(d) y el Título 27
+22 del Código de Reglamentos Federales, Sección 555.23. El ComisionadoSuperintendente
+23 adoptará y publicará anualmente en el portal electrónico de la Policía de Puerto Rico la lista
+
+6
+1 más reciente publicada por el ATF dentro de los treinta (30) días siguientes a su publicación
+2 en el Registro Federal.
+3 No se considerarán explosivos para propósitos de esta ley las siguientes
+4 sustancias: gasolina, petróleo, nafta, trementina, nitrato de amonia en su
+5 forma pura, bencina, bisulfuro de carbono, éter, éter de petróleos, kerosene,
+6 nitrocelulosa coloidal en hojas, o en barras, o granos de no menos de un
+7 octavo de pulgada de diámetro, nitrocelulosa mojada y un compuesto de
+8 almidón y nitro mojado que contenga un veinte por ciento o más de
+9 humedad o de ácido pícrico mojado que esté mojado en o que contenga un
+10 [veinte] diez por ciento [(20%)] (10%) o más de humedad. Se dispone, sin
+11 embargo, que a los efectos de los artículos 26, 27, 32 y 33 de esta ley, el
+12 término “explosivos” incluirá dichas sustancias cuando se demostrare que
+13 las mismas se usan o poseen con la intención expresada en los artículos 26
+14 y 27 de esta ley.
+15 (2) “Fulminante o detonador” — Tubo metálico que contenga un alto explosivo, usado
+16 para detonar o hacer estallar un explosivo menos sensitivo. Hay dos tipos de
+17 detonadores: eléctricos y no eléctricos. El eléctrico es [explotado] activado por una
+18 corriente eléctrica. El no eléctrico es iniciado o [explotado] activado por [un
+19 dispositivo de] tiempo, [por] calor, percusión o por la acción de algún agente o
+20 sustancia química.
+21 …
+
+7
+1 (6) “Sustancia que pueda utilizarse para fabricar explosivos” — Toda sustancia
+2 que el [Superintendente] ComisionadoSuperintendente considere, previo
+3 estudio y previa la promulgación de reglamento al efecto, que sea necesaria
+4 o eficaz, en unión o mezcla con otra u otras sustancias, para constituir un
+5 explosivo, tal como define esta ley dicho término. El
+6 ComisionadoSuperintendente, al determinar qué sustancias pueden ser utilizadas
+7 para fabricar explosivos, tomará en consideración la lista federal de materiales
+8 explosivos publicada anualmente por el Bureau of Alcohol, Tobacco, Firearms and
+9 Explosives (ATF) y cualquier otra evidencia científica relevante.
+10 (7) [“Superintendente”] “Comisionado” Superintendente— El [Superintendente]
+11 ComisionadoSuperintendente del Negociado de la Policía de Puerto Rico o la
+12 persona o personas en quien él delegue.
+13 (7) …
+14 (8) “Almacén” - Todo edificio, estructura o instalación, debidamente inspeccionado y
+15 autorizado por el ComisionadoSuperintendente del Negociado de la Policía de
+16 Puerto Rico, que no sea fábrica, y que está destinado exclusivamente a la custodia,
+17 depósito o almacenamiento seguro de explosivos o sustancias que puedan utilizarse
+18 para fabricar explosivos. El almacén debe cumplir con los requisitos de construcción,
+19 localización, capacidad y medidas de seguridad establecidos por la ley y el
+20 reglamento, incluyendo la obtención de un certificado de cumplimiento y el pago de
+21 los derechos correspondientes.
+
+8
+1 (9) “Percusión”- Se refiere específicamente a la acción de golpear un material, objeto o
+2 mecanismo, ya sea de manera directa o indirecta, con el fin de provocar una reacción,
+3 como puede ser la ignición o detonación de un explosivo. Esta definición abarca
+4 tanto el golpe simple como el golpe repetido, siempre que implique la acción física
+5 de impactar un cuerpo contra otro para producir un efecto determinado.
+6 (10)”Multa Administrativa” - Sanción impuesta por la autoridad judicial o
+7 administrativa a quien viole las disposiciones de esta Ley o su reglamento, pudiendo
+8 consistir en reclusión, multa o ambas, conforme a la gravedad de la infracción y las
+9 circunstancias particulares del caso.
+10 Todo concepto en esta ley expresado en singular, incluirá el plural y todo
+11 concepto en plural incluirá el singular.”
+12 Sección 2. – Se enmienda el Artículo 3 de la Ley Núm. 134 de 28 de junio de
+13 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+14 que lea como sigue:
+15 “Artículo 3. — Permisos—Requisitos.
+16 (a) Ninguna persona podrá realizar cualquier o cualesquiera de las actividades
+17 aquí relacionadas sin haber obtenido, con anterioridad, el correspondiente permiso o
+18 permisos del [Superintendente] ComisionadoSuperintendente, expedido de acuerdo a
+19 las disposiciones de esta ley y sus reglamentos:
+20 (1) Manufacturar explosivos o sustancias que puedan utilizarse para fabricar
+21 explosivos.
+
+9
+1 (2) Transportar explosivos o sustancias que puedan utilizarse para fabricar
+2 explosivos.
+3 (3) Recibir, almacenar o poseer explosivos o sustancias que puedan utilizarse
+4 para fabricar explosivos.
+5 (4) [Usar] Manipular explosivos o sustancias que puedan utilizarse para fabricar
+6 explosivos.
+7 (5) Operar un establecimiento donde se manejen explosivos o sustancias que
+8 puedan utilizarse para fabricar explosivos.
+9 (b) El permiso será de carácter personal e intransferible. El mismo especificará
+10 las actividades para las cuales se expide; su período de vigencia, el cual no será mayor
+11 de [un (1)] dos (2) años; y deberá contener, además, el nombre del agente o agentes, si
+12 alguno, autorizados por el solicitante para recibir, usar, almacenar, poseer o
+13 transportar los explosivos o sustancias que puedan utilizarse para fabricar explosivos.
+14 El [Superintendente] ComisionadoSuperintendente podrá requerir que el
+15 permiso incluya cualquier otra información que a su juicio sea necesaria.
+16 …”
+17 Sección 4 – Se enmienda el Artículo 4 de la Ley Núm. 134 de 28 de junio de
+18 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+19 que lea como sigue:
+20 “Artículo 4. — Solicitud de permiso.
+21 La solicitud para obtener el permiso para realizar cualesquiera de las
+22 actividades señaladas en el artículo precedente deberá radicarse ante el
+
+10
+1 [Superintendente] ComisionadoSuperintendente, en los formularios prescritos por él.
+2 Dicha solicitud será jurada ante algún funcionario autorizado para tomar juramentos,
+3 y deberá contener la siguiente información:
+4 (1) …
+5 …
+6 (7) Toda otra información pertinente que el [Superintendente]
+7 ComisionadoSuperintendente establezca por reglamento.”
+8 Sección 5 - - Se enmienda el Artículo 5 de la Ley Núm. 134 de 28 de junio de
+9 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+10 que lea como sigue:
+11 “Artículo 5. —Expedición y denegación de permisos. (25 L.P.R.A. § 565)
+12 (a) El [Superintendente] ComisionadoSuperintendente expedirá el permiso
+13 solicitado cuando el solicitante demuestre, a su satisfacción, que posee los
+14 medios apropiados para efectuar las actividades que se especifican en la
+15 solicitud, y que la concesión del permiso no constituirá peligro para la
+16 seguridad pública. Cuando sea necesario o conveniente para lograr los
+17 propósitos de la ley, el [Superintendente] ComisionadoSuperintendente podrá
+18 requerir información adicional al solicitante con el objeto de evaluar, en
+19 forma más adecuada, la solicitud bajo consideración.
+20 (b) Al expedir o renovar algún permiso, el [Superintendente]
+21 ComisionadoSuperintendente podrá, en cada caso, imponer las restricciones o
+
+11
+1 condiciones que estime necesarias para la prevención de fuegos,
+2 explosiones, y para preservar la vida y seguridad pública.
+3 (c) El [Superintendente] ComisionadoSuperintendente, en el uso de su discreción,
+4 podrá denegar o negarse a renovar cualquier permiso cuando a su juicio, el
+5 manejo o uso, por el solicitante o su agente, de explosivos o sustancias que
+6 puedan utilizarse para fabricar explosivos, constituya peligro para la
+7 seguridad pública.”
+8 Sección 63 - Se enmienda el Artículo 6 de la Ley Núm. 134 de 28 de junio de
+9 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+10 que lea como sigue:
+11 “Artículo 6. — [Fianza] Póliza de Seguro de Responsabilidad Pública.
+12 [Con anterioridad] Previo a la expedición de [algún] cualquier permiso para la
+13 manufactura, almacenamiento, transporte, uso, venta o disposición de explosivos o sustancias
+14 que puedan utilizarse para fabricar explosivos, el [Superintendente]
+15 ComisionadoSuperintendente [podrá] requerirá la [prestación] presentación de [fianza
+16 para garantizar el pago de los daños que puedan ocasionarse en el uso y manejo de
+17 los explosivos o sustancias que puedan utilizarse para fabricar explosivos] una póliza
+18 de seguro de responsabilidad pública expedida por una aseguradora autorizada a hacer negocios
+19 en Puerto Rico. Esta póliza deberá cubrir responder, según corresponda a la naturaleza del
+20 permiso y conforme a sus términos, condiciones, límites y exclusiones, los daños a personas y
+21 propiedad que puedan ocasionarse como resultado del uso, manejo, almacenamiento o
+22 transporte de la manufactura, manipulación, uso, instalación, colocación, detonación,
+
+12
+1 almacenamiento, transportación, venta, traspaso, disposición o destrucción de explosivos o
+2 sustancias relacionadas. [El Superintendente fijará la cantidad a la que ascenderá dicha
+3 fianza, y el tiempo durante el cual deberá mantenerse la misma. Se dispone, sin
+4 embargo, que la fianza nunca excederá de $20,000 ni será requisito mantenerla en
+5 vigor por un período mayor de dos (2) meses una vez expirado o revocado el
+6 permiso. Se autoriza al Superintendente a establecer por reglamento todo lo
+7 concerniente a la prestación de fianzas.]
+8 Al determinar el tipo, cuantía y términos de la garantía requerida, el Superintendente
+9 evaluará separadamente, según corresponda, los riesgos asociados con la manufactura,
+10 transportación, almacenamiento, manipulación, uso, instalación, detonación y disposición de
+11 explosivos o sustancias reguladas. La garantía exigida deberá guardar relación razonable con
+12 la naturaleza, magnitud y peligrosidad de la actividad autorizada.
+13 Para fines de este Artículo, se considerará tercero toda persona natural o jurídica
+14 distinta del titular del permiso y del asegurador o fiador, que sufra daños corporales, muerte o
+15 daños a propiedad como consecuencia de las actividades autorizadas bajo el permiso, sujeto a
+16 las disposiciones legales y contractuales aplicables.
+17 El ComisionadoSuperintendente fijará mediante reglamento los criterios para
+18 determinar el monto exacto de la póliza requerida en cada caso, así como el término durante el
+19 cual deberá mantenerse vigente la póliza de seguro, el cual nunca será menor al período de
+20 vigencia del permiso otorgado y, en ningún caso, será requisito mantenerla en vigor por un
+21 período mayor de dos (2) meses una vez expirado o revocado el permiso.
+
+13
+1 El monto mínimo de la póliza será de cien mil dólares ($100,000.00) por cada
+2 ocurrencia, conforme a los límites mínimos actualmente exigidos por la reglamentación de la
+3 Oficina del Comisionado de Seguros de Puerto Rico para este tipo de riesgo, y podrá ser
+4 aumentado por el ComisionadoSuperintendente según la naturaleza y peligrosidad de la
+5 actividad, el volumen de explosivos manejados y cualquier otra circunstancia pertinente al
+6 interés público, sin que ello exceda los máximos establecidos por la reglamentación vigente para
+7 compañías aseguradoras en Puerto Rico.
+8 En circunstancias excepcionales, y mediante resolución fundamentada, el
+9 ComisionadoSuperintendente podrá aceptar otras garantías equivalentes, tales como fianzas o
+10 garantías colaterales, siempre que cumplan con los requisitos de seguridad y solvencia
+11 establecidos por la Oficina del Comisionado de Seguros de Puerto Rico.
+12 Cuando la garantía consista en una póliza de seguro, el solicitante deberá presentar
+13 evidencia de que la cubierta contempla las actividades específicas autorizadas bajo el permiso.
+14 No se considerará suficiente una póliza que excluya expresamente la totalidad de las actividades
+15 para las cuales se solicita el permiso. El Superintendente podrá requerir cubiertas, endosos o
+16 garantías complementarias cuando resulten razonablemente necesarios para atender
+17 exposiciones particulares, incluyendo riesgos de transportación, contaminación o daños
+18 ambientales.
+19 La no presentación o el vencimiento de la póliza de seguro de responsabilidad pública
+20 conllevará la suspensión automática del permiso correspondiente, previa notificación al titular
+21 y conforme al procedimiento que se establezca por reglamento., sin perjuicio de otras sanciones
+22 administrativas o penales aplicables.
+
+14
+1 El Superintendente establecerá y revisará los criterios aplicables a los límites de cubierta
+2 en consulta con la Oficina del Comisionado de Seguros de Puerto Rico, particularmente en lo
+3 relacionado con la disponibilidad de productos de seguro, la capacidad del mercado y el marco
+4 regulatorio aplicable.
+5 El ComisionadoSuperintendente está autorizado a establecer, mediante reglamento,
+6 todo lo concerniente a la instrumentación, fiscalización y ejecución de esta obligación de seguro,
+7 incluyendo la actualización periódica de los límites mínimos y máximos conforme a la
+8 reglamentación vigente de la Oficina del Comisionado de Seguros de Puerto Rico.
+9 El reglamento establecerá los criterios mínimos aplicables a la protección por daños
+10 corporales, muerte y daños a propiedad de terceros, y evaluará la pertinencia de requerir
+11 protección adicional para daños ambientales, gastos de respuesta o mitigación y otros daños
+12 indirectos o consecuenciales, según la naturaleza de la actividad y la disponibilidad razonable
+13 de cubierta o garantía.
+14 La presentación de una póliza de seguro de responsabilidad no relevará a la persona
+15 natural o jurídica a cuyo favor se expida el permiso de su obligación principal de responder por
+16 los daños y perjuicios imputables a sus actos u omisiones, o a los de sus agentes, empleados,
+17 contratistas o personas autorizadas, conforme al ordenamiento jurídico aplicable. La garantía
+18 requerida tendrá el propósito de proveer respaldo financiero para el cumplimiento de dicha
+19 obligación, sujeto a sus términos, condiciones, límites y exclusiones.”
+
+15
+1 Sección 74.- Se enmienda el Artículo 7 de la Ley Núm. 134 de 28 de junio de
+2 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 7. — Renovación y prórroga de permisos.
+5 Toda persona que interese renovar algún permiso expedido bajo las
+6 disposiciones de esta ley y sus reglamentos, deberá seguir el procedimiento
+7 establecido para la solicitud de permisos. El [Superintendente]
+8 ComisionadoSuperintendente podrá prorrogar el período de vigencia de un permiso,
+9 según se disponga por reglamento.
+10 Como requisito indispensable para la renovación o prórroga de cualquier permiso, toda
+11 persona natural o jurídica que posea permiso bajo esta Ley deberá haber satisfecho, ya sea en su
+12 totalidad o mediante un plan de pago vigente y debidamente documentado, toda multa
+13 administrativa o penal impuesta por faltas a esta Ley, a la Ley de Vehículos y Tránsito de Puerto
+14 Rico, o por concepto de deudas de pensión alimentaria referidas por la Administración para el
+15 Sustento de Menores (ASUME). El solicitante deberá presentar evidencia fehaciente de estar
+16 al día en el pago de dichas obligaciones, o de estar cumpliendo con un plan de pago aprobado
+17 por la autoridad correspondiente.
+18 El incumplimiento de este requisito será causa suficiente para denegar la renovación o
+19 prórroga del permiso solicitado, sin perjuicio de otras sanciones administrativas o penales que
+20 puedan corresponder.
+21 El ComisionadoSuperintendente establecerá, mediante reglamento, los mecanismos de
+22 verificación y notificación para asegurar el cumplimiento de esta disposición.”
+
+16
+1 Sección 8.- Se enmienda el Artículo 8 de la Ley Núm. 134 de 28 de junio de
+2 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 8. — Suspensión o revocación del permiso.
+5 El [Superintendente] ComisionadoSuperintendente podrá revocar o suspender el
+6 permiso cuando, a su juicio, la persona a cuyo favor se expidió, o su agente, haya
+7 violado sus términos o cualesquiera de las disposiciones de esta ley o sus reglamentos,
+8 o cuando la forma como dicha persona o su agente o agentes use, venda, almacene,
+9 transporte, o de cualquier forma maneje o disponga de los explosivos, o sustancias que
+10 puedan utilizarse para fabricar explosivos, constituya peligro para la seguridad
+11 pública.”
+12 Sección 95 - Se enmienda el Artículo 9 de la Ley Núm. 134 de 28 de junio de
+13 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+14 que lea como sigue:
+15 “Artículo 9. — Derechos.
+16 El [Superintendente] ComisionadoSuperintendente cobrará los siguientes
+17 derechos [por la cantidad de cinco dólares ($5)] por cada permiso que expida de
+18 acuerdo a las disposiciones de esta ley o sus reglamentos[.]:
+19 (1) Por la expedición de permiso para comprar, usar, manipular y manufacturar explosivos o
+20 sustancias que puedan utilizarse para fabricar explosivos: doscientos (200) dólares.
+21 (2) Por la expedición de permiso para transportar explosivos o sustancias que puedan utilizarse
+22 para fabricar explosivos: cien (100) dólares.
+
+17
+1 (3) Por la expedición de permiso para recibir, almacenar o poseer explosivos o sustancias que
+2 puedan utilizarse para fabricar explosivos: doscientos (200) dólares.
+3 (4) Por la expedición de permisos para importar, exportar y/o vender explosivos o sustancias que
+4 puedan utilizase para fabricar explosivos: doscientos (200) dólares.
+5 (5) Por cada área de almacenamiento adicional: cincuenta (50) dólares.
+6 (6) Por cada agente autorizado: cien (100) dólares.
+7 (7) Casos Especiales:
+8 (a) Corporaciones Públicas: cien (100) dólares.
+9 (b) Instituciones Educativas: cien (100) dólares.
+10 (c) Recargadores de Municiones: cien (100) dólares.
+11 Los derechos recaudados por concepto de la expedición de permisos serán destinados
+12 exclusivamente a las operaciones de supervisión, inspección y fiscalización relacionadas con la
+13 aplicación de esta Ley, incluyendo, pero sin limitarse a la adquisición de equipos, la capacitación
+14 del personal y la realización de inspecciones periódicas a polvorines y otros lugares de
+15 almacenamiento de explosivos.
+16 El ComisionadoSuperintendente queda expresamente autorizado a revisar y ajustar,
+17 mediante reglamento, los derechos aquí establecidos, a los fines de atemperarlos a los costos
+18 administrativos reales asociados a la expedición de permisos, las operaciones de supervisión,
+19 inspección y fiscalización, y cualquier otro gasto inherente a la implementación y cumplimiento
+20 de esta Ley. Dichos ajustes se realizarán conforme a parámetros objetivos y a estudios de costos,
+21 y deberán ser revisados al menos cada tres (3) años o cuando circunstancias extraordinarias así
+22 lo ameriten."
+
+18
+1 Sección 10.- Se enmienda el Artículo 10 de la Ley Núm. 134 de 28 de junio de
+2 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 10. — Venta o traspaso de explosivos o sustancias que puedan
+5 utilizarse para fabricar explosivos; Registro.
+6 Ninguna persona podrá vender, donar, entregar, o en cualquier forma
+7 traspasar la posesión de explosivos o sustancias que puedan utilizarse para fabricar
+8 explosivos a una persona que no tenga permiso expedido de acuerdo a las
+9 disposiciones de esta ley y sus reglamentos.
+10 Toda persona que venda, done, entregue, o en cualquier forma traspase la
+11 posesión de explosivos, o sustancias que puedan utilizarse para fabricar explosivos,
+12 llevará en su oficina principal, o en el sitio de negocios, un diario o libro de registro
+13 donde se hará constar por escrito, en forma clara, un breve relato de cada transacción
+14 o entrega, en el cual se incluirá:
+15 (1) …
+16 …
+17 (7) Cualquier otra información pertinente que el [Superintendente]
+18 ComisionadoSuperintendente estime necesaria para cumplir los propósitos de esta ley,
+19 según se disponga por reglamento.
+20 …”
+
+19
+1 Sección 116.- Se enmienda el Artículo 11 de la Ley Núm. 134 de 28 de junio
+2 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 11. — Inspección, informes.
+5 El diario o libro de registro, exigido por la sección anterior, [podrá ser
+6 inspeccionado] deberá estar disponible en todo momento para inspección por cualquier
+7 oficial debidamente autorizado por el [Superintendente] ComisionadoSuperintendente.
+8 Toda persona que venda, done, entregue o en cualquier forma traspase en Puerto Rico
+9 explosivos, o sustancias que puedan utilizarse para fabricar explosivos, deberá rendir
+10 informes mensuales al [Superintendente] ComisionadoSuperintendente, según éste
+11 disponga por reglamento, de todas y cada una de las transacciones o entregas, en el
+12 cual deberán incluirse todos los datos que aparezcan en el diario o libro de registro.
+13 Todo solicitante de un permiso bajo esta Ley que, sin justa causa, no tenga disponible
+14 el diario o libro de registro para inspección en el momento en que sea requerido por la autoridad
+15 competente, incurrirá en una infracción administrativa y se le impondrá una multa
+16 administrativa de cien (100) dólares por cada ocasión en que se verifique dicha falta.
+17 Asimismo, si durante la inspección se determina que el diario o libro de registro no está
+18 debidamente actualizado y se evidencia que se han recibido, utilizado o descargado explosivos o
+19 sustancias reguladas sin que dichas transacciones estén debidamente anotadas, se impondrá
+20 una multa administrativa de cincuenta (50) dólares por cada deficiencia identificada. La
+21 reincidencia en esta conducta podrá conllevar la suspensión temporal del permiso hasta que se
+22 subsanen las deficiencias y se acredite el cumplimiento total de las obligaciones de registro.
+
+20
+1 Por otra parte, la presentación tardía de informes mensuales en formato digital, prevista
+2 en el Artículo 11 de esta Ley, conllevará la imposición de una multa administrativa de
+3 cincuenta (50) dólares por cada incumplimiento. De igual forma, por la presentación tardía de
+4 documentos para renovación de permisos, regulada en el Artículo 7, se impondrá una multa
+5 administrativa de cincuenta (50) dólares por cada infracción. Las deficiencias identificadas
+6 durante inspecciones de cumplimiento, conforme al Artículo 11, conllevarán una multa
+7 administrativa de cincuenta (50) dólares por cada irregularidad detectada que no sea subsanada
+8 dentro del plazo establecido. La omisión o notificación incompleta del uso de explosivos en
+9 operaciones de demolición se tipifica como infracción grave, por lo que se aplicará una multa
+10 administrativa de quinientos (500) dólares por cada evento no reportado. En los casos en los
+11 que se requiera la expedición de duplicados o modificaciones de los permisos o tarjetas de
+12 identificación o de condiciones de almacenamiento están sujetos a un cargo administrativo de
+13 cincuenta (50) dólares por cada gestión.
+14 La imposición de estas multas administrativas no excluye la aplicación de otras
+15 sanciones civiles, administrativas o penales que correspondan bajo esta Ley y su reglamento.
+16 El ComisionadoSuperintendente establecerá, mediante reglamento, el procedimiento
+17 para la notificación, impugnación y cobro de las multas administrativas, así como los criterios
+18 para evaluar la existencia de justa causa y la gravedad de la infracción.
+19 Los informes requeridos bajo este Artículo se presentarán en formato electrónico y
+20 conforme a los criterios uniformes que establezca el Superintendente mediante reglamento.
+21 Dicho reglamento establecerá, como mínimo, la información que deberá ser reportada, la
+
+21
+1 periodicidad de los informes, los formatos y clasificaciones uniformes aplicables, los mecanismos
+2 para su presentación, validación y conservación, así como las medidas necesarias para
+3 garantizar la integridad, seguridad y confidencialidad de la información recopilada.”
+4 Sección 12.- Se enmienda el Artículo 12 de la Ley Núm. 134 de 28 de junio de
+5 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+6 que lea como sigue:
+7 “Artículo 12. — Importadores, traficantes, distribuidores.
+8 Todo importador, traficante al por mayor, distribuidor o detallista que venda u
+9 ofrezca para la venta en Puerto Rico explosivos, o sustancias que puedan utilizarse
+10 para fabricar explosivos, deberá llevar un diario o libro de registro donde anotará, en
+11 forma clara, un breve relato de cada embarque o cargamento que reciba. El
+12 [Superintendente] ComisionadoSuperintendente establecerá por reglamento los datos
+13 que deberán hacerse constar en dicho diario o libro de registro, y el tiempo durante el
+14 cual deberán conservarse los mismos.
+15 Las disposiciones del artículo 11 de esta ley serán de aplicación a lo aquí
+16 dispuesto. El [Superintendente] ComisionadoSuperintendente, de considerarlo
+17 necesario para lograr los propósitos de esta ley, podrá exigir que todo importador,
+18 traficante al por mayor, distribuidor o detallista que venda u ofrezca para la venta, en
+19 Puerto Rico, explosivos o sustancias que puedan utilizarse para fabricar explosivos
+20 mantenga un inventario perpetuo de los mismos.”
+
+22
+1 Sección 137.- Se enmienda el Artículo 13 de la Ley Núm. 134 de 28 de junio
+2 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 13.- Embalaje y envases.
+5 Excepto en la fábrica, o cuando se hagan estallar por alguna persona autorizada,
+6 ninguna persona poseerá, transportará o almacenará explosivos, a menos que los
+7 mismos estén completamente encerrados o embalados en envases bien cerrados ya
+8 sean de metal, de madera o de fibra, o en algún otro envase aprobado por la comisión
+9 de Comercio Interestatal de los Estados Unidos de América.
+10 Ninguna persona que tenga explosivo en su poder o bajo su dominio permitirá,
+11 bajo ninguna circunstancia, el que granos, [o] partículas o cualquier sustancia con la que
+12 se puedan fabricar explosivos [de éste] quede[n] fuera o en los alrededores del envase.
+13 Cada envase estará debidamente marcado con la identificación del explosivo
+14 que contiene, y su cantidad.”
+15 Sección 14.- Se enmienda el Artículo 14 de la Ley Núm. 134 de 28 de junio de
+16 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+17 que lea como sigue:
+18 “Artículo 14.- Almacenaje.
+19 Excepto cuando se esté transportando o haciendo estallar, o mientras esté bajo
+20 la custodia de un porteador público, en espera de ser transportado o entregado al
+21 consignatario, según se disponga por reglamento, todo explosivo se almacenará en
+
+23
+1 polvorines de acuerdo a lo dispuesto en esta ley y sus reglamentos. El
+2 [Superintendente] ComisionadoSuperintendente reglamentará todo lo relativo al
+3 almacenaje de las sustancias que pueden utilizarse para fabricar explosivos.”
+4 Sección 15 8.- Se enmienda el Artículo 16 de la Ley Núm. 134 de 28 de junio
+5 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+6 que lea como sigue:
+7 “Artículo 16.- Polvorines, lugares de almacenamiento, reglamentación.
+8 El [Superintendente] ComisionadoSuperintendente establecerá, por reglamento,
+9 todo lo relativo a la construcción, localización, permiso y precauciones a tomarse en
+10 los alrededores de polvorines o lugares de almacenamiento.
+11 Ninguna persona podrá almacenar o guardar explosivos o fulminantes o
+12 detonadores en polvorines o lugares de almacenamiento que no hayan sido
+13 inspeccionados debidamente, y para los cuales no se haya expedido permiso por el
+14 [Superintendente] ComisionadoSuperintendente.”
+15 Sección 16.- Se enmienda el Artículo 17 de la Ley Núm. 134 de 28 de junio de
+16 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+17 que lea como sigue:
+18 “Artículo 17.- Transportación.
+19 El [Superintendente] ComisionadoSuperintendente, tomando en consideración
+20 los propósitos de la ley, reglamentará todo lo relativo a la transportación de
+21 explosivos, y sustancias que puedan utilizarse para fabricar explosivos, y detonadores
+
+24
+1 o fulminantes. El [Superintendente] ComisionadoSuperintendente podrá eximir a los
+2 porteadores públicos debidamente autorizados para transportar explosivos, o
+3 sustancias que puedan utilizarse para fabricar explosivos, de las disposiciones de los
+4 artículos 10 y 11 de esta ley.”
+5 Sección 179.- Se enmienda el Artículo 18 de la Ley Núm. 134 de 28 de junio
+6 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+7 que lea como sigue:
+8 “Artículo 18.- Abandono de explosivos.
+9 Ninguna persona abandonará o dispondrá de explosivos o sustancias que se
+10 puedan utilizar para fabricar explosivos de forma tal que constituya peligro o amenaza
+11 para la seguridad pública. Toda persona que tenga en su poder o bajo su dominio
+12 explosivos o sustancias que pueden utilizarse para fabricar explosivos, y que no tenga
+13 uso para éstos, deberá entregarlos a cualquier persona debidamente autorizada para
+14 recibirlos, o destruirlos en forma segura, según se disponga por reglamento.
+15 Toda persona natural o jurídica que infrinja cualquiera de las disposiciones de este
+16 artículo estará sujeta a la imposición de una multa administrativa no menor de quinientos
+17 (500) dólares ni mayor de cinco mil (5,000) dólares por cada infracción, según la gravedad de
+18 la conducta, el riesgo generado y la reincidencia, sin perjuicio de otras sanciones penales o
+19 administrativas que correspondan bajo esta Ley o sus reglamentos. El
+20 ComisionadoSuperintendente podrá establecer, mediante reglamento, los criterios específicos
+21 para la determinación del monto de la multa, incluyendo atenuantes y agravantes, y los
+22 procedimientos para su notificación, impugnación y cobro.”
+
+25
+1 Sección 1810.- Se enmienda el Artículo 19 de la Ley Núm. 134 de 28 de junio
+2 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 19.- Robo o pérdida de explosivos.
+5 Todo robo o pérdida de explosivos o sustancias que puedan utilizarse para
+6 fabricar explosivos será informado inmediatamente [a] al Negociado de a la Policía de
+7 Puerto Rico por la persona o personas a cuyo cargo o dominio estén los explosivos o
+8 sustancias que se puedan utilizar para fabricar explosivos.
+9 El incumplimiento de esta obligación constituirá un delito menos grave cuando la
+10 pérdida o robo involucre hasta dos (2) reactivos o sustancias reguladas. En estos casos, la
+11 persona responsable será sancionada con una multa no menor de quinientos (500) dólares ni
+12 mayor de mil (1,000) dólares por cada reactivo o sustancia no informada, además de cualquier
+13 otra sanción administrativa que corresponda.
+14 No obstante, cuando la pérdida o robo involucre más de dos (2) reactivos o sustancias
+15 reguladas, la omisión de informar constituirá un delito grave, sancionable con pena de reclusión
+16 por un término fijo de tres (3) años, sin perjuicio de la imposición de una multa no menor de
+17 cinco mil (5,000) dólares ni mayor de diez mil (10,000) dólares por cada reactivo o sustancia
+18 no informada.
+19 El ComisionadoSuperintendente, mediante reglamento, establecerá los criterios para
+20 determinar el riesgo público y los procedimientos para la notificación voluntaria en estos
+21 casos.”
+
+26
+1 Sección 1911.- Se añade un nuevo Artículo 19A a la Ley Núm. 134 de 28 de
+2 junio de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto
+3 Rico”, para que lea como sigue:
+4 “19A. – Negligencia en la custodia y pérdida de explosivos.
+5 Toda persona natural o jurídica a cargo de la custodia, almacenamiento, transportación
+6 o manejo de explosivos o sustancias reguladas que, por acción u omisión negligente, cause la
+7 pérdida, extravío o robo de dichos materiales, incurrirá en una infracción administrativa.
+8 La negligencia se presumirá cuando la investigación policial o administrativa determine
+9 que no se siguieron los protocolos mínimos de seguridad, almacenamiento, inventario o reporte
+10 establecidos por la ley, reglamento o las guías del ComisionadoSuperintendente.
+11 La persona responsable será sancionada con una multa administrativa de no menos de
+12 mil (1,000) dólares ni mayor de veinte mil (20,000) dólares, según la gravedad y las
+13 circunstancias del caso, sin perjuicio de las responsabilidades penales aplicables si de la
+14 negligencia resultare daño a personas, propiedad pública o privada, o amenaza a la seguridad
+15 pública.
+16 En caso de reincidencia, la multa podrá duplicarse y el ComisionadoSuperintendente
+17 podrá revocar o suspender los permisos correspondientes.”
+18 Sección 2012.- Se enmienda el Artículo 20 de la Ley Núm. 134 de 28 de junio
+19 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+20 que lea como sigue:
+21 “Artículo 20.- Entrada a lugares que contengan explosivos.
+
+27
+1 Ninguna persona [excepto el dueño, su agente, personas autorizadas por
+2 éstos, o el Superintendente, entrará] estará autorizada a entrar a una fábrica, polvorín,
+3 almacén o vehículo que contenga explosivos, a menos que posea el permiso de
+4 explosivos.”
+5 Sección 2113.- Se enmienda el Artículo 22 de la Ley Núm. 134 de 28 de junio
+6 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+7 que lea como sigue:
+8 “Artículo 22.-Uso de armas de fuego.
+9 Ninguna persona disparará armas de fuego a una distancia menor de 500 pies
+10 de un polvorín, almacén o fábrica, o en dirección o apuntando a alguna de dichas
+11 edificaciones.”
+12 Sección 2214.- Se enmienda el Artículo 23 de la Ley Núm. 134 de 28 de junio
+13 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+14 que lea como sigue:
+15 “Artículo 23.- Reconsideración y revisión.
+16 Toda persona perjudicada por alguna orden o decisión emitida por el
+17 [Superintendente] ComisionadoSuperintendente al amparo de las disposiciones de este
+18 capítulo o sus reglamentos, y toda persona perjudicada por alguna ocupación o
+19 confiscación realizada por el Superintendente podrá solicitar reconsideración ante el
+20 [Superintendente] ComisionadoSuperintentende dentro de los [10] quince (15) días
+21 contados a partir del recibo de la notificación de la decisión u orden, o de la ocupación
+22 o confiscación. El [Superintendente] ComisionadoSuperintendente establecerá, por
+
+28
+1 reglamento, la forma como habrá de conducirse dicha vista de reconsideración,
+2 concediéndole a la persona que la solicite el derecho a asistencia de abogado, a
+3 presentar y contrainterrogar testigos, y a presentar evidencia. Toda persona que no
+4 esté conforme con la decisión emitida por el [Superintendente]
+5 ComisionadoSuperintendente, después de celebrada la vista, o a quien se le deniegue la
+6 misma, podrá solicitar revisión del Tribunal de Primera Instancia, el cual podrá, en el
+7 uso de su discreción, conceder o denegar la misma. La petición de revisión deberá
+8 radicarse dentro de un término de 30 días, contados a partir del recibo de la
+9 notificación de la decisión del Superintendente. Una copia de dicha petición será
+10 notificada al [Superintendente] ComisionadoSuperintendente, el que certificará y
+11 radicará en el Tribunal copia del expediente del caso.
+12 La radicación de la solicitud de reconsideración o revisión no suspenderá los
+13 efectos de la orden, decisión, ocupación o confiscación impugnada.”
+14 Sección 23.- Se enmienda el Artículo 24 de la Ley Núm. 134 de 28 de junio de
+15 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+16 que lea como sigue:
+17 “Artículo 24.- Administración y reglamentación.
+18 El [Superintendente] ComisionadoSuperintendente administrará las
+19 disposiciones de este capítulo y promulgará las reglas y reglamentos que sean
+20 necesarios para ejecutar sus disposiciones, incluyendo aquella reglamentación que sea
+21 necesaria para salvaguardar la seguridad pública, y para evitar que las sustancias
+
+29
+1 reguladas por este capítulo sean utilizadas para propósitos diferentes a los
+2 autorizados.
+3 En el uso de su discreción, el [Superintendente] Superintendente, por
+4 reglamento, podrá eximir de cualesquiera de las disposiciones de este capítulo o sus
+5 reglamentos, a cualquier sector de la industria o comercio, cuando el cumplimiento de
+6 tales disposiciones por dicho sector de la industria o comercio no sea necesario para
+7 lograr los propósitos de esta ley.”
+8 Sección 24.- Se enmienda el Artículo 25 de la Ley Núm. 134 de 28 de junio de
+9 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+10 que lea como sigue:
+11 “Artículo 25.- Poder de investigación.
+12 Con el objetivo de administrar y de velar por el cumplimiento de las
+13 disposiciones de este capítulo y sus reglamentos, se faculta al [Superintendente]
+14 ComisionadoSuperintendente para realizar las investigaciones que estime convenientes;
+15 con este propósito, podrá examinar testigos, y expedir citaciones requiriendo la
+16 comparecencia de testigos y la presentación de documentos, libros, papeles o
+17 cualquier otra propiedad tangible que contenga evidencia relevante.
+18 Si alguna citación expedida de acuerdo a las disposiciones de este capítulo no
+19 fuere cumplida, el [Superintendente] ComisionadoSuperintendente podrá comparecer
+20 ante el Tribunal de Primera Instancia de Puerto Rico y solicitar se ordene el
+21 cumplimiento de la citación. El Tribunal de Primera Instancia dará preferencia al curso
+22 y despacho de dicha petición, y podrá dictar órdenes haciendo obligatoria la
+
+30
+1 comparecencia de testigos o presentación de los documentos o evidencia requeridos
+2 previamente por el Superintendente. El Tribunal de Primera Instancia tendrá facultad
+3 para castigar por desacato la desobediencia de esas órdenes.”
+4 Sección 2515.- Se enmienda el Artículo 26 de la Ley Núm. 134 de 28 de junio
+5 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+6 que lea como sigue:
+7 “Artículo 26.- Penalidad por uso ilegal. (25 L.P.R.A. sec. 586)
+8 Toda persona que use explosivos o cualquier sustancia que pueda utilizarse
+9 para fabricar explosivos, con el propósito ilegal de hacer daño corporal, o de
+10 aterrorizar a cualquier persona, o para hacer daño o destruir alguna propiedad, o para
+11 [hacer] causar daño [a la misma] en cualquier forma, o que los utilice para cualquier
+12 propósito ajeno al autorizado expresamente en el permiso correspondiente, será culpable de
+13 delito grave [y convicta que fuere será castigada con pena de delito grave] de
+14 segundo grado.
+15 A los efectos de este artículo, se considerará propósito ajeno al autorizado todo uso,
+16 manejo, transferencia, disposición o manipulación de explosivos o sustancias reguladas que no
+17 esté expresamente contemplado en el permiso emitido por la autoridad competente, incluyendo,
+18 pero sin limitarse a la utilización en actividades, lugares, horarios o personas no autorizadas, o
+19 para fines distintos a los declarados en la solicitud y documentación oficial.”
+20 Sección 2616.- Se enmienda el Artículo 27 de la Ley Núm. 134 de 28 de junio
+21 de 1969, según enmendada, conocida como “Ley de Explosivos de Puerto Rico”, para
+22 que lea como sigue:
+
+31
+1 “Artículo 27.- Penalidad por posesión con propósitos ilegales.
+2 Toda persona que tenga en su poder algún explosivo, sustancia que pueda
+3 utilizarse para fabricar explosivo, o cualquier objeto que pueda utilizarse para estallar
+4 o para fabricar explosivos o bombas, [tal como] incluyendo, pero sin limitarse a mecha,
+5 batería, reloj, ácido, fulminante o detonador, o alguno otro que sirva para propósitos
+6 análogos, con la intención de usarlo para hacer daño corporal o de aterrorizar a
+7 cualquier persona, o de hacer daño o destruir cualquier propiedad o de hacer daño a
+8 la misma en cualquier forma, incurrirá en delito grave de tercer grado.”
+9 Sección 2717.- Reglamentación.
+10 El Secretario del Departamento de Seguridad Pública (DSP) y el
+11 Comisionado del Negociado Superintendente de la Policía de Puerto Rico (NPPR)
+12 quedan expresamente autorizados y facultados para adoptar, promulgar, enmendar
+13 y derogar los reglamentos necesarios para implementar las disposiciones contenidas
+14 en esta Ley. Dichos reglamentos deberán ser adoptados conforme a las disposiciones
+15 de la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
+16 Administrativo Uniforme del Gobierno de Puerto Rico”.
+17 El reglamento deberá establecer estándares uniformes para la recopilación, clasificación,
+18 validación, conservación e intercambio de la información requerida por esta Ley. Asimismo,
+19 establecerá los protocolos necesarios para garantizar la seguridad, confidencialidad y, cuando
+20 corresponda, anonimización de los datos; los mecanismos de intercambio de información entre
+21 las entidades gubernamentales pertinentes; y los criterios para la producción de estadísticas
+22 agregadas que permitan evaluar la implantación, cumplimiento y efectividad de esta Ley.
+
+32
+1 Asimismo, cualquier normativa aplicable que esté vigente al momento de la
+2 aprobación de esta Ley deberá ser modificada o enmendada, en la medida que sea
+3 necesario, para garantizar el cumplimiento con los propósitos y objetivos establecidos
+4 en esta Ley. Para lo cual, el Secretario del Departamento de Seguridad Pública (DSP)
+5 y el Comisionado del Negociado Superintendente de la Policía de Puerto Rico (NPPR)
+6 tendrán un término máximo de ciento ochenta (180) días a partir de la aprobación de
+7 esta Ley para adoptar los reglamentos correspondientes.
+8 Sección 2818.- Cláusula de Supremacía.
+9 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición de
+10 ley que no estuviera en armonía con lo aquí establecido y que no haya sido derogada.
+11 Todo el Gobierno de Puerto Rico deberá atemperar sus reglamentos y normas
+12 administrativas para que cumplan con las disposiciones de esta Ley.
+13 Sección 2919.- Cláusula de Separabilidad.
+14 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+15 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta
+16 Ley fuera anulada o declarada inconstitucional, la resolución dictamen o sentencia a
+17 tal efecto de dicha sentencia quedará limitada a la cláusula, párrafo, subpárrafo,
+18 oración, palabra, letra, artículo, disposición, sección, subsección, título, capítulo,
+19 subcapítulo, acápite o parte de la misma que así hubiere sido anulada o declarada
+20 inconstitucional. Si la aplicación a una persona o a una circunstancia de cualquier
+21 cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo, disposición, sección,
+22 subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley fuera invalidada
+
+33
+1 o declarada inconstitucional, la resolución dictamen o sentencia a tal efecto dictada no
+2 afectará ni invalidará la aplicación del remanente de esta Ley a aquellas personas o
+3 circunstancias en las que se pueda aplicar válidamente. Es la voluntad expresa e
+4 inequívoca de esta Asamblea Legislativa que los tribunales hagan cumplir las
+5 disposiciones y la aplicación de esta Ley en la mayor medida posible, aunque se deje
+6 sin efecto, anule, invalide, perjudique o declare inconstitucional alguna de sus partes
+7 o, aunque se deje sin efecto, invalide o declare inconstitucional su aplicación a alguna
+8 persona o circunstancia.
+9 Sección 3020.- Vigencia.
+10 Esta Ley comenzará a regir inmediatamente después de su aprobación.

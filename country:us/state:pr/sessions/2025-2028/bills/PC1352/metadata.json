@@ -585,7 +585,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-07T16:35:14Z",
-    "text_extraction_latest_update": "2026-11-27T20:25:43.782118Z",
+    "text_extraction_latest_update": "2026-12-07T16:43:26.148805Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-09-17T11:15:22.288315Z"

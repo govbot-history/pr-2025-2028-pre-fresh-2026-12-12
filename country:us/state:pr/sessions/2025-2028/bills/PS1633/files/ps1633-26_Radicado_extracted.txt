@@ -1,0 +1,185 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1633
+11 de noviembre de 2026
+Presentado por la señora Álvarez Conde (Por Petición)
+Referido a
+LEY
+Para enmendar la Sección 3 de la Ley Núm. 2 de 17 de octubre de 1961, según enmendada,
+conocida como “Ley de Procedimiento Sumario de Reclamaciones Laborales”, a los
+fines de aclarar que el descubrimiento de prueba incluye la producción de
+documentos y que dicho mecanismo podrá utilizarse conjuntamente con un
+interrogatorio o una deposición a la otra parte, sin autorización judicial previa ni
+demostración de circunstancias excepcionales; y precisar que cursar a la otra parte
+interrogatorios, requerimientos de producción de documentos o deposiciones
+adicionales requerirá autorización judicial, previa determinación de circunstancias
+excepcionales que lo justifiquen; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Ley Núm. 2 de 17 de octubre de 1961, según enmendada, conocida como “Ley de
+Procedimiento Sumario de Reclamaciones Laborales” (en adelante, “Ley 2”), tiene como
+finalidad facilitar la pronta consideración y adjudicación de las reclamaciones de los
+obreros y empleados contra sus patronos relacionadas con salarios, beneficios y otros
+derechos laborales, de manera que puedan vindicar sus derechos oportunamente y
+proteger su subsistencia. En cuanto sus normas procesales, las Reglas de Procedimiento
+Civil aplican en todo aquello que no esté en conflicto con las disposiciones específicas de
+esta o con su carácter sumario.
+
+2
+Para adelantar tales propósitos, la Ley 2 limita los mecanismos de descubrimiento de
+prueba que las partes pueden utilizar y establece las circunstancias en que requieren
+autorización judicial. El Tribunal Supremo ha señalado que estas limitaciones procuran
+evitar que los mecanismos procesales desvirtúen el carácter sumario y de rápida
+resolución que distingue este procedimiento.
+En particular, la Sección 3 de la Ley 2 establece que ninguna de las partes podrá
+someter más de un interrogatorio o una deposición, ni utilizar uno de estos mecanismos
+después de haber empleado el otro, salvo que medien circunstancias excepcionales que,
+a juicio del tribunal, justifiquen su autorización. Así, cada parte debe optar entre un
+interrogatorio o una deposición a la otra parte, salvo la excepción mencionada. Sin
+embargo, esta disposición omite de su enumeración el mecanismo de producción de
+documentos.
+En contraste, la Regla 31 de Procedimiento Civil dispone que la producción de
+documentos constituye un mecanismo distinto del interrogatorio y de la deposición,
+aunque la Regla 27.2 reconoce expresamente que la notificación de una deposición a una
+parte puede ir acompañada de un requerimiento de producción de documentos al
+amparo de la Regla 31. Las Reglas, en cambio, no contienen una disposición análoga para
+el interrogatorio.
+El silencio de la Ley 2 en cuanto a la producción de documentos como parte del
+descubrimiento de prueba, permite interpretar que combinar la producción documental
+con cualquiera de los otros dos mecanismos expresamente reconocidos constituye una
+acumulación no autorizada. Aunque en la práctica es frecuente utilizar estos mecanismos
+conjuntamente y en muchas ocasiones los tribunales así lo han permitido, el Tribunal de
+Apelaciones se ha expresado en más de una ocasión en contra de su compatibilidad con
+las limitaciones de la Ley 2. En Izquierdo y otra v. Oriental Bank, KLCE201501068,
+resuelto el 30 de marzo de 2016, el foro apelativo revocó una orden que requería contestar
+un interrogatorio y un requerimiento de producción de documentos cursados por la
+misma parte, al concluir que se trataba de dos mecanismos independientes cuya
+
+3
+acumulación la Sección 3 no autoriza. En Luciano Rodríguez v. Compañía Cervecera de
+Puerto Rico, KLCE202100093, resuelto el 26 de febrero de 2021, el foro apelativo expresó
+que combinar una deposición con un requerimiento de producción de documentos
+constituía una acumulación impermisible de mecanismos de descubrimiento. También
+censuró la combinación de interrogatorios y producción de documentos. Si bien
+reconoció que los mecanismos empleados no constituían la controversia ante su
+consideración, sus expresiones evidencian la interpretación restrictiva que puede
+atribuirse al texto vigente.
+El Tribunal Supremo de Puerto Rico no ha resuelto directamente si la utilización de
+un requerimiento de producción de documentos conjuntamente con un interrogatorio o
+una deposición viola las limitaciones impuestas por la Sección 3. Ante la ambigüedad del
+texto y la ausencia de un pronunciamiento de nuestro más Alto Foro que resuelva esta
+controversia, corresponde a la Asamblea Legislativa aclarar el alcance de la disposición
+y brindar certeza a las partes y a los foros judiciales.
+Esta aclaración responde a la función esencial que cumple la producción de
+documentos en las controversias laborales. Los registros de asistencia, comprobantes de
+pago, comunicaciones y otros documentos pertinentes permiten a un empleado
+corroborar, contextualizar o refutar las respuestas ofrecidas en un interrogatorio o una
+deposición. De igual forma, un patrono podría requerir al empleado documentos
+distintos de aquellos que la ley le exige conservar, cuando resulten pertinentes y
+necesarios para sustentar sus defensas. En numerosas ocasiones, esta documentación
+resulta indispensable para precisar los hechos y evaluar el fundamento de las
+reclamaciones y defensas, lo que justifica reconocer expresamente su disponibilidad para
+ambas partes como complemento del interrogatorio o de la deposición.
+Por ello, el carácter limitado del descubrimiento de prueba en la Ley 2 debe ser
+compatible con una oportunidad adecuada para que empleados y patronos obtengan la
+documentación pertinente para presentar sus planteamientos. Exigir autorización
+judicial previa y demostrar circunstancias excepcionales por el solo hecho de utilizar
+
+4
+conjuntamente estos mecanismos puede dificultar el esclarecimiento de los hechos y
+generar controversias incidentales y retrasos contrarios a la finalidad expedita de la Ley
+2.
+En consecuencia, esta Ley enmienda la Sección 3 para aclarar que el descubrimiento
+de prueba incluye la producción de documentos, que podrá utilizarse conjuntamente con
+un interrogatorio o una deposición a la otra parte, sin autorización judicial previa ni
+demostración de circunstancias excepcionales. Asimismo, precisa que cursar a la otra
+parte interrogatorios, requerimientos de producción de documentos o deposiciones
+adicionales requerirá autorización judicial, previa determinación de circunstancias
+excepcionales que lo justifiquen, y preserva la norma vigente sobre la deposición de
+testigos. Esta limitación no impedirá exigir el cumplimiento del descubrimiento
+previamente cursado ni afectará el deber de actualizar, corregir o enmendar las
+respuestas. De esta manera, se facilita la adjudicación informada y oportuna de las
+reclamaciones laborales, preservando el carácter sumario del procedimiento.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Se enmienda la Sección 3 de la Ley Núm. 2 de 17 de octubre de 1961,
+2 según enmendada, para que lea como sigue:
+3 “Sección 3.
+4 El secretario del tribunal notificará a la parte querellada con copia de la querella,
+5 apercibiéndole que deberá radicar su contestación por escrito, con constancia de haber
+6 servido copia de la misma al abogado de la parte querellante o a ésta si hubiere
+7 comparecido por derecho propio, dentro de diez (10) días después de la notificación, si
+8 ésta se hiciere en el distrito judicial en que se promueve la acción, y dentro de quince (15)
+9 días en los demás casos, y apercibiéndole, además, que si así no lo hiciere, se dictará
+10 sentencia en su contra, concediendo el remedio solicitado, sin más citarle ni oírle.
+
+5
+1 Solamente a moción de la parte querellada, la cual deberá notificarse al abogado de la
+2 parte querellante o a ésta si compareciere por derecho propio, en que se expongan bajo
+3 juramento los motivos que para ello tuviere la parte querellada, podrá el juez, si de la faz
+4 de la moción encontrara causa justificada, prorrogar el término para contestar. En ningún
+5 otro caso tendrá jurisdicción el tribunal para conceder esa prórroga.
+6 …
+7 …
+8
+9 En los casos que se tramiten con arreglo a esta ley, se aplicarán las Reglas de
+10 Procedimiento Civil en todo aquello que no esté en conflicto con las disposiciones
+11 específicas de las mismas o con el carácter sumario del procedimiento establecido por
+12 esta ley; Disponiéndose, en relación con los medios de descubrimiento anteriores al juicio
+13 autorizados por las Reglas de Procedimiento Civil, que la parte querellada no podrá
+14 usarlos para obtener información que debe figurar en las constancias, nóminas, listas de
+15 jornales y demás récords que los patronos vienen obligados a conservar en virtud de las
+16 disposiciones de la Ley de Salario Mínimo y los reglamentos promulgados al amparo de
+17 las mismas, excepto cualquier declaración prestada o documento sometido por la parte
+18 querellante en cualquier acción judicial[; y que ninguna de las partes podrá someter más
+19 de un interrogatorio o deposición ni podrá tomar una deposición a la otra parte
+20 después que le haya sometido un interrogatorio, ni someterle un interrogatorio
+21 después que le haya tomado una deposición, excepto que medien circunstancias
+
+6
+1 excepcionales que a juicio del tribunal justifiquen la concesión de otro interrogatorio
+2 u otra deposición]. En los procedimientos al amparo de esta ley, cada parte podrá utilizar un
+3 solo interrogatorio o una sola deposición a la otra parte, a su elección. Cualquiera de estos dos
+4 mecanismos podrá utilizarse conjuntamente con un requerimiento de producción de documentos,
+5 sin necesidad de autorización judicial previa ni de demostrar circunstancias excepcionales. Para
+6 cursar a la otra parte un interrogatorio o un requerimiento de producción de documentos adicional,
+7 o para tomarle una deposición adicional, la parte interesada deberá obtener autorización judicial,
+8 previa determinación del tribunal de que median circunstancias excepcionales que lo justifiquen.
+9 No se permitirá la toma de deposición a los testigos sin la autorización del tribunal, previa
+10 determinación de la necesidad de utilizar dicho procedimiento. Esta limitación no impedirá
+11 exigir el cumplimiento de una solicitud de descubrimiento previamente cursada ni relevará a las
+12 partes de su deber de actualizar, corregir o enmendar sus respuestas conforme a las Reglas de
+13 Procedimiento Civil. Lo aquí dispuesto estará sujeto a las demás limitaciones establecidas en esta
+14 ley y no menoscabará la facultad del tribunal para atender objeciones, emitir órdenes protectoras
+15 y limitar el alcance del descubrimiento de prueba conforme a las Reglas de Procedimiento Civil, en
+16 cuanto sean compatibles con el carácter sumario del procedimiento.
+17 La información obtenida por el Secretario del Trabajo y Recursos Humanos o por sus
+18 agentes debidamente autorizados en el curso de las investigaciones practicadas en el
+19 ejercicio de las facultades concedidas en la Ley de Salario Mínimo y en la Ley Orgánica
+20 del Departamento de Trabajo será de carácter privilegiado y confidencial y sólo podrá ser
+21 divulgada mediante la autorización del Secretario del Trabajo y Recursos Humanos.
+
+7
+1 En ningún caso que se tramite al amparo de esta ley podrá contrademandarse o
+2 reconvenirse al obrero o empleado querellante por concepto alguno.”
+3 Artículo 2.- Separabilidad
+4 Si alguna parte de esta Ley fuera anulada o declarada inconstitucional, la resolución,
+5 dictamen o sentencia dictada al respecto no afectará, perjudicará ni invalidará el resto de
+6 la Ley. El efecto de dicha sentencia se limitará únicamente a la parte específica que haya
+7 sido anulada o declarada inconstitucional.
+8 Artículo 3.- Aplicabilidad
+9 Las disposiciones de esta Ley aplicarán a los procedimientos que se presenten a
+10 partir de su vigencia y a aquellos procedimientos pendientes en los que no haya vencido
+11 el término para concluir el descubrimiento de prueba. Nada de lo aquí dispuesto se
+12 interpretará como fundamento para reabrir un descubrimiento de prueba que haya
+13 concluido antes de la vigencia de esta Ley.
+14 Artículo 4.- Vigencia
+15 Esta Ley entrará en vigor inmediatamente después de su aprobación.

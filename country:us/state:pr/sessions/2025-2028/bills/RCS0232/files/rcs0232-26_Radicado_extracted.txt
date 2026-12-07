@@ -1,0 +1,207 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. C. del S. 232
+10 de noviembre de 2026
+Presentada por la señora Álvarez Conde
+Referida a la Comisión
+RESOLUCIÓN CONJUNTA
+Para ordenar a la Autoridad de Energía Eléctrica y a LUMA Energy, o a cualquier
+entidad que opere el sistema de transmisión y distribución eléctrica, que habilite en
+la aplicación móvil y el portal cibernético de servicio al cliente una herramienta
+gratuita para consultar el consumo de energía eléctrica en kilovatios hora por día,
+semana y mes; requerir la identificación de datos reales, estimados o no disponibles;
+disponer la presentación de una plan de implantación y de informes de
+cumplimiento; ordenar la supervisión del Negociado de Energía de Puerto Rico; y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El servicio de energía eléctrica es indispensable para las familias, los comercios
+y las instituciones de Puerto Rico. Sin embargo, el costo de la electricidad representa
+una carga significativa para los consumidores, quienes muchas veces conocen la
+cantidad acumulada de su consumo cuando reciben la factura al finalizar el período de
+facturación. Contar con información más frecuente y accesible permitiría a los clientes
+observar sus patrones de consumo, comparar períodos y tomar decisiones informadas
+para administrar mejor el uso de electricidad en sus hogares o negocios.
+
+2
+Un consumidor podría comparar el consumo total de la vivienda durante días en
+que utilizó con mayor frecuencia ciertos enseres como el acondicionador de aire, la
+secadora u otros equipos. Aunque esa comparación no constituye una medición exacta
+del consumo individual de cada enser, sí puede ayudarle a reconocer cambios en sus
+hábitos y a identificar situaciones que ameriten una revisión. La Ley 17-2019, según
+enmendada, reconoció la importancia de que los consumidores cuenten con una
+plataforma para examinar su historial de consumo, verificar patrones de uso y acceder a
+información relacionada con su factura. La aplicación y el portal Mi LUMA ofrecen
+acceso a información e historial de consumo; sin embargo, es necesario adelantar
+herramientas que permitan consultar esa información con mayor frecuencia cuando la
+tecnología de medición lo permita.
+La modernización de los contadores y de la infraestructura de medición debe
+traducirse en beneficios concretos para el consumidor. La información recopilada sobre
+el consumo eléctrico no debe servir únicamente para producir una factura; también
+debe estar disponible para que cada cliente pueda comprender y administrar su propio
+consumo.
+Al mismo tiempo, la Asamblea Legislativa reconoce que la capacidad de los
+contadores y sistemas de comunicación puede variar. Por ello, la implantación de esta
+Resolución Conjunta requiere un plan que identifique los clientes que ya cuentan con
+capacidad para recibir datos diarios, los recursos necesarios y el calendario para
+ampliar el acceso.
+RESUÉLVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. –Herramienta de consulta de consumo.
+2 Se ordena a la autoridad de Energía Eléctrica de Puerto Rico, en a adelante la
+3 “Autoridad “, y a LUMA Energy, o a cualquier entidad sucesora responsable de la
+4 operación del sistema de transmisión y distribución y del servicio al cliente, en adelante
+5 el “Operador”, a desarrollar y habilitar, sin costo adicional específico para el cliente una
+
+3
+1 herramienta de consulta de consumo eléctrico en la aplicación móvil Mi LUMA y en
+2 portal de Internet o en las plataformas que la sustituyan.
+3 La herramienta deberá permitir a cada cliente autorizado consultar, en
+4 kilovatios-hora (kWh), el consumo registrado en su cuenta por día, semana y mes,
+5 sujeto a la disponibilidad y capacidad de los contadores y sistemas de comunicación
+6 correspondientes. La herramienta estará disponible para clientes residenciales y
+7 comerciales y para las demás clases de clientes cuya información pueda integrarse a la
+8 plataforma.
+9 Sección 2. – Contenido mínimo de la herramienta.
+10 La herramienta deberá presentar, como mínimo:
+11 a) El consumo diario de cada día completado para el cual exista información
+12 válida.
+13 b) El consumo semanal, identificando las fechas que comprende casa semana.
+14 c) El consumo mensual distinguiendo entre mes calendario y periodo de
+15 facturación cuando estos no coincidan.
+16 d) El consumo acumulado disponible del periodo de facturación en curso y la
+17 fecha de la última actualización.
+18 e) Una comparación con periodos anteriores equivalente, cuando existe
+19 información suficiente.
+20 f) Una gráfica o presentación visual sencilla que permita identificar aumentos o
+21 disminuciones en el consumo total de la cuenta.
+
+4
+1 g) La identificación clara de si los datos son medidos, estimados, incompletos o
+2 no disponibles. Los datos estimados no podrán presentarse como lecturas
+3 reales.
+4 h) Una explicación accesible de que significa un kilovatio-hora y cómo utilizar la
+5 información para observar patrones de consumo.
+6 i) Una advertencia clara de que el consumo mostrado corresponde a la cuenta o
+7 al punto de medición y que, por sí solo, no identifica el consumo individual
+8 de cada enser.
+9 j) Para cuentas con medición neta, cuando el contador y los sistemas dispongan
+10 de los datos necesarios, la identificación separada de la energía importada de
+11 la red y la energía exportada a esta. La plataforma explicará que el contador
+12 de la red no necesariamente mide toda la producción o el autoconsumo del
+13 sistema de energía solar.
+14 k) La opción de descargar la información disponible en un formato de uso
+15 común, incluyendo una tabla o archivo compatible con hojas de cálculo.
+16 La herramienta se ofrecerá en español e inglés, y se diseñará de manera accesible
+17 para personas con diversidad funcional, conforme a las normas establecidas.
+18 Sección 3. – Frecuencia de actualización.
+19 Para los clientes cuyos contadores y sistemas permitan recopilar y transmitir datos
+20 diarios, el Operador actualizará la información correspondiente a cada día completado
+21 dentro de un término máximo de cuarenta y ocho (48) horas después del cierre de dicho
+22 día. Cuando ocurra una interrupción de comunicación, fallo técnico u otra circunstancia
+
+5
+1 que impida cumplir con ese término, la plataforma deberá indicar que la información
+2 está incompleta o pendiente de actualización. Una vez recuperados los datos, estos se
+3 incorporarán y se identificarán las correcciones realizadas. Los períodos semanales y
+4 mensuales se calcularán utilizando los datos diarios disponibles y deberán identificar
+5 cualquier información faltante o estimada.
+6 Sección 4.- Plan de implantación.
+7 Dentro de los noventa (90) días calendario siguientes a la aprobación de esta
+8 Resolución Conjunta, la Autoridad y el Operador presentarán al Negociado de Energía
+9 de Puerto Rico, en adelante el “Negociado”, y a las comisiones legislativas con
+10 jurisdicción sobre asuntos energéticos, un plan de implantación que incluya:
+11 1. Las funciones de consumo que ya están disponibles en la aplicación y el portal, y
+12 las que deben desarrollarse.
+13 2. El número y porcentaje de clientes cuyos contadores y sistemas actualmente
+14 permiten obtener datos diarios utilizables.
+15 3. Los cambios tecnológicos, de comunicación y de facturación necesarios.
+16 4. Un calendario por etapas, con fechas y metas medibles para habilitar la
+17 herramienta.
+18 5. El costo estimado de desarrollo, operación y mantenimiento, las fuentes de
+19 financiamiento propuestas y la identificación de cualquier costo ya incluido en
+20 proyectos o presupuestos existentes.
+21 6. Las medidas de privacidad, seguridad de la información y control de acceso.
+
+6
+1 7. El plan para clientes cuyos contadores aún no permitan registrar o transmitir
+2 datos diarios.
+3 8. Los mecanismos alternos de acceso para clientes que no utilicen la aplicación o el
+4 portal.
+5 9. Las medidas para validar la exactitud de los datos y atender reclamaciones por
+6 discrepancias.
+7 Sección 5. – Términos de implantación.
+8 La Autoridad y el Operador deberán:
+9 (a) Habilitar las funciones requeridas para los clientes cuyos contadores y sistemas
+10 ya permitan obtener y transmitir los datos necesarios dentro de los ciento ochenta (180)
+11 días calendario siguientes a la aprobación de esta Resolución Conjunta.
+12 (b) Para los demás clientes, incluir en el plan de implantación un calendario para
+13 ampliar el acceso conforme se habiliten los contadores y sistemas necesarios.
+14 (c) Presentar al Negociado, antes del vencimiento del término aplicable, una
+15 solicitud fundamentada si identifican una limitación técnica específica que impida
+16 cumplirlo. La solicitud deberá incluir evidencia, las gestiones realizadas y una fecha
+17 propuesta de cumplimiento.
+18 Presentar al Negociado, antes del vencimiento del término aplicable, una solicitud
+19 fundamentada si identifican una limitación técnica específica que impida cumplirlo. La
+20 solicitud deberá incluir evidencia, las gestiones realizadas y una fecha propuesta de
+21 cumplimiento.
+22 Sección 6. – Clientes sin datos diarios disponibles.
+
+7
+1 Mientras un cliente no cuente con un contador o sistema capaz de suministrar
+2 información diaria, el Operador:
+3 1. Mostrará la información de consumo real que tenga disponible.
+4 2. Informará claramente que los datos diarios o semanales no están disponibles y
+5 explicará la razón conocida.
+6 3. Permitirá, cuando sea posible, que el cliente consulte el estado previsto de
+7 actualización correspondiente a su cuenta.
+8 4. Ofrecerá orientación sobre cómo leer su contador y llevar un registro personal de
+9 consumo.
+10 El Operador no podrá dividir automáticamente el consumo mensual entre los días y
+11 presentarlo como si fuera consumo diario medido. Si ofrece una distribución estimada,
+12 deberá identificarla expresamente como estimada y explicar sus limitaciones.
+13 Sección 7. – Privacidad y Seguridad.
+14 El acceso a la información individual de consumo estará limitado al titular de la
+15 cuenta y a las personas que este autorice, conforme a los mecanismos de autenticación y
+16 a las leyes aplicables. La Autoridad y el Operador deberán proteger la información
+17 contra accesos no autorizados y no podrán venderla ni compartirla para fines
+18 comerciales sin la autorización del cliente, salvo que otra ley o disposición aplicable
+19 disponga lo contrario. Los informes públicos requeridos por esta Resolución Conjunta
+20 deberán presentarse de forma agregada y sin identificar a clientes individuales.
+21 Sección 8.- Supervisión e informes.
+
+8
+1 El Negociado supervisará el cumplimiento de esta Resolución Conjunta dentro de
+2 sus facultades legales. La Autoridad y el Operador presentarán al Negociado y a las
+3 comisiones legislativas con jurisdicción sobre asuntos energéticos un informe de
+4 progreso cada noventa (90) días hasta que se complete la implantación inicial.
+5 Posteriormente, presentarán un informe anual durante los siguientes tres (3) años. Los
+6 informes deberán incluir: Porcentaje y número de clientes con acceso a datos diarios,
+7 semanales y mensuales; funciones habilitadas y pendientes; cumplimiento con los
+8 términos de actualización; costos incurridos y fuentes de fondos utilizadas; fallas,
+9 querellas y acciones correctivas; y progreso en la incorporación de clientes con
+10 contadores que inicialmente no contaban con la capacidad necesaria.
+11 El Negociado publicará los informes en su portal, sujeto a la protección de
+12 información confidencial conforme a derecho.
+13 Sección 9. -Cláusula de cumplimiento fiscal.
+14 La Autoridad y el Operador deberán identificar los recursos existentes y las fuentes
+15 de financiamiento necesarias, incluyendo fondos disponibles para modernización
+16 tecnológica, sin duplicar gastos existentes o que amerite imponer un cargo adicional en
+17 la factura del cliente. La evaluación y recuperación de costos, de proceder, estará sujeta
+18 a la autoridad y los procesos correspondientes del Negociado. Nada en esta Resolución
+19 Conjunta autoriza por sí solo un nuevo cargo en la factura del consumidor.
+20 Sección 10. – Cláusula de separabilidad.
+
+9
+1 Si cualquier disposición de esta Resolución Conjunta fuera declarada nula o
+2 inconstitucional por un tribunal con jurisdicción competente, las demás disposiciones
+3 permanecerán en vigor.
+4 Sección 11. – Esta Resolución Conjunta comenzará a regir inmediatamente después
+5 de su aprobación.

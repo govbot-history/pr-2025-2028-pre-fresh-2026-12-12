@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1563
+16 de octubre de 2026
+Presentado por el senador Rivera Schatz
+Referido a
+LEY
+Para enmendar el inciso (f) del Artículo 380 de la Ley 55-2020, según enmendada,
+conocida como “Código Civil de Puerto Rico”, a los fines de armonizar dicha
+disposición con la terminología del Código Penal de Puerto Rico; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+La adecuada articulación del ordenamiento jurídico exige que las disposiciones que
+integran sus distintos cuerpos normativos utilicen conceptos que permitan identificar con
+precisión las consecuencias jurídicas que pretenden establecer. En materia penal, la
+doctrina tradicional ha distinguido entre la conducta dolosa y la conducta imprudente o
+culposa. El tratadista Santiago Mir Puig explica, al abordar el tipo doloso de acción, que
+el dolo comprende esencialmente elementos de conocimiento y voluntad respecto de la
+realización del hecho típico. Esta construcción dogmática permite distinguir el dolo de la
+imprudencia, pero no significa que todos los ordenamientos positivos adopten esa misma
+terminología para definir los elementos subjetivos del delito.
+Ese es precisamente el caso de Puerto Rico. El Código Penal vigente no estructura los
+elementos subjetivos de los delitos mediante las categorías generales de dolo y culpa, sino
+
+2
+que reconoce expresamente que una persona puede actuar a propósito, con conocimiento,
+temeraria o negligentemente. Tratadistas como Luis Chiesa Aponte, lo llaman como un
+sistema cerrado a la negligencia. Así, el delito de asesinato se define como dar muerte a
+un ser humano a propósito, con conocimiento o temerariamente. Por ello, mantener en el
+Código Civil la expresión “muerte dolosa” introduce una categoría doctrinal que no
+corresponde directamente con la terminología mediante la cual nuestro Código Penal
+define actualmente la conducta constitutiva de asesinato. La sustitución propuesta no
+pretende alterar el alcance sustantivo del impedimento matrimonial, sino identificarlo
+mediante la figura penal que efectivamente recoge la conducta que la norma civil procura
+atender.
+Esta armonización encuentra, además, apoyo en la doctrina civilista. José Puig Brutau
+advierte que la ley no puede anticipar todas las circunstancias que surgirán con el
+desarrollo del ordenamiento y que, cuando sus insuficiencias se manifiestan, resulta
+necesaria una labor de integración jurídica. En sus palabras, cuando la ley no logra
+alcanzar la perfección ni anticipar todas las posibilidades futuras, “será necesario que el
+mismo intérprete realice una labor de integración del ordenamiento jurídico”. José Puig
+Brutau, Compendio de Derecho Civil, Tomo I, pág. 101 (1987). La observación cobra
+especial relevancia cuando disposiciones pertenecientes a distintos cuerpos legales
+emplean categorías que han evolucionado de manera diferente. Corresponde entonces al
+legislador procurar que esas normas mantengan coherencia conceptual y puedan operar
+como partes de un mismo ordenamiento.
+A la luz de lo anterior, esta Asamblea Legislativa entiende necesario sustituir la
+referencia a la “muerte dolosa” por una referencia directa al delito de asesinato. La
+enmienda dota al Código Civil de mayor precisión, armoniza su lenguaje con el Código
+Penal vigente y evita que el impedimento matrimonial dependa de la interpretación de
+una categoría doctrinal cuyo alcance no reproduce necesariamente las modalidades
+subjetivas que el legislador ha dispuesto para el delito de asesinato.
+
+3
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el inciso (f) del Artículo 380 de la Ley 55-2020, según
+2 enmendada, conocida como “Código Civil de Puerto Rico”, para que lea como sigue:
+3 “Artículo 380. — Impedimentos para contraer matrimonio. (31 L.P.R.A. § 6595)
+4 No pueden contraer matrimonio:
+5 (a) …;
+6 (b) …;
+7 (c) …;
+8 (d) …;
+9 (e) …; y
+10 (f) las personas convictas, en cualquier participación, [de la muerte dolosa] del
+11 asesinato del cónyuge de cualquiera de ellas.”
+12 Sección 3.- Cláusula de Separabilidad.
+13 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+14 disposición, sección, título, o parte de esta Ley fuera anulada o declarada
+15 inconstitucional, la resolución, dictamen o sentencia a tal efecto dictada no afectará,
+16 perjudicará, ni invalidará el resto de esta Ley. El efecto de dicha sentencia quedará
+17 limitado a la cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+18 disposición, sección, título, o parte de la misma que así hubiere sido anulada o
+19 declarada inconstitucional.
+20 Sección 4.- Vigencia.
+21 Esta Ley comenzará a regir inmediatamente después de su aprobación.

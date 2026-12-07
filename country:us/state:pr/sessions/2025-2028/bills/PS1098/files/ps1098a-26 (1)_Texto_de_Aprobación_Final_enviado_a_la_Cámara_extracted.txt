@@ -1,0 +1,202 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(19 DE OCTUBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 3 ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1098
+19 de febrero de 2026
+Presentado por el señor Ríos Santiago
+Coautores la señora Barlucea Rodríguez; los señores Colón La Santa, Matías Rosario, las señoras
+Padilla Alvelo, Pérez Soto, Román Rodríguez; los señores Rosa Ramos, Sánchez Álvarez y Toledo López
+Referido a la Comisión de lo Jurídico
+LEY
+Para enmendar los Artículos 88 y 124 de la Ley 146-2012, según enmendada, conocida
+como “Código Penal de Puerto Rico”, a los fines de ampliar y precisar el delito de
+seducción, persuasión, atracción y coacción de menores a través de la Internet o
+medios electrónicos, mediante la incorporación de una modalidad dirigida a
+sancionar conductas objetivamente verificables encaminadas a obtener el
+asentimiento de una persona menor de edad para participar en conducta sexual
+prohibida, y disponer la imprescriptibilidad de los delitos comprendidos en dicho
+Artículo cuando la víctima sea menor de edad y el acusado haya sido mayor de
+dieciocho (18) años al momento de la comisión del delito; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+El online grooming ha redefinido los delitos sexuales contra menores en entornos
+digitales. A diferencia del abuso sexual tradicional, el grooming opera mediante un
+proceso progresivo de captación psicológica donde el agresor selecciona una víctima
+vulnerable, establece acceso y confianza, manipula emocionalmente al menor, y
+normaliza progresivamente contenido e interacción de naturaleza sexual. Estas etapas,
+identificadas por la literatura jurídica especializada de Puerto Rico, aunque no siguen un
+orden rígido, responden a un patrón criminológico reconocible. El daño que la política
+
+2
+pública penal pretende prevenir ocurre durante estas fases tempranas, mucho antes de
+cualquier encuentro físico o solicitud de imágenes.
+En Puerto Rico, el Artículo 124 del Código Penal fue enmendado para incluir la
+modalidad de online grooming, sin requerir encuentro ni entrega de material pornográfico.
+Sin embargo, el texto vigente no tipifica expresamente las etapas preparatorias del
+grooming como conducta delictiva autónoma, limitando la persecución penal efectiva
+antes de que la manipulación alcance fases avanzadas.
+La jurisprudencia federal bajo el 18 U.S.C. § 2422(b) ofrece un marco analítico sólido
+para cerrar este vacío mediante la doctrina de “pasos sustanciales”. Los tribunales
+federales han sostenido que el delito se configura cuando el acusado realiza actos
+verificables dirigidos a moldear la voluntad y obtener la anuencia del menor, aun cuando
+no exista contacto físico, coordinación de encuentro o solicitud de material sexual.
+En United States v. Goetzke,1 el Tribunal sostuvo que cartas con halagos, incentivos
+y sexualización progresiva constituyen pasos sustanciales hacia la explotación,
+enfatizando que el delito no penaliza intentar el acto sexual, sino intentar persuadir
+psicológicamente al menor. De igual forma, en United States v. Hite,2 el Tribunal reafirmó
+que el estatuto federal criminaliza el intento de obtener asentimiento del menor, incluso
+a través de intermediarios adultos, sin requerir que el acto sexual se consume o siquiera
+se intente físicamente.
+Sin embargo, esta doctrina establece un umbral claro contra la aplicación excesiva.
+En United States v. Gladish,3 el Séptimo Circuito advirtió que no toda conversación sexual
+impropia constituye el delito: el requisito de “paso sustancial” exige actos verificables
+que demuestren que el acusado cruzó la frontera entre la mera preparación y la tentativa
+punible. Esta salvaguarda fue aplicada en United States v. Zawada,4 donde el mismo
+Circuito concluyó que, aun sin desplazamiento físico, la progresión concreta del
+1 United States v. Goetzke, 494 F.3d 1231 (9th Cir. 2007).
+2 United States v. Hite, 769 F.3d 1154 (D.C. Cir. 2014).
+3 United States v. Gladish, 536 F.3d 646 (7th Cir. 2008).
+4 United States v. Zawada, 552 F.3d 531 (7th Cir. 2008).
+
+3
+acercamiento, como lo son la coordinación de horarios, discusión de detalles íntimos y
+conductas de captación prolongadas, puede satisfacer el estándar cuando evidencia el
+avance real del propósito delictivo.
+Esta línea jurisprudencial coincide con el análisis doctrinal local, que ha concluido
+que un modelo legislativo eficaz debe reconocer el proceso de captación psicológica del
+menor como el núcleo del daño punible, independientemente de que la conducta culmine
+en contacto físico fuera del entorno digital.
+Ese mismo análisis identifica una segunda deficiencia: el problema de la
+prescripción. El Artículo 88 del Código Penal enumera taxativamente los delitos
+imprescriptibles cuando la víctima es menor de dieciocho (18) años y el acusado mayor
+de dieciocho (18) al momento de la comisión. No obstante, aunque el Artículo 124 fue
+enmendado para incorporar el online grooming, la lista taxativa del Artículo 88 no fue
+actualizada, exponiendo estos casos al término general de prescripción de cinco (5)
+años. Esta omisión resulta particularmente incongruente con la naturaleza del delito,
+pues las víctimas de grooming frecuentemente no reconocen la manipulación sufrida
+hasta años después, al alcanzar la madurez psicológica necesaria para comprender lo
+ocurrido.
+La presente Ley resuelve ambas deficiencias mediante tres enmiendas coordinadas.
+Primero, el nuevo inciso (b) del Artículo 124 tipifica como delito autónomo la utilización,
+a sabiendas, de cualquiera de los medios de comunicación descritos en el inciso (a), con
+el propósito específico de persuadir, inducir, atraer, tentar, manipular, coaccionar o
+convencer a un menor para obtener su asentimiento a participar en conducta sexual
+prohibida por este Código Penal u otras leyes penales, aunque no llegue a coordinarse o
+producirse un encuentro físico. Segundo, el nuevo inciso (c) exige acreditar conducta que,
+considerada en su totalidad, adelante el propósito prohibido y corrobore sustancialmente
+su existencia. La mera existencia de una relación de confianza o vínculo emocional con el
+menor, o una conversación aislada, aun cuando resulte impropia o contenga referencias
+de naturaleza sexual, no será suficiente por sí sola. Las propias comunicaciones podrán
+
+4
+satisfacer este requisito cuando, consideradas en su totalidad, constituyan actos dirigidos
+a persuadir, inducir, atraer, tentar, manipular, coaccionar o convencer al menor para que
+preste su asentimiento a participar en conducta sexual prohibida. No será necesario que
+exista coordinación de encuentro físico ni solicitud o intercambio de material sexual.
+Tercero, se enmienda el Artículo 88 para incluir el grooming entre los delitos
+imprescriptibles cuando la víctima sea menor de edad, garantizando que el transcurso
+del tiempo no impida la rendición de cuentas.
+Con esta legislación, la Asamblea Legislativa actualiza el Código Penal a la
+realidad criminológica del online grooming, incorpora los avances jurisprudenciales
+federales más relevantes, y responde a las recomendaciones de la doctrina jurídica
+puertorriqueña que ha identificado las limitaciones del marco legal vigente.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 88 de la Ley 146-2012, según enmendada,
+2 conocida como “Código Penal de Puerto Rico”, para que lea como sigue:
+3 “Artículo 88.- Delitos que no prescriben.
+4 En los siguientes delitos la acción penal no prescribe: genocidio, crimen de lesa
+5 humanidad, asesinato, secuestro, malversación de fondos públicos, falsificación de
+6 documentos públicos, perjurio cuando su comisión contribuya a la convicción de un
+7 acusado por cualquier delito grave o menos grave que acarree una pena de delito grave
+8 o cuando el testimonio perjuro tenga el efecto de establecer un agravante al delito grave
+9 probado y todo delito grave tipificado en este Código o en ley especial cometido por un
+10 funcionario o empleado público en el desempeño de la función pública.
+11 Los siguientes delitos no prescribirán cuando la víctima sea un menor de dieciocho
+12 (18) años de edad, y el acusado haya sido mayor de dieciocho (18) años de edad al
+
+5
+1 momento de la comisión del delito: incesto, agresión sexual, actos lascivos, trata humana,
+2 secuestro agravado, la utilización de un menor para pornografía infantil y el
+3 proxenetismo, rufianismo y comercio de personas agravado, y la seducción, persuasión,
+4 atracción y coacción de menores a través de la Internet o medios electrónicos.”
+5 Sección 2.- Se enmienda el Artículo 124 de la Ley 146-2012, según enmendada,
+6 conocida como “Código Penal de Puerto Rico”, para que lea como sigue:
+7 “Artículo 124.- Seducción, persuasión, atracción y coacción de menores a través de
+8 la Internet o medios electrónicos.
+9 (a) Toda persona que, a sabiendas, utilice cualquier medio de comunicación,
+10 incluyendo los medios de comunicación telemática, red social, teléfono o la
+11 Internet para contactar, seducir, persuadir, inducir, atraer, tentar, manipular,
+12 coaccionar o convencer a un menor para encontrarse con la persona, con el
+13 propósito de incurrir en conducta sexual prohibida por este Código Penal u
+14 otras leyes penales, será sancionada con pena de reclusión por un término fijo
+15 de ocho (8) años que deberá cumplir en años naturales.
+16 (b) Incurrirá en la misma pena dispuesta en el inciso (a) de este Artículo toda
+17 persona que, a sabiendas, utilice cualquiera de los medios descritos en dicho
+18 inciso con el propósito específico de persuadir, inducir, atraer, tentar,
+19 manipular, coaccionar o convencer a un menor para obtener su asentimiento a
+20 participar en conducta sexual prohibida por este Código Penal u otras leyes
+21 penales, aunque no llegue a coordinarse o producirse un encuentro físico.
+
+6
+1 (c) Para la configuración del delito descrito en el inciso (b), deberá acreditarse
+2 conducta que, considerada en su totalidad, adelante el propósito prohibido y
+3 corrobore sustancialmente su existencia. No será suficiente, por sí sola, la mera
+4 existencia de una relación de confianza o vínculo emocional con el menor, ni
+5 una conversación aislada, aun cuando resulte impropia o contenga referencias
+6 de naturaleza sexual. No obstante, las propias comunicaciones podrán
+7 satisfacer este requisito cuando, consideradas en su totalidad, constituyan
+8 actos dirigidos a persuadir, inducir, atraer, tentar, manipular, coaccionar o
+9 convencer al menor para que preste su asentimiento a participar en conducta
+10 sexual prohibida. No será necesario que exista coordinación de encuentro físico
+11 ni solicitud o intercambio de material sexual.
+12 (d) Toda persona que, a sabiendas, utilice cualquier medio de comunicación,
+13 incluyendo los medios de comunicación telemática, red social, teléfono o la
+14 Internet para contactar, seducir, persuadir, inducir, atraer, tentar, manipular,
+15 coaccionar o convencer a un menor para que le facilite material de pornografía
+16 infantil o para que el menor le muestre imágenes de pornografía infantil
+17 propias o imágenes de pornografía infantil donde aparezca otro menor, será
+18 sancionada con pena de reclusión por un término fijo de ocho (8) años que
+19 deberá cumplir en años naturales.
+
+7
+1 (e) Si en la comisión de cualquiera de los delitos descritos en este Artículo, dicha
+2 persona mintiera sobre su identidad o edad al menor, será sancionada con pena
+3 de reclusión por un término fijo de doce (12) años.
+4 (f) Los delitos descritos en este Artículo no cualificarán para penas alternativas a
+5 la reclusión.
+6 (g) La persona convicta por la conducta tipificada en este Artículo, cuando la
+7 víctima sea menor de dieciocho (18) años, deberá cumplir con una pena de
+8 libertad supervisada mandataria en años naturales por un término de cinco (5)
+9 años adicionales en la modalidad de libertad supervisada, contados a partir de
+10 la fecha en que el convicto cumpla con la pena original de ocho (8) o doce (12)
+11 años, según corresponda, dispuesta para este delito o la pena que corresponda
+12 cuando proceda la adjudicación de atenuantes o agravantes.
+13 (h) En el caso de que la persona sea convicta por tentativa de violación a este
+14 Artículo cuando la víctima sea menor de dieciocho (18) años, deberá cumplir
+15 con una pena de libertad supervisada mandataria en años naturales de tres (3)
+16 años adicionales, contados a partir de la fecha en que el convicto cumpla con
+17 la pena dispuesta para este delito o la pena que corresponda cuando proceda
+18 la adjudicación de atenuantes o agravantes.”
+19 Sección 3.- Separabilidad.
+20 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+21 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta ley
+
+8
+1 fuera anulada o declarada inconstitucional, la resolución, el dictamen o la sentencia
+2 dictada a tal efecto no afectará, perjudicará, ni invalidará el remanente de esta Ley. El
+3 efecto de tal sentencia quedará limitado a la cláusula, párrafo, subpárrafo, oración,
+4 palabra, letra, artículo, disposición, sección, subsección, título, capítulo, subcapítulo,
+5 acápite o parte de esta que así hubiera sido anulada o declarada inconstitucional.
+6 Sección 4.- Vigencia.
+7 Esta Ley entrará en vigor inmediatamente después de su aprobación.

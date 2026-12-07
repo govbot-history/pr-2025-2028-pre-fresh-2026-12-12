@@ -1,0 +1,245 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(24 DE SEPTIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1196
+13 de abril de 2026
+Presentado por el señor Ríos Santiago
+Coautores el señor Colón La Santa; la señora Pérez Soto; y los señores Reyes Berríos y Sánchez
+Álvarez
+Referido a la Comisión de Transportación, Telecomunicaciones, Servicios Públicos y Asuntos del
+Consumidor
+LEY
+Para añadir un nuevo Artículo 1.35-A, y renumerar los actuales Artículos 1.35-A y 1.35-
+B, como los nuevos Artículos 1.35-B y 1.35-C, añadir un Artículo 1.86-A, y
+reenumerar el actual Artículo 1.86-A, como Artículo 1.86-B, añadir un Artículo 5.02-
+A, y enmendar los Artículos 5.06 y 5.07 de la Ley 22-2000, según enmendada,
+conocida como la "Ley de Vehículos y Tránsito de Puerto Rico", a los fines de
+establecer una definición de "Dispositivo de Asistencia Inteligente de Velocidad
+(ISA)" y del "Programa de Asistencia Inteligente de Velocidad", implementar el uso
+del sistema ISA, administrado por el Departamento de Transportación y Obras
+Públicas (DTOP), en coordinación con PRITS y la Comisión para la Seguridad en el
+Tránsito y la Policía de Puerto Rico; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El exceso de velocidad es una de las principales causas de fatalidades y lesiones en
+las carreteras de la Isla. De acuerdo con informes de la Policía de Puerto Rico y del
+Departamento de Transportación y Obras Públicas (DTOP), más de una tercera parte de
+las muertes por accidentes de tránsito están vinculadas a conductores que sobrepasan los
+límites de velocidad. Este problema no solo pone en peligro a quienes manejan, sino que
+también representa una seria amenaza para peatones, ciclistas y todos los demás usuarios
+
+2
+de las vías públicas. Los datos específicos de entre 2018 y 2022 muestran que
+aproximadamente el 33% de los choques fatales en vehículos comerciales estuvieron
+relacionados con esta conducta, evidenciando que continúa siendo un riesgo importante
+en distintos sectores del tránsito.
+A este panorama se suman las carreras clandestinas y maniobras temerarias en vías
+públicas, que representan un peligro adicional, tanto para los participantes como para
+terceros inocentes. Estas prácticas, frecuentemente combinadas con consumo de alcohol
+y conducción imprudente han provocado accidentes graves y fatales. Un ejemplo de esto
+ocurrió en febrero de 2025, cuando un supuesto evento de este tipo en la Carretera PR-2
+en Dorado provocó varias víctimas fatales y múltiples heridos, incluyendo peatones que
+se encontraban cerca del lugar del accidente. Esta clase de incidentes demuestra cómo la
+combinación de velocidad y comportamiento temerario puede tener consecuencias
+devastadoras para la seguridad en las carreteras.
+Históricamente, la respuesta a esta situación ha sido la imposición de multas, la
+suspensión de licencias y, en algunos casos, la incautación de vehículos; sin embargo,
+estas sanciones han demostrado ser insuficientes para frenar nuevas infracciones. Ante
+este panorama, se hace necesario recurrir a soluciones más eficaces, como los Dispositivos
+de Asistencia Inteligente de Velocidad (ISA, por sus siglas en inglés), que permiten
+limitar electrónicamente la velocidad de los vehículos y fomentar hábitos de manejo más
+seguros.
+En otras jurisdicciones ya se han dado pasos importantes. En Estados Unidos,
+lugares como Washington, D.C., Virginia y el estado de Washington han aprobado
+legislación que exige la tecnología ISA a conductores con infracciones graves de
+velocidad, marcando un precedente para su futura implementación a nivel local.
+Asimismo, países europeos como España, Suecia y los Países Bajos han adoptado esta
+medida como parte de sus políticas de seguridad en el tránsito.
+La implementación de un programa de ISA en Puerto Rico, especialmente dirigido
+a conductores con historial de violaciones por velocidad, constituye una medida
+
+3
+balanceada que permite mantener la capacidad de transporte de los ciudadanos bajo
+condiciones seguras y supervisadas, ofreciendo una alternativa a la mera imposición de
+sanciones económicas y fomentando un cambio de conducta a largo plazo. Igualmente,
+su aplicación contribuiría a reforzar la conciencia pública sobre los riesgos de la
+conducción imprudente, especialmente entre los conductores jóvenes, promoviendo
+hábitos responsables al volante.
+Por estas razones, esta Asamblea Legislativa entiende necesario enmendar la Ley
+22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”,
+para establecer la instalación obligatoria de dispositivos de Asistencia Inteligente de
+Velocidad para conductores que acumulen múltiples infracciones en un mismo año. Con
+esta Ley, se reafirma nuestro compromiso con la reducción de fatalidades en las
+carreteras, la prevención de accidentes relacionados con conductas de alto riesgo y la
+protección de todos los usuarios viales.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añade un nuevo Artículo 1.35-A y se reenumeran los actuales
+2 Artículos 1.35-A y 1.35-B, como los nuevos Artículos 1.35-B y 1.35-C de la Ley 22-2000,
+3 según enmendada, para que se lea como sigue:
+4 “Artículo 1.35-A.—Dispositivo de Asistencia Inteligente de Velocidad (ISA, por
+5 sus siglas en inglés)
+6 “Dispositivo de Asistencia Inteligente de Velocidad (ISA, por sus siglas en inglés)”
+7 significará aquel sistema instalado en un vehículo de motor que limite la velocidad a la
+8 que dicho vehículo puede desplazarse, conforme al límite de velocidad aplicable en la vía
+9 pública donde sea operado, utilizando para ello tecnologías tales como sistemas de
+10 posicionamiento global (GPS), cámaras de reconocimiento de señales de tránsito, mapas
+11 digitales u otros mecanismos equivalentes.
+
+4
+1 Artículo 1.35-B. — Dispositivo de interbloqueo de la ignición.
+2 …
+3 Artículo 1.35-C. — Distancia radial.
+4 …”
+5 Sección 2.- Se añade un nuevo Artículo 1.86.-A, y se reenumera el actual Artículo
+6 1.86-A, como Artículo 1.86-B, a la Ley 22-2000, según enmendada, para que se lea como
+7 sigue:
+8 “Artículo 1.86.-A—Programa de Asistencia Inteligente de Velocidad.
+9 “Programa de Asistencia Inteligente de Velocidad” - significará el conjunto de
+10 directrices, políticas, mecanismos administrativos, obligaciones, incentivos, supervisión
+11 y cumplimiento regulatorio establecido por la autoridad competente para supervisar o
+12 fomentar el uso de los Dispositivos de Asistencia Inteligente de Velocidad (ISA),
+13 incluyendo su instalación, mantenimiento, operación, certificación, estándares técnicos,
+14 verificación, penalidades por incumplimiento, educación pública, y cualquier otro
+15 componente necesario para asegurar que dichos dispositivos operen conforme al límite
+16 de velocidad aplicable en las vías públicas.
+17 Artículo 1.86-B. — Punto de Recarga de Vehículos Impulsados Mayormente por
+18 Electricidad.
+19 …”
+20 Sección 3.- Se añade un nuevo Artículo 5.02-A de la Ley 22-2000, según
+21 enmendada, que lea como sigue:
+22 “Artículo 5.02-A.—Programa de Asistencia Inteligente de Velocidad.
+
+5
+1 A. Se crea el Programa de Asistencia Inteligente de Velocidad de Puerto Rico (ISA, por
+2 sus siglas en inglés), administrado por el Departamento de Transportación y Obras
+3 Públicas (DTOP), en coordinación con la Comisión para la Seguridad en el Tránsito,
+4 la Policía de Puerto Rico y la Puerto Rico Innovation & Technology Service (PRITS),
+5 encargado de los componentes tecnológicos, las certificaciones digitales y la
+6 conectividad asociados al programa.
+7 B. El tribunal podrá ordenar la inscripción en el Programa ISA como medida correctiva
+8 y de seguridad pública, como alternativa a las sanciones establecidas en esta Ley u
+9 otras disposiciones aplicables, en los siguientes casos:
+10 (a) Violaciones al Artículo 5.06 — Carreras de competencia o regateo, concursos
+11 de velocidad y concursos de aceleración.
+12 (b) Cuando la persona sea reincidente en violaciones al Artículo 5.07 —
+13 Imprudencia o negligencia.
+14 C. El término de participación en el Programa no será menor de tres (3) meses ni mayor
+15 de seis (6) meses, conforme a la gravedad de la infracción y a la discreción del tribunal.
+16 D. Todo conductor inscrito en el Programa deberá:
+17 (a) Instalar un sistema ISA certificado en todos los vehículos de motor de su
+18 propiedad o inscritos a su nombre.
+19 (b) Abstenerse de operar vehículos que no cuenten con un sistema ISA instalado y
+20 en funcionamiento.
+21 (c) Obtener del DTOP una licencia restringida, válida únicamente para operar
+22 vehículos con sistema ISA.
+
+6
+1 E. Los costos de instalación, mantenimiento y monitoreo del sistema ISA serán
+2 responsabilidad del conductor. No obstante, el DTOP podrá autorizar, mediante
+3 reglamento, planes de pago que faciliten el cumplimiento con esta obligación,
+4 únicamente en aquellos casos en que el conductor demuestre indigencia debidamente
+5 certificada. Dichos planes no implican que el Estado asuma los costos del sistema, sino
+6 que permiten a los conductores cumplir con la ley mediante plazos razonables de
+7 pago.
+8 F. Ninguna persona podrá manipular, desactivar, alterar o intentar evadir el sistema
+9 ISA. El incumplimiento constituirá delito menos grave, sancionable con multa de
+10 hasta cinco mil dólares ($5,000) o hasta seis (6) meses de reclusión, o ambas penas, a
+11 discreción del tribunal.
+12 G. En caso de incumplimiento o retraso en el pago de los costos de instalación,
+13 mantenimiento o monitoreo del sistema ISA, se impondrá una multa equivalente al
+14 1.5% mensual sobre el saldo adeudado, sin perjuicio de las acciones judiciales para el
+15 cobro forzoso. Esta penalidad se calculará desde la fecha de vencimiento hasta la
+16 cancelación total, y no exime al conductor de las obligaciones principales. El DTOP
+17 notificará por escrito el incumplimiento, otorgando un plazo de gracia de 15 días antes
+18 de aplicar la sanción.”
+19 Sección 4.- Se enmienda el Artículo 5.06 de la Ley 22-2000, según enmendada, para
+20 que lea como sigue:
+21 “Artículo 5.06. — Carreras de competencia o regateo, concursos de velocidad y
+22 concursos de aceleración.
+
+7
+1 (A) Se prohíben terminantemente las carreras de competencia, los concursos de
+2 velocidad y los concursos de aceleración y acrobacias o maniobras, tales como
+3 “wheelies”, “stoppies”, “burnouts” o cualquiera actividad similar en las carreteras
+4 estatales y municipales de Puerto Rico cuando las mismas no sean autorizadas por el
+5 Secretario. Toda persona que viole la disposición de este Artículo incurrirá en delito
+6 menos grave y convicta que fuere, será sancionada con pena de multa fija de cinco mil
+7 (5,000) dólares y se le suspenderá por un término de seis (6) meses la licencia de conducir,
+8 o alternativamente, a discreción del tribunal, podrá ordenarse la inscripción obligatoria
+9 de la persona convicta en el Programa de Asistencia Inteligente de Velocidad, conforme
+10 a los parámetros y requisitos que se establezcan por reglamento, y se le expedirá una
+11 licencia de conducir restringida por un término de seis (6) meses, condicionada al
+12 cumplimiento de dicho programa y a las limitaciones que disponga el Secretario.
+13 Cualquier vehículo utilizado en contravención a las disposiciones de este Artículo, será
+14 incautado por los agentes del orden público, para fines de investigación e iniciar el
+15 proceso de confiscación a tenor con las disposiciones contenidas en la Ley 119-2011, según
+16 enmendada, conocida como “Ley Uniforme de Confiscaciones”.
+17 Toda persona que ayude, incite a otra a violentar las disposiciones de este Artículo
+18 cometerá una falta administrativa y será sancionada con una multa de tres mil (3,000)
+19 dólares.
+20 (B) Reincidencia. Toda persona que, habiendo sido convicta previamente de violar
+21 este Artículo, resulte convicta nuevamente por infracción a este Artículo será sancionada
+22 con pena de multa de cinco mil (5,000) dólares, o pena de reclusión no mayor de seis (6)
+
+8
+1 meses de cárcel, o ambas penas a discreción del tribunal. Además, se le revocará la
+2 licencia de conducir por el término de un (1) año. No obstante, a discreción del tribunal,
+3 podrá ordenarse la inscripción obligatoria de la persona convicta en el Programa de
+4 Asistencia Inteligente de Velocidad, como alternativa, conforme a los parámetros y
+5 requisitos que se establezcan por reglamento, en sustitución total o parcial de dicha
+6 revocación, y en tal caso se expedirá una licencia restringida limitada exclusivamente al
+7 cumplimiento del referido Programa durante el término correspondiente.
+8 …”
+9 Sección 5.- Se enmienda el Artículo 5.07 de la Ley 22-2000, según enmendada, para
+10 que lea como sigue:
+11 “Artículo 5.07. — Imprudencia o negligencia.
+12 (A) Toda persona que condujere un vehículo de forma imprudente o
+13 negligentemente, con menosprecio de la seguridad de personas o propiedades, incurrirá
+14 en delito menos grave y convicta, que fuere será sancionada con pena de multa no menor
+15 de quinientos (500) dólares ni mayor de mil (1,000) dólares. No obstante lo anterior, será
+16 sancionada con pena de multa no menor de mil (1,000) dólares ni mayor de dos mil (2,000)
+17 dólares toda persona que conduzca un vehículo o vehículo de motor de forma
+18 imprudente o negligente y cause daño a:
+19 (a) …
+20 (b) Cualquier miembro o empleado de una agencia de servicios de seguridad
+21 pública que esté atendiendo un accidente de tránsito o prestando cualquier servicio de
+22 emergencia en las mismas.
+
+9
+1 En caso de una segunda convicción y subsiguientes, la pena será de multa no
+2 menor de mil (1,000) dólares ni mayor de cinco mil (5,000) dólares o de reclusión por un
+3 término no mayor de seis (6) meses, o ambas penas a discreción del tribunal. En estos
+4 casos, además de las penas establecidas en esta Ley, el Secretario suspenderá a la persona
+5 así convicta toda licencia que posea autorizándole a conducir vehículos de motor por un
+6 término de tres (3) meses; no obstante, el tribunal podrá ordenar la inscripción obligatoria
+7 de la persona convicta en el Programa de Asistencia Inteligente de Velocidad,
+8 alternativamente, conforme a los parámetros y requisitos que se establezcan por
+9 reglamento, y en tal caso se expedirá una licencia restringida limitada exclusivamente al
+10 cumplimiento de dicho Programa durante el término de la suspensión, en caso de que
+11 una persona sea convicta en tres (3) o más ocasiones, se revocará su licencia de conducir
+12 permanentemente. Luego de transcurridos tres (3) años a partir de una convicción bajo
+13 las disposiciones de esta Sección, la misma no se tomará en consideración para
+14 convicciones subsiguientes.
+15 (B)…
+16 …”
+17 Sección 6.- Reglamentación.
+18 El Departamento de Transportación y Obras Públicas enmendará o adoptará, dentro
+19 de un término no mayor de ciento ochenta (180) días a partir de la aprobación de esta
+20 Ley, la reglamentación necesaria para implementarla. Dicho reglamento dispondrá sobre
+21 la certificación de los sistemas ISA, los requisitos técnicos para su instalación y
+
+10
+1 funcionamiento, los procedimientos de fiscalización, las tarifas aplicables y los
+2 mecanismos de asistencia económica autorizados.
+3 Sección 7.- Vigencia.
+4 Esta Ley comenzará a regir a los ciento ochenta (180) días de su aprobación.

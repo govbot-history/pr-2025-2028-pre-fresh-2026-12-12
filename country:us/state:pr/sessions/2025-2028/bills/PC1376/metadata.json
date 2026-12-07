@@ -280,6 +280,7 @@
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-15T15:26:16.756840Z"
-    }
+    },
+    "text_extraction_latest_update": "2026-12-07T16:39:43.636461Z"
   }
 }

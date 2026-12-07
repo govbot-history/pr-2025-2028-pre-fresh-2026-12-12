@@ -1,0 +1,283 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1626
+10 de noviembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para añadir una nueva sección 6B a la Ley Núm. 83 de 2 de mayo de 1941, según
+enmendada, conocida como “Ley de la Autoridad de Energía Eléctrica de Puerto
+Rico”, a los fines de establecer la “Política Pública de Lectura Justa y Protección
+contra Facturas Estimadas”, disponiendo que la facturación se base en lecturas
+reales siempre que sea posible; reglamentar el uso excepcional de lecturas
+estimadas; requerir la identificación, notificación y corrección de estimaciones
+consecutivas; establecer normas para la adjudicación del consumo y la
+reconciliación de facturas; proteger a los clientes contra cobros retroactivos
+improcedentes; requerir informes periódicos; renumerar la actual Sección 6B de la
+Ley Núm. 83 de 2 de mayo de 1941, como la nueva Sección 6C; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+El servicio de energía eléctrica es indispensable para la vida diaria, la salud, la
+seguridad y la actividad económica de Puerto Rico. Las familias y los negocios tienen
+derecho a recibir facturas claras y a conocer cómo se determinó la cantidad que deben
+pagar. La factura de electricidad debe reflejar, siempre que sea posible, el consumo
+medido por el contador durante el periodo correspondiente. Sin embargo, existen
+circunstancias en las que una compañía de servicio emite una factura basada en una
+lectura estimada. Esto puede ocurrir, entre otras razones, cuando el contador no
+
+2
+puede leerse, presenta un desperfecto o existen problemas de comunicación o
+transmisión de datos.
+Una estimación ocasional puede ser necesaria. No obstante, cuando las facturas
+estimadas se repiten sin que se corrija la causa, el consumidor puede perder la
+capacidad de conocer su consumo real y de presupuestar adecuadamente. Si
+posteriormente se obtiene una lectura que refleja una diferencia, el cliente puede
+enfrentar un ajuste considerable sin entender cómo se calculó, a qué meses
+corresponde o si el cobro procede. El problema también afecta a pequeños y medianos
+negocios que dependen de márgenes limitados y necesitan anticipar sus gastos de
+operación. Una factura retroactiva inesperada puede afectar su liquidez y poner en
+riesgo su estabilidad.
+La Asamblea Legislativa aprobó la Ley 36-2024 para fortalecer la protección de
+los clientes frente a determinados cargos retroactivos relacionados con errores de
+cálculo y estimados. Esas protecciones representan un avance importante, pero deben
+complementarse con medidas preventivas que reduzcan las estimaciones repetidas y
+aseguren que el cliente reciba información clara y oportuna. La tecnología de lectura
+remota e instalación de nuevos contadores puede contribuir a mejorar los procesos de
+facturación. Sin embargo, también es necesario garantizar la correcta asociación del
+contador con la cuenta, la conservación de las lecturas al momento de reemplazo y la
+verificación de los datos utilizados para facturar.
+Esta Ley reconoce que la responsabilidad de producir una factura precisa y
+verificable corresponde a las entidades responsables del servicio eléctrico. A tales
+efectos, establece procedimientos para notificar y atender lecturas estimadas
+consecutivas, facilitar la presentación de lecturas por los clientes, adjudicar el consumo
+al periodo correspondiente y proteger al consumidor frente a justes improcedentes. La
+transparencia en la facturación es esencial para restaurar la confianza del pueblo en el
+sistema eléctrico. El consumidor tiene derecho a saber si le están cobrando por energía
+medida o por una estimación, y a recibir una explicación clara antes de que se le exija
+pagar una diferencia.
+
+3
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Se añade una nueva Sección 6B a la Ley Núm. 83 de 2 de mayo de 1941,
+2 según enmendada, que lea como sigue:
+3 “Sección 6B.- Política Pública de Lectura Justa y Protección contra Facturas Estimadas
+4 (1) Política Pública.
+5 Será política pública de Puerto Rico que la facturación por servicio eléctrico se base, siempre
+6 que sea posible, en lecturas reales, verificables y correspondientes a la cuenta del cliente. Las
+7 lecturas estimadas se utilizarán de forma excepcional y estarán sujetas a transparencia,
+8 corrección oportuna y supervisión. Todo cliente tendrá derecho a conocer cuándo se le ha
+9 facturado a base de un estimado, la razón de este y el procedimiento para obtener o verificar
+10 una lectura real.
+11 (2) Definiciones.
+12 a) “Autoridad” significa la Autoridad de Energía Eléctrica de Puerto Rico o su
+13 sucesora.
+14 b) “Operador” significa la entidad contratada o autorizada para administrar la
+15 lectura de contadores, la facturación o el servicio al cliente relacionado con la
+16 red de transmisión y distribución, incluyendo su sucesor.
+17 c) “Negociado” significa el Negociado de Energía de Puerto Rico.
+18 d) “Lectura real” significa la lectura obtenida directamente del contador, de
+19 manera presencial o remota, debidamente registrada y asociada a la cuenta
+20 correspondiente.
+
+4
+1 e) “Lectura estimada” significa una cantidad de consumo calculada sin una
+2 lectura real utilizable para uno o ambos extremos del período de facturación.
+3 f) “Lectura sometida por el cliente” significa la información de consumo
+4 presentada por el cliente mediante los mecanismos autorizados por el operador,
+5 acompañada de evidencia que permita su evaluación.
+6 g) “Reconciliación” significa el proceso de comparar el consumo previamente
+7 facturado mediante estimados con información posterior verificable y
+8 determinar los ajustes o créditos que correspondan conforme a derecho.
+9 h) “Período de facturación” significa el intervalo de fechas identificado en la
+10 factura al cual corresponde el consumo facturado.
+11 (3) Regla general y uso excepcional de estimados.
+12 La Autoridad y el operador deberán facturar el consumo eléctrico utilizando lecturas reales
+13 siempre que sea posible. Una lectura estimada podrá utilizarse cuando no sea posible obtener o
+14 utilizar una lectura real por una razón identificable, incluyendo un desperfecto del contador,
+15 una falla de comunicación, una circunstancia de seguridad, inaccesibilidad o fuerza mayor. La
+16 razón deberá documentarse en el expediente de la cuenta. El uso de una lectura estimada no
+17 relevará a la Autoridad ni al operador de su deber de gestionar la obtención de una lectura real
+18 y corregir la causa de la estimación.
+19 (4) Identificación y aviso al cliente.
+20 Toda factura basada total o parcialmente en una lectura estimada deberá identificarlo de
+21 manera clara y visible en la primera página o en un lugar prominente del resumen de
+22 facturación. La factura o un documento que la acompañe deberá indicar:
+
+5
+1 a) Que el consumo es estimado.
+2 b) La razón de la estimación o, si aún se investiga, una declaración expresa de ello.
+3 c) La fecha de la última lectura real disponible.
+4 d) El método general utilizado para calcular la estimación.
+5 e) La cantidad de períodos consecutivos facturados mediante estimado.
+6 f) Cómo el cliente puede someter una lectura o solicitar una verificación
+7 g) Cómo objetar la factura y dónde obtener orientación gratuita.
+8 El operador mantendrá esta información accesible en el historial de facturación del
+9 cliente.
+10 (5) Estimaciones consecutivas y plan de corrección.
+11 Cuando una cuenta reciba dos (2) facturas estimadas consecutivas, el operador deberá, dentro
+12 de los diez (10) días laborables siguientes a la emisión de la segunda factura:
+13 a) Notificar al cliente la situación y la causa conocida.
+14 b) Abrir un caso de seguimiento sin necesidad de que el cliente presente una querella.
+15 c) Identificar la acción necesaria para obtener una lectura real, incluyendo visita,
+16 reparación, sustitución, corrección de comunicación o coordinación de acceso, según
+17 corresponda.
+18 d) Informar al cliente una fecha estimada para completar dicha acción y un número de
+19 referencia del caso.
+20 El operador deberá realizar la acción correctiva bajo su control dentro de los treinta (30)
+21 días calendario siguientes a la segunda factura estimada. Cuando no pueda hacerlo por una
+
+6
+1 causa documentada fuera de su control, notificará al cliente la razón, las gestiones realizadas y
+2 la nueva fecha estimada. Toda extensión estará sujeta a supervisión del Negociado. La falta de
+3 una lectura real dentro de dicho término no autorizará al operador a suspender la emisión de
+4 facturas ni eliminará, por sí sola, la obligación del cliente de pagar los cargos legalmente
+5 facturados.
+6 (6) Lectura sometida por el cliente.
+7 El operador establecerá un mecanismo gratuito y accesible para que el cliente someta una
+8 lectura del contador, incluyendo una fotografía cuando sea posible. El mecanismo contará con
+9 alternativas electrónicas y presenciales o telefónicas accesibles. El operador acusará recibo y
+10 evaluará la lectura dentro de diez (10) días laborables. Si no la acepta, notificará al cliente la
+11 razón específica y las medidas necesarias para verificarla. Una lectura sometida por el cliente
+12 no será rechazada automáticamente por el solo hecho de no haber sido tomada por personal del
+13 operador. Su aceptación estará sujeta a la verificación razonable de la identidad del contador,
+14 la fecha, la legibilidad y la consistencia de la información.
+15 (7) Reconciliación y adjudicación del consumo.
+16 Cuando se obtenga una lectura real o verificable después de uno o más períodos
+17 estimados, el operador deberá:
+18 a) Identificar la última lectura real anterior y la lectura utilizada para la reconciliación,
+19 con sus respectivas fechas.
+20 b) Determinar el consumo acumulado entre ambas lecturas.
+21 c) Identificar las cantidades de energía previamente facturadas y pagadas para esos
+22 períodos.
+
+7
+1 d) Asignar el consumo a los períodos correspondientes mediante lecturas disponibles o,
+2 cuando estas no existan, mediante una metodología razonable y verificable que
+3 considere, entre otros factores pertinentes, los días de cada período y la información
+4 histórica disponible.
+5 e) Aplicar las tarifas y cargos correspondientes a cada período, conforme a las
+6 determinaciones aplicables del Negociado.
+7 f) Identificar por separado los créditos a favor del cliente y cualquier cargo adicional
+8 permitido por ley.
+9 Cuando no existan lecturas suficientes para determinar el consumo exacto de cada mes, el
+10 operador deberá identificar expresamente que la distribución por período es una asignación
+11 estimada y explicar el método utilizado. No podrá presentar esa distribución como una lectura
+12 real mensual.
+13 (8) Desglose previo a un cargo adicional.
+14 Antes de exigir el pago de una cantidad adicional resultante de una reconciliación, el
+15 operador notificará al cliente un desglose escrito y comprensible que incluya:
+16 a) Los períodos afectados.
+17 b) Las lecturas y fechas utilizadas.
+18 c) El consumo previamente facturado y el consumo adjudicado.
+19 d) La metodología de asignación.
+20 e) Las tarifas y cargos aplicados a cada período.
+21 f) Los pagos y créditos considerados.
+
+8
+1 g) La razón por la cual el operador entiende que el cargo es legalmente cobrable.
+2 h) El derecho del cliente a objetar el ajuste y solicitar un plan de pago cuando
+3 corresponda.
+4 El operador conservará la documentación que sustente el cálculo y la pondrá a disposición
+5 del cliente y del Negociado cuando sea solicitada.
+6 (9) Límite a cargos retroactivos.
+7 Ninguna disposición de esta sección autoriza el cobro de cantidades prohibidas por el
+8 inciso (o) de la Sección 6 de esta Ley o por cualquier otra disposición aplicable. Para cada factura
+9 previamente emitida, el operador identificará por separado la fecha de expedición y evaluará el
+10 término y las excepciones aplicables antes de reclamar un cargo por error de cálculo o
+11 estimación. El operador no podrá reiniciar dicho término mediante la emisión de una factura
+12 nueva o una reconciliación. Cuando invoque inaccesibilidad del contador o fuerza mayor para
+13 reclamar un ajuste al amparo de una excepción legal, deberá documentar la causa, el período
+14 afectado y su relación con la imposibilidad de obtener la lectura. La mera existencia de una
+15 factura estimada no constituirá, por sí sola, prueba de que aplica una excepción.
+16 (10) Créditos a favor del cliente.
+17 Si la reconciliación demuestra que el cliente pagó de más, el operador aplicará el crédito
+18 correspondiente a la cuenta sin demora indebida y notificará por escrito su cálculo. Si la cuenta
+19 ha sido cerrada o el cliente solicita la devolución, se tramitará conforme a las normas aplicables.
+20 Nada en esta sección limitará el derecho del cliente a reclamar créditos o reembolsos conforme
+21 a la ley aplicable.
+22 (11) Planes de pago y protección durante controversias.
+
+9
+1 Todo cargo adicional legalmente permitido que resulte de errores de cálculo o de estimación
+2 estará sujeto a las protecciones del inciso (o) de la Sección 6 de esta Ley, incluyendo la ausencia
+3 de intereses, recargos o penalidades y la posibilidad de solicitar un plan de pago sin depósito,
+4 según allí se dispone. Cuando el cliente presente una objeción y cumpla los requisitos legales
+5 aplicables, no podrá suspenderse el servicio por la cantidad objetada mientras esté pendiente el
+6 procedimiento correspondiente. El cliente deberá continuar cumpliendo con las demás
+7 obligaciones de pago aplicables.
+8 (12) Sustitución de contadores.
+9 Al reemplazar un contador, el operador conservará y pondrá a disposición del cliente,
+10 cuando sea técnicamente posible:
+11 a) La identificación y lectura final del contador retirado.
+12 b) La identificación y lectura inicial del contador instalado.
+13 c) La fecha y hora del reemplazo.
+14 d) Evidencia fotográfica u otro registro verificable de las lecturas.
+15 e) La confirmación de la asociación del nuevo contador con la cuenta correspondiente.
+16 Si alguna lectura o evidencia no pudiera obtenerse, el operador documentará la razón y el
+17 método utilizado para determinar el consumo. No se presumirá que una lectura calculada
+18 constituye una lectura real.
+19 (13) Supervisión y remedios.
+20 El Negociado supervisará el cumplimiento de esta sección y atenderá las controversias
+21 relacionadas con su aplicación, conforme a sus facultades bajo la Ley 57-2014, según
+
+10
+1 enmendada, y la reglamentación aplicable. El Negociado podrá ordenar la corrección de
+2 facturas, créditos o reembolsos que procedan, requerir acciones correctivas e imponer sanciones
+3 conforme a derecho, garantizando el debido proceso de ley. Las obligaciones establecidas en esta
+4 sección aplicarán a la Autoridad, al operador y a cualquier sucesor o entidad contratada que
+5 desempeñe las funciones correspondientes.
+6 (14) Informes públicos.
+7 El operador presentará al Negociado de Energía un informe trimestral sobre facturación
+8 estimada. El Negociado publicará el informe en su portal de internet, excluyendo información
+9 personal protegida por ley. El informe incluirá, como mínimo:
+10 a) Número y porcentaje de cuentas con facturas estimadas durante el trimestre.
+11 b) Número de cuentas con dos, tres, seis y doce o más facturas estimadas consecutivas.
+12 c) Razones principales de las estimaciones.
+13 d) Tiempo promedio y mediano transcurrido hasta obtener una lectura real.
+14 e) Número de reconciliaciones, cargos adicionales y créditos emitidos.
+15 f) Cantidad total de cargos adicionales y créditos relacionados con reconciliaciones.
+16 g) Número de objeciones relacionadas con estimados, cambios de contador y ajustes.
+17 h) Acciones tomadas para corregir las causas recurrentes.
+18 La información se desglosará por municipio, clase de cliente y tipo de contador, cuando esté
+19 disponible y pueda publicarse sin divulgar información protegida.
+20 (15) Reglamentación.
+21 El Negociado de Energía adoptará o modificará la reglamentación necesaria para implantar
+22 esta Ley dentro de los ciento ochenta (180) días siguientes a su aprobación.
+
+11
+1 El proceso incluirá participación pública y consulta a la Oficina Independiente de Protección
+2 al Consumidor, organizaciones que representen a consumidores y comerciantes, la Autoridad
+3 y el operador. La reglamentación establecerá, entre otros asuntos, metodologías de asignación
+4 del consumo, mecanismos accesibles para someter lecturas y criterios para verificar las causas
+5 de estimación.
+6 (16) Aplicación transitoria.
+7 Dentro de los ciento ochenta (180) días siguientes a la aprobación de esta Ley, el operador
+8 identificará las cuentas que, a la fecha de vigencia, tengan dos o más facturas estimadas
+9 consecutivas y establecerá un plan para obtener lecturas reales o atender las causas
+10 documentadas. El operador presentará dicho plan al Negociado y notificará a los clientes
+11 afectados. El plan incluirá prioridades, etapas y fechas estimadas de cumplimiento. Los
+12 requisitos nuevos de esta Ley aplicarán prospectivamente. La protección frente a ajustes,
+13 créditos o controversias correspondientes a períodos anteriores se determinará conforme a la
+14 legislación aplicable a cada caso.
+15 (17) Cláusula de no menoscabo
+16 Nada de lo dispuesto en esta Ley se interpretará para reducir las protecciones existentes del
+17 consumidor bajo el inciso (o) de la Sección 6 de la Ley Núm. 83 de 2 de mayo de 1941, según
+18 enmendada; y de la Ley 57-2014, según enmendada, o cualquier otra disposición aplicable.”
+19 Sección 2.- Se renumera la actual Sección 6B de la Ley Núm. 83 de 2 de mayo de
+20 1941, según enmendada, como la nueva Sección 6C.
+21 Sección 3.- Cláusula de Separabilidad
+
+12
+1 Si cualquier disposición de esta Ley fuera declarada nula o inconstitucional por un
+2 tribunal con jurisdicción competente, las demás disposiciones permanecerán en vigor.
+3 Sección 4.- Vigencia
+4 Esta Ley comenzará a regir inmediatamente después de su aprobación.

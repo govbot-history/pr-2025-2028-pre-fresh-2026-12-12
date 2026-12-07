@@ -1,0 +1,835 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(11 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma Asamblea 4ta Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1477
+22 de septiembre de 2026
+Presentado por la señora Soto Tolentino
+Coautores el señor Colón La Santa; las señoras Jiménez Santoni, Pérez Soto; los señores Reyes
+Berríos, Rosa Ramos y Santos Ortiz
+Referido a la Comisión de Familia, Mujer, Personas de la Tercera Edad y Población con
+Diversidad Funcional e Impedimentos
+LEY
+Para crear la “Ley del Sistema Uniforme de Casos de Explotación Financiera”; establecer
+un número único de caso y un registro interagencial de coordinación para los
+referidos de posible explotación financiera contra adultos mayores y adultos con
+impedimentos; encomendar a la Puerto Rico Innovation and Technology Service el
+desarrollo, administración tecnológica, interoperabilidad y seguridad del Sistema;
+disponer la coordinación de la vertiente investigativa criminal por el Departamento
+de Seguridad Pública, por conducto del Negociado de Investigaciones Especiales,
+únicamente dentro de la jurisdicción que le confiere la Ley 20-2017, según
+enmendada, y demás leyes aplicables; preservar las facultades del Departamento de
+la Familia, la Oficina del Procurador de las Personas de Edad Avanzada, la
+Defensoría de las Personas con Impedimentos, la Policía de Puerto Rico, el
+Departamento de Justicia y las entidades reguladoras; establecer normas sobre
+referido, preservación de evidencia, confidencialidad, seguridad, fiscalización,
+estadísticas e implantación; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La explotación financiera contra adultos mayores y adultos con impedimentos
+puede privar a una persona de los recursos necesarios para su vivienda, alimentación,
+
+2
+medicamentos, tratamiento, transportación y cuidado. La complejidad de estos casos
+aumenta cuando la conducta involucra familiares, cuidadores, apoderados,
+representantes o personas allegadas que han obtenido acceso legítimo o aparente a
+cuentas, beneficios, bienes o documentos y luego utilizan esa posición de confianza en
+perjuicio de la persona protegida.
+Puerto Rico cuenta con un marco jurídico dirigido a prevenir, detectar, referir,
+investigar y remediar esta conducta. La Ley 76-2020, según enmendada, requiere
+protocolos de prevención y detección y exige coordinación entre las instituciones
+cubiertas y las agencias a las cuales se remitan los referidos. La Ley 121-2019, según
+enmendada, establece deberes de información, mecanismos protectores y disposiciones
+específicas aplicables a instituciones financieras, cooperativas y compañías de seguros.
+El marco vigente fue fortalecido durante este cuatrienio. La Ley 118-2025 incorporó
+expresamente al Negociado de Investigaciones Especiales del Departamento de
+Seguridad Pública entre las entidades a las cuales pueden y, según corresponda, deben
+canalizarse referidos relacionados con adultos mayores. Por su parte, la Ley 85-2025
+reconoció al Negociado jurisdicción concurrente para investigar determinados casos de
+explotación financiera de adultos mayores en los que esté involucrado personal de
+establecimientos residenciales, hogares sustitutos o instituciones de cuido. Estas
+enmiendas confirman la participación del Negociado en la respuesta gubernamental,
+pero no lo convierten en una agencia con jurisdicción exclusiva o universal sobre toda
+modalidad de explotación financiera.
+La dificultad operacional que persiste no consiste únicamente en identificar qué
+agencia puede intervenir. Un mismo incidente puede llegar por distintos canales y
+generar números de querella, expedientes, solicitudes de documentos y actuaciones
+separadas. Aunque la legislación vigente exige que las instituciones identifiquen las
+agencias a las cuales remiten el referido y mantengan una política de cooperación, no
+existe un identificador interagencial único que permita determinar, de manera rápida y
+
+3
+segura, si el mismo asunto ya está siendo atendido y cuál es el estado general de las
+intervenciones concurrentes.
+La solución tampoco debe consistir en crear un repositorio indiscriminado de
+expedientes investigativos. Los documentos originales, evidencia, notas investigativas,
+información médica, datos financieros protegidos, comunicaciones privilegiadas e
+Informes de Actividad Sospechosa están sujetos a distintos regímenes de
+confidencialidad y conservación. Por ello, esta Ley establece un registro interagencial de
+coordinación que compartirá solamente la información mínima necesaria para identificar
+el caso, relacionar expedientes internos, conocer las entidades intervinientes, documentar
+actuaciones esenciales y dar seguimiento a su estado general.
+La Ley 75-2019, según enmendada, creó la Puerto Rico Innovation and Technology
+Service y le confirió la responsabilidad de coordinar la política tecnológica de la Rama
+Ejecutiva, promover la interoperabilidad y revisar, evaluar y aprobar los proyectos de
+bases de datos, información y tecnología de las agencias. En consecuencia, corresponde a
+PRITS desarrollar y administrar tecnológicamente el Sistema Uniforme, establecer sus
+estándares de seguridad e interoperabilidad y limitar el acceso según la función y
+necesidad operacional de cada entidad.
+La coordinación tecnológica no altera las competencias sustantivas. El
+Departamento de Seguridad Pública, por conducto del Negociado de Investigaciones
+Especiales, coordinará la vertiente investigativa criminal cuando el Negociado posea
+jurisdicción conforme a la Ley 20-2017, según enmendada, o a otra disposición legal
+aplicable. La Policía de Puerto Rico conservará su autoridad investigativa; el
+Departamento de la Familia, la Oficina del Procurador de las Personas de Edad Avanzada
+y la Defensoría de las Personas con Impedimentos mantendrán sus funciones protectoras;
+el Departamento de Justicia conservará sus facultades de procesamiento penal; y OCIF,
+COSSEC, la Oficina del Comisionado de Seguros y demás organismos reguladores
+mantendrán sus respectivas jurisdicciones.
+
+4
+El Sistema tampoco sustituirá la Línea Dorada, los canales del Departamento de la
+Familia, OPPEA, la Policía, el NIE, las instituciones financieras o cualquier otro
+mecanismo de denuncia o referido creado por ley. Su función será recibir directamente o
+incorporar los referidos recibidos por esos canales, asignar un número único, efectuar los
+encaminamientos requeridos por ley y permitir que la persona afectada no tenga que
+repetir innecesariamente la misma información ante múltiples entidades.
+Con esta medida se establece una infraestructura de coordinación y trazabilidad, no
+una nueva policía especializada ni una transferencia general de jurisdicción. La finalidad
+es reducir duplicidades, acelerar la intervención de la entidad competente, preservar
+evidencia, fortalecer la rendición de cuentas y producir estadísticas uniformes, al mismo
+tiempo que se respetan la autonomía de la persona afectada, el debido proceso, los
+privilegios reconocidos por ley y las restricciones federales y estatales sobre información
+confidencial.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.—Título.
+2 Esta Ley se conocerá como la “Ley del Sistema Uniforme de Casos de Explotación
+3 Financiera”.
+4 Artículo 2.—Política pública.
+5 Es política pública del Gobierno de Puerto Rico establecer una respuesta
+6 interagencial uniforme, interoperable, oportuna y segura para la recepción,
+7 identificación, referido, coordinación y seguimiento general de los casos de posible
+8 explotación financiera contra adultos mayores y adultos con impedimentos.
+9 La implantación de esta política pública estará dirigida a:
+10 (a) generar un número único de caso desde el primer registro;
+
+5
+1 (b) mantener un registro interagencial de coordinación que permita conocer las
+2 entidades intervinientes, el estado general y las actuaciones esenciales del caso, sin
+3 sustituir los expedientes originales de cada entidad;
+4 (c) evitar referidos, entrevistas, requerimientos e investigaciones innecesariamente
+5 duplicados;
+6 (d) encaminar cada asunto a las entidades con competencia protectora,
+7 investigativa, regulatoria o de procesamiento penal conforme al derecho aplicable;
+8 (e) facilitar la coordinación de investigaciones concurrentes sin alterar la
+9 jurisdicción legal de las agencias;
+10 (f) preservar oportunamente la evidencia pertinente;
+11 (g) proteger la confidencialidad, privacidad, integridad y seguridad de la
+12 información;
+13 (h) respetar la dignidad, voluntad, autonomía y derechos de la persona afectada;
+14 y
+15 (i) producir estadísticas uniformes y agregadas que permitan evaluar la respuesta
+16 gubernamental.
+17 Artículo 3.—Aplicabilidad y preservación de jurisdicciones.
+18 Esta Ley aplicará a los referidos de posible explotación financiera contra adultos
+19 mayores y adultos con impedimentos recibidos o atendidos por entidades del Gobierno
+20 de Puerto Rico y a las actuaciones de coordinación que se registren en el Sistema
+21 Uniforme.
+
+6
+1 Las entidades participantes estarán sujetas a los deberes de registro,
+2 encaminamiento, cooperación, actualización y seguridad establecidos en esta Ley, dentro
+3 de sus respectivas facultades legales.
+4 Ninguna disposición de esta Ley transferirá, ampliará, reducirá o hará exclusiva
+5 una jurisdicción investigativa, protectora, regulatoria o de procesamiento penal que otra
+6 ley haya asignado a una entidad. La identificación de una entidad como coordinadora de
+7 una vertiente del caso tendrá carácter operacional y no jurisdiccional.
+8 Las instituciones privadas y personas naturales estarán sujetas únicamente a los
+9 deberes expresamente establecidos en esta Ley o en cualquier otra disposición legal
+10 aplicable.
+11 Las agencias y entidades federales podrán participar mediante acuerdos de
+12 colaboración, sujeto al derecho federal y sin quedar sometidas a deberes compulsorios
+13 que el Gobierno de Puerto Rico carezca de autoridad para imponer.
+14 Artículo 4.—Definiciones.
+15 Para propósitos de esta Ley, los siguientes términos tendrán el significado que se
+16 dispone:
+17 (a) Adulto con impedimento.—Tendrá el significado dispuesto en la Ley 76-2020,
+18 según enmendada, conocida como “Ley Especial para Prevenir la Explotación Financiera
+19 contra los Adultos Mayores y Adultos con Impedimentos”, o en la legislación que la
+20 sustituya.
+
+7
+1 No será necesaria una determinación judicial de incapacidad para recibir o
+2 registrar un referido ni para activar los mecanismos de coordinación establecidos en esta
+3 Ley.
+4 (b) Adulto mayor.—Persona de sesenta (60) años o más, conforme a la Ley 121-
+5 2019, según enmendada, conocida como “Carta de Derechos y la Política Pública del
+6 Gobierno a favor de los Adultos Mayores”, o a la legislación que la sustituya.
+7 (c) Entidad participante.—Agencia, oficina, negociado, corporación pública o
+8 entidad reguladora integrada al Sistema Uniforme por mandato de esta Ley, por otra ley
+9 o mediante acuerdo interagencial válido.
+10 (d) Explotación financiera.—Tendrá el significado establecido en la Ley 121-2019,
+11 según enmendada, la Ley 76-2020, según enmendada, y cualquier otra legislación
+12 especial aplicable.
+13 (e) Información razonable de posible explotación financiera.—Hechos,
+14 transacciones, documentos, observaciones o circunstancias específicas que, evaluadas en
+15 conjunto permitan razonablemente sospechar que los recursos económicos de un adulto
+16 mayor o adulto con impedimento han sido o pueden ser utilizados sin autorización,
+17 mediante engaño, fraude, coerción, influencia indebida, abuso de confianza o en exceso
+18 de una facultad legalmente concedida.
+19 (f) Número único de caso.—Identificador generado por el Sistema Uniforme desde
+20 el primer registro y utilizado exclusivamente para relacionar los referidos, actuaciones y
+21 números de expediente internos de las entidades intervinientes.
+
+8
+1 (g) Persona afectada.—Adulto mayor o adulto con impedimento que sea o pueda
+2 ser víctima de explotación financiera.
+3 (h) Registro interagencial de coordinación.—Conjunto limitado de datos
+4 operacionales asociado al número único de caso que identifica el referido, las entidades
+5 intervinientes, los números de expedientes internos, las actuaciones esenciales, el estado
+6 general y la determinación final, sin constituir un expediente investigativo consolidado.
+7 (i) Sistema Uniforme.—Plataforma tecnológica interagencial creada por esta Ley
+8 para registrar, identificar, relacionar, encaminar y dar seguimiento general a los casos de
+9 posible explotación financiera.
+10 Artículo 5.—Sistema Uniforme.
+11 Se crea el Sistema Uniforme de Casos de Explotación Financiera como plataforma
+12 tecnológica de coordinación interagencial.
+13 El Sistema Uniforme permitirá, como mínimo:
+14 (a) verificar si existe un referido relacionado con la misma persona y hechos
+15 sustancialmente similares;
+16 (b) registrar el referido inicial, su fuente y la fecha de recepción;
+17 (c) generar automáticamente el número único de caso;
+18 (d) identificar las entidades a las cuales el asunto fue transmitido y el fundamento
+19 general de su intervención;
+20 (e) relacionar, mediante identificadores, los expedientes internos que cada entidad
+21 conserve bajo su propia custodia;
+
+9
+1 (f) registrar el estado general del asunto, incluyendo, según corresponda: referido
+2 recibido; cernimiento; intervención protectora; evaluación regulatoria; investigación
+3 criminal; referido al Departamento de Justicia; remedio judicial; cerrado; o reabierto;
+4 (g) registrar actuaciones esenciales y solicitudes interagenciales pendientes;
+5 (h) identificar la entidad que coordina la investigación criminal cuando exista más
+6 de una agencia del orden público interviniendo, sin conferirle jurisdicción exclusiva;
+7 (i) registrar la determinación general y el cierre; y
+8 (j) generar estadísticas agregadas sin información personal identificable.
+9 El registro de un referido no constituirá una determinación de que ocurrió
+10 explotación financiera, no establecerá responsabilidad y no creará presunción alguna
+11 contra la persona señalada.
+12 El Sistema Uniforme no sustituirá ni consolidará físicamente los expedientes
+13 originales de las entidades participantes. Solo incorporará la información mínima
+14 necesaria para la coordinación, salvo que una ley autorice expresamente la incorporación
+15 de información adicional.
+16 Artículo 6.—Administración tecnológica.
+17 La Puerto Rico Innovation and Technology Service desarrollará, implantará,
+18 administrará tecnológicamente y mantendrá el Sistema Uniforme, en el ejercicio de las
+19 facultades conferidas por la Ley 75-2019, según enmendada.
+20 En el cumplimiento de esta responsabilidad deberá:
+21 (a) establecer una arquitectura tecnológica segura e interoperable;
+
+10
+1 (b) revisar y aprobar el diseño, desarrollo, adquisición, contratación, integración y
+2 modificación de los componentes tecnológicos del Sistema conforme a su ley orgánica;
+3 (c) implantar controles de acceso basados en función, jurisdicción y necesidad
+4 operacional;
+5 (d) mantener bitácoras de acceso, consulta, modificación, descarga e impresión;
+6 (e) establecer mecanismos de autenticación multifactor y cifrado;
+7 (f) desarrollar protocolos de continuidad, respaldo, recuperación y respuesta a
+8 incidentes;
+9 (g) realizar evaluaciones periódicas de seguridad y vulnerabilidad;
+10 (h) establecer mecanismos alternos para el registro y transmisión segura de
+11 referidos cuando el Sistema no esté disponible;
+12 (i) establecer, en coordinación con las entidades propietarias de los datos, términos
+13 de conservación y disposición segura compatibles con las leyes aplicables; y
+14 (j) proveer asistencia técnica y adiestramiento a las entidades participantes.
+15 La administración tecnológica del Sistema Uniforme no concederá a PRITS
+16 autoridad investigativa, protectora, regulatoria ni de procesamiento penal. Su personal
+17 solo podrá acceder al contenido necesario para atender una situación técnica, de
+18 seguridad o auditoría debidamente documentada.
+19 La participación de las instituciones financieras, cooperativas y compañías de
+20 seguros se limitará a las obligaciones expresamente establecidas por ley. La
+21 administración tecnológica y la seguridad de la información incorporada válidamente al
+
+11
+1 Sistema corresponderán a PRITS, sin perjuicio de los deberes de protección de datos que
+2 continúen aplicando a la entidad que origine el referido.
+3 Artículo 7.—Coordinación de la vertiente investigativa criminal.
+4 El Departamento de Seguridad Pública, por conducto del Negociado de
+5 Investigaciones Especiales, será el componente coordinador de la vertiente investigativa
+6 criminal del Sistema Uniforme en aquellos casos en que el Negociado posea jurisdicción
+7 conforme a la Ley 20-2017, según enmendada, o a cualquier otra ley aplicable, o cuando
+8 asuma válidamente una investigación conforme a dichas disposiciones.
+9 Esta designación no convertirá al Negociado de Investigaciones Especiales en la
+10 agencia investigativa exclusiva o universal de todos los referidos de explotación
+11 financiera, ni limitará la jurisdicción concurrente o independiente de la Policía de Puerto
+12 Rico u otra entidad del orden público.
+13 La recepción, registro o transmisión de un referido por medio del Sistema
+14 Uniforme no constituirá, por sí sola, fundamento para asumir jurisdicción investigativa
+15 ni impondrá al Negociado de Investigaciones Especiales la obligación de dirigir una
+16 investigación fuera del ámbito de sus facultades legales.
+17 Dentro de su jurisdicción, el Negociado tendrá las siguientes responsabilidades:
+18 (a) recibir los referidos que la legislación vigente ordene transmitirle;
+19 (b) verificar si el asunto corresponde a un caso previamente registrado;
+20 (c) vincular sus actuaciones al número único correspondiente;
+21 (d) determinar si posee jurisdicción investigativa y si procede asumir, continuar,
+22 apoyar o declinar la investigación criminal;
+
+12
+1 (e) cuando asuma la investigación, identificar al investigador o unidad
+2 responsable y registrar esa determinación;
+3 (f) coordinar con la Policía de Puerto Rico y otras agencias del orden público
+4 cuando exista jurisdicción concurrente o una investigación relacionada;
+5 (g) recopilar y preservar evidencia conforme a derecho;
+6 (h) solicitar colaboración técnica, documental o investigativa dentro de las
+7 facultades legales de las entidades concernidas y sujeto a las restricciones de divulgación
+8 aplicables;
+9 (i) efectuar los referidos protectores, regulatorios o al Departamento de Justicia
+10 que correspondan; y
+11 (j) mantener actualizado en el Sistema el estado general de las actuaciones bajo su
+12 responsabilidad.
+13 Cuando el Negociado determine que carece de jurisdicción o que no asumirá la
+14 investigación, registrará esa determinación y el Sistema encaminará el asunto a la agencia
+15 competente, sin que ello retrase una intervención urgente.
+16 Nada de este Artículo menoscabará la autoridad constitucional o estatutaria del
+17 Departamento de Justicia; la autoridad de la Policía de Puerto Rico; las funciones
+18 protectoras del Departamento de la Familia, OPPEA y la Defensoría de las Personas con
+19 Impedimentos; la jurisdicción de las entidades reguladoras; ni la jurisdicción de las
+20 autoridades federales.
+21 Artículo 8.—Entidades participantes.
+
+13
+1 Participarán permanentemente en el Sistema Uniforme, dentro de sus respectivas
+2 competencias:
+3 (a) la Puerto Rico Innovation and Technology Service;
+4 (b) el Departamento de Seguridad Pública, por conducto del Negociado de
+5 Investigaciones Especiales;
+6 (c) el Departamento de Justicia;
+7 (d) el Departamento de la Familia;
+8 (e) la Policía de Puerto Rico;
+9 (f) la Oficina del Procurador de las Personas de Edad Avanzada;
+10 (g) la Defensoría de las Personas con Impedimentos;
+11 (h) la Oficina del Comisionado de Instituciones Financieras;
+12 (i) la Corporación Pública para la Supervisión y Seguro de Cooperativas de Puerto
+13 Rico; y
+14 (j) la Oficina del Comisionado de Seguros.
+15 Las entidades regulatorias accederán únicamente a la información pertinente y
+16 proporcional a los asuntos bajo su jurisdicción. No tendrán acceso general a casos ajenos
+17 a su competencia ni a información médica, social o investigativa que no sea necesaria
+18 para ejercer sus funciones.
+19 Podrán incorporarse otras entidades mediante disposición de ley o acuerdo
+20 interagencial cuando su participación resulte necesaria. La incorporación no concederá
+21 autoridad ni acceso más allá de lo permitido por el ordenamiento jurídico.
+22 Artículo 9.—Recepción, registro y encaminamiento de referidos.
+
+14
+1 Todo referido recibido directamente a través del Sistema Uniforme o incorporado
+2 por una entidad participante generará un número único de caso, sujeto a la verificación
+3 de duplicidades.
+4 La existencia del Sistema no eliminará ni sustituirá la Línea Dorada, los canales de
+5 denuncia o referido del Departamento de la Familia, OPPEA, la Policía de Puerto Rico, el
+6 Negociado de Investigaciones Especiales, las entidades reguladoras, las instituciones
+7 financieras ni cualquier otro mecanismo establecido por ley. La entidad que reciba un
+8 referido por un canal externo deberá registrarlo o relacionarlo con el Sistema tan pronto
+9 resulte operacionalmente posible y legalmente permitido.
+10 El Sistema encaminará el referido a todas las entidades que deban recibirlo
+11 conforme a la Ley 121-2019, según enmendada, la Ley 76-2020, según enmendada, las
+12 leyes orgánicas de las agencias y cualquier otra disposición aplicable.
+13 Cuando exista riesgo inminente de pérdida o transferencia de fondos o bienes,
+14 desalojo, falta de alimentos o medicamentos, interrupción de cuidado, peligro para la
+15 persona o destrucción de evidencia, el referido deberá registrarse y transmitirse
+16 inmediatamente y, de ser posible, dentro de veinticuatro (24) horas.
+17 La intervención de emergencia, la activación de servicios protectores y la
+18 comunicación a las autoridades competentes se efectuarán inmediatamente por los
+19 canales disponibles, sin supeditarse a la creación del número único ni al funcionamiento
+20 del Sistema Uniforme. Los términos más breves que imponga otra disposición legal
+21 continuarán siendo exigibles.
+
+15
+1 En los demás casos, la entidad receptora registrará o relacionará el referido no más
+2 tarde del próximo día laborable después de haber recibido información suficiente para
+3 identificar razonablemente a la persona afectada y la naturaleza general del asunto.
+4 El referido incluirá, en la medida disponible: identificación de la persona afectada;
+5 descripción de los hechos; bienes o transacciones involucrados; identidad o relación
+6 conocida de la persona señalada; evidencia disponible; entidades previamente
+7 notificadas; y cualquier circunstancia urgente.
+8 La ausencia de información completa no será fundamento para retrasar un
+9 referido urgente. Cuando el Sistema no esté disponible, se utilizará el mecanismo alterno
+10 establecido y la información se incorporará después de restablecido el servicio.
+11 Artículo 10.—Cernimiento y determinación de intervención.
+12 Cada entidad a la cual el Sistema transmita un referido realizará, dentro de su
+13 jurisdicción, el cernimiento o evaluación inicial que exijan su ley orgánica,
+14 reglamentación y protocolos.
+15 En los casos urgentes, las entidades concernidas acusarán recibo y activarán el
+16 procedimiento aplicable tan pronto como sea razonablemente posible. En los demás
+17 casos, registrarán en el Sistema, dentro de dos (2) días laborables, al menos uno de los
+18 siguientes estados: recibido; en cernimiento; aceptado para intervención; referido a otra
+19 entidad; o sin jurisdicción.
+20 Los términos de registro y actualización establecidos en esta Ley serán de
+21 naturaleza operacional y no constituirán plazos para completar el cernimiento sustantivo,
+
+16
+1 resolver definitivamente asuntos de jurisdicción o concluir investigaciones y
+2 procedimientos sujetos a otros términos legales.
+3 El cernimiento no constituirá una determinación de responsabilidad ni obligará a
+4 iniciar una investigación criminal cuando los hechos no la justifiquen.
+5 Cuando el asunto presente posibles componentes protectores, regulatorios y
+6 criminales, las intervenciones podrán desarrollarse simultáneamente y ninguna deberá
+7 retrasarse únicamente porque otra entidad todavía esté realizando su evaluación.
+8 Si dos o más agencias del orden público asumen actuaciones investigativas sobre
+9 los mismos hechos, identificarán en el Sistema la entidad que coordinará
+10 administrativamente la investigación criminal para evitar duplicidades. Esa designación
+11 no alterará la jurisdicción legal de ninguna de ellas.
+12 Una determinación de no intervención deberá expresar de forma general su
+13 fundamento y permitirá la reapertura si surge información adicional pertinente. No se
+14 incorporará al Sistema información cuya divulgación esté prohibida.
+15 Artículo 11.—Investigación criminal.
+16 La agencia del orden público que asuma una investigación criminal relacionada
+17 con un caso registrado deberá, dentro de sus facultades legales:
+18 (a) identificar al investigador o unidad responsable;
+19 (b) establecer un plan investigativo proporcional a la naturaleza y complejidad de
+20 los hechos;
+21 (c) identificar y preservar la evidencia pertinente;
+22 (d) coordinar entrevistas y solicitudes de información;
+
+17
+1 (e) evitar gestiones innecesariamente duplicadas;
+2 (f) mantener comunicación, según corresponda, con las entidades protectoras y
+3 regulatorias intervinientes, así como con el Departamento de Justicia;
+4 (g) actualizar periódicamente el estado general del caso; y
+5 (h) determinar si procede un referido al Departamento de Justicia.
+6 Las agencias investigativas coordinarán las investigaciones concurrentes en la
+7 medida permitida por ley. No se considerará innecesaria una gestión repetida cuando sea
+8 necesaria para preservar cadena de custodia, autenticar evidencia, cumplir una norma
+9 procesal o evidenciaria, investigar delitos distintos, proteger a una persona o satisfacer
+10 una exigencia legal independiente.
+11 Nada impedirá que la Policía de Puerto Rico, el Negociado de Investigaciones
+12 Especiales o el Departamento de Justicia actúen inmediatamente dentro de sus
+13 respectivas facultades.
+14 Artículo 12.—Intervención protectora.
+15 Cuando del referido surja riesgo para la salud, seguridad, vivienda, alimentación,
+16 medicamentos, tratamiento, cuidado o bienestar de la persona afectada, el Sistema
+17 transmitirá el referido al Departamento de la Familia y, según corresponda, a la Oficina
+18 del Procurador de las Personas de Edad Avanzada o a la Defensoría de las Personas con
+19 Impedimentos.
+20 Las entidades protectoras atenderán el asunto conforme a sus leyes, reglamentos
+21 y protocolos y podrán ejercer todos los remedios que les reconozca el ordenamiento
+22 jurídico.
+
+18
+1 La intervención protectora podrá realizarse simultáneamente con una
+2 investigación criminal o evaluación regulatoria y no estará condicionada a la existencia
+3 de cargos penales.
+4 Las entidades protectoras registrarán únicamente la fecha del referido, el inicio de
+5 su intervención y el estado general de las medidas adoptadas, sin incorporar información
+6 protegida más allá de lo necesario para la coordinación.
+7 Artículo 13.—Referidos regulatorios.
+8 Cuando los hechos involucren una institución financiera, cooperativa,
+9 aseguradora, entidad de servicios monetarios u otra persona o actividad regulada, el
+10 Sistema transmitirá el referido a la entidad reguladora con jurisdicción.
+11 La entidad reguladora determinará, conforme a su ley orgánica y reglamentación,
+12 si procede evaluar el cumplimiento de las normas aplicables, la suficiencia de los
+13 protocolos internos, la conservación de documentos, las acciones tomadas ante la
+14 conducta informada y la procedencia de medidas correctivas o regulatorias.
+15 La entidad reguladora registrará únicamente el estado general del referido como
+16 recibido, en evaluación, acción regulatoria iniciada o concluido, salvo que otra
+17 información pueda compartirse legalmente y resulte necesaria para la coordinación.
+18 La evaluación regulatoria no sustituirá ni retrasará una investigación criminal o
+19 intervención protectora.
+20 Artículo 14.—Referido al Departamento de Justicia.
+
+19
+1 Cuando una agencia investigativa determine que existe evidencia suficiente para
+2 una evaluación para fines de procesamiento penal, remitirá el expediente investigativo al
+3 Departamento de Justicia conforme a derecho.
+4 El Departamento de Justicia podrá autorizar la radicación de cargos, solicitar
+5 investigación adicional, iniciar o recomendar acciones civiles, solicitar remedios
+6 judiciales, procurar restitución o recuperación de activos, referir asuntos a otras entidades
+7 o determinar el archivo conforme al ordenamiento aplicable.
+8 El Departamento de Justicia registrará en el Sistema únicamente el estado general
+9 del referido y su determinación, sin divulgar información privilegiada, confidencial,
+10 protegida o relacionada con deliberaciones del Ministerio Público.
+11 Artículo 15.—Preservación de evidencia.
+12 La agencia investigativa con jurisdicción podrá emitir una notificación escrita de
+13 preservación cuando exista una investigación formalmente abierta, haya motivos
+14 razonables para creer que documentos o datos pertinentes pueden ser destruidos,
+15 alterados o eliminados, y la solicitud haya sido aprobada por un supervisor autorizado.
+16 La notificación podrá dirigirse a una agencia pública, institución financiera,
+17 cooperativa, aseguradora, proveedor de servicios, establecimiento de cuidado, entidad
+18 comercial o persona que, en el curso ordinario de sus funciones o negocios, posea,
+19 custodie o controle la información descrita.
+20 Cuando se trate de una persona natural que no actúe en una función profesional,
+21 comercial o fiduciaria, la preservación se solicitará mediante orden judicial u otro
+22 mecanismo expresamente autorizado por ley.
+
+20
+1 La notificación deberá identificar con particularidad razonable las categorías de
+2 documentos o datos; explicar su pertinencia general; indicar el número único de caso;
+3 especificar el término de preservación; advertir que no autoriza por sí sola la divulgación
+4 o entrega; y proveer información de contacto del funcionario emisor.
+5 La notificación se limitará a información pertinente, no requerirá crear
+6 documentos inexistentes, no aplicará a información fuera de la posesión, custodia o
+7 control del receptor y no podrá ser irrazonablemente opresiva o excesivamente onerosa.
+8 La entidad receptora preservará la información por un término inicial no mayor
+9 de noventa (90) días. El término podrá extenderse una sola vez por hasta noventa (90)
+10 días adicionales mediante notificación escrita y fundamentada. Cualquier preservación
+11 posterior requerirá orden judicial o autoridad legal independiente.
+12 La entidad receptora podrá solicitar, dentro de cinco (5) días laborables,
+13 modificación del alcance cuando el cumplimiento sea técnicamente imposible,
+14 excesivamente oneroso o no describa la información con suficiente particularidad. La
+15 solicitud no suspenderá la preservación de aquello que pueda identificarse
+16 razonablemente.
+17 La notificación no autorizará la inspección, producción, divulgación o entrega de
+18 información. Para obtenerla será necesario cumplir con la citación, orden judicial,
+19 consentimiento u otro mecanismo exigido por el derecho aplicable.
+20 La notificación identificará el cargo o unidad del funcionario emisor y la autoridad
+21 de aprobación correspondiente. La persona o entidad receptora conservará el derecho a
+
+21
+1 solicitar los remedios y la revisión judicial que procedan conforme al ordenamiento
+2 jurídico aplicable.
+3 Artículo 16.—Derechos de la persona afectada.
+4 La persona afectada tendrá derecho, sujeto a las limitaciones legales e
+5 investigativas aplicables, a:
+6 (a) ser tratada con dignidad, respeto y sensibilidad;
+7 (b) recibir el número único de caso cuando ello no comprometa su seguridad o una
+8 investigación;
+9 (c) conocer un medio de contacto con la entidad que atienda la vertiente principal
+10 de su asunto;
+11 (d) recibir orientación general sobre servicios y remedios disponibles;
+12 (e) solicitar acomodos razonables y asistencia comunicacional;
+13 (f) solicitar información general sobre el estado del caso; y
+14 (g) ser informada de su cierre o referido final cuando la notificación no esté
+15 prohibida.
+16 El derecho a recibir información general no incluirá acceso a expedientes
+17 investigativos, evidencia, declaraciones, análisis, estrategias, información de terceros ni
+18 documentos sujetos a confidencialidad, privilegio o restricción legal.
+19 Cuando una investigación o intervención permanezca activa por más de noventa
+20 (90) días, la entidad responsable establecerá un mecanismo razonable de comunicación
+21 periódica con la persona afectada o su representante autorizado, siempre que ello no
+22 perjudique la investigación ni la seguridad de alguna persona.
+
+22
+1 Artículo 17.—Autonomía y voluntad de la persona afectada.
+2 La edad, diagnóstico o existencia de un impedimento no constituirán, por sí solos,
+3 fundamento para presumir incapacidad, falta de consentimiento o explotación financiera.
+4 Una decisión financiera inusual, económicamente inconveniente o contraria a la
+5 opinión de familiares, cuidadores o funcionarios no constituirá por sí sola explotación
+6 financiera. La existencia de una donación, préstamo o transferencia a favor de un familiar
+7 tampoco constituirá por sí sola explotación financiera.
+8 Ninguna investigación o medida protectora se sustentará exclusivamente en la
+9 edad; el diagnóstico o impedimento; la naturaleza inusual de una transacción; la relación
+10 familiar; o la cuantía de la operación.
+11 En la evaluación se considerará, según resulte pertinente, la comprensión de la
+12 naturaleza y consecuencias de la decisión; la voluntad y preferencias expresadas; la
+13 posible existencia de engaño, coacción, intimidación o influencia indebida; el beneficio o
+14 perjuicio aparente; la relación entre las partes; el alcance de cualquier poder o
+15 autorización; y cualquier conflicto de interés.
+16 La negativa de un familiar, cuidador, heredero, allegado o tercero a cooperar no
+17 impedirá la continuación de una investigación cuando exista información objetiva que la
+18 justifique.
+19 Cuando la persona afectada solicite que no continúe una investigación o
+20 intervención, la entidad competente evaluará la voluntariedad de la solicitud, la posible
+21 existencia de coacción o influencia indebida, los riesgos identificados y el derecho
+22 aplicable.
+
+23
+1 Cuando la persona afectada solicite una entrevista privada o existan indicadores
+2 razonables de coacción o influencia indebida, la entidad competente procurará
+3 entrevistarla sin la presencia de la persona señalada, respetando su voluntad, su
+4 seguridad y los apoyos de comunicación o acomodos razonables que requiera.
+5 Cuando resulte necesaria una evaluación profesional sobre capacidad, se realizará
+6 el referido a la entidad o profesional competente.
+7 Artículo 18.—Confidencialidad y uso de la información.
+8 La información identificable contenida en el Sistema Uniforme será confidencial y
+9 no constituirá información pública, excepto en la medida en que una ley disponga
+10 expresamente lo contrario. Las estadísticas agregadas que no permitan identificar
+11 personas podrán divulgarse conforme a esta Ley.
+12 La información solo podrá utilizarse para evaluar o investigar los hechos; proteger
+13 a la persona afectada; ejercer funciones de procesamiento penal o regulatorias; prestar
+14 servicios autorizados; realizar auditorías legalmente autorizadas; producir estadísticas
+15 agregadas; o formular política pública sin divulgar información identificable.
+16 El acceso estará limitado a funcionarios autorizados conforme a la entidad,
+17 función, jurisdicción y necesidad operacional.
+18 Queda prohibido acceder a un caso sin necesidad oficial; divulgar información a
+19 personas no autorizadas; utilizarla para fines personales, comerciales, discriminatorios,
+20 político-partidistas o ajenos a una función oficial; descargar, copiar, imprimir, fotografiar,
+21 transmitir o reproducir información sin autorización; o alertar indebidamente a una
+22 persona señalada cuando ello pueda perjudicar a la persona afectada o una investigación.
+
+24
+1 Si durante una intervención surge información sobre otra posible violación de ley,
+2 podrá referirse a la autoridad competente conforme al derecho aplicable y el fundamento
+3 del referido deberá documentarse.
+4 Artículo 19.—Información protegida o restringida.
+5 No se incorporará al Sistema Uniforme un Informe de Actividad Sospechosa o
+6 documento equivalente protegido por legislación federal; información que revele o
+7 permita inferir que dicho informe fue presentado; información cuya divulgación esté
+8 prohibida por legislación o reglamentación federal; comunicaciones protegidas por el
+9 privilegio abogado-cliente; producto del trabajo legal; información protegida por orden
+10 judicial; ni cualquier otro dato cuya inclusión esté prohibida por ley.
+11 Los hechos, transacciones y documentos subyacentes podrán incorporarse
+12 únicamente cuando su divulgación esté legalmente autorizada, resulte necesaria para la
+13 coordinación y no revele la existencia de un informe protegido.
+14 Cada entidad será responsable de identificar, segregar y proteger la información
+15 sujeta a restricciones especiales y de conservar bajo su propia custodia los documentos
+16 que no deban incorporarse al Sistema.
+17 Nada de lo dispuesto en esta Ley se interpretará como autorización para divulgar
+18 información cuya transmisión, acceso o revelación estén prohibidos o restringidos por
+19 legislación o reglamentación federal o estatal aplicable, ni como modificación de los
+20 deberes especiales de confidencialidad impuestos a instituciones financieras,
+21 cooperativas y compañías de seguros.
+22 Artículo 20.—Seguridad del Sistema Uniforme.
+
+25
+1 PRITS establecerá controles de seguridad consistentes con la Ley 75-2019, según
+2 enmendada, y con los estándares tecnológicos aplicables al Gobierno de Puerto Rico,
+3 incluyendo autenticación multifactor; acceso basado en funciones; principio de menor
+4 privilegio; cifrado; bitácoras inalterables; alertas por accesos irregulares; revisión
+5 periódica de usuarios; pruebas de vulnerabilidad y penetración; respaldo y recuperación;
+6 protocolos de respuesta a incidentes; y capacitación periódica.
+7 Todo incidente que pueda comprometer la confidencialidad, integridad o
+8 disponibilidad de la información deberá notificarse inmediatamente a PRITS y a las
+9 entidades propietarias de los datos afectados, así como a cualquier autoridad que deba
+10 ser notificada por ley.
+11 La notificación a las personas afectadas se realizará conforme a las leyes aplicables
+12 y tomando en consideración cualquier limitación legal necesaria para proteger una
+13 investigación en curso.
+14 Artículo 21.—Auditoría y fiscalización.
+15 Cada entidad participante evaluará anualmente el cumplimiento de sus deberes
+16 bajo esta Ley y corregirá las deficiencias que identifique dentro de su ámbito de
+17 autoridad.
+18 El Departamento de Seguridad Pública, por conducto del Negociado de
+19 Investigaciones Especiales, evaluará el cumplimiento de las obligaciones
+20 correspondientes a la vertiente investigativa criminal bajo su responsabilidad, sin auditar
+21 ni dirigir las funciones sustantivas de otras agencias.
+
+26
+1 PRITS realizará o contratará anualmente una auditoría tecnológica y de seguridad
+2 del Sistema Uniforme y podrá requerir la corrección de deficiencias tecnológicas
+3 conforme a la Ley 75-2019, según enmendada.
+4 La Oficina del Inspector General de Puerto Rico podrá realizar las auditorías que
+5 correspondan dentro de su jurisdicción.
+6 Los resultados generales y recomendaciones sistémicas se remitirán al Gobernador
+7 y a la Asamblea Legislativa, excluyendo información personal, investigativa, privilegiada
+8 o protegida.
+9 Artículo 22.—Incumplimiento y planes correctivos.
+10 Cuando una auditoría, evaluación o incidente revele un incumplimiento material
+11 de esta Ley, el jefe de la entidad responsable deberá adoptar un plan correctivo dentro de
+12 treinta (30) días desde la notificación de la deficiencia.
+13 El plan correctivo identificará la causa del incumplimiento; los procesos o casos
+14 afectados; las medidas inmediatas adoptadas; los recursos necesarios; el funcionario
+15 responsable; y el término para corregir la deficiencia.
+16 PRITS podrá requerir planes correctivos respecto a interoperabilidad, acceso,
+17 arquitectura, continuidad, ciberseguridad y demás materias tecnológicas sujetas a su
+18 jurisdicción. El Departamento de Seguridad Pública podrá requerirlos respecto a las
+19 obligaciones internas del Negociado de Investigaciones Especiales.
+20 Ninguna entidad podrá imponer mediante esta Ley medidas disciplinarias o
+21 directrices sustantivas a otra entidad fuera de su autoridad orgánica. Las medidas
+
+27
+1 disciplinarias se regirán por las leyes, reglamentos, convenios colectivos y garantías de
+2 debido proceso aplicables.
+3 Cuando una deficiencia sistémica persista y ponga en riesgo la protección de las
+4 personas o la seguridad del Sistema, podrá notificarse a la Oficina de Gerencia y
+5 Presupuesto, a la Oficina del Inspector General cuando corresponda y a las comisiones
+6 legislativas con jurisdicción.
+7 Artículo 23.—Estadísticas e informe anual.
+8 PRITS, en coordinación con el Departamento de Seguridad Pública y las demás
+9 entidades participantes, preparará un informe anual sobre la operación del Sistema
+10 Uniforme utilizando información agregada y sin datos personales identificables.
+11 El informe incluirá, según la información legalmente disponible: referidos
+12 recibidos; casos únicos creados; posibles duplicidades identificadas; fuentes de los
+13 referidos; municipios de incidencia; modalidades informadas; cantidad de adultos
+14 mayores y adultos con impedimentos afectados; relación conocida entre la persona
+15 afectada y la persona señalada; cuantía estimada de fondos o bienes involucrados;
+16 estados de los casos; intervenciones protectoras; evaluaciones regulatorias;
+17 investigaciones criminales iniciadas y concluidas; referidos al Departamento de Justicia;
+18 remedios o recuperación de activos informados; cierres y fundamentos generales;
+19 tiempos promedio de trámite; casos activos por antigüedad; cumplimiento de términos
+20 operacionales; incidentes de seguridad; planes correctivos; y recomendaciones
+21 administrativas, presupuestarias, tecnológicas o legislativas.
+
+28
+1 Las agencias no estarán obligadas a divulgar al Sistema información que por ley
+2 deba permanecer fuera de este. Para fines estadísticos podrán comunicar categorías
+3 agregadas cuando ello esté permitido.
+4 El informe será remitido a la Asamblea Legislativa en o antes del 31 de marzo de
+5 cada año y publicado en una página electrónica oficial.
+6 Artículo 24.—Relación con otros deberes y canales de referido.
+7 Los referidos requeridos por la Ley 121-2019, según enmendada, la Ley 76-2020,
+8 según enmendada, o cualquier otra legislación aplicable podrán canalizarse mediante el
+9 Sistema Uniforme cuando este permita cumplir íntegramente con las entidades
+10 destinatarias, términos, contenido y demás requisitos establecidos por la ley especial.
+11 El registro en el Sistema satisfará un deber de notificación únicamente cuando el
+12 Sistema confirme electrónicamente la transmisión a todas las entidades que deban recibir
+13 el referido. Si no existe confirmación, subsistirá el deber independiente de informar por
+14 el mecanismo aplicable.
+15 La confirmación electrónica deberá identificar, respecto de cada entidad
+16 destinataria, la fecha y hora de transmisión, el destinatario y un comprobante verificable
+17 de recepción. La entidad que origine el referido podrá recibir constancias de recibo y del
+18 estado general del trámite, sin acceso al contenido investigativo ni a información
+19 protegida.
+20 Nada de esta Ley eliminará o suspenderá la Línea Dorada, los números de
+21 emergencia, portales, formularios, oficinas, canales institucionales o mecanismos de
+22 denuncia y referido existentes. Las entidades procurarán integrar esos canales al Sistema
+
+29
+1 de forma que la persona afectada no tenga que presentar nuevamente la misma
+2 información.
+3 Cuando una ley especial exija una actuación adicional, una notificación distinta o
+4 un término más corto, prevalecerá dicho requisito.
+5 Artículo 25.—Reglamentación y protocolo interagencial.
+6 PRITS adoptará las normas técnicas necesarias sobre interoperabilidad,
+7 arquitectura, acceso, autenticación, continuidad, seguridad, conservación y disposición
+8 de datos, conforme a la Ley 75-2019, según enmendada.
+9 El Departamento de Seguridad Pública, por conducto del Negociado de
+10 Investigaciones Especiales, adoptará la reglamentación interna necesaria para sus
+11 funciones bajo esta Ley. Cada entidad participante atemperará sus procedimientos
+12 internos dentro de su propia jurisdicción.
+13 Dentro de ciento veinte (120) días de la aprobación de esta Ley, las entidades
+14 participantes adoptarán un Protocolo Interagencial de Operación que atienda, como
+15 mínimo: registro y encaminamiento de referidos; detección de duplicidades; campos
+16 mínimos del registro; estados del caso; coordinación de investigaciones concurrentes;
+17 referidos protectores, regulatorios y al Departamento de Justicia; preservación de
+18 evidencia; manejo de emergencias; cierre y reapertura; métricas; y procedimientos
+19 alternos cuando el Sistema no esté disponible.
+20 El Protocolo Interagencial de Operación se armonizará con los procedimientos
+21 protectores y de referido existentes, particularmente los del Departamento de la Familia,
+
+30
+1 y dispondrá mecanismos seguros de atención urgente y de operación alterna cuando la
+2 plataforma tecnológica no esté disponible.
+3 El Protocolo no podrá ampliar jurisdicciones, facultades investigativas, términos
+4 de preservación ni categorías de información accesible más allá de lo establecido por ley.
+5 Antes de exigir integraciones tecnológicas a instituciones financieras, cooperativas
+6 o aseguradoras, se evaluarán su necesidad, viabilidad, seguridad, costos de
+7 cumplimiento y compatibilidad con los canales de referido existentes, mediante consulta
+8 a las entidades concernidas y sus reguladores. Se otorgará un término razonable para
+9 cualquier adaptación que sea legalmente exigible.
+10 Toda reglamentación que deba adoptarse como regla legislativa se tramitará
+11 conforme a la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
+12 Administrativo Uniforme del Gobierno de Puerto Rico”.
+13 Artículo 26.—Implantación.
+14 La implantación se realizará conforme al siguiente calendario:
+15 (a) dentro de sesenta (60) días desde la aprobación de esta Ley, PRITS y las
+16 entidades participantes completarán un inventario de sistemas, bases de datos,
+17 formularios, canales y flujos de referido existentes;
+18 (b) dentro de noventa (90) días, PRITS presentará un plan de implantación que
+19 incluya arquitectura preliminar, integración con sistemas existentes, evaluación de
+20 costos, necesidades de personal, riesgos tecnológicos, controles de privacidad,
+21 cronograma y fuentes potenciales de financiamiento;
+
+31
+1 (c) dentro de ciento veinte (120) días, deberá estar disponible un mecanismo
+2 provisional seguro para registrar referidos, detectar duplicidades básicas y generar
+3 números únicos;
+4 (d) dentro de ciento ochenta (180) días, comenzará una fase piloto con todas las
+5 entidades participantes permanentes que estén técnicamente preparadas, priorizando
+6 aquellas obligadas por ley a recibir referidos de explotación financiera; y
+7 (e) dentro de trescientos sesenta (360) días, el Sistema Uniforme deberá estar
+8 disponible para las entidades participantes permanentes, salvo que PRITS certifique por
+9 escrito una imposibilidad técnica o de seguridad específica y presente un plan correctivo
+10 con fecha cierta de cumplimiento.
+11 El mecanismo provisional será administrado tecnológicamente por PRITS y
+12 deberá incluir formulario uniforme, registro central provisional, generación de número
+13 único, confirmación de transmisión y mecanismos seguros de intercambio.
+14 Antes de incorporar información financiera o investigativa sensitiva, PRITS
+15 certificará que el componente correspondiente superó pruebas razonables de seguridad,
+16 privacidad, continuidad y aceptación operacional.
+17 Las pruebas previas a la operación general comprenderán, según corresponda, la
+18 recepción y confirmación de referidos, el acceso por funciones, la interoperabilidad, las
+19 bitácoras, la recuperación ante incidentes y la participación de las entidades reguladas
+20 que deban transmitir información.
+
+32
+1 Durante los primeros dos (2) años, PRITS y el Departamento de Seguridad Pública,
+2 con insumo de las demás entidades participantes, remitirán informes trimestrales de
+3 progreso a la Asamblea Legislativa.
+4 Artículo 27.—Transición de casos activos.
+5 Dentro de ciento ochenta (180) días desde el inicio de la fase piloto, las entidades
+6 participantes identificarán los casos activos de explotación financiera bajo su custodia
+7 que puedan ser relacionados razonablemente con el Sistema.
+8 Cuando dos o más expedientes correspondan sustancialmente a los mismos
+9 hechos y persona afectada, se relacionarán mediante un número único sin destruir,
+10 consolidar físicamente ni alterar los expedientes internos.
+11 La transición no afectará la cadena de custodia; no interrumpirá investigaciones o
+12 procedimientos; no alterará términos prescriptivos o jurisdiccionales; no invalidará
+13 actuaciones previas; y no autorizará acceso a documentos cuya divulgación esté
+14 restringida.
+15 Artículo 28.—Recursos.
+16 Las entidades concernidas utilizarán los recursos legalmente disponibles para
+17 comenzar la planificación e implantación de esta Ley, sin que ello se interprete como una
+18 determinación de que los recursos existentes son suficientes para su operación
+19 permanente.
+20 Dentro de noventa (90) días, la Oficina de Gerencia y Presupuesto, PRITS, el
+21 Departamento de Seguridad Pública y las demás entidades participantes identificarán
+22 fondos estatales y federales, recursos de seguridad pública y protección de víctimas,
+
+33
+1 fondos de modernización tecnológica, asistencia técnica, acuerdos colaborativos y
+2 cualquier otra fuente legalmente disponible.
+3 Si los recursos resultan insuficientes, la Oficina de Gerencia y Presupuesto
+4 identificará y recomendará, según corresponda, los recursos necesarios para desarrollar,
+5 implantar, mantener y asegurar el Sistema Uniforme.
+6 La adopción de obligaciones tecnológicas y operacionales permanentes deberá
+7 acompañarse de una identificación de su costo estimado y de la fuente legalmente
+8 disponible para sufragarlo, conforme a los procedimientos presupuestarios aplicables.
+9 Esta disposición no constituirá, por sí sola, una asignación de fondos adicionales.
+10 Nada impedirá solicitar o aceptar fondos federales, asistencia técnica, donativos o
+11 recursos tecnológicos compatibles con esta Ley, siempre que se proteja la
+12 confidencialidad de la información, la independencia de las investigaciones y las
+13 restricciones aplicables al uso de los fondos.
+14 Artículo 29.—Interpretación.
+15 Esta Ley se interpretará de manera armónica con la Ley 20-2017, según
+16 enmendada; la Ley 75-2019, según enmendada; la Ley 76-2020, según enmendada; la Ley
+17 121-2019, según enmendada; y la legislación aplicable sobre servicios protectores,
+18 instituciones financieras, cooperativas, seguros, justicia, privacidad, tecnología
+19 gubernamental, evidencia y debido proceso.
+20 Nada de lo dispuesto en esta Ley limitará la autoridad investigativa de la Policía
+21 de Puerto Rico; convertirá en exclusiva la jurisdicción concurrente del Negociado de
+22 Investigaciones Especiales; limitará la función protectora del Departamento de la Familia,
+
+34
+1 OPPEA o la Defensoría de las Personas con Impedimentos; alterará la autoridad del
+2 Departamento de Justicia; ampliará o reducirá la jurisdicción de una entidad reguladora;
+3 autorizará acceso a información sin cumplir con los requisitos legales aplicables;
+4 modificará los elementos de un delito; presumirá incapacidad por razón de edad o
+5 impedimento; impedirá utilizar un remedio disponible; ni vinculará a entidades federales
+6 más allá de lo permitido por el derecho federal.
+7 En caso de conflicto con una disposición especial que establezca mayores
+8 protecciones de confidencialidad, privacidad, debido proceso o conservación de
+9 evidencia, prevalecerá la disposición especial.
+10 Artículo 30.—Ausencia de responsabilidad implícita.
+11 Ningún incumplimiento de esta Ley constituirá por sí solo un delito, una causa de
+12 acción civil, una presunción de negligencia, una determinación de responsabilidad, un
+13 fundamento para excluir evidencia o un derecho sustantivo a favor de una persona
+14 investigada, salvo que otra ley disponga expresamente lo contrario.
+15 Esta disposición no limitará las acciones disciplinarias, administrativas, civiles o
+16 penales autorizadas por otras leyes respecto a la conducta independiente que haya
+17 ocasionado el incumplimiento.
+18 Artículo 31.—Separabilidad.
+19 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, artículo, disposición o
+20 parte de esta Ley fuera declarada nula o inconstitucional por un tribunal con jurisdicción,
+21 la determinación no afectará las restantes disposiciones ni su aplicación a otras personas
+22 o circunstancias.
+
+35
+1 Artículo 32.—Vigencia.
+2 Esta Ley entrará en vigor inmediatamente después de su aprobación para fines de
+3 planificación, adopción de normas y protocolos, identificación de recursos, desarrollo
+4 tecnológico y establecimiento del mecanismo provisional.
+5 Los deberes de utilización del número único y registro en el Sistema serán
+6 exigibles a partir de la certificación del mecanismo provisional por PRITS, la cual deberá
+7 emitirse no más tarde de ciento veinte (120) días después de la aprobación de esta Ley,
+8 salvo que PRITS certifique por escrito una condición de seguridad que impida
+9 razonablemente su puesta en operación y presente simultáneamente un plan correctivo
+10 con fecha cierta de cumplimiento.
