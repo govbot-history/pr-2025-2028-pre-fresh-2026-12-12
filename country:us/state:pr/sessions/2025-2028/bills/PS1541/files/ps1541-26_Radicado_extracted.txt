@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1541
+15 de octubre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para enmendar el Artículo 1272 de la Ley 55-2020, según enmendada, conocida como
+“Código Civil de Puerto Rico”, a los fines de aclarar el alcance de la responsabilidad
+precontractual; disponer que el resarcimiento por gastos y daños durante la etapa
+precontractual procede cuando sean consecuencia de una conducta contraria a la
+buena fe, lealtad, colaboración, información, confidencialidad o conservación exigidas
+por el Código Civil; aclarar que la muerte o incapacidad sobrevenida del oferente no
+constituye, por sí sola, conducta culposa, negligente o contraria a los deberes
+precontractuales; establecer los efectos limitados de la aceptación realizada sin culpa
+en desconocimiento de la muerte o incapacidad sobrevenida del oferente cuando la
+oferta recaiga sobre una prestación personalísima o intransferible; preservar las
+normas aplicables a los contratos perfeccionados y a las obligaciones transmisibles; y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Código Civil de Puerto Rico de 2020 reconoce expresamente la responsabilidad
+precontractual, conocida doctrinalmente como la culpa in contrahendo. Esta figura
+responde a una premisa básica de que aun antes de que exista un contrato perfecto, las
+partes que negocian deben comportarse conforme a la buena fe, la lealtad, la seriedad y
+la corrección exigible durante los tratos preliminares. Por ello, el Artículo 1271 del Código
+Civil impone deberes precontractuales de colaboración en la formación del contrato,
+obtención y suministro de información relevante, confidencialidad y conservación del
+bien que será objeto del contrato futuro.
+
+2
+El Artículo 1272 desarrolla esa norma y enumera conductas que pueden constituir
+violación a los deberes precontractuales, tales como romper negociaciones de forma
+repentina, inoportuna o arbitraria; no respetar acuerdos parciales; iniciar o continuar
+negociaciones sin seriedad; incurrir en dolo o violencia; revocar indebidamente una
+oferta; o causar la nulidad de un contrato. Todas esas situaciones tienen como elemento
+común en que descansan en una conducta imputable a una de las partes. Esa conducta es
+la que justifica el deber de resarcir los gastos efectuados para celebrar el contrato y el
+daño sufrido por haber confiado razonablemente en su celebración válida.
+No obstante, la redacción vigente del Artículo 1272 puede generar confusión al
+colocar en la misma oración los gastos efectuados por quien ignora sin culpa la
+retractación del oferente y los gastos efectuados por quien ignora sin culpa la muerte o
+incapacidad sobrevenida del oferente. La retractación puede ser una conducta
+jurídicamente imputable al oferente, particularmente cuando afecta una oferta vinculante
+o cuando se produce en circunstancias contrarias a la buena fe. La muerte o incapacidad
+sobrevenida, en cambio, no constituye por sí sola una conducta culposa, negligente o
+contraria a los deberes precontractuales. Es un hecho jurídico que puede frustrar la
+formación del contrato o afectar la exigibilidad de ciertas prestaciones, pero no debe
+tratarse automáticamente como fuente de responsabilidad precontractual.
+La aclaración es necesaria para preservar la coherencia interna del Capítulo VIII
+del Código Civil. La culpa in contrahendo no es un régimen de responsabilidad objetiva
+por el mero fracaso de una negociación. Tampoco convierte cualquier confianza frustrada
+en una indemnización exigible. Su función es reparar daños causados por una conducta
+contraria a los deberes de buena fe, lealtad, colaboración, información, confidencialidad
+o conservación que rigen la etapa precontractual. Por tanto, el resarcimiento debe
+vincularse a una conducta jurídicamente reprochable y no a la mera ocurrencia de la
+muerte o incapacidad sobrevenida del oferente.
+Esta Ley también atiende el supuesto de cuando el aceptante, sin culpa, desconoce
+la muerte o incapacidad sobrevenida del oferente y realiza una aceptación oportuna
+respecto de una oferta que recae sobre una prestación personalísima. En esos casos, la
+
+3
+prestación no puede exigirse a la sucesión o al representante legal del oferente,
+precisamente porque su naturaleza impedía su transmisión. Sin embargo, pueden existir
+gastos indispensables, razonables e ineludibles realizados por el aceptante para la
+aceptación o formalización del negocio antes de conocer el hecho sobrevenido. La
+enmienda permite que el tribunal, en ese supuesto limitado, reconozca el reembolso de
+tales gastos, sin convertirlo en cumplimiento de la prestación personalísima ni imponer
+a la sucesión una obligación que por su naturaleza no era transmisible.
+Al mismo tiempo, si la obligación ofrecida era transmisible, o si por la naturaleza
+de la oferta, por disposición de ley o por la aceptación oportuna se perfeccionó un
+contrato exigible contra la sucesión o el representante legal del oferente, entonces no
+corresponde resolver el asunto como responsabilidad precontractual. En tal caso, los
+derechos y remedios de las partes deben regirse por las normas aplicables al contrato
+perfeccionado y a las obligaciones transmisibles.
+Con esta enmienda, la Asamblea Legislativa aclara que la responsabilidad
+precontractual se funda en la infracción de deberes de conducta durante la etapa de
+formación contractual. Se evita así atribuir a la muerte o incapacidad sobrevenida del
+oferente un efecto indemnizatorio automático incompatible con la naturaleza de la culpa
+in contrahendo. La medida protege la confianza legítima del aceptante en supuestos
+excepcionales, pero también resguarda a la sucesión frente a reclamaciones que no
+descansan en conducta culposa alguna.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 1272 de la Ley 55-2020, según enmendada,
+2 conocida como “Código Civil de Puerto Rico”, para que lea como sigue:
+3 “Artículo 1272. — Responsabilidad precontractual.
+4 Constituyen violación a los deberes de conducta exigidos durante la etapa
+5 precontractual, especialmente, las siguientes acciones u omisiones:
+6 (a) romper las negociaciones de forma repentina, inoportuna o arbitrariamente;
+
+4
+1 (b) no respetar los acuerdos parciales ya logrados;
+2 (c) iniciar o continuar sin seriedad las negociaciones;
+3 (d) incurrir en dolo o violencia;
+4 (e) revocar una oferta vinculante o, repentinamente, una oferta no vinculante; y
+5 (f) causar la nulidad de un contrato.
+6 Deben resarcirse los gastos efectuados para celebrar el contrato y el daño sufrido
+7 por haber confiado en la celebración válida del contrato cuando tales gastos o daños sean
+8 consecuencia de una conducta contraria a los deberes de lealtad, buena fe, colaboración,
+9 información, confidencialidad o conservación exigidos durante la etapa precontractual. Igual
+10 resarcimiento se debe respecto a los gastos efectuados [por el aceptante que ignora,
+11 sin culpa, la muerte o incapacidad sobrevenida del oferente, o por quien,] al aceptar,
+12 ignora sin culpa la retractación del oferente.
+13 La muerte o incapacidad sobrevenida del oferente no constituye, por sí sola, conducta
+14 culposa, negligente o contraria a los deberes precontractuales. En tales casos, no habrá
+15 responsabilidad precontractual de la sucesión salvo que se demuestre que, antes de la muerte o
+16 incapacidad, el oferente incurrió en una conducta imputable conforme a este artículo.
+17 Cuando el aceptante ignore sin culpa la muerte o incapacidad sobrevenida del oferente, y la
+18 oferta recaiga sobre una prestación personalísima que no pueda ser exigida a la sucesión, el
+19 tribunal podrá reconocer únicamente el reembolso de los gastos indispensables, razonables e
+20 ineludibles incurridos para la aceptación o formalización del negocio, siempre que la aceptación
+21 haya sido oportuna y comunicada antes de conocerse la muerte o incapacidad. Dicho reembolso
+
+5
+1 no podrá equivaler al cumplimiento de la prestación personalísima ni imponer a la sucesión
+2 una obligación que, por su naturaleza, no era transmisible.
+3 Lo dispuesto en el párrafo anterior no aplicará cuando, por la naturaleza transmisible de la
+4 obligación, por la oferta formulada o por disposición de ley, la aceptación haya perfeccionado
+5 un contrato exigible contra la sucesión o el representante legal del oferente. En tal caso, los
+6 derechos y remedios de las partes se regirán por las normas aplicables al contrato perfeccionado
+7 y a las obligaciones transmisibles.”
+8 Sección 2. — Separabilidad.
+9 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, artículo, inciso,
+10 subinciso, sección o parte de esta Ley fuere declarada nula, inválida o inconstitucional
+11 por un tribunal con jurisdicción competente, dicha determinación no afectará,
+12 menoscabará ni invalidará las restantes disposiciones de esta Ley.
+13 El efecto de tal determinación quedará limitado exclusivamente a la cláusula,
+14 párrafo, subpárrafo, oración, palabra, artículo, inciso, subinciso, sección o parte
+15 específica que hubiese sido declarada nula, inválida o inconstitucional. Las demás
+16 disposiciones continuarán en pleno vigor y efecto, siempre que puedan ejecutarse de
+17 manera independiente y conforme a la intención legislativa de establecer un sistema
+18 integrado para la prevención, atención y superación del sinhogarismo en Puerto Rico.
+19 Sección 3. — Vigencia.
+20 Esta Ley entrará en vigor inmediatamente después de su aprobación.

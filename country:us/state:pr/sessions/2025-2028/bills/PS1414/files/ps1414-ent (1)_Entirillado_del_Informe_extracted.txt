@@ -1,0 +1,400 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A-138
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1414
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores Colón
+La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto, el señor
+Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos, Sánchez Álvarez, Santos
+Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor Toledo López
+Referido a la Comisión de Innovación, Reforma y Nombramientos
+LEY
+Para establecer la “Ley de los servicios religiosos como un servicio esencial”; establecer
+definiciones; establecer prohibiciones específicas al impedimento de celebrar
+servicios religiosos; y para otros fines relacionados. enmendar la Sección 4, añadir una
+nueva Sección 14 y reenumerar las actuales Secciones 14, 15, 16, 17, 18, 19, 20, 21, 22 y 23
+como Secciones 15, 16, 17, 18, 19, 20, 21, 22, 23 y 24 de la Ley Núm. 14-2025, conocida
+como “Ley del Derecho Fundamental a la Libertad Religiosa”, a los fines de establecer
+definiciones; disposiciones específicas sobre el ejercicio de la libertad religiosa durante estados
+de emergencia, epidemias, pandemias o desastres, incorporando los parámetros
+constitucionales y estatutarios aplicables a la imposición de cargas sustanciales sobre el
+ejercicio religioso en tales circunstancias; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Durante la pandemia en Puerto Rico se cerraron los templos, mientras se permitió
+a comercios, bares, restaurantes, gasolineras, supermercados y otros negocios similares
+abrir. Posteriormente, el gobierno determinó que no podía prohibir la apertura de los
+templos por su protección constitucional mientras negocios abrían. En el Tribunal
+
+2
+Supremo de los Estados Unidos se resolvieron tres casos que constituyen el estado de
+derecho.
+En Roman Catholic Diocese of Brooklyn v. Cuomo (noviembre 2020), el tribunal
+consideró inconstitucional que los templos tuvieran límites mientras comercios
+“esenciales” (como tiendas de acupuntura o licorerías) operaban sin las mismas
+limitaciones.
+Dice Roman Catholic (supra):
+“Incluso en una pandemia, la Constitución no puede dejarse de lado
+ni olvidarse. Las restricciones en cuestión aquí, al prohibir que
+muchos asistan a servicios religiosos, golpean el corazón mismo de
+la garantía de libertad religiosa de la Primera Enmienda... Los
+miembros de esta Corte no son expertos en salud pública, pero
+tenemos el deber de aplicar la Constitución”.
+El Juez Neil Gorsuch (Roman Catholic Diocese of Brooklyn v. Cuomo), opinión
+concurrente: “El Gobernador ha optado por sentarse a dictar reglas drásticas para las
+instituciones religiosas mientras exime a los negocios comerciales de su preferencia... Así,
+mientras las iglesias y sinagogas enfrentan límites estrictos de 10 o 25 personas, los
+negocios ‘esenciales’ abren sus puertas sin límites de aforo. ¿Y qué califica como esencial
+según el Gobernador? Las tiendas de comestibles, las licorerías y las tiendas de
+mascotas... El Gobernador incluso incluye las clínicas de acupuntura... No hay un mundo
+en el que la Constitución admita restricciones pandémicas a las iglesias mientras las
+tiendas de licores y los centros de masajes quedan libres”.
+En South Bay United Pentecostal Church v. Newsom (febrero 2021): El tribunal
+prohibió formalmente que California mantuviera un veto total a los servicios religiosos
+en interiores, aunque permitió de forma temporal un límite de capacidad del 25% y la
+restricción de cantos.
+
+3
+El Juez Brett Kavanaugh en South Bay United Pentecostal Church v. Newsom:
+“California impone un límite de aforo del 0% a los servicios religiosos en la mayor parte
+del estado, pero permite que abran al 20% de su capacidad numerosos negocios seculares,
+como tiendas de ropa, salones de belleza, estudios de tatuajes y lavados de autos. El
+estado no puede aplicar una regla para los negocios y otra peor para las casas de
+adoración”.
+En Tandon v. Newsom (abril 2021), la Corte Suprema estableció que las restricciones
+gubernamentales son inconstitucionales si favorecen actividades seculares sobre el
+ejercicio religioso, consolidando un estándar estricto de igualdad. Esta sentencia histórica
+implica que, si el estado permite reuniones en espacios comerciales, no puede restringir
+de manera desigual las reuniones religiosas en hogares, eliminando la ventaja
+gubernamental ante la discriminación religiosa. El tribunal extendió la protección a los
+cultos en hogares particulares. Determinó que California no podía prohibir las reuniones
+de oración o estudios bíblicos caseros de tres familias, puesto que permitía a más personas
+congregarse en espacios comerciales como salones de belleza o cines. Bajo la Cláusula de
+Libre Ejercicio de la Primera Enmienda, el gobierno no puede tratar la actividad religiosa
+de manera menos favorable que cualquier otra actividad secular comparable que
+implique riesgos de contagio similares.
+Cuando la pandemia, los gobernadores usaron las guías emitidas por la Agencia
+de Seguridad de Infraestructura y Ciberseguridad (CISA) para calificar un servicio
+esencial. La CISA realizó una guía técnica que incluía 16 sectores. Salud Pública y
+Atención Médica; Alimentos y Agricultura; Servicios de Emergencia; Energía; Centrales
+eléctricas, refinerías de petróleo, gas natural y redes de distribución eléctrica. Sistemas de
+Transporte y Logística; Agua y Aguas Residuales; Tecnología de la Información;
+Telecomunicaciones; Servicios Financieros; Manufactura Crítica; Instalaciones
+Gubernamentales; Defensa Industrial Base; Sector Químico; Instalaciones Comerciales;
+Reactores Nucleares, Materiales y Desechos; Presas e Infraestructura Hidráulica. Muchos
+gobernadores de los estados usaron esas guías para sus determinaciones de servicios
+
+4
+esenciales. Estas guías iban dirigidas a la supervivencia operativa, social, cadena de
+suministros y seguridad nacional. No incluyó la libertad religiosa.
+Posteriormente, en la Versión 2.0 (marzo de 2020), el clero y los líderes religiosos
+fueron incluidos como parte de la fuerza laboral esencial. En la Versión 3.0 (abril/mayo
+de 2020) se validó al personal de las iglesias y misiones religiosas como parte de la red de
+seguridad social indispensable para distribuir ayuda humanitaria durante los
+confinamientos. Por ende, gobernadores no tuvieron bases científicas para el cierre de
+templos e iglesias.
+Al evaluar lo resuelto en los casos citados y los criterios utilizados que se utilizaron
+para un servicio esencial, podemos concluir lo siguiente:
+El libre ejercicio de la religión está protegido explícitamente por la
+Primera Enmienda, por lo que es constitucionalmente considerado
+un servicio esencial. Es así, pues si un estado definió como “esencial”
+(y permitía abrir) negocios donde la gente pasaba tiempo juntas,
+como una gran tienda de “retail”, una fábrica o un centro de masajes,
+no puede considerar “no esencial” a un templo con dinámicas de
+espacio similares. El tribunal concluyó que los estados operaban bajo
+una definición discriminatoria al asumir que ir de compras era una
+necesidad básica, pero asistir a un servicio religioso era un lujo
+prescindible. La consideró una decisión arbitraria.
+La religión es constitucionalmente “esencial”: El gobierno no puede degradar el
+ejercicio de la fe a la categoría de un “pasatiempo” o entretenimiento secundario (como
+ir al cine o al teatro). La libertad religiosa es un derecho fundamental explícito en la
+Constitución, no un privilegio comercial concedido por el Estado. El estándar del
+“Escrutinio Estricto”: Si las leyes pandémicas no tratan a la religión de manera neutral (es
+decir, si otorgan excepciones a tiendas, fábricas o transporte, pero no a los cultos, la
+medida se vuelve sospechosa de inconstitucionalidad. Para mantener la restricción, el
+
+5
+gobierno debe probar que cerrar los templos es la única forma (la menos restrictiva
+posible) de salvar vidas. Riesgo vs. Identidad de la actividad: Los tribunales
+determinaron que los estados debían regular los templos basándose en el riesgo real de
+la actividad (ej. exigir mascarillas, ventilación o distanciamiento físico), en lugar de
+declarar arbitrariamente que toda la actividad religiosa es “prescindible” en comparación
+con la actividad comercial.
+Esencialidad por derecho constitucional: El Tribunal Supremo determinó que el
+estatus de “esencial” de una actividad no lo decide el capricho de un gobernador, sino la
+Constitución.
+Si necesitamos para el sustento físico alimentos de un supermercado (servicio
+esencial), el bienestar psíquico, emocional y espiritual de millones de ciudadanos
+depende de sus comunidades de fe, especialmente en momentos de crisis masiva, luto o
+aislamiento. Servicios comunitarios de primera respuesta: Los templos no solo ofrecen
+servicios de culto; ofrecen servicios comunitarios, funcionan como centros de
+distribución de alimentos, apoyo en salud mental, consejería familiar y asistencia social.
+Al declarar que la asistencia espiritual es “prescindible” mientras se permite la venta de
+alcohol o billetes de lotería despoja a los ciudadanos de su red de apoyo más crítica
+durante una emergencia.
+Si el gobierno determina que es “esencial” mantener abierta una fábrica, un
+estudio de televisión, un centro de acupuntura o un gran almacén de “retail” —donde
+docenas de personas pasan horas en un mismo espacio cerrado—, la actividad religiosa
+califica automáticamente como esencial bajo los mismos parámetros. Se identifica,
+además, la prohibición de discriminación por contenido. No se puede distinguir si una
+persona está ensamblando un automóvil o rezando en un banco de una iglesia para el
+contagio. Si el estado permite que un grupo de personas se reúna para generar ganancias
+económicas, no puede prohibir que otro grupo se reúna para ejercer su fe bajo los mismos
+protocolos de distanciamiento, mascarillas e higiene.
+
+6
+Las facultades de emergencia de un estado pueden regular el comercio, pero no
+tienen el poder jurídico de suspender un derecho constitucional fundamental. Por lo
+tanto, cualquier lista de servicios esenciales que priorice la actividad económica laica
+sobre un derecho constitucional explícito es, por definición, una violación de la ley
+suprema de Estados Unidos y de todos sus estados y territorios. Por dichos fundamentos,
+esta Asamblea Legislativa del Gobierno de Puerto Rico desea implementar la
+correspondiente jurisprudencia del Tribunal Supremo de los Estados Unidos,
+estableciendo las organizaciones religiosas como un servicio esencial en casos de
+emergencia, epidemia, pandemia y desastres naturales.
+En Puerto Rico, la Ley Núm. 14-2025, conocida como ”Ley del Derecho Fundamental a la
+Libertad Religiosa”, estableció el marco normativo general que gobierna la protección de este
+derecho. Ese estatuto consolida en un solo cuerpo los principios, criterios y estándares aplicables a
+las actuaciones gubernamentales que puedan incidir sobre el ejercicio de la religión. Además,
+dispone que el Gobierno no podrá tratar el ejercicio de la libertad religiosa de manera distinta a las
+actividades seculares comparables, a menos que persiga un interés apremiante y utilice el medio
+menos oneroso disponible, cumpliendo así con el escrutinio estricto. Mediante la Ley, se ordena a
+las agencias del Gobierno adoptar medidas concretas, incluso mediante reglamentos, cartas
+circulares, órdenes administrativas y protocolos, para viabilizar la protección del derecho en el
+ámbito de sus operaciones.
+A pesar del marco vigente, la experiencia de la pandemia evidenció la necesidad de precisar
+la aplicación de esos estándares durante estados de emergencia, epidemias, pandemias o desastres,
+circunstancias en las cuales las medidas de manejo de emergencias inciden de manera particular
+sobre la celebración de servicios religiosos y la operación de instituciones religiosas. La presente
+Ley atiende esa necesidad mediante una enmienda a la Ley Núm. 14-2025, de forma que las
+
+7
+disposiciones aplicables a esas circunstancias formen parte del mismo cuerpo normativo que
+gobierna la protección de la libertad religiosa y se interpreten de manera consistente con sus
+estándares.
+Por ello, esta medida incorpora al cuerpo de la Ley Núm. 14-2025 las definiciones
+necesarias para delimitar el alcance de sus nuevas disposiciones, y añade una nueva Sección 14
+que gobierna el ejercicio de la libertad religiosa durante estados de emergencia, epidemias,
+pandemias o desastres. La nueva sección conserva para este contexto los parámetros de protección
+ya establecidos en la propia Ley Núm. 14-2025, garantizando que toda actuación gubernamental
+que imponga una carga sustancial sobre el ejercicio religioso deberá sustentarse en un interés
+gubernamental apremiante y en el medio menos restrictivo disponible, demostrados mediante
+prueba clara y convincente. Estos se podrán evaluarse a la luz del trato concedido a actividades
+seculares comparables que presenten riesgos similares.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título. Se enmienda la Sección 4 de la Ley Núm. 14-2025, conocida como “Ley
+2 del Derecho Fundamental a la Libertad Religiosa”, para que lea como sigue:
+3 Esta Ley se conocerá y podrá ser citada como “Ley de los servicios religiosos como
+4 un servicio esencial”.
+5 “Sección 4. – Definiciones.
+6 Las siguientes palabras y términos usados en la presente Ley tendrán el significado que a
+7 continuación se establece:
+
+8
+1 a) Adulto mayor: significa una persona de sesenta (60) años o más que recibe servicios en un
+2 establecimiento bajo las regulaciones de la Ley Núm. 94 del 22 de junio de 1977, según
+3 enmendada, conocida como, “Ley de Establecimientos para Personas de Edad Avanzada”.
+4 …
+5 e) Ejercicio de la libertad religiosa: significa la realización o el rechazo a realizar cualquier acto
+6 externo que sea motivado por una creencia religiosa sincera, sin importar que el mismo sea o
+7 no obligatorio, o medular, o central a un sistema oficial de creencias religiosas.
+8 f) “Emergencia”: significa cualquier declaración por el/la Gobernador(a) de Puerto Rico o por
+9 el presidente de los Estados Unidos de un estado de emergencia o desastre en Puerto Rico.
+10 f) g) Gobierno: significa las ramas constitucionales del Gobierno de Puerto Rico; pero también
+11 incluye cualquier departamento, o agencia, o administrador individual, comisión, junta,
+12 oficina, corporación pública, o instrumentalidad, o entidad gubernamental, o municipio, o
+13 corporación municipal, oficial o cualquier otra persona actuando so color de autoridad oficial
+14 del Gobierno de Puerto Rico.
+15 h) “Iglesia o institución religiosa”: Comprende iglesias, congregaciones, templos, mezquitas,
+16 sinagogas y cualquier otra entidad organizada para fines religiosos, así como las actividades,
+17 programas y prácticas que constituyan una manifestación o ejercicio sincero de creencias
+18 religiosas, independientemente de la forma jurídica adoptada por la entidad.
+19 g) i) Institución carcelaria: toda institución de reclusión administrada y regida por el
+20 Departamento de Corrección y Rehabilitación, así como cualquier administrador privado
+21 contratado por este.
+
+9
+1 h) j) Institución médico-hospitalaria: Significa una institución que provee servicios a la
+2 comunidad ofreciendo tratamiento y diagnóstico médico y/o quirúrgico para enfermedades o
+3 lesiones y/o tratamiento obstétrico a pacientes hospitalizados incluyendo hospitales generales
+4 y especiales tales como de tuberculosis, de enfermedades mentales y otros tipos de hospitales y
+5 facilidades relacionadas con los mismos tales como: áreas de cuidado intensivo, intermedio y
+6 autocuidado de pacientes. Incluye, además, sitio dedicado primordialmente al funcionamiento
+7 de facilidades para proveer diagnóstico, tratamiento o cuidado médico durante no menos de
+8 doce horas consecutivas, a dos (2) o más individuos entre los cuales no medie grado de
+9 parentesco, que estén padeciendo de alguna dolencia, enfermedad, lesión o deformidad.
+10 i) k) Institución para adultos mayores: Significa cualquier asilo, instituto residencial, albergue,
+11 anexo, centro, hogar, casa, misión, refugio o cualquier otro, que se dedique al cuidado de siete
+12 (7) personas de edad avanzadas o más, durante las 24 horas del día, con o sin fines pecuniarios.
+13 j) l) Norma o acción gubernamental: incluye cualquier ley, decisión judicial, reglamento, orden
+14 ejecutiva, orden administrativa, ordenanza municipal, carta circular o normativa aprobada por
+15 el Gobierno de Puerto Rico.
+16 m) “Organización con Base de Fe”: significa todas las iglesias e Instituciones Eclesiales y las
+17 entidades privadas, pero revestidas con amplio interés público y con reconocimiento
+18 constitucional que promueven creencias religiosas, administran servicios o ritos religiosos o,
+19 también, cualquier otra actividad pública institucional que esta intrínsecamente unida al credo
+20 religioso. El término incluye las iglesias, parroquias, capillas, mezquitas, santuario, sinagogas
+21 u otra institución religiosa legítima de naturaleza similar. Éstas son reconocidas, aunque no
+22 constituidas, como personas jurídicas por el Gobierno, según la Ley 155-2020.
+
+10
+1 k) n) Paciente: persona hospitalizada o recibiendo servicios médicos en una institución de salud
+2 pública o privada.
+3 l) o) Persona: significa persona natural o jurídica, según definido en el Código Civil de Puerto
+4 Rico de 2020.
+5 m) p) Personal Docente: incluye maestros, directores de escuela, bibliotecarios, orientadores,
+6 facilitadores docentes, trabajadores sociales, y otro personal con funciones técnicas,
+7 administrativas y de supervisión en el Sistema de Educación Pública, que posean certificados
+8 docentes expedidos.
+9 n) q) Personal No Docente: personal escolar que sirven como funcionarios o empleados del
+10 Sistema de Educación Pública no comprendidos en la categoría “docente”.
+11 o) r) Residente: significa cualquier persona que vive y recibe servicios profesionales en una
+12 institución para adultos mayores.
+13 s) Servicio religioso: Significa toda reunión, asamblea, actividad, ceremonia, rito, enseñanza,
+14 programa educativo, ministerial, caritativo o de culto organizado por una entidad religiosa
+15 como parte del ejercicio de sus creencias religiosas.”
+16 Artículo 2.- Política pública. Se añade una nueva Sección 14 a la Ley Núm. 14-2025,
+17 conocida como la 'Ley del Derecho Fundamental a la Libertad Religiosa', para que lea como sigue:
+18 Esta ley establece como política pública del Gobierno de Puerto Rico la protección de
+19 la libertad religiosa en situaciones de emergencia, epidemia, pandemia y/o desastres
+20 naturales. Es el propósito de esta ley armonizar nuestro estado de derecho con la
+21 jurisprudencia del Tribunal Supremo de los Estados Unidos de América que reconoce la
+22 libertad religiosa como un derecho constitucional que no queda sin efecto en una
+
+11
+1 pandemia y reconocerle como un servicio esencial. Con esta Ley reafirmamos los
+2 principios de política pública establecidos en la Ley 61-2023, según enmendada, conocida
+3 como “Ley de Fe en Emergencias” o cualquier otra ley de naturaleza similar que en el
+4 futuro le pueda suceder.
+5 “Sección 14. – Ejercicio de la libertad religiosa durante estados de emergencia, epidemias,
+6 pandemias o desastres.
+7 a. El Gobierno de Puerto Rico garantizará el pleno disfrute de la libertad religiosa durante
+8 cualquier estado de emergencia, epidemia, pandemia o desastre, de conformidad con la
+9 Constitución de los Estados Unidos, la Constitución de Puerto Rico y la Ley Núm. 14-
+10 2025.
+11 b. Ninguna agencia, instrumentalidad, municipio o funcionario público podrá prohibir,
+12 suspender o restringir sustancialmente la celebración de servicios religiosos o el
+13 funcionamiento de iglesias e instituciones religiosas, excepto según lo dispuesto en esta
+14 Ley.
+15 c. Las iglesias e instituciones religiosas estarán sujetas a requisitos neutrales y de aplicación
+16 general relacionados con la salud pública, seguridad pública u ocupacional, siempre que
+17 tales requisitos sean aplicados de manera uniforme a organizaciones seculares comparables.
+18 d. Cuando una actuación gubernamental imponga una carga sustancial sobre el ejercicio de
+19 la religión, el Gobierno tendrá la obligación de demostrar, mediante prueba clara y
+20 convincente, que la actuación: Responde a un interés gubernamental apremiante; y
+21 Constituye el medio menos restrictivo disponible para adelantar dicho interés.
+
+12
+1 e. Al determinar si una medida gubernamental cumple con los requisitos de esta Ley, podrá
+2 considerarse el trato concedido a actividades seculares comparables que presenten riesgos
+3 similares para los intereses públicos invocados por el Gobierno.
+4 f. Ninguna disposición de esta Ley se interpretará como una exención general de las entidades
+5 religiosas del cumplimiento de medidas legítimas de salud y seguridad pública adoptadas
+6 conforme a derecho. No obstante, dichas medidas continuarán sujetas a las protecciones
+7 establecidas por esta Ley y por la Constitución.
+8 g. Las disposiciones de esta sección deberán interpretarse de manera consistente con los
+9 estándares establecidos en la Ley Núm. 14-2025 y con la jurisprudencia aplicable sobre
+10 libertad religiosa.”
+11 Artículo 3.- Alcance. Interpretación.
+12 La libertad religiosa en un derecho constitucional fundamental que está protegida por
+13 la primera enmienda de la Constitución de los Estados Unidos. De conformidad con la
+14 Constitución de Puerto Rico, ésta también se conoce como libertad en el ejercicio del culto
+15 religioso.
+16 Esta Ley no deberá interpretarse como una declaración de que los servicios religiosos
+17 constituyen un “servicio esencial” para fines de la legislación de manejo de emergencias. La
+18 protección reconocida en esta Ley se fundamenta en la naturaleza de la libertad religiosa como
+19 derecho fundamental y en las garantías constitucionales y estatutarias que amparan su ejercicio.
+20 Artículo 4.- Definiciones. Se reenumeran las actuales Secciones 14, 15, 16, 17, 18, 19, 20,
+21 21, 22 y 23 como las Secciones 15, 16, 17, 18, 19, 20, 21, 22, 23 y 24 de la Ley Núm. 14-2025,
+22 conocida como “Ley del Derecho Fundamental a la Libertad Religiosa”.
+
+13
+1 Para propósitos de esta Ley, los siguientes términos tendrán el significado que se
+2 indica a continuación:
+3 (1) “Emergencia”: significa cualquier declaración por el/la Gobernador(a) de Puerto Rico
+4 o por el presidente de los Estados Unidos de un estado de emergencia o desastre en
+5 Puerto Rico.
+6 (2) “Gobierno”: significa las ramas constitucionales del Gobierno de Puerto Rico; pero
+7 también incluye cualquier departamento, o agencia, o administrador individual,
+8 comisión, junta, oficina, corporación pública, o instrumentalidad, o entidad
+9 gubernamental, o municipio, o corporación municipal, oficial o cualquier otra persona
+10 actuando so color de autoridad oficial del Gobierno de Puerto Rico.
+11 (3) “Organización con Base de Fe”: significa todas las iglesias e Instituciones Eclesiales y
+12 las entidades privadas, pero revestidas con amplio interés público y con reconocimiento
+13 constitucional que promueven creencias religiosas, administran servicios o ritos
+14 religiosos o, también, cualquier otra actividad pública institucional que esta
+15 intrínsecamente unida al credo religioso. El término incluye las iglesias, parroquias,
+16 capillas, mezquitas, santuario, sinagogas u otra institución religiosa legítima de
+17 naturaleza similar. Éstas son reconocidas, aunque no constituidas, como personas
+18 jurídicas por el Gobierno, según la Ley 155-2020.
+19 (4) “Servicio religioso”: significa una reunión o asamblea de dos (2) o más personas
+20 organizadas por una organización religiosa con el fin de adorar, enseñar, formar, prestar
+21 servicios educativos, realizar rituales religiosos o implicar el ejercicio del derecho a
+22 practicar la religión.
+
+14
+1 Artículo 5.- Separación de Iglesia y Estado.
+2 Al realizar la determinación de organización de base de fe y/o servicio religioso el
+3 Gobierno no podrá cuestionar la propia comprensión que un organismo religioso tiene
+4 de sus estructuras eclesiales y la relación que existe entre las entidades asociadas o
+5 relacionadas a ella. No podrá intervenir con la autonomía de una iglesia u organización
+6 religiosa, ni podrá cuestionar la razonabilidad de una creencia religiosa; sólo podrá
+7 cuestionar su sinceridad.
+8 Artículo 6.- Prohibición al impedimento de ejercicio a la libertad de culto.
+9 Los servicios religiosos son declarados servicios esenciales y se consideran necesarios
+10 y vitales para la salud y el bienestar del Pueblo de Puerto Rico. Por lo tanto, el Gobierno
+11 no podrá durante un estado de emergencia, epidemia, pandemia o desastre, dejar sin
+12 efecto la celebración u ocurrencia de servicio religioso alguno que cumpla con los
+13 requisitos de esta ley.
+14 Artículo 7.- Permiso continuo para servicios religiosos.
+15 El Gobierno permitirá que una organización religiosa continúe operando y
+16 participando en servicios religiosos durante un estado de emergencia, epidemia,
+17 pandemia y/o desastre.
+18 Artículo 8.- Requisitos para las organizaciones de base de fe.
+19 Durante la existencia de un estado de emergencia, epidemia, pandemia y/o desastre
+20 un lugar de culto, iglesia, mezquita, sinagoga u otra institución religiosa legítima podrá
+21 continuar o reanudar sus operaciones religiosas en la misma o mayor medida que el
+22 gobierno estatal permite que otras organizaciones o empresas que presten servicios
+
+15
+1 esenciales necesarios y vitales para la salud y el bienestar público operen. Éstas deben
+2 cumplir con todas las precauciones de seguridad emitidas por el/la Gobernador(a), un
+3 departamento estatal o agencia, o un organismo o agencia, para prevenir una amenaza al
+4 público causada por una pandemia, epidemia o evento bioterrorista, o la aparición de un
+5 agente infeccioso o toxina biológica nuevo o previamente controlado o erradicado.
+6 Artículo 9.- Cumplimiento con los requisitos gubernamentales.
+7 El Gobierno podrá requerir a las organizaciones religiosas que cumplan con los
+8 requisitos neutrales de salud, seguridad y/u ocupación emitidos bajo la ley estatal o
+9 federal que son aplicables a todas las organizaciones y negocios. Dichos requisitos no
+10 podrán imponer una carga sustancial a una organización religiosa, a menos que
+11 demuestre que aplicar el requisito es esencial para promover un interés gubernamental
+12 apremiante y es el medio menos oneroso y que aplica igualmente a otros en situaciones
+13 o actividades similares seculares comparables.
+14 Artículo 10.- Las emergencias no impiden el ejercicio de la fe.
+15 La libertad religiosa, al igual que otros derechos constitucionales fundamentales, no
+16 se pierden ante declaraciones de emergencia por el estado, incluso por motivos de
+17 epidemia o pandemia, teniendo que aplicarse el escrutinio estricto conforme lo dispuesto
+18 en esta Ley.
+19 Artículo 115.- Separabilidad.
+20 Si cualquier párrafo, artículo o parte de esta Ley fuera declarada inconstitucional
+21 por un Tribunal con competencia y jurisdicción, la sentencia dictada no afectará ni
+
+16
+1 invalidará el resto de esta Ley, y su efecto se limitará al párrafo, artículo o parte declarada
+2 inconstitucional.
+3 Artículo 12.- Derogación tácita.
+4 Con la aprobación de esta Ley, se deroga cualquier otra ley, o parte de Ley o cualquier
+5 otra norma del Gobierno que sea incompatible con ésta.
+6 Artículo 136.- Vigencia.
+7 Esta Ley comenzará a regir inmediatamente después de su aprobación.

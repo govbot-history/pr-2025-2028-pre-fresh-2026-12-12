@@ -1,0 +1,234 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+(TEXTO DE APROBACIÓN FINAL POR LA CÁMARA)
+(19 DE MARZO DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 1ra. Sesión
+Legislativa Ordinaria
+CÁMARA DE REPRESENTANTES
+P. de la C. 651
+12 DE MAYO DE 2025
+Presentado por el representante Santiago Guzmán
+y suscrito por la representante Brugos Muñiz
+Referido a la Comisión de Seguridad Pública
+LEY
+Para enmendar el Artículo 2.02 de la Ley 168-2019, según enmendada, conocida como
+“Ley de Armas de Puerto Rico de 2020”, a los fines de prohibir expresamente que
+las personas que solicitan licencias de armas tengan vigente una licencia de
+Cannabis Medicinal; requerir la presentación del resultado de una prueba de
+detección de sustancias controladas cuando su uso le incapacite física, mental o
+cognitivamente para ejercer la posesión adecuada y responsable de un arma de fuego;
+requerir al Departamento de Salud que brinde acceso a la Policía de Puerto Rico
+para que se corroboren si un solicitante de licencia de armas mantiene una licencia
+de Cannabis Medicinal; establecer salvaguardas procesales y términos de
+implementación; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico
+de 2020”, establece el marco regulatorio sobre armas en Puerto Rico. La misma, protege
+las garantías constitucionales establecidas. En particular, lo dispuesto por la Segunda
+Enmienda de la Constitución de los Estados Unidos de América en lo que concierne al
+derecho fundamental de los ciudadanos respetuosos de la ley de poseer y portar armas
+de fuego para su defensa. Sin embargo, el mencionado derecho es uno limitado, toda vez
+
+2
+que los Estados pueden regular el uso, el tipo de armas y los lugares donde se pueden
+portar las mismas.
+Entre las regulaciones que ha establecido el Gobierno de Puerto Rico para la
+expedición de licencias de armas, se encuentra el no ser adicto a sustancias controladas o
+ebrio habitual.
+Si bien en Puerto Rico se aprobó la Ley 42-2017, según enmendada, conocida como
+“Ley para Manejar el Estudio, Desarrollo e Investigación del Cannabis medicinal para la
+Innovación, Normas Aplicables y Límites (“Ley Medicinal”), su uso controlado es
+incompatible con las disposiciones de la Ley 168, antes citada.
+A nivel Nacional, recae sobre la Administración de Control de Drogas (DEA, por
+sus siglas en inglés), el combatir el tráfico y el consumo de drogas en Estados Unidos, así
+como coordinar investigaciones estadounidenses relacionadas a las drogas en el exterior.
+En el caso particular de la marihuana, la misma se encuentra clasificada actualmente
+como una sustancia ilícita controlada, por su alto potencial de abuso y por no ser
+reconocido a nivel federal un beneficio médico. La Administración Federal de Drogas
+(FDA, por sus siglas en inglés), tampoco ha aprobado el uso clínico medicinal de la
+marihuana; por lo cual a nivel federal dicha sustancia continúa considerándose como
+ilícita.
+A pesar de lo antes comentado, la Policía de Puerto Rico no cuenta con todas las
+herramientas para poder evaluar las solicitudes de licencias de armas; de modo que se
+pueda identificar si los solicitantes hacen uso de sustancias controladas o mantienen
+licencias como pacientes de cannabis medicinal.
+Por las razones antes expuestas, estimamos necesario que se enmiende la Ley de
+Armas de Puerto Rico a los fines de dotar a la Policía de Puerto Rico con mayores
+herramientas para identificar si los solicitantes de licencias de armas mantienen
+actividades incompatibles con las disposiciones de ley aplicables.
+Durante la generación fundacional de la Nación, muchos de sus miembros entendían que
+las primeras diez enmiendas a la Constitución federal eran “innecesarias” porque los derechos en
+cuestión quedaban protegidos por la propia estructura de los poderes enumerados otorgados al
+gobierno federal.1 Sin embargo, el Congreso terminó adoptando, y los Estados ratificando, la Carta
+de Derecho federal que incluyó el derecho irrestricto de poseer armas de fuego: “A well regulated
+Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms,
+shall not be infringed”.
+1 Véase, “Letter from James Madison to Thomas Jefferson” (17 de octubre de 1788), re-impreso en “5 Writings of James Madison”
+269, 271 (G. Hunt ed. 1904).
+
+3
+Ahora bien, con el pasar de los años, múltiples cortes estatales, federales y miembros del
+Congreso empezaron a cristalizar un mayor poder congresional, y a adoptar una actitud más
+restrictiva en torno a la Segunda Enmienda.2 Así, pues, la primera prohibición llegó en 1968 con
+la aprobación de la Ley Pública 90-951, la cual prohíbe, por ejemplo, que convictos, adictos, y
+personas con defectos mentales, poesean armas de fuego.3
+En virtud de lo anterior, el 23 de junio de 2022, el Tribunal Supremo federal adjudicó New
+York State Rifle & Pistol Assn., Inc. v. Bruen.4 Allí explicó que cuando se impugne la
+constitucionalidad de una ley, por presunta violación a la Segunda Enmienda, el gobierno tiene
+que demostrar que la restricción o prohibición impuesta es “consistente con la tradición histórica
+de la Nación” sobre la regulación de armas de fuego.5 Ello implica que el gobierno debe probar que
+la restricción o prohibición es “similarmente relevante” a las limitaciones que existían al momento
+de la fundación de la Nación. No obstante, esta no tiene que ser exacta o idéntica a la limitación de
+aquel momento, sino que puede superar el escollo constitucional si es “suficientemente análoga”.6
+En esa línea, en United States v. Rahimi,7 el Máximo Foro federal resolvió que la tradición
+histórica de la Nación permite el desarme temporero de personas que representen un “claro peligro”
+en el manejo de armas de fuego.8 Tanto Bruen como Rahimi fueron precedidos por District of
+Columbia v. Heller,9 donde se reconoció como medidas reglamentarias válidas, aquellas que
+prohíban la posesión de armas de fuego a personas peligrosas y/o mentalmente enfermas.10
+Considerando esto, recientemente el Tribunal Supremo federal emitió una Opinión
+unánime en United States v. Hemani,11 donde indicó que la convicción automática bajo el 18
+USCA § 922(g)(3) es inconsistente con la Segunda Enmienda. Dicho estatuto prohíbe que una
+persona posea un arma de fuego si, entre otras, es “usuaria ilegal de cualquier sustancia
+controlada”. Según el tribunal, esa prohibición automática, sin consideración adicional, no es
+análoga ni suficientemente similar a las leyes históricas que prohibían la posesión de armas de
+fuego. En su recuento histórico, el tribunal explicó que dichas leyes prohibían el acceso a armas de
+fuego a aquellos sectores de la sociedad que presentaban algún tipo de incapacidad para atender y
+2 Véase, United States v. Miller, 307 U.S. 174, 178 (1939) (“In the absence of any evidence tending to show that possession or use
+of a [short-barrel shotgun] has some reasonable relationship to the preservation or efficiency of a well-regulated militia, we cannot
+say that the Second Amendment guarantees the right to keep and bear such an instrument”).
+3 Pub. L. 90-951, tit. VII, § 1202(a), 82 Stat. 236 (1968).
+4 597 U. S. 1 (2022).
+5 Íd., pág. 24.
+6 Íd., pág. 30.
+7 602 U.S. 680 (2024).
+8 Íd., pág. 690. Véase, además: Kanter v. Barr, 919 F.3d 437, 451 (7th Cir. 2019) (Barrett, J., disintiendo) (“History is consistent
+with common sense: it demonstrates that legislatures have the power to prohibit dangerous people from possessing guns”).
+9 554 U.S. 570 (2008).
+10 Íd., pág. 626-627.
+11 608 U. S. ____ (2026).
+
+4
+manejar sus asuntos personales, tales como los ebrios habituales, y para aquellos que representaban
+un peligro para sí mismos y para terceras personas.
+En tal sentido, sostuvo que no se puede permitir la exclusión automática a cierto tipo de
+personas del derecho a poseer armas de fuego, sin antes haber presentado algún tipo de evidencia
+de peligrosidad o incapacidad.12 Entonces, tomando como base que que: “drugs and guns can
+sometimes make for a dangerous mix”,13 es plausible concluir que la convicción de Hemani se
+hubiera sostenido si el gobierno hubiese demostrado que el uso de la marihuana afectaba de algún
+modo: “his ability to exercise judgment and perform daily tasks responsibly”.14
+Si bien en Puerto Rico la Ley 42-2017, según enmendada, conocida como “Ley para
+Manejar el Estudio, Desarrollo e Investigación del Cannabis para la Innovación, Normas
+Aplicables y Límites”,15 previo a una recomendación médica permite el uso medicinal del cannabis
+medicinal para el tratamiento de condiciones debilitantes, tales como la artritis, la anorexia, la
+depresión, entre otras, no es menos cierto que el consumo de cannabis puede producir
+impedimentos mentales y cognoscitivos.16 De hecho, existen varios estudios que demuestran una
+correlación entre el uso del cannabis con la psicosis y esquizofrenia.17 A diferencia de lo que ocurre
+con el alcohol, el cual puede producir un trastorno mental transitorio, la relación del cannabis con
+trastornos mentales apenas comienza cuando su consumo termina. Según un estudio publicado
+por Schizophrenia Bulletin, el consumo de cannabis puede dar lugar a trastornos psicóticos
+prolongados y persistentes.18
+Por las razones antes expuestas, la Asamblea Legislativa estima necesario enmendar la Ley
+168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”,19 a los fines
+12 Íd., págs. 10, 18. Véase, además, Opinión Concurrente del Juez Samuel Alito: “As a result, the Government has failed to show
+that a marijuana user like respondent is incapacitated in a way analogous to the habitual drunkards that the Government’s
+analogues regulated”, pág. 2.
+13 608 U. S., pág. 7.
+14 608 U. S., Opinión Concurrente del Juez Samuel Alito, pág. 2.
+15 24 LPRA §§ 2621.
+16 Véase, Marta Di Forti et al., High-Potency Cannabis and the Risk of Psychosis: A Multicentre Case-Control Study, 6 LANCET
+PSYCHIATRY 427, 432 (2019), https://doi.org/10.1192/bjp.bp.109.064220.
+17 Véanse, G.S. Wang et al., Cannabis Legalization and Cannabis-Involved Pregnancy Hospitalizations in Colorado, 156 PREV.
+MED. 106993 (2022); Gage SH, Hickman M, Zammit S., Association between cannabis and psychosis: epidemiologic evidence,
+BIOL PSYCHIATRY (2016), https://scispace.com/pdf/association-between-cannabis-and-psychosis-epidemiologic-bf5pyiol5a.pdf
+(última visita: 5 de julio de 2026); Di Forti M, Marconi A, Carra E, et al., The contribution of cannabis use to variation in the
+incidence of psychotic disorder across Europe (EU-GEI): a multicentre case-control study, LANCET PSYCHIATRY (2019),
+https://www.researchgate.net/publication/331878694_The_contribution_of_cannabis_use_to_variation_in_the_incidence_of_psy
+chotic_disorder_across_Europe_EU-GEI_a_multicentre_case-control_study; Elser H, Humphreys K, Kiang MV, et al., State
+cannabis legalization and psychosis-related health care utilization JAMA NETW OPEN (2023),
+https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2800728?utm_campaign=articlePDF&utm_medium=articlePDF
+link&utm_source=articlePDF&utm_content=jamanetworkopen.2022.52689.
+18 Arianna Marconi et al., MetaAnalysis of the Association Between the Level of Cannabis Use and Risk of Psychosis, 42
+SCHIZOPHRENIA. BULL. 1262, 1262 (2016), https://doi.org/10.1093/schbul/sbw003.
+19 25 LPRA §§ 461.
+
+5
+de asegurar que las personas que soliciten armas de fuego, y las cuales posean una licencia de
+cannabis medicinal vigente, estén física, mental y cognoscitivamente aptas para ejercer la posesión
+adecuada y responsable de un arma de fuego. Esto, cónsono con los recientes pronunciamientos del
+Tribunal Supremo federal en Heller, Bruen y Hemani.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo Sección 1.-Se enmienda el Artículo 2.02 de la Ley 168-2019, según
+2 enmendada, para que se lea como sigue:
+3 “Artículo 2.02.-Licencia de Armas.
+4 (a) La Oficina de Licencia de Armas, expedirá licencias de armas a todo peticionario
+5 que cumpla con los siguientes requisitos:
+6 (1) …
+7 (2) …
+8 (3) No ser adicto a sustancias controladas o ebrio habitual, ni mantener una
+9 licencia de cannabis medicinal vigente expedida por el Departamento de
+10 Salud de Puerto Rico cuyo uso le incapacite física, mental o cognitivamente
+11 para ejercer la posesión adecuada y responsable de un arma de fuego.
+12 (4) …
+13 …
+14 (9) …
+15 (b) …
+16 (1) …
+17 …
+
+6
+1 (c) La solicitud para la expedición de una licencia de armas, deberá estar
+2 acompañado por lo siguiente:
+3 (1) …
+4 …
+5 (9) En caso de mantener una licencia de cannabis medicinal vigente expedida por el
+6 Departamento de Salud, deberá acompañat una certificación suscrita por un médico
+7 autorizado a ejercer la medicina en Puerto Rico en la que se haga constar que, conforme al
+8 tratamiento de cannabis medicinal, el peticionario no presenta una incapacidad física, mental
+9 o cognitiva que le impida ejercer la posesión adecuada y responsable de un arma de fuego.
+10 Disponiéndose que el peticionario tendrá que presentar una nueva certificación ante la
+11 Oficina de Licencias de Armas, siempre que renueve la licencia de cannabis medicinal.
+12 (d) …
+13 (1) …
+14 …
+15 (e) …
+16 …
+17 (l) …”
+18 Artículo Sección 2.-Acceso Electrónico Interagencial.
+19 El Departamento de Salud de Puerto Rico deberá tomar todas aquellas medidas
+20 administrativas y tecnológicas necesarias para brindar acceso a la Policía de Puerto Rico
+21 a un registro electrónico que permita corroborar si un solicitante de licencia de armas
+
+7
+1 mantiene una licencia de Cannabis Medicinal vigente. Dicho acceso, deberá cumplir con
+2 los siguientes parámetros:
+3 (a) Se limitará exclusivamente a la confirmación de la vigencia o inexistencia de
+4 la licencia;
+5 (b) No incluirá información sobre diagnóstico médico, tratamiento o condición
+6 del paciente;
+7 (c) Estará sujeto a estrictos controles de auditoría y confidencialidad.
+8 El Departamento de Salud y la Policía de Puerto Rico deberán implantar el sistema
+9 electrónico dispuesto en este Artículo en un término no mayor de ciento veinte (120) días
+10 contados a partir de la vigencia de esta Ley.
+11 Artículo Sección 3.-Reglamentación.
+12 El Departamento de Salud de Puerto Rico y la Policía de Puerto Rico deberán
+13 atemperar sus reglamentos a lo dispuesto en esta Ley, dentro del término establecido en
+14 el Artículo 2.
+15 Artículo Sección 4.-Separabilidad.
+16 Si cualquier cláusula, párrafo, subinciso o parte de esta Ley fuere declarada
+17 inconstitucional o inválida por un tribunal con jurisdicción competente, la sentencia
+18 dictada no afectará ni invalidará el resto de sus disposiciones.
+19 Artículo Sección 5.-Vigencia.
+20 Esta Ley comenzará a regir inmediatamente después de su aprobación;
+21 estableciéndose que las disposiciones relacionadas con el acceso electrónico interagencial
+
+8
+1 entrarán en vigor una vez culminado el término de implementación dispuesto en el
+2 Artículo la Sección 2.

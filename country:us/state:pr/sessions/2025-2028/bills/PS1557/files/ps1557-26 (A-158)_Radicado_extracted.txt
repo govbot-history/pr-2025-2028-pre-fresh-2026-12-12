@@ -1,0 +1,687 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+A-158
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1557
+16 de octubre de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores
+Colón La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto,
+el señor Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos, Sánchez
+Álvarez, Santos Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor Toledo López
+Referido a
+LEY
+Para crear la “Ley para establecer la política pública sobre los juegos de azar en línea o
+iGaming en Puerto Rico”, añadir un nuevo Capítulo VII y reenumerar el actual
+Capítulo VII como Capítulo VIII, de la Ley 81-2019, según enmendada, conocida
+como la “Ley de la Comisión de Juegos del Gobierno de Puerto Rico”; establecer la
+política pública del Gobierno de Puerto Rico respecto a esta modalidad de juegos de
+azar; establecer el marco legal, regulatorio, contributivo y de fiscalización aplicable;
+definir términos; establecer requisitos, condiciones y limitaciones para operadores,
+proveedores y jugadores; disponer medidas de protección al consumidor, juego
+responsable, ciberseguridad y prevención de fraude y lavado de dinero; establecer
+las facultades de la Comisión de Juegos del Gobierno de Puerto Rico y los
+mecanismos de coordinación con el Departamento de Hacienda, la Oficina del
+Comisionado de Instituciones Financieras y otras instrumentalidades
+gubernamentales pertinentes; establecer un arbitrio sobre los Ingresos Brutos
+Ajustados del Juego; disponer la distribución y utilización de los recaudos
+provenientes de dicho arbitrio para financiar aumentos a las pensiones de los
+jubilados del sector público del Gobierno de Puerto Rico; establecer multas,
+sanciones y disposiciones transitorias y reglamentarias; y para otros fines
+relacionados.
+
+2
+EXPOSICIÓN DE MOTIVOS
+La transformación digital de la economía ha modificado profundamente la manera
+en que se ofrecen, acceden y consumen bienes y servicios. Esta evolución tecnológica
+también ha alcanzado las actividades de entretenimiento y los juegos de azar, dando paso
+al desarrollo de modalidades ofrecidas mediante internet y otras redes digitales,
+comúnmente conocidas como juegos de azar en línea o iGaming.
+Por su naturaleza digital, esta actividad plantea retos particulares para su regulación
+y fiscalización. A diferencia de los juegos de azar ofrecidos exclusivamente en
+establecimientos físicos, las plataformas en línea permiten el acceso remoto a servicios
+que pueden ser operados o administrados desde otras jurisdicciones. Esta realidad exige
+mecanismos adecuados para proteger al consumidor, garantizar la integridad de las
+operaciones y asegurar el cumplimiento de las normas regulatorias y contributivas
+aplicables.
+La ausencia de un mercado autorizado no necesariamente impide que los
+consumidores accedan a plataformas de juegos de azar en línea. Por el contrario, puede
+dar lugar a que parte de esa actividad se realice mediante operadores ubicados fuera de
+Puerto Rico que no están sujetos a los mismos requisitos de licenciamiento, protección de
+fondos, verificación de identidad y edad, juego responsable, seguridad de datos y
+prevención de lavado de dinero aplicables a los participantes autorizados en nuestra
+jurisdicción. Ante esta realidad, resulta conveniente establecer un marco estatutario claro
+que permita canalizar la actividad legal hacia operadores debidamente autorizados,
+ofrecer mayores garantías a los consumidores, promover condiciones uniformes de
+cumplimiento y procurar que la actividad económica generada contribuya
+adecuadamente a Puerto Rico.
+Puerto Rico no parte de cero en esta materia. La Comisión de Juegos del Gobierno
+de Puerto Rico ya cuenta con una estructura institucional para la reglamentación y
+fiscalización de distintas modalidades de juegos de azar. Este nuevo marco estatutario
+aprovecha la experiencia y capacidad institucional existente y la adapta al entorno digital,
+
+3
+incorporando requisitos específicos en materia de verificación de identidad y edad,
+geolocalización, ciberseguridad, protección de fondos, juego responsable y prevención
+de lavado de dinero.
+Este enfoque es consistente con el adoptado en distintas jurisdicciones de los Estados
+Unidos que han incorporado los juegos de azar en línea a sus estructuras regulatorias
+existentes. New Jersey, Pennsylvania, Michigan, Connecticut, West Virginia y Delaware,
+entre otras jurisdicciones, han desarrollado marcos estatutarios al iGaming sujetos a
+licenciamiento, controles tecnológicos, medidas de juego responsable y obligaciones
+contributivas. Estas experiencias ofrecen referencias útiles para el diseño de una política
+pública ajustada a las características particulares de Puerto Rico.
+Bajo determinados modelos regulatorios, el iGaming también ha demostrado
+capacidad para generar actividad económica e ingresos públicos. Pennsylvania
+constituye un ejemplo de un mercado regulado en el cual esta actividad ha producido
+recaudos contributivos sustanciales. Si bien las características del mercado de Puerto Rico
+difieren de las de otras jurisdicciones, estos precedentes demuestran que una actividad
+digital debidamente regulada puede integrarse de manera ordenada a un marco formal
+de operación y cumplimiento contributivo, con capacidad para generar ingresos públicos.
+De igual manera, la experiencia observada en las jurisdicciones examinadas no
+evidencia una reducción sistemática de los ingresos de los casinos físicos luego de la
+implantación del iGaming. Los datos disponibles reflejan que los canales presenciales y
+digitales pueden coexistir dentro de un mismo mercado regulado y que la incorporación
+del canal digital no ha producido, de manera uniforme, el desplazamiento de la actividad
+presencial. Esta experiencia resulta pertinente al diseñar un marco estatutario que
+procure integrar la nueva modalidad digital con la industria de juegos de azar legalmente
+establecida en Puerto Rico.
+No obstante, la regulación del iGaming no puede fundamentarse exclusivamente en
+consideraciones económicas o contributivas. La naturaleza continua y remota de esta
+modalidad requiere atender de manera expresa los riesgos asociados al juego
+
+4
+problemático y compulsivo. La experiencia de jurisdicciones que han autorizado los
+juegos de azar en línea demuestra la importancia de incorporar medidas de prevención
+y educación, mecanismos de autoexclusión, protección de menores, controles sobre la
+publicidad y acceso a recursos de orientación y tratamiento.
+Por esta razón, esta Ley establece que la protección del jugador y del consumidor
+constituya uno de los componentes esenciales del marco regulatorio aplicable al iGaming.
+Los operadores estarán sujetos a requisitos dirigidos a verificar la identidad, edad y
+ubicación física de los participantes; impedir el acceso de menores de edad y personas
+excluidas; proteger los fondos y la información personal y financiera; implantar
+mecanismos de autoexclusión y juego responsable; establecer procedimientos para
+atender reclamaciones; y mantener sistemas adecuados de ciberseguridad e integridad
+tecnológica.
+Asimismo, la operación digital de juegos de azar requiere mecanismos rigurosos de
+cumplimiento financiero y regulatorio. Por ello, esta legislación establece obligaciones
+relacionadas con la identificación adecuada del jugador, la prevención y detección de
+lavado de dinero, la conservación de registros, la auditoría, la integridad de las
+modalidades autorizadas, la certificación de plataformas y sistemas tecnológicos y la
+cooperación con las entidades competentes.
+A esos fines, la Comisión de Juegos del Gobierno de Puerto Rico queda facultada
+para reglamentar, licenciar, auditar y fiscalizar a los operadores y proveedores que
+participen en el mercado autorizado de juegos de azar en línea. Asimismo, se establece
+coordinación con el Departamento de Hacienda, la Oficina del Comisionado de
+Instituciones Financieras, la Administración de Servicios de Salud Mental y Contra la
+Adicción y aquellas otras instrumentalidades gubernamentales cuya participación
+resulte necesaria conforme a sus respectivas competencias.
+La incorporación del iGaming al ordenamiento jurídico de Puerto Rico presenta,
+además, una oportunidad para diversificar las fuentes de ingresos públicos mediante la
+regulación y tributación de una actividad económica de naturaleza digital. A estos
+
+5
+efectos, esta Ley establece una contribución especial sobre los Ingresos Brutos Ajustados
+del Juego de Azar, acompañada de mecanismos de declaración, auditoría y cumplimiento
+que permitan determinar y recaudar adecuadamente la obligación contributiva
+correspondiente.
+Según la evaluación fiscal preliminar del Departamento de Hacienda, la
+autorización y regulación del iGaming en Puerto Rico podría generar aproximadamente
+$11.3 millones anuales en recaudos por concepto del arbitrio propuesto, bajo un escenario
+intermedio de actividad del mercado. Esta nueva fuente de ingresos públicos permitiría
+contribuir al financiamiento de aumentos a las pensiones de los jubilados del sector
+público del Gobierno de Puerto Rico. El recaudo efectivo estará sujeto al comportamiento
+del mercado, los premios otorgados y las condiciones de operación de la industria
+regulada.
+Esta política de diversificación de ingresos guarda relación con objetivos
+identificados en el Programa de Gobierno de esta Administración en materia de
+modernización contributiva, competitividad económica y sostenibilidad fiscal. Nuestro
+Programa de Gobierno reconoce la necesidad de modernizar el sistema contributivo,
+promover mayor eficiencia en los recaudos, fomentar condiciones favorables para la
+inversión e identificar fuentes alternas de ingresos que contribuyan a una estructura
+contributiva más competitiva, eficiente y compatible con el desarrollo económico.
+En consonancia con esos objetivos, esta Ley dispone que los recaudos provenientes
+de la contribución especial sobre los Ingresos Brutos Ajustados del Juego se destinen al
+financiamiento de aumentos a las pensiones de los jubilados del sector público del
+Gobierno de Puerto Rico. Esta medida responde al compromiso de esta Administración
+de fortalecer la seguridad económica de los pensionados y contribuir a mitigar la pérdida
+de poder adquisitivo ocasionada por el incremento en el costo de vida, mediante la
+identificación de nuevas fuentes de ingresos públicos que permitan apoyar el sistema de
+pensiones del Gobierno de Puerto Rico.
+
+6
+La utilización de estos recursos deberá responder a los recaudos efectivamente
+obtenidos y guardar consistencia con la legislación aplicable y el Plan Fiscal certificado.
+De esta manera, las decisiones fiscales relacionadas con esta nueva fuente podrán
+fundamentarse en resultados verificables y no exclusivamente en estimados o
+proyecciones de mercado.
+La medida también se inserta dentro de una política más amplia de modernización
+económica y tecnológica. La operación de plataformas de iGaming requiere servicios
+especializados relacionados con el desarrollo y mantenimiento de sistemas digitales,
+procesamiento de transacciones, ciberseguridad, geolocalización, verificación de
+identidad, análisis de datos, cumplimiento regulatorio y prevención de fraude. El
+establecimiento de un marco estatutario claro permite definir las condiciones aplicables
+a esta actividad, promover prácticas responsables y facilitar que una mayor proporción
+de la actividad económica asociada a esta modalidad se desarrolle dentro del marco legal
+y contributivo de Puerto Rico.
+Puerto Rico posee, además, potencial para fortalecer su posición como centro de
+actividad tecnológica, innovación y servicios especializados. La política pública de
+desarrollo económico procura aprovechar ese potencial mediante iniciativas dirigidas a
+atraer inversión, fomentar empleos de calidad, promover actividades vinculadas al
+reshoring y ampliar la participación de Puerto Rico en la economía digital. En este
+contexto, la incorporación de nuevas actividades económicas reguladas puede formar
+parte de una estrategia más amplia de diversificación económica y ampliación de las
+fuentes de ingreso público.
+La implantación de este nuevo marco deberá guardar consistencia con el Plan Fiscal
+certificado y estará sujeta a mecanismos periódicos de evaluación que permitan conocer
+los recaudos generados, los costos de administración, el comportamiento del mercado y
+su aportación efectiva a los objetivos fiscales y de política pública establecidos.
+
+7
+En consecuencia, esta legislación no debe entenderse únicamente como la
+autorización de una nueva modalidad de juegos de azar. Constituye el establecimiento
+de un marco estatutario dirigido a atender una actividad propia de la economía digital
+que presenta oportunidades económicas y fiscales, así como retos relacionados con la
+protección del consumidor, el juego problemático, la seguridad financiera y la integridad
+tecnológica.
+Mediante esta Ley, la Asamblea Legislativa procura establecer un marco regulatorio
+para los juegos de azar en línea que garantice la protección del jugador, la integridad de
+las operaciones y el cumplimiento contributivo, a la vez que permita destinar los
+recaudos generados al financiamiento de aumentos a las pensiones de los jubilados del
+sector público del Gobierno de Puerto Rico.
+De esta manera, Puerto Rico contará con un marco estatutario que permita el
+desarrollo de los juegos de azar en línea autorizados de manera responsable, segura y
+transparente, sujeto a controles adecuados y a mecanismos permanentes de evaluación
+de sus efectos económicos, fiscales y sociales.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Título.
+2 Esta Ley se conocerá y podrá ser citada como “Ley para establecer la política
+3 pública sobre los juegos de azar en línea o iGaming en Puerto Rico”.
+4 Sección 2. —Política Pública.
+5 El Gobierno de Puerto Rico reconoce el desarrollo y expansión de los juegos de azar
+6 ofrecidos mediante internet y otras redes digitales, comúnmente denominados juegos de
+7 azar en línea o iGaming, así como la necesidad de establecer un marco jurídico adecuado
+8 para su autorización, operación y cumplimiento.
+
+8
+1 Se declara política pública del Gobierno de Puerto Rico incorporar el iGaming al marco
+2 estatutario y regulatorio aplicable a los juegos de azar, de manera que, a pesar de sus
+3 diferencias con las modalidades de máquinas físicas, su desarrollo responda a criterios
+4 de responsabilidad, seguridad, transparencia, integridad y cumplimiento contributivo.
+5 Como parte de esta política pública, el Gobierno de Puerto Rico reconoce que el
+6 desarrollo de un mercado regulado de juegos de azar en línea puede:
+7 (a) generar nuevas fuentes recurrentes de ingresos públicos mediante la tributación
+8 de una actividad económica regulada;
+9 (b) fomentar el desarrollo de actividades vinculadas a la economía digital, incluyendo
+10 tecnologías, plataformas, ciberseguridad, procesamiento de transacciones, análisis
+11 de datos y otros servicios especializados;
+12 (c) promover inversión, innovación y la creación de empleos asociados a actividades
+13 tecnológicas y servicios especializados;
+14 (d) contribuir a las estrategias de desarrollo económico dirigidas a fortalecer la
+15 participación de Puerto Rico en la economía digital y atraer nuevas actividades
+16 económicas; y
+17 (e) ampliar y diversificar las fuentes de ingresos públicos dentro de un marco de
+18 responsabilidad fiscal.
+19 Asimismo, constituyen objetivos esenciales de esta política pública:
+20 (f) proteger al jugador y al consumidor mediante requisitos adecuados de
+21 verificación de identidad, edad y ubicación;
+
+9
+1 (g) impedir el acceso de menores de edad y de personas excluidas de participar en
+2 juegos de azar;
+3 (h) promover prácticas de juego responsable y establecer mecanismos dirigidos a
+4 prevenir y atender los riesgos asociados al juego problemático y compulsivo;
+5 (i) proteger los fondos, la información personal y financiera y las transacciones de los
+6 participantes;
+7 (j) establecer requisitos adecuados de ciberseguridad e integridad tecnológica;
+8 (k) prevenir el fraude, el lavado de dinero y otras actividades ilícitas;
+9 (l) promover condiciones uniformes de licenciamiento, operación y cumplimiento
+10 para los participantes autorizados;
+11 (m) asegurar la integridad de las modalidades de juegos de azar autorizadas y de los
+12 sistemas tecnológicos utilizados para ofrecerlas; y
+13 (n) procurar que la actividad económica generada mediante el iGaming contribuya al
+14 sistema contributivo de Puerto Rico de forma ordenada, transparente y sostenible.
+15 A estos fines, el iGaming quedará sujeto al marco estatutario, operacional, contributivo
+16 y de cumplimiento establecido mediante esta Ley y los reglamentos adoptados a su
+17 amparo.
+18 Los recaudos provenientes de la contribución especial establecida en esta Ley se
+19 destinarán al financiamiento de aumentos a las pensiones de los jubilados del sector
+20 público del Gobierno de Puerto Rico, conforme a lo dispuesto en el Capítulo VII de esta
+21 Ley.
+
+10
+1 Sección 3.- Se añade un nuevo Capítulo VII a la Ley 81-2019, según enmendada, el
+2 cual se leerá como sigue:
+3 “CAPÍTULO VII. - JUEGOS DE AZAR EN LÍNEA (“IGAMING”) Y FONDO
+4 ESPECIAL DE ESTABILIZACIÓN
+5 Artículo 7.1. -Definiciones.
+6 Para propósitos de este Capítulo, salvo que del contexto surja otra cosa, los siguientes
+7 términos tendrán el significado que se expresa a continuación:
+8 (1) “Apuesta Predictiva”— Modalidad de apuesta cuyo resultado depende de
+9 la ocurrencia o no ocurrencia de un acontecimiento futuro de interés público
+10 que no constituya un juego de azar autorizado ni una competencia deportiva
+11 sobre la cual las apuestas estén autorizadas por ley.
+12 (2) “Comisión”— La Comisión de Juegos del Gobierno de Puerto Rico.
+13 (3) “Cuenta de Juego”— Cuenta electrónica individual establecida por un
+14 Operador a nombre de un Jugador Autorizado, mediante la cual se registran
+15 depósitos, retiros, apuestas, premios, bonificaciones, ajustes y demás
+16 transacciones relacionadas con la participación en juegos de azar en línea.
+17 (4) “Dispositivo”— Computadora, teléfono móvil, tableta, consola u otro
+18 equipo electrónico capaz de acceder a una plataforma de juegos de azar en
+19 línea mediante internet u otra red digital.
+20 (5) “Ingresos Brutos Ajustados del Juego o GGR”— El monto total de las
+21 apuestas válidamente recibidas por un Operador, menos los premios
+22 pagados o acreditados a los jugadores, sujeto a los ajustes expresamente
+
+11
+1 autorizados por esta Ley y los reglamentos adoptados por la Comisión.
+2 Corresponde al término conocido en inglés como Gross Gaming Revenue.
+3 (6) “Juegos de Azar en Línea o iGaming”— Toda modalidad autorizada de
+4 juego de azar que se ofrezca, administre o en la que se participe, total o
+5 parcialmente, mediante internet u otra red digital, en la cual una persona
+6 arriesgue dinero u otro instrumento de valor monetario con la posibilidad
+7 de recibir un premio de valor. Esta definición incluye, sujeto a la
+8 autorización y clasificación de la Comisión, modalidades que reproduzcan o
+9 simulen juegos tradicionalmente ofrecidos en casinos, incluyendo
+10 tragamonedas (slots), ruleta, blackjack, baccarat, póker, juegos de mesa,
+11 juegos progresivos y otras modalidades de juegos de azar autorizadas por
+12 ley.
+13 (7) “Jugador Autorizado”— Persona natural de dieciocho (18) años o más que
+14 haya completado satisfactoriamente los procesos de registro y verificación
+15 de identidad, edad y ubicación requeridos por esta Ley y los reglamentos de
+16 la Comisión, y que no se encuentre legalmente impedida o excluida de
+17 participar en juegos de azar.
+18 (8) “Licencia Principal”— Autorización expedida por la Comisión a una
+19 persona jurídica para ofrecer y operar juegos de azar en línea conforme a
+20 este Capítulo y a los reglamentos adoptados a su amparo.
+
+12
+1 (9) “Marca de Plataforma o Skin”— Sitio web, aplicación móvil u otro portal
+2 mediante el cual un Operador autorizado ofrece acceso a una plataforma de
+3 iGaming bajo una marca comercial diferenciada.
+4 (10) “Medio de Pago”— Instrumento, mecanismo o sistema autorizado
+5 para depositar, transferir, retirar o recibir fondos relacionados con una
+6 Cuenta de Juego, sujeto a las leyes aplicables y a los métodos autorizados
+7 por la Comisión.
+8 (11) “Operador”— Persona jurídica a la cual la Comisión haya expedido
+9 una Licencia Principal para ofrecer y operar juegos de azar en línea en
+10 Puerto Rico.
+11 (12) “Política Pública Fiscal Integrada”— Política del Gobierno de
+12 Puerto Rico dirigida a promover la diversificación de las fuentes de ingresos
+13 públicos mediante actividades económicas reguladas, dentro de un marco de
+14 modernización contributiva, sostenibilidad fiscal y consistencia con el Plan
+15 Fiscal certificado.
+16 (13) “Proveedor de Plataforma Tecnológica”— Persona jurídica que
+17 suministre software, sistemas, infraestructura o servicios tecnológicos
+18 esenciales para la operación de juegos de azar en línea por un Operador
+19 licenciado y que deberá obtener la licencia o autorización correspondiente
+20 conforme a este Capítulo y a los reglamentos de la Comisión.
+21 Artículo 7.2. - Facultades de la Comisión y Coordinación Interagencial.
+
+13
+1 La Comisión tendrá jurisdicción primaria sobre la autorización, reglamentación,
+2 licenciamiento y fiscalización de las operaciones de iGaming autorizadas al amparo de este
+3 Capítulo.
+4 Para cumplir con los propósitos de este Capítulo, la Comisión tendrá facultad para:
+5 (a) expedir, renovar, suspender y revocar las licencias y autorizaciones correspondientes;
+6 (b) certificar o requerir la certificación independiente de plataformas, sistemas y
+7 modalidades de juego;
+8 (c) inspeccionar y auditar las operaciones, sistemas y registros de los licenciatarios;
+9 (d) establecer requisitos técnicos, financieros, operacionales y de cumplimiento;
+10 (e) requerir información y documentación razonablemente necesaria para verificar el
+11 cumplimiento con esta Ley;
+12 (f) establecer normas sobre protección al jugador, juego responsable, geolocalización,
+13 ciberseguridad, publicidad, fondos de jugadores y prevención de fraude;
+14 (g) imponer las sanciones administrativas autorizadas por esta Ley; y
+15 (h) adoptar aquellos reglamentos y procedimientos necesarios para la implantación de este
+16 Capítulo.
+17 La Comisión podrá coordinar con el Departamento de Hacienda, la Oficina del
+18 Comisionado de Instituciones Financieras, la Administración de Servicios de Salud Mental y
+19 Contra la Adicción y aquellas otras instrumentalidades gubernamentales cuya participación
+20 resulte necesaria conforme a sus respectivas competencias.
+21 La implantación de este Capítulo deberá responder, entre otros, a los siguientes criterios:
+22 (1) generación de ingresos públicos recurrentes;
+
+14
+1 (2) sostenibilidad fiscal de la actividad;
+2 (3) consistencia con el Plan Fiscal certificado;
+3 (4) protección del jugador y del consumidor;
+4 (5) integridad de las operaciones y sistemas tecnológicos;
+5 (6) prevención de fraude, lavado de dinero y otras actividades ilícitas; y
+6 (7) desarrollo económico y tecnológico.
+7 Artículo 7.3. - Licencias y Autorizaciones.
+8 Ninguna persona podrá operar, administrar o proveer al público una plataforma de juegos
+9 de azar en línea en Puerto Rico sin haber obtenido previamente la licencia o autorización
+10 correspondiente de la Comisión.
+11 La Comisión establecerá, como mínimo, las siguientes categorías de licencias:
+12 (a)Licencia Principal de Operador de Juegos de Azar en Línea;
+13 (b) Licencia de Proveedor de Plataforma Tecnológica; y
+14 (c)licencias ocupacionales para aquellas personas que desempeñen funciones que la Comisión
+15 determine requieren licenciamiento.
+16 Las licencias establecidas mediante este Capítulo estarán sujetas, en lo pertinente, a los requisitos
+17 generales de licenciamiento dispuestos en esta Ley, así como a los requisitos particulares
+18 establecidos en este Capítulo y por reglamento.
+19 Toda solicitud deberá incluir la información financiera, corporativa, operacional y técnica que
+20 determine la Comisión, incluyendo, como mínimo:
+21 (1) plan de negocios;
+22 (2) evidencia de solvencia y capacidad financiera;
+
+15
+1 (3) información sobre la estructura de propiedad y control;
+2 (4) identificación de personas con participación o control sustancial;
+3 (5) experiencia y capacidad técnica del solicitante;
+4 (6) controles internos y sistemas de seguridad;
+5 (7) programas de prevención de fraude y lavado de dinero;
+6 (8) mecanismos de juego responsable y protección al jugador; y
+7 (9) cualquier otra información razonablemente necesaria para determinar la
+8 idoneidad del solicitante.
+9 La Comisión evaluará cada solicitud tomando en consideración la integridad financiera,
+10 antecedentes, experiencia, capacidad técnica, solvencia, historial de cumplimiento y cualquier otro
+11 criterio relacionado con la idoneidad del solicitante.
+12 Las licencias tendrán una vigencia de cinco (5) años y podrán renovarse conforme a los
+13 requisitos y procedimientos establecidos por la Comisión. La expedición o renovación de una
+14 licencia no constituirá un derecho adquirido a continuar operaciones en incumplimiento de esta
+15 Ley, de los reglamentos o de las condiciones impuestas por la Comisión.
+16 Artículo 7.4. - Limitación de Marcas de Plataforma o Skins.
+17 Cada Licencia Principal podrá comprender hasta un máximo de tres (3) Marcas de
+18 Plataforma o skins.
+19 Cada Marca de Plataforma deberá registrarse separadamente ante la Comisión y estará
+20 sujeta a los requisitos de operación, publicidad, protección al consumidor, integridad tecnológica
+21 y cumplimiento establecidos por esta Ley y sus reglamentos.
+
+16
+1 La autorización de múltiples Marcas de Plataforma bajo una misma Licencia Principal no
+2 limitará ni reducirá la responsabilidad del Operador respecto de las actividades realizadas mediante
+3 cualquiera de ellas.
+4 La Comisión establecerá mediante reglamento los requisitos aplicables al registro,
+5 modificación, transferencia, publicidad y operación de cada Marca de Plataforma.
+6 Artículo 7.5. - Apuestas Predictivas.
+7 La autorización de iGaming establecida mediante este Capítulo no comprenderá las
+8 Apuestas Predictivas.
+9 La Comisión no expedirá licencias al amparo de este Capítulo para operar plataformas cuya
+10 actividad principal consista en Apuestas Predictivas. Nada de lo dispuesto en este Artículo se
+11 interpretará como prohibición de aquellas modalidades de apuestas sobre competencias deportivas
+12 que estén expresamente autorizadas por ley.
+13 Artículo 7.6. -Derechos de Licencia e Incentivos.
+14 La Comisión establecerá mediante reglamento los derechos iniciales, de renovación y
+15 cualquier otro cargo aplicable a cada categoría de licencia creada al amparo de este Capítulo.
+16 Al establecer dichos derechos, la Comisión podrá considerar, entre otros factores:
+17 (a) el tamaño y las características del mercado de Puerto Rico;
+18 (b) los costos razonables asociados a la administración y fiscalización del
+19 programa;
+20 (c) los requisitos de solvencia y capacidad financiera aplicables a cada categoría
+21 de licencia; y
+
+17
+1 (d) las estructuras de licenciamiento existentes en otras jurisdicciones que
+2 hayan autorizado el iGaming.
+3 Con el propósito de promover el desarrollo ordenado de esta industria, la Comisión podrá
+4 conceder, conforme a criterios uniformes establecidos mediante reglamento y sujeto a la legislación
+5 fiscal aplicable y al Plan Fiscal certificado, una reducción en los derechos de licencia hasta un
+6 máximo de cincuenta por ciento (50%), durante un período que no excederá de diez (10) años desde
+7 el inicio autorizado de operaciones del licenciatario.
+8 La concesión y cuantía de cualquier reducción deberá considerar, entre otros factores, el
+9 cumplimiento del licenciatario, las condiciones del mercado, los objetivos de desarrollo económico
+10 y el impacto fiscal de la medida. Ninguna reducción concedida al amparo de este Artículo será
+11 aplicable a la contribución especial sobre los Ingresos Brutos Ajustados del Juego establecida en
+12 este Capítulo.
+13 Artículo 7.7. - Ubicación de las Operaciones y Sistemas Tecnológicos.
+14 Todo Operador licenciado deberá mantener en Puerto Rico la infraestructura tecnológica
+15 principal que la Comisión determine necesaria para registrar, procesar, verificar, auditar y
+16 fiscalizar las operaciones de juegos de azar en línea autorizadas al amparo de este Capítulo.
+17 Los servidores o sistemas que constituyan el registro oficial de las apuestas y transacciones
+18 sujetas a esta Ley deberán estar ubicados en instalaciones autorizadas por la Comisión dentro de
+19 Puerto Rico y cumplir con los estándares de seguridad, integridad, disponibilidad, continuidad
+20 operacional y auditabilidad establecidos mediante reglamento.
+21 La Comisión podrá autorizar sistemas auxiliares, de respaldo, redundancia,
+22 almacenamiento o recuperación de desastres ubicados dentro o fuera de Puerto Rico cuando
+
+18
+1 determine que ello es compatible con la seguridad e integridad de las operaciones y no limita el
+2 acceso oportuno de la Comisión a los datos, sistemas y registros requeridos para propósitos de
+3 auditoría y cumplimiento.
+4 Las instalaciones y sistemas deberán mantenerse de manera que protejan la integridad de
+5 las modalidades autorizadas, la información y fondos de los jugadores, la continuidad de las
+6 operaciones y la prevención y detección de fraude, accesos no autorizados y otras actividades
+7 ilícitas.
+8 Para propósitos regulatorios y contributivos de este Capítulo, una apuesta se considerará
+9 realizada en Puerto Rico cuando sea aceptada por un Operador licenciado de un jugador cuya
+10 ubicación física dentro de Puerto Rico haya sido verificada al momento de efectuarla mediante los
+11 mecanismos de geolocalización requeridos por la Comisión.
+12 Artículo 7.8. - Protección al Jugador, Registro y Medidas de Control.
+13 La protección del jugador y del consumidor constituirá una condición esencial de toda
+14 licencia expedida al amparo de este Capítulo. Todo Operador deberá establecer y mantener, como
+15 mínimo, los siguientes controles:
+16 (a) participar en, consultar y suministrar la información requerida al
+17 registro aplicable de personas excluidas de participar en juegos de
+18 azar;
+19 (b) verificar la identidad y edad de cada jugador mediante mecanismos
+20 confiables antes de activar una Cuenta de Juego o aceptar apuestas;
+
+19
+1 (c) utilizar tecnologías de geolocalización capaces de verificar que el
+2 jugador se encuentra físicamente dentro de Puerto Rico al momento
+3 de realizar una apuesta;
+4 (d) establecer mecanismos razonables para verificar que el jugador está
+5 autorizado a utilizar el Medio de Pago seleccionado y para detectar
+6 suplantación de identidad, fraude y uso no autorizado;
+7 (e) establecer mecanismos de autoexclusión voluntaria y cumplir con
+8 aquellas exclusiones obligatorias que procedan conforme a ley, orden
+9 judicial o determinación administrativa autorizada por ley;
+10 (f) ofrecer herramientas que permitan al jugador establecer límites de
+11 depósito, gasto, pérdidas, tiempo de juego u otros límites que la
+12 Comisión determine apropiados;
+13 (g) proveer alertas, información y advertencias visibles relacionadas con
+14 los riesgos del juego problemático y compulsivo;
+15 (h) adoptar sistemas adecuados de ciberseguridad para prevenir accesos
+16 no autorizados, apropiación de cuentas, alteración de datos y otros
+17 incidentes de seguridad;
+18 (i) proteger los fondos y la información personal y financiera de los
+19 jugadores;
+20 (j) establecer procedimientos claros para atender reclamaciones,
+21 disputas, retiros y transacciones cuestionadas; y
+
+20
+1 (k) mantener programas de capacitación para el personal que desempeñe
+2 funciones relacionadas con operaciones, seguridad, cumplimiento,
+3 protección al consumidor y juego responsable.
+4 La Comisión establecerá mediante reglamento los estándares mínimos aplicables a los
+5 mecanismos de verificación de identidad, edad y ubicación, procurando utilizar tecnologías
+6 apropiadas a la naturaleza digital de las operaciones y proteger la información privada de los
+7 jugadores.
+8 Los Operadores deberán cooperar con la Administración de Servicios de Salud Mental y
+9 Contra la Adicción en el desarrollo e implantación de programas y protocolos de educación,
+10 prevención, orientación y tratamiento relacionados con el juego problemático y compulsivo.
+11 Artículo 7.9. - Prevención de Lavado de Dinero, Fraude y Delitos Financieros.
+12 Todo Operador y Proveedor de Plataforma Tecnológica deberá cumplir con las leyes y
+13 reglamentos estatales y federales aplicables en materia de prevención y detección de lavado de
+14 dinero, identificación y conocimiento del cliente, conservación de registros, monitoreo de
+15 transacciones y reporte de actividades sospechosas.
+16 La Comisión establecerá mediante reglamento los requisitos de cumplimiento necesarios
+17 para las operaciones autorizadas bajo este Capítulo, de manera compatible con las obligaciones
+18 establecidas por el ordenamiento estatal y federal.
+19 La Oficina del Comisionado de Instituciones Financieras podrá ejercer aquellas facultades
+20 investigativas y regulatorias que le correspondan conforme a su ley orgánica y demás leyes
+21 aplicables, y podrá coordinar con la Comisión aquellas actuaciones relacionadas con la prevención
+
+21
+1 de lavado de dinero y delitos financieros que incidan sobre materias comprendidas dentro de sus
+2 respectivas competencias.
+3 Los Operadores cooperarán con la Comisión, la Oficina del Comisionado de Instituciones
+4 Financieras y las demás autoridades competentes en aquellas investigaciones y procedimientos
+5 legalmente autorizados.
+6 La Comisión tendrá acceso a los registros electrónicos de apuestas, cuentas, transacciones
+7 y sesiones de juego que resulten razonablemente necesarios para el ejercicio de sus facultades de
+8 auditoría, investigación y cumplimiento, sujeto a las disposiciones aplicables sobre
+9 confidencialidad, privacidad y seguridad de información.
+10 Artículo 7.10. – Arbitrio sobre los Ingresos Brutos Ajustados del Juego.
+11 Los Ingresos Brutos Ajustados del Juego generados por las operaciones de iGaming
+12 autorizadas al amparo de este Capítulo estarán sujetos a las siguientes tasas contributivas:
+13 (a) treinta y cinco por ciento (35%) sobre el GGR generado por tragamonedas
+14 (slots) y otras modalidades basadas predominantemente en mecanismos
+15 aleatorios de determinación de resultados; y
+16 (b) catorce por ciento (14%) sobre el GGR generado por juegos de mesa y otras
+17 modalidades que la Comisión clasifique reglamentariamente dentro de esta
+18 categoría.
+19 El Operador deberá declarar y pagar mensualmente la contribución correspondiente, de
+20 conformidad con los procedimientos establecidos por la Comisión, en coordinación con el
+21 Departamento de Hacienda. Sólo el Operador será el responsable de los pagos ordenados en este
+22 Artículo, por lo que ningún jugador u otra persona será responsable de los mismos ni podrán
+
+22
+1 hacerse deducciones a los premios que obtengan los jugadores por razón de los pagos
+2 correspondientes al Gobierno de Puerto Rico.
+3 Toda deducción, crédito, ajuste, bonificación, promoción u otro incentivo que afecte el
+4 cálculo del GGR deberá estar expresamente autorizado y sujeto a los criterios establecidos mediante
+5 reglamento.
+6 Nada de lo dispuesto en este Artículo se interpretará como una exención de otras
+7 contribuciones, retenciones, arbitrios, derechos u obligaciones contributivas que resulten
+8 aplicables al Operador conforme a ley.
+9 Artículo 7.11. – Uso de los recaudos provenientes de este Capítulo.
+10 Los recaudos provenientes de la contribución especial establecida en el Artículo 7.10 de este
+11 Capítulo se destinarán al financiamiento de aumentos a las pensiones de los jubilados del sector
+12 público del Gobierno de Puerto Rico, de conformidad con la legislación aplicable y el Plan Fiscal
+13 certificado.
+14 El Departamento de Hacienda, en coordinación con las entidades gubernamentales
+15 correspondientes, establecerá los procedimientos necesarios para la distribución, utilización y
+16 fiscalización de dichos recaudos, conforme al propósito establecido en este Artículo.
+17 Artículo 7.12. - Cumplimiento con el Plan Fiscal; Evaluación e Informes.
+18 La implantación de este Capítulo deberá guardar consistencia con el Plan Fiscal certificado
+19 aplicable al Gobierno de Puerto Rico.
+20 El Departamento de Hacienda, en coordinación con la Comisión, preparará anualmente un
+21 informe sobre los resultados fiscales y operacionales del mercado autorizado de iGaming.
+22 Dicho informe incluirá, como mínimo:
+
+23
+1 (a) el GGR reportado, desglosado por categoría de juego;
+2 (b) las contribuciones determinadas y efectivamente recaudadas;
+3 (c) los costos de administración, reglamentación y fiscalización;
+4 (d) los recaudos efectivamente obtenidos por concepto de la contribución
+5 especial establecida en el Artículo 7.10 de este Capítulo;
+6 (e) las as cantidades destinadas y desembolsadas para el financiamiento
+7 de aumentos a las pensiones de los jubilados del sector público del
+8 Gobierno de Puerto Rico, conforme a lo dispuesto en el Artículo 7.11
+9 de este Capítulo;
+10 (f) la utilización de dichos recursos y su aportación a los objetivos de
+11 política pública establecidos en esta Ley;
+12 (g) el comportamiento general del mercado autorizado; y
+13 (h) el cumplimiento con las proyecciones fiscales aplicables.
+14 El informe será remitido a la Gobernadora de Puerto Rico y a la Asamblea Legislativa y a
+15 las demás entidades que corresponda conforme al marco legal y fiscal vigente no más tarde del 30
+16 de junio de cada año.
+17 Artículo 7.13. - Sanciones.
+18 Toda violación a este Capítulo, a los reglamentos adoptados a su amparo o a las condiciones
+19 de una licencia estará sujeta a las multas, penalidades y demás remedios administrativos
+20 establecidos en esta Ley.
+21 Sin limitar las facultades conferidas por otras disposiciones de esta Ley, la Comisión podrá,
+22 según la naturaleza y gravedad de la infracción:
+
+24
+1 (a) emitir apercibimientos;
+2 (b) ordenar medidas correctivas;
+3 (c) imponer multas administrativas;
+4 (d) suspender temporalmente una licencia;
+5 (e) modificar o imponer condiciones adicionales a una licencia; o
+6 (f) revocar una licencia.
+7 Se considerarán violaciones graves, entre otras:
+8 (1) operar juegos de azar en línea sin la licencia correspondiente o fuera del
+9 alcance de la licencia concedida;
+10 (2) manipular fraudulentamente una modalidad de juego, sus sistemas o
+11 resultados;
+12 (3) permitir deliberada o reiteradamente la participación de menores de edad o
+13 personas legalmente excluidas;
+14 (4) incumplir de manera material o reiterada las obligaciones aplicables en
+15 materia de prevención de lavado de dinero;
+16 (5) falsificar, ocultar o alterar información material requerida por la Comisión;
+17 (6) utilizar o disponer indebidamente de fondos pertenecientes a jugadores; o
+18 (7) impedir u obstaculizar una auditoría, inspección o investigación legalmente
+19 autorizada.
+20 Al determinar la sanción correspondiente, la Comisión considerará la gravedad de la
+21 infracción, la reincidencia, el daño causado, el beneficio económico obtenido, el historial de
+22 cumplimiento, la cooperación del infractor y las medidas correctivas adoptadas.
+
+25
+1 Cuando los hechos pudieran constituir delito o una infracción cuya investigación
+2 corresponda a otra entidad, la Comisión referirá el asunto a las autoridades de ley y orden
+3 competentes.
+4 Artículo 7.14. - Reglamentación, Implantación e Inicio de Operaciones.
+5 La Comisión adoptará, dentro de un término no mayor de tres (3) meses contados a partir
+6 de la vigencia de esta Ley, los reglamentos necesarios para implantar este Capítulo. Dichos
+7 reglamentos atenderán, como mínimo, los requisitos de licenciamiento, solvencia e idoneidad;
+8 certificación de plataformas y sistemas; registro de Marcas de Plataforma; verificación de identidad
+9 y edad; geolocalización; ciberseguridad; prevención de fraude y lavado de dinero; juego responsable
+10 y autoexclusión; publicidad y promociones; protección de fondos; Medios de Pago; auditoría y
+11 conservación de registros; reclamaciones y disputas; cálculo y declaración del GGR; clasificación
+12 de modalidades de juego; sistemas de respaldo y recuperación de desastres; y régimen de
+13 cumplimiento y sanciones.
+14 La Comisión podrá emitir formularios, guías, circulares o boletines provisionales durante
+15 el período de implantación, siempre que sean compatibles con esta Ley. Ningún Operador podrá
+16 comenzar a aceptar apuestas hasta haber obtenido la licencia correspondiente, registrado y
+17 autorizado sus Marcas de Plataforma, certificado sus sistemas tecnológicos, demostrado
+18 cumplimiento con los requisitos aplicables de protección al jugador, geolocalización,
+19 ciberseguridad y prevención de lavado de dinero, y haber recibido autorización expresa de la
+20 Comisión para iniciar operaciones.
+21 La aprobación de esta Ley, por sí sola, no autorizará el inicio de operaciones de iGaming.
+22 El Departamento de Hacienda, en coordinación con las entidades gubernamentales
+
+26
+1 correspondientes, adoptará los procedimientos administrativos necesarios para la distribución y
+2 fiscalización de los recaudos conforme a lo dispuesto en el Artículo 7.11 de este Capítulo.
+3 Artículo 7.15. - Disposiciones Transitorias.
+4 La Comisión podrá adoptar las medidas administrativas transitorias que resulten
+5 necesarias para facilitar la implantación ordenada de este Capítulo y asegurar la continuidad de
+6 sus funciones durante el período inicial de implementación.
+7 Las solicitudes de licencia, certificación o autorización presentadas durante dicho período
+8 se tramitarán conforme a esta Ley, a los reglamentos adoptados a su amparo y a las guías o
+9 procedimientos provisionales que emita la Comisión.
+10 Los reglamentos, órdenes, licencias, certificaciones y determinaciones administrativas
+11 vigentes bajo otras disposiciones de la Ley Núm. 81-2019 continuarán en vigor en todo aquello
+12 que no sea incompatible con este Capítulo, hasta que sean modificados, sustituidos o dejados sin
+13 efecto conforme a ley.
+14 La Comisión podrá establecer mediante reglamento los mecanismos necesarios para
+15 reconocer, convalidar o requerir la actualización de licencias, certificaciones o evaluaciones
+16 previamente emitidas a operadores, proveedores o personas sujetas a licenciamiento, cuando
+17 determine que ello es compatible con los requisitos aplicables al iGaming.”
+18 Sección 4. - Remuneración y Referencias.
+19 Se reenumera el actual Capítulo VII como nuevo Capítulo VIII, de la Ley 81-2019,
+20 según enmendada conocida como “Ley de la Comisión de Juegos de Azar de Puerto
+21 Rico”.
+
+27
+1 Toda referencia en la Ley Núm. 81-2019, según enmendada, o en cualquier otra
+2 ley, reglamento, orden administrativa o documento oficial a un capítulo o artículo cuya
+3 numeración haya sido modificada por esta Ley se entenderá hecha a la disposición
+4 correspondiente conforme a su nueva numeración, salvo que del contexto surja
+5 claramente otra intención.
+6 Sección 5. Reglamentación.
+7 Se ordena y faculta a la Comisión de Juegos a aprobar, derogar y enmendar toda
+8 norma, carta circular, regla, reglamento o cualquier otra normativa administrativa que
+9 sea necesaria para ejecutar los propósitos de política pública de esta Ley. Por tal motivo,
+10 se ordena a todas las agencias, corporaciones públicas, departamentos,
+11 instrumentalidades y oficinas del Gobierno de Puerto Rico que cooperen con la Comisión
+12 de Juegos para que le provean toda la información que sea necesaria para poder cumplir
+13 con lo ordenado en esta Ley.
+14 Se ordena y faculta al Departamento de Hacienda a aprobar, derogar y enmendar
+15 toda regla o reglamento que sea necesario para poner en vigor las disposiciones de esta
+16 Ley.
+17 Toda norma aprobada de conformidad con las disposiciones de esta Ley estará
+18 expresamente exenta de la aplicación de las disposiciones de la Ley 38-2017, según
+19 enmendada conocida como “Ley de Procedimiento Administrativo Uniforme del
+20 Gobierno de Puerto Rico”.
+21 Sección 6. - Separabilidad.
+
+28
+1 Si cualquier cláusula, párrafo, inciso, artículo, sección o parte de esta Ley fuere
+2 declarada nula o inconstitucional por un tribunal con jurisdicción competente, dicha
+3 determinación no afectará ni invalidará las restantes disposiciones, las cuales continuarán
+4 en pleno vigor y efecto.
+5 Sección 7. - Vigencia.
+6 Esta Ley comenzará a regir inmediatamente después de su aprobación.

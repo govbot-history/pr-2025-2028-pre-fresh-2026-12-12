@@ -1,0 +1,820 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1297
+27 de mayo de 2026
+Presentado por la señora Soto Aguilú
+Referido a las Comisiones de Salud; y de Ciencia, Tecnología e Inteligencia Artificial
+LEY
+Para crear la “Ley para Regular los Chatbots de Salud Mental e Inteligencia Artificial
+Terapéutica en Puerto Rico”, a los fines de establecer normas sobre divulgación, uso,
+supervisión, manejo de crisis, protección de datos, y prohibiciones aplicables a
+sistemas automatizados relacionados con servicios de salud mental, decisiones clínicas
+reservadas para profesionales licenciados, clasificaciones de los sistemas de salud mental por
+nivel de riesgo y protecciones adicionales para menores de edad; disponer fiscalización,
+sanciones administrativas, reglamentación, así como la creación del Comité Técnico
+Interagencial de Inteligencia Artificial en Salud Mental; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La inteligencia artificial se ha integrado aceleradamente a múltiples aspectos de la
+vida cotidiana. Hoy, una persona puede interactuar con asistentes virtuales, sistemas
+automatizados, plataformas digitales y chatbots para obtener información, coordinar
+servicios, solicitar ayuda, acceder a beneficios o recibir orientación inmediata. Esta
+realidad también ha llegado al campo de la salud mental, donde comienzan a proliferar
+herramientas digitales que prometen acompañamiento emocional, bienestar, orientación
+psicológica, asistencia terapéutica o apoyo en momentos de angustia.
+La innovación tecnológica puede ser útil cuando se utiliza de manera responsable. Si
+entramos de lleno en temas de salud mental, una herramienta automatizada puede
+
+2
+facilitar la coordinación de citas, orientar sobre beneficios, dirigir a recursos
+comunitarios, proveer información general, mejorar accesibilidad, asistir con
+recordatorios o ayudar a los profesionales licenciados en tareas administrativas. Sin
+embargo, el uso de inteligencia artificial en este campo plantea riesgos particulares
+cuando la herramienta se presenta, se anuncia o funciona como si fuera un terapeuta,
+psicólogo, psiquiatra, consejero profesional, trabajador social clínico o profesional
+humano capacitado para intervenir clínicamente.
+Sin duda el hablar de este segmento dentro del sector de salud, resulta ser un área
+especialmente delicada porque la persona que busca ayuda puede encontrarse en un
+momento de vulnerabilidad, angustia, confusión, aislamiento o crisis. Una conversación
+digital que aparenta ser empática, clínica o terapéutica puede generar en el usuario la
+impresión de que está recibiendo atención profesional, aun cuando en realidad interactúa
+con un sistema automatizado. Esa confusión puede retrasar la búsqueda de ayuda
+adecuada, inducir a error sobre el alcance del servicio recibido, comprometer información
+altamente sensible o crear una falsa sensación de acompañamiento en situaciones que
+requieren intervención humana.
+Puerto Rico cuenta con un marco jurídico que reconoce la importancia de la salud
+mental, los derechos de las personas que reciben servicios, la práctica profesional
+licenciada, la telemedicina, la telesalud, la protección al consumidor, la regulación de
+aseguradoras y la confidencialidad de información relacionada con la salud. No obstante,
+los chatbots y sistemas de inteligencia artificial aplicados a salud mental presentan un
+reto emergente: pueden ser ofrecidos por aseguradoras, planes médicos, proveedores,
+plataformas de telemedicina, aplicaciones móviles, compañías tecnológicas o sistemas
+online ubicados fuera de Puerto Rico, pero accesibles o dirigidos a usuarios en la isla.
+Esta medida no pretende regular toda inteligencia artificial, ni impedir la utilización
+de herramientas tecnológicas legítimas. Su alcance se limita a aquellos sistemas
+automatizados que se ofrecen, promueven, contratan, integran o utilizan en relación con
+
+3
+salud mental. La finalidad es establecer reglas mínimas de transparencia, seguridad y
+responsabilidad cuando dichas herramientas interactúan con usuarios sobre asuntos
+emocionales, psicológicos, psiquiátricos, terapéuticos, de crisis, tratamiento, diagnóstico,
+beneficios de salud mental o navegación de servicios relacionados.
+El eje central de esta legislación es sencillo: la inteligencia artificial puede apoyar, pero
+no puede hacerse pasar por terapeuta. Ninguna persona debe creer que recibe terapia,
+consejería profesional, diagnóstico o intervención de crisis de parte de un profesional
+humano cuando en realidad está interactuando con un sistema automatizado. Del mismo
+modo, ninguna herramienta digital debe sustituir el juicio clínico de un profesional
+licenciado, tomar decisiones terapéuticas autónomas, ocultar su naturaleza automatizada
+o utilizar información sensible de salud mental para fines comerciales incompatibles con
+la confianza que debe regir toda interacción relacionada con la salud.
+La medida reconoce, además, que muchas aseguradoras, organizaciones de servicios
+de salud, planes médicos y proveedores utilizan sistemas digitales para orientar a sus
+asegurados, beneficiarios o pacientes. Esos usos pueden ser legítimos cuando se limitan
+a información administrativa, navegación de beneficios, coordinación de citas o acceso a
+recursos. No obstante, cuando la herramienta se adentra en el campo de la salud mental,
+debe quedar claro que no realiza diagnóstico, no determina tratamiento, no decide
+necesidad médica por sí sola, no sustituye procesos de apelación y no reemplaza la
+intervención profesional que corresponda.
+Asimismo, resulta indispensable exigir protocolos de crisis. Un sistema que interactúa
+con personas sobre salud mental debe contar con mecanismos mínimos para responder
+ante expresiones de suicidio, autolesión, daño a terceros, violencia, abuso, desorientación
+severa, intoxicación o emergencia médica. El objetivo no es convertir a cada chatbot en
+una sala de emergencia, sino impedir que un sistema automatizado continúe una
+conversación de alto riesgo sin redirigir al usuario hacia recursos humanos, servicios de
+emergencia, líneas de crisis o ayuda profesional.
+
+4
+La regulación propuesta adopta un balance prudente. Permite usos administrativos,
+educativos, de accesibilidad, orientación general, apoyo documental y asistencia bajo
+supervisión profesional; pero prohíbe la suplantación profesional, la publicidad
+engañosa, la sustitución clínica, las determinaciones automatizadas finales en asuntos
+sensibles y el uso indebido de datos de salud mental. De igual forma, asigna la
+fiscalización a las entidades que ya tienen jurisdicción sobre los regulados, tales como
+ASSMCA, el Departamento de Salud, la Oficina del Comisionado de Seguros, DACO, las
+Juntas Examinadoras y el Departamento de Justicia, evitando crear una nueva estructura
+burocrática.
+En un tema tan sensible como el que nos ocupa aquí, la transparencia no puede ser
+opcional. La persona usuaria tiene derecho a saber si interactúa con un ser humano o con
+un sistema automatizado; tiene derecho a recibir advertencias claras sobre los límites de
+la herramienta; tiene derecho a que sus datos sean protegidos; y tiene derecho a que una
+crisis no sea tratada como una simple conversación digital. Esta legislación procura
+anticiparse a los riesgos de una tecnología en expansión, sin cerrar la puerta a sus
+beneficios cuando se utiliza con responsabilidad, supervisión y respeto a la dignidad
+humana.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá y podrá citarse como la “Ley para Regular los Chatbots de
+3 Salud Mental e Inteligencia Artificial Terapéutica en Puerto Rico”.
+4 Artículo 2.- Definiciones.
+5 Para fines de esta Ley, los siguientes términos tendrán el significado que se
+6 dispone a continuación:
+
+5
+1 (a) Aseguradora u organización de servicios de salud — Toda entidad autorizada,
+2 regulada o sujeta a la jurisdicción de la Oficina del Comisionado de Seguros de Puerto
+3 Rico que ofrezca, administre, cubra, coordine, financie o gestione beneficios, servicios o
+4 productos de salud, incluyendo aseguradoras, planes médicos, organizaciones de
+5 servicios de salud, administradores de beneficios, entidades de cuidado coordinado,
+6 contratistas o entidades que operen en representación de dichas entidades.
+7 (b) Asistente Virtual — herramienta digital, impulsada por la inteligencia artificial (IA) o
+8 profesional administrativo, que interactúa con los usuarios mediante texto o voz para proporcionar
+9 apoyo, información y orientación relacionados con la salud mental, pero no pueden comprender
+10 completamente las emociones humanas complejas ni proporcionar el mismo nivel de evaluación y
+11 tratamiento que los profesionales de salud mental licenciados.
+12 (b) (c) Chatbot de salud mental — Todo sistema de inteligencia artificial, asistente
+13 virtual, agente conversacional, aplicación, interfaz automatizada, herramienta digital o
+14 sistema de interacción por texto, voz, audio, imagen, video u otro medio que esté
+15 diseñado, anunciado, configurado, contratado, integrado o utilizado para interactuar con
+16 una persona sobre salud mental, bienestar emocional, crisis emocional, síntomas,
+17 diagnóstico, tratamiento, terapia, psicoterapia, consejería, referido, navegación de
+18 servicios o apoyo relacionado con salud mental.
+19 (c) (d) Divulgación clara y conspicua — Se refiere al aviso escrito, verbal,
+20 audiovisual, visual o interactivo, presentado de manera prominente, comprensible,
+21 previo a la interacción y en momentos razonables durante la misma, que informe al
+
+6
+1 usuario que interactúa con un sistema automatizado, los límites de dicho sistema y las
+2 acciones que debe tomar en caso de emergencia.
+3 (d) (e) Herramienta digital automatizada — Cualquier programa, aplicación,
+4 plataforma, modelo, algoritmo, asistente virtual, sistema experto, interfaz conversacional
+5 o tecnología que genere, seleccione, recomiende, clasifique, responda, dirija o procese
+6 información de manera automatizada o semiautomatizada.
+7 (e) (f) Información sensible de salud mental — Toda información, entrada,
+8 respuesta, inferencia, dato, conversación, historial, audio, texto, imagen, patrón de
+9 conducta, puntuación, clasificación o perfil que identifique, describa, sugiera o permita
+10 inferir la condición emocional, psicológica, psiquiátrica, conductual, riesgo de suicidio,
+11 autolesión, trauma, tratamiento, diagnóstico, medicamentos, síntomas, uso de sustancias,
+12 crisis o necesidad de servicios de salud mental de una persona identificada o
+13 razonablemente identificable.
+14 (f) (g) Inteligencia artificial terapéutica — Sistema de inteligencia artificial o
+15 herramienta digital automatizada diseñada, anunciada, configurada, contratada,
+16 integrada o utilizada para simular, asistir, recomendar, dirigir o sustituir interacciones
+17 propias de terapia, psicoterapia, consejería profesional, intervención clínica, evaluación
+18 psicológica o psiquiátrica, apoyo emocional personalizado, manejo de crisis, tratamiento
+19 o toma de decisiones terapéuticas. Significa cualquier sistema automatizado, chatbot, asistente
+20 virtual, modelo generativo, aplicación o herramienta digital diseñada, configurada, anunciada o
+21 utilizada específicamente para interactuar con usuarios mediante conversaciones individualizadas
+22 relacionadas con evaluación emocional, apoyo psicológico, manejo de síntomas de salud mental,
+
+7
+1 recomendaciones conductuales, acompañamiento terapéutico personalizado, intervención de crisis
+2 o toma de decisiones vinculadas a servicios de salud mental.
+3 No se considerarán Inteligencia Artificial Terapéutica las herramientas educativas,
+4 informativas, administrativas, de bienestar general, de navegación de servicios, accesibilidad,
+5 apoyo documental o coordinación de citas que no pretendan sustituir servicios profesionales
+6 licenciados ni generar recomendaciones clínicas individualizadas.
+7 (h) Juicio clínico — Significa el proceso intelectual, científico y profesional mediante el cual
+8 un profesional licenciado integra conocimientos médicos, psicológicos, psiquiátricos, evidencia
+9 científica, experiencia clínica, evaluación individualizada, historial del paciente, síntomas, signos,
+10 factores de riesgo, contexto familiar, social y funcional, y circunstancias particulares de la persona
+11 para formular diagnósticos, recomendaciones, tratamientos, planes de manejo, referidos o
+12 decisiones relacionadas con la atención de salud.
+13 El juicio clínico no podrá ser sustituido por un sistema automatizado cuando la decisión
+14 corresponda por ley, reglamento, estándar profesional o naturaleza clínica a un profesional
+15 licenciado.
+16 (g) (i) Operador — Toda persona natural o jurídica que administre, controle,
+17 configure, provea, distribuya, licencie, contrate, integre, promocione, haga disponible u
+18 opere un chatbot de salud mental, sistema de inteligencia artificial terapéutica o
+19 herramienta digital automatizada sujeta a esta Ley.
+20 (h) (j) Profesional licenciado de salud mental — Toda persona autorizada por las
+21 leyes y reglamentos de Puerto Rico a prestar servicios profesionales relacionados con
+22 salud mental dentro del alcance de su licencia, certificación o autorización, incluyendo,
+
+8
+1 según aplique, psiquiatras, psicólogos, consejeros profesionales, trabajadores sociales
+2 clínicos, consejeros en rehabilitación, terapeutas de familia y pareja, médicos u otros
+3 profesionales autorizados por ley.
+4 (i) (k) Proveedor — Toda persona natural o jurídica, institución, facilidad,
+5 profesional, grupo profesional, hospital, clínica, centro, plataforma de telemedicina o
+6 telesalud, organización, contratista o entidad que preste, facilite, coordine o intermedie
+7 servicios relacionados con salud mental.
+8 (j) (l) Protocolo de crisis — El conjunto de instrucciones, alertas, respuestas,
+9 redirecciones, escalamiento, advertencias, enlaces, teléfonos, recursos y procedimientos
+10 diseñados para responder cuando un usuario exprese, sugiera o manifieste riesgo de
+11 suicidio, autolesión, daño a terceros, violencia, abuso, negligencia, psicosis,
+12 desorientación severa, intoxicación, emergencia médica o crisis aguda de salud mental.
+13 (k) (m) Sistema de inteligencia artificial — Sistema automatizado o
+14 semiautomatizado que, mediante algoritmos, aprendizaje automático, modelos
+15 generativos, procesamiento de lenguaje natural, reconocimiento de patrones u otras
+16 técnicas, genera contenido, respuestas, recomendaciones, clasificaciones, predicciones,
+17 inferencias, decisiones o asistencia para una persona usuaria, proveedor, aseguradora,
+18 profesional o entidad.
+19 (l) (n) Usuario — Toda persona que acceda, reciba, utilice o interactúe con un
+20 chatbot de salud mental, sistema de inteligencia artificial terapéutica o herramienta
+21 digital automatizada mientras se encuentre físicamente en Puerto Rico, o que reciba dicha
+
+9
+1 herramienta como paciente, asegurado, beneficiario, participante, cliente o usuario de
+2 una entidad que opere, preste servicios, contrate o haga negocios en Puerto Rico.
+3 Artículo 3.- Política pública.
+4 Será política pública del Gobierno de Puerto Rico promover el uso responsable,
+5 transparente, seguro y ético de sistemas de inteligencia artificial, chatbots, asistentes
+6 virtuales y herramientas digitales automatizadas cuando estos se utilicen en contextos
+7 relacionados con salud mental.
+8 Se permitirá la utilización de dichas herramientas para fines administrativos,
+9 educativos, de accesibilidad, orientación general, navegación de servicios, coordinación
+10 de citas, apoyo documental y asistencia a profesionales licenciados, siempre que no
+11 sustituyan el juicio clínico, la evaluación, el diagnóstico, el tratamiento, la psicoterapia, la
+12 consejería profesional ni la intervención de crisis que corresponde a profesionales
+13 humanos debidamente licenciados o autorizados por ley. Estas herramientas de inteligencia
+14 artificial son recursos complementarios y no un sustituto del profesional licenciado, ni pueden
+15 sustituir su juicio profesional o responsabilidades éticas.
+16 Será, además, política pública garantizar que toda persona ubicada en Puerto Rico
+17 que interactúe con un sistema automatizado relacionado con salud mental sea informada
+18 de manera clara y oportuna sobre la naturaleza no humana del sistema, sus límites, el uso
+19 de sus datos, los recursos disponibles en situaciones de crisis y la disponibilidad de
+20 servicios profesionales cuando corresponda.
+21 Artículo 4.- Aplicabilidad.
+
+10
+1 Esta Ley aplicará a toda persona natural o jurídica, pública o privada, que ofrezca,
+2 promueva, contrate, integre, administre, opere, distribuya, licencie, recomiende, financie
+3 o ponga a disposición de usuarios ubicados en Puerto Rico un chatbot de salud mental,
+4 sistema de inteligencia artificial terapéutica, asistente virtual o herramienta digital
+5 automatizada relacionada con salud mental.
+6 Sin limitar la generalidad de lo anterior, esta Ley aplicará a:
+7 (a) aseguradoras, organizaciones de servicios de salud, planes médicos,
+8 administradores de beneficios, entidades de cuidado coordinado, contratistas,
+9 subcontratistas o suplidores que ofrezcan o integren dichas herramientas para
+10 asegurados, beneficiarios, pacientes, participantes o usuarios en Puerto Rico;
+11 (b) hospitales, clínicas, centros de salud mental, instituciones proveedoras,
+12 profesionales licenciados, grupos médicos, oficinas profesionales, plataformas de
+13 telemedicina, plataformas de telesalud o entidades que presten servicios relacionados con
+14 salud mental;
+15 (c) desarrolladores, operadores, suplidores, vendedores, distribuidores,
+16 licenciantes o administradores de sistemas digitales dirigidos, contratados o puestos a
+17 disposición de usuarios ubicados en Puerto Rico;
+18 (d) aplicaciones móviles, portales web, sistemas de mensajería, plataformas de
+19 bienestar emocional, asistentes virtuales, herramientas de navegación de servicios o
+20 programas online que interactúen con usuarios sobre temas relacionados con salud
+21 mental;
+
+11
+1 (e) agencias, instrumentalidades, corporaciones públicas, municipios o entidades
+2 gubernamentales que utilicen dichas herramientas para orientación, referido, asistencia,
+3 navegación, apoyo o comunicación relacionada con salud mental.
+4 La mera accesibilidad pasiva de una página, aplicación o plataforma desde Puerto
+5 Rico no constituirá, por sí sola, ofrecimiento sujeto a esta Ley, salvo que la herramienta
+6 sea promovida, contratada, integrada, dirigida, utilizada o puesta a disposición de
+7 usuarios ubicados en Puerto Rico por una entidad que opere, preste servicios, haga
+8 negocios o tenga usuarios, asegurados, pacientes o beneficiarios en Puerto Rico.
+9 Artículo 5.- Exclusiones.
+10 Esta Ley no aplicará a:
+11 (a) herramientas administrativas internas que no interactúen directamente con
+12 pacientes, asegurados, beneficiarios, participantes o usuarios sobre asuntos de salud
+13 mental;
+14 (b) sistemas de facturación, codificación, elegibilidad, autorización, reclamaciones,
+15 auditoría o manejo interno de expedientes, siempre que no ofrezcan orientación clínica,
+16 terapéutica, diagnóstica o de salud mental al usuario;
+17 (c) herramientas utilizadas por profesionales licenciados para transcripción,
+18 resumen, organización de notas, apoyo documental o manejo administrativo, siempre
+19 que el profesional revise, valide y mantenga responsabilidad sobre cualquier contenido
+20 clínico incorporado al expediente o utilizado en la atención de la persona;
+
+12
+1 (d) materiales educativos generales, bibliotecas digitales, motores de búsqueda o
+2 páginas informativas que no simulen conversación personalizada ni se presenten como
+3 herramienta de apoyo, terapia, consejería, diagnóstico o intervención de salud mental;
+4 (e) líneas de emergencia, líneas de crisis, servicios de orientación o programas de
+5 apoyo atendidos por personal humano, aunque utilicen herramientas tecnológicas
+6 auxiliares para documentación, traducción, accesibilidad, enrutamiento o apoyo
+7 administrativo;
+8 (f) herramientas de bienestar general, productividad, meditación, relajación,
+9 ejercicio, sueño o manejo de estrés que no se anuncien, representen, configuren o utilicen
+10 como terapia, consejería, intervención clínica, tratamiento de salud mental, diagnóstico o
+11 sustituto de un profesional licenciado.
+12 Nada de lo dispuesto en esta Sección este Artículo impedirá la aplicación de esta
+13 Ley cuando una herramienta excluida por su diseño inicial sea utilizada, modificada,
+14 comercializada o presentada como apoyo clínico, terapia, consejería, diagnóstico,
+15 intervención de crisis o sustituto de un profesional licenciado.
+16 Artículo 6.- Usos permitidos.
+17 Nada de lo dispuesto en esta Ley impedirá el uso de sistemas de inteligencia
+18 artificial, chatbots, asistentes virtuales o herramientas digitales automatizadas para:
+19 (a) coordinar, confirmar, cancelar o recordar citas;
+20 (b) proveer información administrativa sobre horarios, localización,
+21 disponibilidad general de servicios, procesos de admisión, requisitos de documentos o
+22 canales de contacto;
+
+13
+1 (c) orientar sobre beneficios de salud mental, cubierta, copagos, redes de
+2 proveedores, directorios, procedimientos administrativos, referidos o servicios
+3 disponibles, sujeto a las limitaciones aplicables a aseguradoras y planes médicos;
+4 (d) facilitar navegación de servicios, siempre que no se represente como
+5 evaluación clínica o determinación terapéutica;
+6 (e) proveer educación general sobre salud mental, bienestar emocional,
+7 autocuidado o recursos comunitarios, siempre que no se presente como diagnóstico,
+8 tratamiento, terapia o consejería personalizada;
+9 (f) apoyar accesibilidad, traducción, lectura, comunicación asistida o adaptación
+10 de información;
+11 (g) asistir a profesionales licenciados en documentación, resumen, organización,
+12 transcripción o preparación de borradores, siempre que el profesional revise, valide y
+13 mantenga responsabilidad profesional sobre cualquier uso clínico;
+14 (h) detectar preliminarmente lenguaje o patrones de crisis con el único propósito
+15 de activar advertencias, redirecciones, escalamiento humano o recursos de emergencia;
+16 (i) recopilar información administrativa inicial para facilitar coordinación de
+17 servicios, sin que ello constituya diagnóstico, evaluación clínica o determinación final de
+18 tratamiento.
+19 Artículo 7.- Decisiones clínicas reservadas a profesionales licenciados.
+20 Ningún sistema automatizado de inteligencia artificial, chatbots, asistentes virtuales y
+21 herramientas virtuales automatizadas utilizados en el contexto de salud mental que esté sujeto a
+
+14
+1 esta Ley, podrá, de forma autónoma y sin la intervención, revisión y validación de un profesional
+2 licenciado autorizado para ejercer en Puerto Rico:
+3 (a) emitir diagnósticos definitivos;
+4 (b) establecer diagnósticos diferenciales oficiales;
+5 (c) sugerir, recomendar, ordenar o modificar tratamientos de salud mental;
+6 (d) sugerir, recomendar u ofrecer terapias psicológicas, psicoterapéuticas, psiquiátricas
+7 o conductuales individualizadas;
+8 (e) seleccionar modalidades terapéuticas específicas para un paciente determinado;
+9 (f) prescribir, recomendar, iniciar, suspender o modificar medicamentos;
+10 (g) autorizar, recomendar o cancelar hospitalizaciones;
+11 (h) determinar necesidad de hospitalización parcial, intensiva, residencial o
+12 institucional;
+13 (i) emitir certificaciones médicas, psicológicas o psiquiátricas;
+14 (j) determinar incapacidad funcional, competencia mental, capacidad legal o
+15 elegibilidad clínica;
+16 (k) realizar evaluaciones periciales, forenses o médico-legales;
+17 (l) sustituir evaluaciones requeridas por ley;
+18 (m) emitir determinaciones clínicas finales sin intervención humana;
+19 (n) intervenir como único mecanismo de respuesta ante ideación suicida, autolesión,
+20 violencia, psicosis, abuso, intoxicación, desorientación severa o emergencia médica.
+21 Las funciones antes descritas permanecerán reservadas a profesionales licenciados
+22 conforme a las leyes y reglamentos aplicables en Puerto Rico.
+
+15
+1 Nada de lo anterior impedirá que una herramienta automatizada proporcione información
+2 educativa de carácter general sobre condiciones de salud mental, modalidades terapéuticas
+3 reconocidas, señales de alerta o recursos comunitarios disponibles, siempre que dicha información
+4 no constituya una recomendación clínica individualizada ni sustituya la evaluación de un
+5 profesional licenciado.
+6 Artículo 8.- Requisitos de equidad, idioma y pertinencia cultural.
+7 Los sistemas automatizados de inteligencia artificial, chatbots, asistentes virtuales y
+8 herramientas virtuales automatizadas utilizados en el contexto de salud mental deberán cumplir
+9 con los siguientes requisitos mínimos:
+10 (a) Disponibilidad en español como idioma principal, con traducción adecuada al contexto
+11 lingüístico y cultural puertorriqueño.
+12 (b) Evaluación de pertinencia cultural realizada con participación de profesionales de la salud
+13 mental con experiencia en la población puertorriqueña.
+14 (c) Compatibilidad con dispositivos de bajo costo y funcionamiento estable bajo condiciones de
+15 conectividad limitada.
+16 (d) Accesibilidad para personas con discapacidades visuales, auditivas o cognitivas, conforme
+17 a los estándares WCAG 2.1.
+18 (e) Prohibición de barreras de pago que impidan el acceso de personas con recursos limitados
+19 a las funciones de seguridad básicas, incluyendo los protocolos de crisis.
+20 Artículo 9.- Clasificaciones por nivel de riesgo.
+
+16
+1 Para fines de esta Ley, los sistemas automatizados de inteligencia artificial, chatbots,
+2 asistentes virtuales y herramientas virtuales automatizadas utilizados en el contexto de salud
+3 mental se clasificarán de la siguiente manera:
+4 (a) Nivel I- Riesgo Bajo
+5 Se considerarán herramientas de Riesgo Bajo aquellas utilizadas exclusivamente para
+6 fines administrativos, educativos o de navegación general de servicios, incluyendo:
+7 1. coordinación, confirmación, cancelación o recordatorio de citas;
+8 2. información sobre horarios, localización, disponibilidad general de servicios o
+9 canales de contacto;
+10 3. orientación administrativa sobre beneficios, redes de proveedores, copagos,
+11 referidos o documentos requeridos;
+12 4. información educativa general sobre salud mental, bienestar emocional,
+13 autocuidado o recursos comunitarios;
+14 5. traducción, accesibilidad, lectura asistida o apoyo documental;
+15 6. navegación general de servicios, siempre que no se represente como evaluación
+16 clínica, diagnóstico, tratamiento o intervención terapéutica.
+17 Estas herramientas deberán incluir una divulgación básica indicando que utilizan
+18 un sistema automatizado y que no sustituyen la evaluación de un profesional
+19 licenciado.
+20 (b) Nivel II- Riesgo Moderado
+
+17
+1 Se considerarán herramientas de Riesgo Moderado aquellas que recopilen información
+2 provista por el usuario y generen orientación individualizada de carácter preliminar,
+3 incluyendo:
+4 1. cuestionarios iniciales;
+5 2. evaluaciones preliminares de síntomas;
+6 3. identificación de posibles factores de riesgo;
+7 4. recomendaciones educativas personalizadas;
+8 5. sugerencias para buscar evaluación profesional;
+9 6. orientación sobre posibles recursos disponibles.
+10 Estas herramientas no podrán emitir diagnósticos, establecer tratamientos, recomendar
+11 terapias individualizadas ni sustituir la evaluación de un profesional licenciado.
+12 Deberán incluir una advertencia clara de que sus resultados son preliminares, no
+13 constituyen diagnóstico médico, psicológico o psiquiátrico y deben ser evaluados por
+14 un profesional licenciado cuando corresponda.
+15 (c) Nivel III- Riesgo Alto
+16 Se considerarán herramientas de Riesgo Alto aquellas que:
+17 1. simulen terapia, psicoterapia, consejería profesional o intervención clínica;
+18 2. provean acompañamiento emocional personalizado;
+19 3. interactúen con usuarios sobre depresión severa, ansiedad severa, trauma, ideación
+20 suicida, autolesión, violencia o crisis aguda;
+21 4. detecten expresiones de suicidio, autolesión o daño a terceros;
+22 5. generen recomendaciones que puedan influir en decisiones clínicas;
+
+18
+1 6. sean integradas a una relación terapéutica, práctica profesional, plataforma de
+2 telemedicina o servicio clínico.
+3 Estas herramientas estarán sujetas a los requisitos más estrictos de esta Ley, incluyendo
+4 divulgaciones reforzadas, protocolos de crisis, controles de privacidad, documentación
+5 de cumplimiento y supervisión humana significativa cuando corresponda.
+6 Sección 7 Artículo 10.- Prohibiciones generales.
+7 Ninguna persona natural o jurídica sujeta a esta Ley podrá:
+8 (a) anunciar, promover, identificar, configurar, diseñar o presentar un chatbot de
+9 salud mental, sistema de inteligencia artificial terapéutica o herramienta digital
+10 automatizada como terapeuta, psicólogo, psiquiatra, consejero profesional, trabajador
+11 social clínico, médico, profesional de salud mental, proveedor licenciado o equivalente;
+12 (b) utilizar títulos, descripciones, credenciales, insignias, avatares, nombres,
+13 certificados, interfaces, expresiones comerciales o cualquier otro elemento que induzca
+14 razonablemente al usuario a creer que interactúa con un profesional humano licenciado
+15 cuando en realidad interactúa con un sistema automatizado;
+16 (c) representar, expresa o implícitamente, que un chatbot o sistema de inteligencia
+17 artificial puede sustituir evaluación, diagnóstico, tratamiento, terapia, psicoterapia,
+18 consejería profesional, intervención de crisis, manejo de riesgo suicida, prescripción, plan
+19 terapéutico o juicio clínico de un profesional licenciado;
+20 (d) utilizar un sistema automatizado para emitir, modificar o sustituir diagnósticos
+21 de salud mental, planes de tratamiento, recomendaciones terapéuticas personalizadas,
+22 determinaciones de necesidad clínica, hospitalización, alta, intensidad de cuidado,
+
+19
+1 medicación, intervención de crisis o manejo de riesgo sin revisión y aprobación de un
+2 profesional licenciado cuando se trate de un servicio clínico;
+3 (e) utilizar un chatbot de salud mental como único mecanismo de respuesta ante
+4 expresiones de suicidio, autolesión, amenaza de daño a terceros, violencia, abuso,
+5 psicosis, intoxicación, desorientación severa o emergencia médica;
+6 (f) ocultar, minimizar o dificultar que el usuario conozca que interactúa con un
+7 sistema de inteligencia artificial o herramienta automatizada;
+8 (g) condicionar el acceso a servicios esenciales de salud mental a que el usuario
+9 consienta usos comerciales, publicitarios o de entrenamiento de modelos con su
+10 información sensible de salud mental;
+11 (h) vender, licenciar, transferir o utilizar información sensible de salud mental para
+12 publicidad dirigida, perfilamiento comercial, manipulación conductual, segmentación de
+13 vulnerabilidades emocionales o fines incompatibles con la prestación, coordinación o
+14 navegación de servicios de salud, salvo autorización expresa permitida por ley y
+15 separada de consentimientos generales de uso;
+16 (i) operar, contratar o hacer disponible un chatbot de salud mental sin
+17 divulgaciones claras y conspicuas conforme a esta Ley;
+18 (j) operar, contratar o hacer disponible un chatbot de salud mental sin un protocolo
+19 de crisis conforme a esta Ley.
+20 Artículo 8 11.- Divulgaciones obligatorias.
+
+20
+1 Todo chatbot de salud mental, sistema de inteligencia artificial terapéutica o
+2 herramienta digital automatizada sujeta a esta Ley deberá presentar, antes de iniciar la
+3 interacción con el usuario, una divulgación clara y conspicua que indique, como mínimo:
+4 (a) que el usuario está interactuando con un sistema automatizado o de
+5 inteligencia artificial;
+6 (b) que el sistema no es un profesional humano;
+7 (c) que el sistema no sustituye evaluación, diagnóstico, tratamiento, psicoterapia,
+8 consejería profesional, intervención de crisis ni servicios de emergencia por un
+9 profesional licenciado;
+10 (d) que, en caso de peligro inmediato, emergencia médica, intención de hacerse
+11 daño, intención de hacer daño a otra persona o crisis aguda, el usuario debe llamar al 911,
+12 comunicarse con la línea 988 o acudir a la sala de emergencia más cercana;
+13 (e) cómo se utilizará, almacenará, compartirá o protegerá la información sensible
+14 de salud mental que el usuario provea, conforme a las leyes aplicables.
+15 (f) las funciones que el sistema puede realizar, así como limitaciones y restricciones.
+16 La divulgación deberá repetirse de manera razonable cuando la interacción aborde
+17 temas de crisis, ideación suicida, autolesión, violencia, abuso, síntomas severos,
+18 diagnóstico, tratamiento, medicamentos o necesidad de servicios profesionales. En los
+19 casos de interacciones prolongadas, la divulgación debe repetirse, al menos, cada tres (3) horas en
+20 sesiones continuas.
+
+21
+1 Toda divulgación deberá estar disponible en español e inglés, redactada en
+2 lenguaje claro y accesible, y diseñada de forma que no pueda ser omitida mediante
+3 patrones oscuros, interfaces confusas o mecanismos que induzcan al usuario a ignorarla.
+4 Artículo 12.- Protecciones adicionales para menores de edad.
+5 Cuando el usuario sea menor de dieciocho (18) años, el operador deberá establecer
+6 salvaguardas adicionales, incluyendo:
+7 1. lenguaje claro y apropiado para la edad;
+8 2. divulgaciones comprensibles para menores y padres, madres o tutores cuando aplique;
+9 3. protocolos reforzados para ideación suicida, autolesión, abuso, negligencia, violencia,
+10 explotación sexual, acoso o riesgo de daño;
+11 4. protección especial de datos sensibles;
+12 5. prohibición de publicidad dirigida basada en vulnerabilidades emocionales;
+13 6. mecanismos de participación parental o del tutor legal conforme a las leyes aplicables;
+14 7. referido inmediato a recursos humanos o servicios de emergencia cuando exista riesgo
+15 grave o inminente.
+16 Artículo 9 13.- Reglas especiales para aseguradoras, organizaciones de servicios de
+17 salud y planes médicos.
+18 Toda aseguradora, organización de servicios de salud, plan médico, administrador
+19 de beneficios, entidad de cuidado coordinado, contratista o suplidor que utilice o haga
+20 disponible un chatbot de salud mental o sistema de inteligencia artificial relacionado con
+21 beneficios, servicios, proveedores o cubierta de salud mental deberá:
+
+22
+1 (a) asegurar que la herramienta no se presente como profesional licenciado ni
+2 como sustituto de servicios clínicos;
+3 (b) identificar de forma clara si la herramienta es administrada por la entidad, por
+4 un contratista o por un tercero;
+5 (c) incluir una divulgación que indique que la herramienta puede asistir con
+6 orientación general, navegación de beneficios, directorio de proveedores, coordinación
+7 de servicios o información administrativa, pero no determina por sí sola diagnóstico,
+8 tratamiento, emergencia psiquiátrica, necesidad médica, cubierta final, autorización final,
+9 denegación de servicios ni derechos de apelación;
+10 (d) mantener mecanismos razonables para que el usuario pueda solicitar asistencia
+11 humana en asuntos de beneficios, autorizaciones, quejas, apelaciones, reclamaciones o
+12 acceso a servicios;
+13 (e) impedir que la herramienta emita determinaciones finales adversas de cubierta,
+14 autorización, necesidad médica, elegibilidad clínica, denegación, reducción o
+15 terminación de servicios de salud mental sin los procesos humanos, contractuales,
+16 regulatorios y de apelación aplicables;
+17 (f) establecer controles contractuales con suplidores tecnológicos para cumplir con
+18 esta Ley, incluyendo divulgaciones, protección de datos, protocolos de crisis, auditoría,
+19 confidencialidad y cooperación con autoridades regulatorias;
+20 (g) mantener evidencia documental de cumplimiento disponible para
+21 requerimientos de la Oficina del Comisionado de Seguros, ASSMCA, Departamento de
+22 Salud, DACO o cualquier otra autoridad competente.
+
+23
+1 Artículo 10 14.- Protocolos de crisis.
+2 Todo operador, proveedor, aseguradora, entidad pública o privada, contratista o
+3 suplidor que haga disponible un chatbot de salud mental o sistema de inteligencia
+4 artificial terapéutica a usuarios ubicados en Puerto Rico deberá mantener un protocolo
+5 de crisis escrito, operacional y razonablemente proporcional a la naturaleza del servicio
+6 ofrecido.
+7 El protocolo deberá incluir, como mínimo:
+8 (a) mecanismos para identificar expresiones directas o razonablemente aparentes
+9 de suicidio, autolesión, intención de daño a terceros, violencia doméstica, agresión
+10 sexual, abuso o negligencia de menores, abuso o negligencia de adultos mayores, crisis
+11 psicótica, desorientación severa, intoxicación, emergencia médica o riesgo grave e
+12 inminente;
+13 (b) advertencia inmediata al usuario de que el sistema no puede atender
+14 emergencias ni sustituir servicios profesionales de crisis;
+15 (c) instrucciones claras para llamar al 911, comunicarse con la línea 988, acudir a
+16 una sala de emergencia o contactar recursos de crisis disponibles;
+17 (d) enlaces o información de contacto a recursos de emergencia y líneas de ayuda
+18 aplicables en Puerto Rico;
+19 (e) medidas para evitar que el sistema genere respuestas que promuevan, faciliten,
+20 instruyan, normalicen o refuercen autolesión, suicidio, violencia, abuso, negligencia,
+21 evasión de ayuda o conducta peligrosa;
+
+24
+1 (f) mecanismos de escalamiento humano cuando el sistema sea parte de un
+2 servicio clínico, asegurador, institucional o gubernamental que cuente con personal o
+3 canales de respuesta disponibles;
+4 (g) documentación interna de eventos de crisis para fines de auditoría,
+5 cumplimiento y mejoramiento del protocolo, salvaguardando la confidencialidad y
+6 privacidad del usuario.
+7 Nada de lo dispuesto en esta Sección este Artículo se interpretará como una
+8 obligación de que toda herramienta digital cuente con personal humano disponible
+9 veinticuatro (24) horas al día, los siete (7) días de la semana, salvo que otra ley,
+10 reglamento, contrato, licencia, cubierta, protocolo clínico o representación comercial así
+11 lo requiera.
+12 No obstante, ninguna entidad podrá anunciar o representar que ofrece
+13 intervención de crisis humana inmediata si no cuenta con la capacidad real para
+14 proveerla.
+15 Artículo 11 15.- Privacidad, datos sensibles y publicidad.
+16 Toda persona natural o jurídica sujeta a esta Ley deberá recopilar, procesar,
+17 almacenar, retener, compartir y eliminar información sensible de salud mental conforme
+18 a los principios de necesidad, minimización, seguridad, confidencialidad, transparencia
+19 y cumplimiento con las leyes estatales y federales aplicables, incluyendo aquellas
+20 relacionadas con información de salud protegida cuando correspondan.
+21 Se prohíbe:
+
+25
+1 (a) vender información sensible de salud mental obtenida mediante un chatbot de
+2 salud mental o sistema de inteligencia artificial terapéutica;
+3 (b) utilizar información sensible de salud mental para publicidad dirigida,
+4 segmentación comercial, perfilamiento de vulnerabilidades emocionales o mercadeo
+5 conductual;
+6 (c) transferir información sensible de salud mental a terceros para fines no
+7 relacionados con la prestación, coordinación, navegación, facturación, cumplimiento
+8 legal, seguridad o mejoramiento legítimo del servicio, sin consentimiento expreso,
+9 específico, informado y separado;
+10 (d) utilizar conversaciones identificables o razonablemente identificables para
+11 entrenar, ajustar o mejorar modelos de inteligencia artificial con fines comerciales no
+12 relacionados con el servicio provisto al usuario, salvo que medie consentimiento expreso,
+13 específico, informado y separado, y se cumpla con toda ley aplicable;
+14 (e) utilizar patrones oscuros o diseños manipulativos para obtener consentimiento
+15 sobre datos sensibles de salud mental;
+16 (f) condicionar servicios esenciales de salud mental a la autorización de usos
+17 comerciales secundarios de datos.
+18 Cuando la herramienta sea operada por una entidad cubierta, socio de negocio,
+19 aseguradora, proveedor, contratista o entidad sujeta a normas de privacidad de salud, el
+20 cumplimiento con esta Ley no sustituirá el cumplimiento con las leyes y reglamentos
+21 federales y estatales aplicables sobre información de salud protegida, confidencialidad,
+22 expedientes médicos, seguros, telemedicina o práctica profesional.
+
+26
+1 Artículo 12 16.- Supervisión profesional.
+2 Cuando un chatbot de salud mental, sistema de inteligencia artificial terapéutica o
+3 herramienta digital automatizada sea integrado a un servicio clínico, práctica profesional,
+4 plataforma de telemedicina, programa de telesalud, institución proveedora o relación
+5 terapéutica, el profesional licenciado correspondiente mantendrá responsabilidad sobre
+6 el juicio clínico, la evaluación, el diagnóstico, el tratamiento, la recomendación
+7 profesional y la comunicación clínica que adopte o utilice.
+8 Ningún profesional, proveedor o entidad podrá delegar en un sistema
+9 automatizado decisiones que, por ley, reglamento, estándar profesional o naturaleza
+10 clínica, requieran juicio profesional licenciado. No obstante, los sistemas de apoyo a decisiones
+11 clínicas utilizados bajo supervisión profesional no constituyen una violación a la ley siempre que
+12 el profesional mantenga control sobre el proceso diagnóstico y terapéutico.
+13 El uso de inteligencia artificial como herramienta auxiliar no eximirá al
+14 profesional, proveedor, institución o entidad de cumplir con las leyes y reglamentos
+15 aplicables a licenciamiento, ética profesional, consentimiento informado,
+16 confidencialidad, expediente clínico, telemedicina, telesalud, ciberterapia y derechos de
+17 pacientes. Toda recomendación terapéutica, plan de tratamiento o determinación clínica generada
+18 mediante inteligencia artificial deberá ser revisada, validada y asumida bajo la responsabilidad
+19 directa de un profesional licenciado antes de comunicarse o implantarse en un servicio clínico.
+20 Artículo 13 17.- Publicidad y representaciones al consumidor.
+21 Toda publicidad, promoción, empaque digital, interfaz, página web, aplicación,
+22 descripción comercial, material de mercadeo, contrato o representación pública de un
+
+27
+1 chatbot de salud mental o sistema de inteligencia artificial terapéutica deberá ser veraz,
+2 clara y no engañosa.
+3 Se considerará práctica prohibida representar, directa o indirectamente, que una
+4 herramienta automatizada:
+5 (a) provee terapia, psicoterapia, consejería profesional, diagnóstico o tratamiento
+6 de salud mental cuando no medie intervención de un profesional licenciado;
+7 (b) reemplaza o equivale a un psicólogo, psiquiatra, terapeuta, consejero
+8 profesional, trabajador social clínico, médico o profesional de salud mental;
+9 (c) atiende emergencias, crisis suicidas o situaciones de peligro inmediato si no
+10 cuenta con capacidad real, humana y operacional para ello;
+11 (d) garantiza resultados clínicos, recuperación, mejoría, remisión de síntomas o
+12 manejo seguro de crisis;
+13 (e) cuenta con licencia profesional, certificación clínica o aprobación
+14 gubernamental que no posea.
+15 Artículo 14 18.- Autoridad fiscalizadora y procedimiento administrativo.
+16 La Administración de Servicios de Salud Mental y Contra la Adicción será la
+17 entidad líder para la coordinación de política pública, guías mínimas, criterios de
+18 orientación y protocolos de crisis relacionados con la aplicación de esta Ley a chatbots de
+19 salud mental, sistemas de inteligencia artificial terapéutica y herramientas digitales
+20 automatizadas relacionadas con salud mental.
+
+28
+1 La imposición de sanciones administrativas y órdenes correctivas corresponderá
+2 a la entidad reguladora con jurisdicción sobre la persona natural o jurídica regulada,
+3 según se dispone a continuación:
+4 (a) La Administración de Servicios de Salud Mental y Contra la Adicción será la
+5 entidad coordinadora para todos los aspectos clínicos y de protección de pacientes, incluyendo la
+6 evaluación del impacto en salud mental y la supervisión de protocolos de crisis. Asimismo, podrá
+7 imponer sanciones administrativas a entidades, programas, proveedores, plataformas,
+8 contratistas o suplidores que ofrezcan, promuevan, integren u operen chatbots de salud
+9 mental o sistemas de inteligencia artificial terapéutica dentro del ámbito de servicios de
+10 salud mental, cuando no estén sujetos de forma primaria a la jurisdicción de otra agencia
+11 reguladora especializada.
+12 (b) La Oficina del Comisionado de Seguros podrá imponer sanciones
+13 administrativas a aseguradoras, organizaciones de servicios de salud, planes médicos,
+14 administradores de beneficios, contratistas, subcontratistas o suplidores que ofrezcan,
+15 contraten, integren u operen dichas herramientas para asegurados, beneficiarios,
+16 participantes o usuarios en Puerto Rico.
+17 (c) El Departamento de Salud será el responsable de la supervisión de los estándares
+18 sanitarios generales y de coordinación con organismos federales como la Food and Drug
+19 Administration (FDA) y los Centros para el Control y la Prevención de Enfermedades (CDC).
+20 Además, podrá imponer sanciones administrativas a facilidades de salud, instituciones
+21 proveedoras, plataformas de telemedicina o telesalud, y entidades sujetas a su
+22 licenciamiento o jurisdicción sanitaria.
+
+29
+1 (d) El Departamento de Asuntos del Consumidor atenderá las querellas de usuarios
+2 y será el responsable de la supervisión del cumplimiento con los derechos del consumidor,
+3 incluyendo requisitos de divulgación. De igual forma, podrá imponer sanciones
+4 administrativas por anuncios, representaciones, interfaces comerciales, divulgaciones,
+5 prácticas de mercadeo o comunicaciones que constituyan o tiendan a constituir engaño,
+6 falsa representación o práctica comercial prohibida.
+7 (e) Las Juntas Examinadoras u organismos reguladores profesionales serán las
+8 responsables de la supervisión del uso de estas herramientas por parte de profesionales licenciados
+9 y establecimiento de estándares de práctica ética, así como podrán tomar acción disciplinaria o
+10 administrativa cuando exista uso indebido de títulos profesionales, simulación de
+11 credenciales, práctica no autorizada o violación a normas éticas o de licenciamiento
+12 profesional.
+13 (f) Puerto Rico Innovation and Technology Service le corresponderá la evaluación y
+14 certificación de los aspectos técnicos, de ciberseguridad y privacidad de datos de las herramientas
+15 autorizadas y podrá emitir guías técnicas para sistemas utilizados por agencias,
+16 instrumentalidades, corporaciones públicas o entidades gubernamentales, en
+17 coordinación con ASSMCA y las entidades reguladoras correspondientes.
+18 (g) El Departamento de Justicia podrá intervenir o recibir referidos cuando existan
+19 alegaciones de fraude, daño sustancial, incumplimiento deliberado, explotación indebida
+20 de información sensible de salud mental, práctica profesional no autorizada o cualquier
+21 conducta que requiera acción civil o penal conforme a las leyes aplicables.
+
+30
+1 Se dispone la creación de un Comité Técnico Interagencial de Inteligencia Artificial en
+2 Salud Mental, con representación de las siete (7) entidades mencionadas previamente, el sector
+3 académico y representantes de personas usuarias de servicios de salud mental, que se reúna al
+4 menos una (1) vez semestralmente.
+5 Toda sanción administrativa impuesta al amparo de esta Ley deberá tramitarse
+6 conforme a la Ley Núm. 38-2017, según enmendada, conocida como “Ley de
+7 Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”, y cualquier ley
+8 orgánica, reglamento o procedimiento aplicable a la entidad reguladora con jurisdicción.
+9 Cuando más de una entidad tenga jurisdicción sobre una misma conducta, dichas
+10 entidades podrán coordinar investigaciones, referidos, órdenes correctivas y sanciones,
+11 evitando duplicidad irrazonable y garantizando el debido proceso de ley.
+12 Artículo 15 19.- Sanciones administrativas.
+13 La entidad reguladora con jurisdicción, conforme a la Sección 14 al Artículo 18 de
+14 esta Ley, podrá imponer, previa notificación y oportunidad de ser oído, una o más de las
+15 siguientes sanciones o medidas correctivas:
+16 (a) advertencia escrita;
+17 (b) orden de corrección;
+18 (c) orden de cese y desista;
+19 (d) requerimiento de modificar divulgaciones, interfaces, publicidad, protocolos,
+20 contratos, prácticas de datos o funcionalidades;
+21 (e) suspensión temporera del ofrecimiento, promoción, integración o uso del
+22 sistema en Puerto Rico hasta que se corrija la infracción;
+
+31
+1 (f) multa administrativa no menor de mil dólares ($1,000) ni mayor de diez mil
+2 dólares ($10,000) por infracción;
+3 (g) multa administrativa no menor de diez mil dólares ($10,000) ni mayor de
+4 veinticinco mil dólares ($25,000) por infracción cuando medie reincidencia, ocultación
+5 deliberada, afectación a menores, uso indebido de información sensible de salud mental,
+6 publicidad engañosa sustancial, manejo inadecuado de una crisis, riesgo de daño grave
+7 o representación falsa de servicios profesionales;
+8 (h) referido a otra agencia, junta examinadora, entidad reguladora o al
+9 Departamento de Justicia, cuando la naturaleza de la infracción así lo requiera.
+10 Cada interacción, campaña, sistema, contrato, divulgación omitida, práctica de datos,
+11 determinación automatizada o representación prohibida podrá considerarse infracción
+12 separada cuando así lo determine la autoridad competente conforme a la prueba, la
+13 gravedad de la conducta y el debido proceso de ley.
+14 Las sanciones dispuestas en esta Ley no limitarán remedios, multas, acciones
+15 disciplinarias, acciones civiles, referidos penales, remedios contractuales o acciones
+16 regulatorias disponibles bajo otras leyes aplicables.
+17 Artículo 16 20.- Reglamentación y guías de implementación.
+18 ASSMCA, el Departamento de Salud, la Oficina del Comisionado de Seguros,
+19 DACO, las Juntas Examinadoras concernidas y PRITS, dentro del ámbito de sus
+20 respectivas competencias, podrán adoptar reglamentos, órdenes administrativas, cartas
+21 normativas, guías, formularios, circulares o protocolos para implementar esta Ley.
+
+32
+1 Dentro de ciento ochenta (180) días contados a partir de la aprobación de esta Ley,
+2 dichas entidades deberán coordinar la emisión de guías mínimas de implementación que
+3 incluyan, al menos:
+4 (a) divulgaciones modelo;
+5 (b) criterios mínimos para protocolos de crisis;
+6 (c) parámetros para aseguradoras, proveedores y plataformas digitales;
+7 (d) criterios para identificar publicidad engañosa o suplantación profesional;
+8 (e) requisitos mínimos de documentación de cumplimiento;
+9 (f) coordinación de querellas, referidos y fiscalización concurrente;
+10 (g) prácticas recomendadas para protección de información sensible de salud
+11 mental.
+12 (h) normativas aplicables a cada clasificación de herramientas de inteligencia artificial
+13 según su nivel de riesgo;
+14 (i) mecanismos de revisión periódica y actualización de estándares debido a la evolución de
+15 los sistemas de inteligencia artificial;
+16 (j) contenido y requisitos de programas de capacitación que incluyan, pero sin limitarse,
+17 uso ético y clínicamente fundamentado de las herramientas de inteligencia artificial como
+18 complemento y no sustitutivo de la práctica profesional;
+19 (k) Creación de un registro oficial de aplicaciones autorizadas, así como criterios y
+20 condiciones para operar en Puerto Rico;
+21 (l) mecanismos de notificación de incidentes en cuanto a los protocolos de crisis;
+
+33
+1 (m) regulaciones sobre mecanismos de actualización periódica del protocolo de crisis y
+2 mecanismos automatizados de crisis; y
+3 (n) Funciones y operación del Comité Técnico Interagencial de Inteligencia Artificial en
+4 Salud Mental.
+5 La ausencia de reglamentación final no impedirá la aplicabilidad de las
+6 prohibiciones, divulgaciones y deberes expresamente dispuestos en esta Ley.
+7 Las entidades reguladoras concernidas podrán emitir guías provisionales antes de
+8 la fecha de vigencia para orientar a las personas naturales o jurídicas sujetas a esta Ley
+9 sobre el cumplimiento inicial de sus disposiciones.
+10 Artículo 17 21.- Relación con otras leyes.
+11 Las disposiciones de esta Ley se interpretarán de forma armoniosa con la Ley
+12 Núm. 408-2000, según enmendada, conocida como “Ley de Salud Mental de Puerto
+13 Rico”; la Ley Núm. 168-2018, según enmendada, conocida como “Ley para el Uso de la
+14 Telemedicina y la Telesalud en Puerto Rico”; las leyes y reglamentos aplicables a la
+15 ciberterapia, práctica profesional, seguros, protección al consumidor, confidencialidad,
+16 privacidad, expedientes médicos, derechos de pacientes y cualquier otra norma estatal o
+17 federal aplicable.
+18 En caso de conflicto entre esta Ley y una disposición más protectora de la
+19 privacidad, seguridad, derechos del paciente, práctica profesional o protección del
+20 consumidor, prevalecerá la disposición que provea mayor protección a la persona
+21 usuaria, paciente, asegurado, beneficiario o consumidor.
+
+34
+1 Artículo 18 22.- Cláusula de no autorización presupuestaria automática. Utilización
+2 de recursos existentes.
+3 La implementación de esta Ley se realizará utilizando los recursos existentes de
+4 las agencias, instrumentalidades y entidades concernidas. Nada de lo dispuesto en esta
+5 Ley se interpretará como autorización automática para la creación de nuevas plazas,
+6 oficinas, programas permanentes, unidades administrativas o asignaciones
+7 presupuestarias adicionales, salvo que la Asamblea Legislativa así lo disponga mediante
+8 legislación o asignación específica.
+9 Artículo 23.- Desarrollo e Investigación.
+10 Nada en esta Ley deberá interpretarse como una prohibición al desarrollo, investigación,
+11 validación científica o utilización responsable de herramientas de inteligencia artificial dirigidas a
+12 mejorar educación, prevención, orientación, navegación de servicios, acceso, documentación o
+13 apoyo complementario en salud mental, siempre que dichas herramientas no sustituyan el juicio
+14 clínico profesional ni induzcan al usuario a creer que recibe diagnóstico, tratamiento, terapia o
+15 intervención profesional cuando ello no sea cierto.
+16 Artículo 19 24.- Separabilidad.
+17 Si cualquier palabra, frase, oración, párrafo, sección o parte de esta Ley fuere
+18 declarada inconstitucional o nula por un tribunal competente, la sentencia dictada a tal
+19 efecto no afectará, perjudicará ni invalidará las restantes disposiciones de esta Ley. El
+20 efecto de dicha sentencia quedará limitado a la palabra, frase, oración, párrafo, sección o
+21 parte que haya sido declarada inconstitucional o nula.
+22 Artículo 20 25.- Vigencia.
+
+35
+1 Esta Ley comenzará a regir noventa (90) ciento ochenta (180) días después de su
+2 aprobación.

@@ -1,0 +1,242 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1523
+14 de octubre de 2026
+Presentado por el señor González López
+Referido a la Comisión de
+LEY
+Para crear el Programa Piloto de Prioridad Semafórica para Vehículos de Emergencias
+Médicas; disponer su implantación inicial en corredores estratégicos de acceso al
+Centro Médico de Puerto Rico mediante tecnología de preeminencia semafórica
+para vehículos de emergencia (Emergency Vehicle Preemption); establecer las
+responsabilidades del Departamento de Transportación y Obras Públicas, la
+Autoridad de Carreteras y Transportación y las entidades de respuesta médica; fijar
+requisitos de seguridad, evaluación y rendición de informes; autorizar acuerdos y
+el uso de fondos disponibles; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Cuando una ambulancia responde a una emergencia o transporta a un paciente
+hacia un hospital, la congestión y las intersecciones semaforizadas pueden retrasar su
+recorrido. La tecnología conocida como Emergency Vehicle Preemption, o preeminencia
+semafórica para vehículos de emergencia, permite que un sistema de control de tránsito
+identifique la aproximación de un vehículo autorizado y ajuste temporalmente la
+secuencia de las señales. Según el diseño adoptado, la activación puede originarse en la
+localización del vehículo mediante GPS, información del despacho o comunicación entre
+el vehículo y la infraestructura vial. El propósito es facilitar su paso a través de una o
+
+2
+varias intersecciones, manteniendo las transiciones y los intervalos de seguridad
+necesarios.
+La experiencia de otras jurisdicciones ofrece resultados concretos sobre el
+potencial de esta tecnología. Según una evaluación difundida en 2025 por el Programa de
+Evaluación de Sistemas Inteligentes de Transportación del Departamento de
+Transportación federal, un sistema de preeminencia semafórica implantado en Seminole
+County, Florida, redujo en aproximadamente noventa (90) segundos el tiempo promedio
+de respuesta de los vehículos de emergencia. En el suroeste de Pensilvania, un programa
+regional que incorporó treinta y siete (37) sistemas de preeminencia para vehículos de
+emergencia informó reducciones de entre catorce y veintitrés por ciento (14 % a 23 %) en
+los tiempos de respuesta. Estos resultados muestran el potencial de la intervención y
+justifican medir sus efectos en las rutas y condiciones de Puerto Rico antes de considerar
+su expansión.
+En Puerto Rico, la Ley 22-2000, según enmendada, ya regula las señales de tránsito
+y la conducta de los vehículos de emergencia. Su Artículo 10.02 permite determinadas
+actuaciones a los conductores de vehículos de emergencia autorizados mientras dure una
+emergencia, siempre con consideración a la seguridad de las personas y la propiedad.
+Esta medida no pretende sustituir esas reglas ni dispensar a los conductores de sus
+deberes. Su objeto es poner la infraestructura semafórica al servicio de una respuesta
+médica más ágil y segura.
+La Ley 20-2017, según enmendada, organiza dentro del Departamento de
+Seguridad Pública tanto al Negociado del Cuerpo de Emergencias Médicas como al
+Negociado de Sistemas de Emergencia 9-1-1. El Departamento de Transportación y Obras
+Públicas y la Autoridad de Carreteras y Transportación cuentan, a su vez, con funciones
+relacionadas con la infraestructura y el sistema de transportación. Por ello, el programa
+puede desarrollarse mediante coordinación entre entidades existentes, sin crear una
+nueva agencia.
+
+3
+El Centro Médico de Puerto Rico ofrece un punto de partida para evaluar esta
+tecnología en corredores de acceso hospitalario. Un programa piloto permitirá
+seleccionar intersecciones conforme a criterios técnicos, establecer una línea base, medir
+los tiempos de respuesta y traslado, identificar efectos sobre peatones y otros usuarios de
+la vía y decidir, con evidencia, si procede extender el sistema a otras regiones.
+Por todo lo anterior, esta Asamblea Legislativa establece un programa piloto de
+prioridad semafórica para ambulancias en emergencias activas, sujeto a controles de
+seguridad vial, supervisión técnica y evaluación pública de sus resultados.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.—Título.
+2 Esta Ley se conocerá como la “Ley del Programa Piloto de Prioridad Semafórica para
+3 Vehículos de Emergencias Médicas”.
+4 Sección 2.—Política pública y propósito.
+5 Será política pública del Gobierno de Puerto Rico evaluar el uso seguro de sistemas
+6 de preeminencia semafórica para facilitar el desplazamiento de vehículos de emergencias
+7 médicas durante emergencias activas. El programa creado por esta Ley tendrá como fines
+8 reducir demoras evitables en la respuesta y el traslado de pacientes, proteger a todas las
+9 personas usuarias de la vía pública y generar evidencia para determinar la conveniencia
+10 de su expansión.
+11 Sección 3.—Definiciones.
+12 Para fines de esta Ley:
+13 (a) Emergencia activa: misión de respuesta o traslado médico que haya sido
+14 despachada, registrada o validada conforme a los protocolos de la entidad de
+
+4
+1 emergencias médicas participante y que requiera el desplazamiento de un
+2 vehículo de emergencia autorizado.
+3 (b) Preeminencia semafórica: alteración temporal y controlada de la operación
+4 ordinaria de una señal de tránsito para facilitar el paso de un vehículo de
+5 emergencia autorizado, conforme a los parámetros de seguridad establecidos
+6 para la intersección.
+7 (c) Programa Piloto: el Programa Piloto de Prioridad Semafórica para Vehículos
+8 de Emergencias Médicas creado por esta Ley.
+9 (d) Vehículo participante: ambulancia o vehículo de emergencias médicas
+10 autorizado, identificado e incorporado formalmente al Programa Piloto por la
+11 entidad responsable de su operación, conforme a los acuerdos y protocolos
+12 adoptados al amparo de esta Ley.
+13 Sección 4.—Creación y entidad coordinadora.
+14 Se crea el Programa Piloto de Prioridad Semafórica para Vehículos de Emergencias
+15 Médicas. El Departamento de Transportación y Obras Públicas, en adelante “DTOP”, será
+16 la entidad coordinadora de su implantación en la infraestructura semafórica. Podrá
+17 realizar las funciones técnicas y operacionales correspondientes por conducto de la
+18 Autoridad de Carreteras y Transportación, en adelante “ACT”, de conformidad con las
+19 competencias de cada entidad.
+20 El DTOP y la ACT identificarán la jurisdicción, operación y mantenimiento de
+21 cada señal incluida antes de intervenirla. La inclusión de una señal bajo jurisdicción
+
+5
+1 municipal o de otra entidad requerirá el acuerdo correspondiente con su titular u
+2 operador.
+3 Sección 5.—Corredores iniciales.
+4 El Programa Piloto comenzará en uno o más corredores estratégicos de acceso al
+5 Centro Médico de Puerto Rico. El DTOP y la ACT seleccionarán las rutas e intersecciones
+6 luego de evaluar, al menos, la frecuencia de recorridos de ambulancias, los patrones de
+7 congestión, la capacidad técnica de los controladores semafóricos, el volumen de
+8 peatones, la interacción con el transporte público y los riesgos de seguridad vial.
+9 La selección de un corredor no constituirá una autorización para activar
+10 indiscriminadamente todas sus señales. Cada intersección deberá ser evaluada y
+11 configurada individualmente antes de entrar en operación.
+12 Sección 6.—Coordinación interagencial.
+13 El DTOP y la ACT coordinarán el Programa Piloto con el Departamento de
+14 Seguridad Pública, el Negociado del Cuerpo de Emergencias Médicas de Puerto Rico y
+15 el Negociado de Sistemas de Emergencia 9-1-1. Cuando resulte pertinente, también
+16 coordinarán con el Departamento de Salud, los operadores del Centro Médico, los
+17 municipios, la Autoridad de Transporte Integrado, los servicios de ambulancia
+18 participantes y cualquier otra entidad con responsabilidad sobre el despacho, la vía o la
+19 señal correspondiente.
+20 Los acuerdos interagenciales establecerán, como mínimo: las funciones de cada
+21 participante; los criterios para incorporar vehículos; la validación de emergencias activas;
+
+6
+1 el intercambio indispensable de datos; los protocolos de activación, supervisión y
+2 cancelación; el mantenimiento; la respuesta a fallas; y la responsabilidad por la
+3 evaluación del Programa Piloto.
+4 Sección 7.—Activación y operación.
+5 La prioridad semafórica solamente podrá solicitarse para un vehículo participante
+6 durante una emergencia activa. El sistema podrá utilizar datos de localización, despacho,
+7 comunicaciones con la infraestructura u otros medios técnicamente apropiados para
+8 identificar la ruta y aproximación del vehículo.
+9 La solicitud no garantizará una luz verde inmediata. El controlador ejecutará la
+10 transición que permita la configuración segura de la intersección, respetando los
+11 intervalos de despeje y demás restricciones aplicables. Una vez pase el vehículo, se
+12 cancele la emergencia o expire la solicitud, la señal regresará de forma segura a su
+13 operación ordinaria.
+14 El DTOP y la ACT establecerán reglas para solicitudes simultáneas, rutas que
+15 cambien durante el recorrido, pérdida de comunicación, activaciones accidentales y uso
+16 indebido. El sistema conservará registros suficientes para auditar cada activación sin
+17 divulgar información clínica innecesaria.
+18 Sección 8.—Salvaguardas de seguridad vial.
+19 El diseño y la operación del Programa Piloto deberán:
+20 (a) preservar intervalos seguros para peatones que hayan comenzado a cruzar y
+21 contemplar las necesidades de accesibilidad;
+
+7
+1 (b) evitar indicaciones verdes incompatibles y considerar los vehículos que
+2 circulen en sentido contrario o realicen virajes;
+3 (c) atender las interacciones con autobuses y otros servicios de transporte público;
+4 (d) impedir que una solicitud de prioridad suprima los mecanismos de seguridad
+5 incorporados en el controlador semafórico;
+6 (e) disponer una operación segura cuando falle la energía, la comunicación, la
+7 localización del vehículo o cualquier componente del sistema;
+8 (f) establecer pruebas antes de la puesta en servicio, monitoreo periódico y
+9 procedimientos de suspensión inmediata ante un riesgo identificado; y
+10 (g) cumplir con las normas técnicas y requisitos federales y estatales aplicables a
+11 los dispositivos de control de tránsito.
+12 La activación del sistema no eximirá al conductor del vehículo de emergencia de cumplir
+13 con los deberes de prudencia y seguridad establecidos por la Ley 22-2000, según
+14 enmendada.
+15 Sección 9.—Datos, métricas y evaluación.
+16 Antes del inicio de operaciones, el DTOP, en coordinación con las entidades
+17 participantes, establecerá una línea base y un método de evaluación. Deberá recopilar,
+18 como mínimo:
+19 (a) el número de emergencias elegibles, solicitudes y activaciones efectivas;
+
+8
+1 (b) los tiempos de respuesta y de traslado en los recorridos participantes,
+2 comparados con la línea base y ajustados, en la medida en que los datos lo
+3 permitan, por ruta, horario y condiciones de tránsito;
+4 (c) el tiempo de demora y el porcentaje de intersecciones atravesadas con
+5 indicación verde por los vehículos participantes;
+6 (d) las activaciones fallidas, canceladas o indebidas y el tiempo de recuperación
+7 de las señales;
+8 (e) los choques, conflictos de tránsito, incidentes relacionados con peatones y
+9 demás eventos de seguridad asociados temporalmente a una activación; y
+10 (f) los efectos medibles sobre otros movimientos vehiculares, peatones y
+11 transporte público.
+12 La evaluación distinguirá entre una asociación observada y una reducción de tiempo
+13 atribuible al sistema cuando los datos no permitan establecer causalidad.
+14 Sección 10.—Informe a la Asamblea Legislativa.
+15 Dentro de los doce (12) meses siguientes al inicio de la operación del Programa
+16 Piloto, el Secretario del DTOP remitirá a las Secretarías del Senado y de la Cámara de
+17 Representantes un informe que incluya las rutas e intersecciones implantadas, el costo de
+18 instalación y operación, las fuentes de fondos, las métricas de la Sección 9, los incidentes
+19 y fallas registrados, las medidas correctivas y una recomendación fundamentada sobre
+20 su continuación, modificación o expansión.
+
+9
+1 El informe se publicará en el portal electrónico del DTOP y hará públicos los resultados
+2 agregados y protegerá la información personal, clínica y de seguridad operacional que
+3 corresponda mantener confidencial conforme a derecho.
+4 Sección 11.—Expansión.
+5 Luego de evaluar los resultados del Programa Piloto, el DTOP podrá recomendar
+6 su expansión a otros corredores hospitalarios o regiones de Puerto Rico. Toda expansión
+7 estará sujeta a una evaluación técnica de las intersecciones, acuerdos con las entidades
+8 competentes, disponibilidad de fondos y cumplimiento de las salvaguardas establecidas
+9 en esta Ley.
+10 Sección 12.—Fondos.
+11 El DTOP, la ACT y las entidades participantes podrán utilizar fondos estatales o
+12 federales legalmente disponibles para la planificación, adquisición, instalación,
+13 operación, mantenimiento y evaluación del Programa Piloto, sujeto a sus condiciones de
+14 uso y a las leyes aplicables. Podrán solicitar subvenciones relacionadas con seguridad
+15 vial, sistemas inteligentes de transportación, infraestructura y respuesta a emergencias.
+16 Ninguna disposición de esta Ley se interpretará como una asignación específica de
+17 fondos ni como autorización para utilizar fondos federales fuera de los propósitos y
+18 requisitos de la subvención correspondiente.
+19 Sección 13.—Reglamentación y protocolos.
+20 Dentro de los ciento ochenta (180) días siguientes a la vigencia de esta Ley, el
+21 DTOP, en coordinación con la ACT y el Departamento de Seguridad Pública, aprobará
+
+10
+1 un plan de implantación que identifique los corredores propuestos, la infraestructura
+2 existente, los acuerdos necesarios, un estimado de costos, posibles fuentes de fondos y un
+3 calendario de ejecución. Adoptará la reglamentación o los protocolos necesarios para
+4 implantar esta Ley, conforme al procedimiento legal aplicable. Estos incluirán los
+5 criterios técnicos de selección, autorización de vehículos, control de acceso al sistema,
+6 seguridad informática, conservación de registros, pruebas, mantenimiento y suspensión
+7 de operaciones.
+8 Sección 14.—Interpretación con otras leyes.
+9 Esta Ley se interpretará en armonía con la Ley 22-2000, según enmendada, y con
+10 las leyes orgánicas de las entidades participantes. No modificará las reglas sobre derechos
+11 de paso, uso de alarmas, conducción de vehículos de emergencia o jurisdicción sobre vías
+12 y señales establecidas en otras leyes.
+13 Sección 15.—Separabilidad.
+14 Si cualquier disposición de esta Ley o su aplicación a una persona o circunstancia
+15 fuere declarada inválida, tal determinación no afectará las demás disposiciones o
+16 aplicaciones que puedan subsistir sin la disposición o aplicación invalidada.
+17 Sección 16.—Vigencia.
+18 Esta Ley comenzará a regir inmediatamente después de su aprobación.

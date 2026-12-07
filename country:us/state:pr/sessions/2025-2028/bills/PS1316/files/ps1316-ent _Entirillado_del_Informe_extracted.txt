@@ -1,0 +1,316 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 3 ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1316
+9 de junio de 2026
+Presentado por el señor Ríos Santiago
+Referido a la Comisión de lo Jurídico
+LEY
+Para enmendar los Artículos 14, 66 y 264 de la Ley Núm. 146-2012, según enmendada,
+conocida como “Código Penal de Puerto Rico”, a fin de incorporar definiciones
+esenciales relacionadas con fondos federales y de emergencia; añadir una
+circunstancia agravante aplicable a los delitos que involucren dichos fondos;
+extender la responsabilidad penal por malversación a toda persona, natural o
+jurídica, pública o privada, que administre, custodie o desembolse dichos recursos;
+establecer penalidades agravadas, restitución conforme al Artículo 58 del Código Penal
+solidaria y un término de prescripción especial; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Puerto Rico administra hoy el proceso de recuperación y reconstrucción más
+ambicioso importante de su historia. Tras el impacto de los huracanes Irma y María, la Isla
+ha recibido una asignación de recursos sin precedentes, incluyendo miles de millones de
+dólares provenientes de la Subvención en Bloque para el Desarrollo Comunitario para la
+Recuperación ante Desastres (CDBG-DR, por sus siglas en inglés), la Subvención en
+Bloque para el Desarrollo Comunitario para la Mitigación (CDBG-MIT, por sus siglas en
+inglés), y otros programas federales de asistencia, canalizados a través de agencias
+estatales, corporaciones públicas y los setenta y ocho municipios. La magnitud de esta
+asignación impone sobre toda persona que administre, custodie o desembolse dichos
+
+2
+recursos un deber fiduciario de rango superior, cuyo cumplimiento estricto constituye
+condición indispensable para la continuidad de la relación fiscal entre Puerto Rico y el
+Gobierno federal.
+A diferencia de los fondos estatales ordinarios, los fondos federales están sujetos
+y regulados por normativa especializada que incluye el False Claims Act, 31 U.S.C. § 3729,
+que establece responsabilidad civil para quienes presenten reclamaciones fraudulentas al
+Gobierno federal; el marco de auditoría y administración del 2 C.F.R. Part 200; y el 18
+U.S.C. § 666, que penaliza con hasta diez (10) años de reclusión el robo o soborno en
+programas federales cuando la conducta supera los cinco mil (5,000) dólares cuando se
+cumplen los elementos del delito, incluido el umbral de cinco mil (5,000) dólares o más respecto de
+la propiedad o transacción y el recibo por la entidad de asistencia federal en exceso de diez mil
+(10,000) dólares durante el período anual definido en dicho estatuto. La coexistencia de estos
+marcos exige que el ordenamiento jurídico puertorriqueño se ajuste con igual rigor, a fin
+de salvaguardar la confianza que el pueblo y el Gobierno federal han depositado en
+nuestras instituciones.
+No obstante, el Artículo 264 del Código Penal vigente tipifica la malversación de
+fondos de manera genérica, sin distinguir su procedencia ni ponderar el contexto de un
+estado de emergencia, un escenario que históricamente incrementa el riesgo de fraude.
+Los estados de emergencia crean las condiciones más propicias para el fraude: amplían
+la discrecionalidad de los funcionarios, reducen los formalismos y aceleran los
+desembolsos. Frente a esa mayor exposición al riesgo, el Código Penal guarda silencio y
+trata esa malversación con la misma penalidad que cualquier otra el Artículo 264 no
+establece una penalidad diferenciada por el origen federal de los fondos o su destino para atender
+emergencias.
+Agrava esta insuficiencia el hecho de que la norma vigente circunscribe el sujeto
+activo del delito a los funcionarios y empleados públicos, ignorando que una parte
+significativa de los fondos federales se ejecuta a través de contratistas y entidades
+privadas que asumen deberes fiduciarios equivalentes a los de cualquier servidor
+
+3
+público. Esta brecha es aprovechada deliberadamente por los esquemas modernos de
+corrupción para interponer estructuras contractuales entre el funcionario y la conducta
+penalmente sancionable, diluyendo así la responsabilidad penal. A ello se añade que la
+ausencia, en el Artículo 14 del Código Penal, de definiciones claras para términos como
+"fondos federales", "fondos de emergencia" o "malversación fiduciaria" genera
+controversias interpretativas que obstaculizan la prueba y propician la impunidad.
+La tipificación especializada de delitos contra fondos federales no constituye una
+innovación legislativa, sino una práctica consolidada en el derecho comparado y en el
+propio ordenamiento federal. En 1984, el Congreso de los Estados Unidos aprobó el 18
+U.S.C. § 666 precisamente para cerrar la laguna que impedía procesar el fraude en
+programas financiados con fondos federales cuando el derecho ordinario resultaba
+insuficiente para alcanzar la conducta. Puerto Rico debe articular una respuesta penal
+complementaria a ese marco federal, emulando el enfoque de tipificación especializada
+adoptado por el Congreso, de modo que las herramientas procesales locales no
+constituyan el eslabón más débil de la cadena anticorrupción. La malversación de
+recursos federales o de emergencia produce un daño de naturaleza multiplicadora y
+sistémica: compromete la elegibilidad de la Isla para recibir futuras asignaciones
+federales, genera obligaciones millonarias de reintegro al erario federal y erosiona la
+confianza ciudadana en momentos de extrema vulnerabilidad colectiva.
+El Tribunal Supremo de los Estados Unidos ha resuelto de manera uniforme que
+la protección de los fondos federales no requiere que la conducta delictiva afecte
+exclusivamente recursos de origen federal. En el ámbito del estatuto federal sobre soborno, la
+protección de los fondos federales no exige identificar dólares federales específicos afectados por la
+conducta. En Sabri v. United States, 541 U.S. 600 (2004), el Tribunal sostuvo que basta con
+que la entidad administre fondos que incluyan un componente federal, pues la mezcla
+de recursos hace prácticamente imposible aislar el impacto sobre los fondos federales
+específicamenteel Tribunal sostuvo la constitucionalidad de 18 U.S.C. § 666(a)(2) frente al
+planteamiento de que debía exigirse un vínculo específico entre el soborno y los fondos federales,
+reconociendo la fungibilidad del dinero y el interés federal en proteger la integridad de las entidades
+
+4
+receptoras. Puerto Rico adopta ese mismo enfoque al extender la protección penal a toda
+conducta que involucre fondos en los que participe un componente federal o de
+emergencia, con independencia de su proporción relativa respecto al total administrado,
+en plena armonía con la interpretación que el Tribunal Supremo de los Estados Unidos
+ha dado al alcance de la protección federal de estos recursos.
+En atención a las consideraciones anteriores, la presente ley incorpora definiciones
+claras y precisas de los conceptos esenciales para la aplicación del nuevo tipo penal,
+eliminando las ambigüedades que han favorecido la impunidad. Extiende la
+responsabilidad penal a toda persona, natural o jurídica, pública o privada, que
+administre, custodie o desembolse fondos federales o de emergencia en virtud de
+contrato, acuerdo o delegación, cerrando las brechas estructurales que los esquemas
+modernos de corrupción han explotado históricamente. Establece penalidades agravadas
+para aquellos casos en que la conducta delictiva ocasione la pérdida de elegibilidad
+federal, genere la obligación de devolver fondos al erario federal, o afecte programas
+dirigidos a poblaciones vulnerablesu ocasione la suspensión o cancelación de proyectos o la
+interrupción sustancial de servicios de programas dirigidos a poblaciones vulnerables o
+comunidades afectadas por un desastre o emergencia declarada, reconociendo que el daño
+producido en esos supuestos es cualitativamente superior al de la malversación
+ordinaria. Asimismo, dispone la restitución conforme al Artículo 58 del Código Penal, incluida
+la determinación del importe correspondiente a cada convicto cuando existan varios partícipes, y
+evita utilizar una misma circunstancia para configurar una modalidad agravada y aumentar
+nuevamente la pena al amparo del Artículo 66.
+Por todo lo anterior, esta Asamblea Legislativa declara como política pública del
+Gobierno de Puerto Rico que toda persona que administre, custodie o desembolse fondos
+federales o de emergencia asume un deber fiduciario de rango superior, cuyo
+incumplimiento acarrea responsabilidad penal severa con independencia de si quien
+incurre en la conducta ostenta la condición de servidor público o actúa en calidad de
+contratista o entidad privada. Mediante esta ley, se reafirma la política de cero tolerancia
+
+5
+frente a la apropiación, el desvío o el uso indebido de los recursos destinados a la
+recuperación, la reconstrucción y el bienestar del pueblo de Puerto Rico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. — Se añaden los incisos (u.1), (u.2), (bb.2), (ii.1) al Artículo 14 de la Ley
+2 Núm. 146-2012, según enmendada, conocida como “Código Penal de Puerto Rico”, para
+3 que lea como sigue:
+4 “Artículo 14. — Definiciones.
+5 Salvo que otra cosa resulte del contexto, las siguientes palabras y frases contenidas
+6 en este Código tendrán el significado que se señala a continuación:
+7 (a) …
+8 …
+9 (u) "Fondos públicos" es el dinero, los bonos u obligaciones, valores, sellos,
+10 comprobantes de rentas internas, comprobantes de deudas y propiedad
+11 perteneciente al Gobierno del Estado Libre Asociado de Puerto Rico,
+12 departamentos, agencias, juntas y demás dependencias, corporaciones
+13 públicas y sus subsidiarias, los municipios y las divisiones políticas. También
+14 incluye el dinero recaudado por personas o entidades privadas que mediante
+15 acuerdo o por autoridad de ley realizan gestiones o cobro de patentes,
+16 derechos, impuestos, contribuciones, servicios, o del dinero que se adeude al
+17 Estado Libre Asociado de Puerto Rico por concepto de cualquier otra
+18 obligación o cualquier otra gestión o para el cobro de sellos o derechos para
+19 instrumentos públicos o documentos notariales. Cuando se trate de bonos,
+
+6
+1 obligaciones, valores y comprobantes de deuda, el término incluye no sólo el
+2 documento que evidencie la obligación, sino también el dinero, bonos, valores
+3 u obligaciones que se obtengan como producto de la emisión, compra,
+4 ejecución, financiamiento, refinanciamiento o por cualquier otra transacción
+5 con aquéllas.
+6 (u.1) "Fondos federales" son los dineros, subvenciones, préstamos, anticipos, y demás
+7 recursos monetarios desembolsados mediante créditos, garantías u otras formas de
+8 asistencia financiera otorgadas por el Gobierno de los Estados Unidos de América a
+9 través de cualquier agencia federal, bajo cualquier programa de asistencia financiera
+10 establecido por ley del Congreso, independientemente de si tales recursos son
+11 administrados directamente por una dependencia del Gobierno del Estado Libre
+12 Asociado de Puerto Rico, por un municipio, por una corporación pública, o por una
+13 persona natural o jurídica del sector privado en virtud de un contrato, acuerdo o
+14 delegación de administración. El término incluye los fondos asignados bajo cualquier
+15 programa federal de asistencia ante desastres, emergencias, recuperación, mitigación,
+16 vivienda o desarrollo comunitario, entre otros. El mero recibo de un pago legítimo por
+17 bienes entregados o servicios prestados no convierte, por sí solo, a quien lo recibe en
+18 administrador o custodio de fondos federales.
+19 (u.2) "Fondos de emergencia" son los dineros, apropiaciones, reservas o cualquier otro
+20 recurso financiero, de origen estatal, municipal o federal, asignado o reasignado
+21 expresamente para atender las necesidades derivadas de un evento catastrófico o
+22 situación extraordinaria, bajo al amparo de una declaración de estado de emergencia o
+
+7
+1 desastre emitida por el Gobernador de Puerto Rico o por el Presidente de los Estados
+2 Unidos de América, con independencia de la fuente de la cual provengan y de la entidad
+3 pública o privada a través de la cual se administren o ejecuten. Estos recursos
+4 conservarán dicha clasificación durante su administración, desembolso y liquidación,
+5 aunque haya terminado la declaración de emergencia o desastre.
+6 (v) …
+7 …
+8 (bb.2) "Malversación fiduciaria" es todo acto u omisión tipificado en el Artículo 264 de
+9 este Código, realizado a propósito o con conocimiento, mediante el cual una persona
+10 que, en virtud de cualquier nombramiento, contrato, acuerdo o delegación, tiene a su
+11 cargo la administración, custodia, desembolso, contabilidad o control efectivo de fondos
+12 públicos, fondos federales o fondos de emergencia, los desvía, utiliza, retiene o permite
+13 su uso para un fin no autorizado o contrario a la ley, al reglamento aplicable, a las
+14 condiciones expresas y vigentes del acuerdo de subvención o a las instrucciones escritas
+15 de la agencia concedente, emitidas conforme a su autoridad legal y notificadas a la
+16 persona antes de la conducta, que regulen el destino o uso de los fondos, con
+17 independencia de si obtiene o no beneficio personal. Cuando la conducta consista en
+18 permitir el uso no autorizado de los fondos por omisión, se requerirá que la persona
+19 tenga un deber jurídico específico y capacidad efectiva de impedirlo. El mero
+20 incumplimiento administrativo, contractual o documental no constituirá, por sí solo,
+21 malversación fiduciaria.
+22 (cc) …
+
+8
+1 …
+2 (ii.1) "Programa federal de asistencia financiera" es todo programa establecido por ley del
+3 Congreso de los Estados Unidos de América mediante el cual el Gobierno federal otorga
+4 fondos, beneficios, servicios, contratos, préstamos, garantías, seguros u otras formas de
+5 apoyo económico a personas naturales o jurídicas, entidades privadas, estados,
+6 territorios, municipios u otras subdivisiones políticas, para fines de recuperación,
+7 reconstrucción, mitigación, desarrollo o cualquier otro propósito de interés público
+8 autorizado por ley.
+9 …
+10 (ss) …”
+11 Sección 2. — Se añade el inciso (u) al Artículo 66 de la Ley Núm. 146-2012, según
+12 enmendada, conocida como "Código Penal de Puerto Rico", para que lea como sigue:
+13 “Artículo 66. — Circunstancias agravantes.
+14 Se consideran circunstancias agravantes a la pena los siguientes hechos
+15 relacionados con la persona del convicto y con la comisión del delito:
+16 (a) …
+17 …
+18 (u) El delito cometido involucró fondos federales, fondos de emergencia o recursos
+19 asignados bajo un programa federal de asistencia financiera, según definidos en el
+20 Artículo 14 de este Código, y su comisión ocasionó o pudo ocasionar la pérdida de
+21 elegibilidad del Gobierno de Puerto Rico, de un municipio, o de cualquier otra entidad
+22 receptora, para recibir futuras asignaciones federales, o resultó en la obligación de
+
+9
+1 devolver fondos al erario federal, o afectó programas ocasionó la suspensión o
+2 cancelación de proyectos o la interrupción sustancial de servicios de programas
+3 dirigidos a poblaciones vulnerables o a la reconstrucción y recuperación ante
+4 desastres.”
+5 Sección 3. — Se enmienda el Artículo 264 de la Ley Núm. 146-2012, según
+6 enmendada, conocida como "Código Penal de Puerto Rico", para que lea como sigue:
+7 “Artículo 264. — Malversación de fondos públicos y fondos federales o de
+8 emergencia y fondos federales o de emergencia.
+9 Será sancionado con pena de reclusión por un término fijo de ocho (8) años,
+10 independientemente de si obtuvo o no beneficio para sí o para un tercero, todo
+11 funcionario o empleado público, así como toda persona natural que, en virtud de un
+12 nombramiento, contrato, subcontrato, acuerdo, concesión o delegación con el Gobierno del Estado
+13 Libre Asociado de Puerto Rico, un municipio o una corporación pública o su subsidiaria,
+14 directamente o a través de una persona natural o jurídica autorizada para administrar dichos
+15 fondos, sea designada como recipiente, subrecipiente, administrador o custodio de fondos públicos,
+16 que sea directa o indirectamente responsable de tenga a su cargo la administración,
+17 traspaso, cuidado, custodia, ingresos, desembolsos o contabilidad de fondos públicos
+18 que:
+19 (a) se los apropie ilegalmente, en todo o en parte;
+20 (b) los utilice para cualquier fin que no esté autorizado o que sea contrario a la ley, [o
+21 a] la reglamentación, las condiciones del acuerdo de subvención o las instrucciones de la
+22 agencia concedente;
+
+10
+1 (c) los deposite ilegalmente o altere o realice cualquier asiento o registro en alguna
+2 cuenta o documento relacionado con ellos sin autorización o contrario a la ley o a
+3 la reglamentación;
+4 (d) los retenga, convierta, traspase o entregue ilegalmente, sin autorización o contrario
+5 a la ley o a la reglamentación; [o]
+6 (e) deje de guardar o desembolsar fondos públicos en la forma prescrita por ley,
+7 reglamento o en las condiciones del acuerdo de subvención aplicable; o [.]
+8 (f) autorice, facilite, permita o encubra el uso no autorizado de dichos fondos por parte de un
+9 tercero.
+10 Cuando el autor sea un funcionario público, ocupe un cargo de dirección, supervisión o
+11 ejerza control decisional significativo sobre los fondos utilice su autoridad de dirección o
+12 supervisión para aprobar el desembolso o determinar el destino no autorizado de los fondos, o la
+13 pérdida de fondos públicos ocasionada por el delito sobrepase de cincuenta mil (50,000)
+14 dólares será sancionado con pena de reclusión por un término fijo de quince (15) años.
+15 Cuando los fondos objeto del delito sean fondos federales o fondos de emergencia, según dichos
+16 términos se definen en el Artículo 14 de este Código, las penas dispuestas en este Artículo se
+17 aplicarán de la siguiente manera se impondrán las siguientes penas, en sustitución de las penas de
+18 ocho (8) y quince (15) años antes dispuestas:
+19 (1) la pena base será de reclusión por un término fijo de doce (12) años;
+20 (2) la pena agravada será de reclusión por un término fijo de veinte (20) años cuando concurra
+21 cualquiera de las siguientes circunstancias, sin que sea necesaria la concurrencia de más
+22 de una:
+
+11
+1 (i) el autor sea funcionario público, ocupe un cargo de dirección, supervisión o control
+2 decisional sobre los fondos utilice su autoridad de dirección o supervisión para
+3 aprobar el desembolso o determinar el destino no autorizado de los fondos, o la
+4 pérdida ocasionada por el delito sobrepase de cincuenta mil (50,000) dólares; o
+5 (ii) la conducta resulte en la pérdida de elegibilidad para recibir futuras asignaciones
+6 federales, en la obligación de devolver fondos al erario federal, o afecte programas u
+7 ocasione la suspensión o cancelación de proyectos o la interrupción sustancial de
+8 servicios de programas dirigidos a poblaciones vulnerables o comunidades afectadas
+9 por un desastre o emergencia declarada.
+10 Una misma circunstancia no podrá utilizarse para configurar una modalidad agravada de este
+11 Artículo y, a su vez, aumentar la pena mediante la aplicación del Artículo 66 de este Código.
+12 Las disposiciones de este Artículo aplicarán igualmente cuando los fondos objeto de la conducta
+13 delictiva sean una combinación de fondos federales o de emergencia con fondos estatales,
+14 municipales o privados, siempre que el componente federal o de emergencia represente un monto
+15 de diez mil (10,000) dólares o más durante el período de un año en que ocurra la conducta. En
+16 estos casos, no será necesario probar que la conducta afectó específicamente el componente federal
+17 de los fondos, sino únicamente que la entidad o persona administraba fondos que incluían recursos
+18 federales o de emergencia en la proporción mínima indicada que los fondos objeto del delito
+19 formaban parte de los recursos administrados conjuntamente y que estos incluían el monto mínimo
+20 federal o de emergencia indicado, sin perjuicio de la obligación de probar los demás elementos del
+21 delito. Este monto mínimo no será exigible cuando se pruebe que los fondos objeto del delito eran
+22 fondos federales o de emergencia.
+
+12
+1 El tribunal impondrá la pena de restitución conforme al Artículo 58 de este Código.
+2 Cuando en la comisión del delito participen dos o más personas, la restitución será solidaria
+3 Cuando existan varios convictos, el tribunal determinará el importe que corresponda a cada uno
+4 conforme a los criterios establecidos en dicho Artículo.
+5 Cuando el delito sea cometido por una persona jurídica, en lugar de la pena de reclusión se
+6 impondrán, de conformidad con el Artículo 75 de este Código, las siguientes consecuencias
+7 jurídicas, sin perjuicio de las circunstancias agravantes aplicables conforme a esta Ley: multa
+8 equivalente al doble del valor de los fondos malversados o de cien mil (100,000) dólares, lo que
+9 resulte mayor; restitución conforme al Artículo 58 de este Código solidaria del total de los fondos
+10 malversados; suspensión de actividades por un término no menor de cinco (5) años; e inhabilitación
+11 permanente para contratar con el Gobierno o para recibir fondos públicos o federales administrados
+12 por el Gobierno.”
+13 Sección 4. — Separabilidad
+14 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+15 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+16 fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a tal efecto
+17 dictada no afectará, perjudicará ni invalidará el remanente de esta Ley.
+18 Sección 5. — Vigencia
+19 Esta Ley comenzará a regir inmediatamente después de su aprobación.

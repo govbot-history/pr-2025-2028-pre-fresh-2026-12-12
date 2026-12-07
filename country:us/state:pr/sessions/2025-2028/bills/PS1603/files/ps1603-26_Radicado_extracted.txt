@@ -1,0 +1,312 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1603
+26 de octubre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para enmendar los Artículos 2, 3, 3-A, 31 y 38, y añadir un nuevo Artículo 16-B a la Ley
+Núm. 24 de 22 de abril de 1931, según enmendada, conocida como “Ley del
+Registro Demográfico de Puerto Rico”, a los fines de facilitar los trámites
+sucesorales; autorizar mecanismos seguros de intercambio interagencial de
+información, solicitudes notariales electrónicas, certificaciones digitales y
+certificaciones consolidadas; establecer términos para su expedición y la
+rectificación administrativa de errores materiales; permitir tarifas reducidas o
+exenciones para determinados trámites de vivienda; proteger la confidencialidad
+de los récords vitales; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Los obstáculos para identificar a los titulares de bienes inmuebles y completar los
+trámites necesarios para su transmisión han sido objeto de investigación por parte de la
+Comisión de Vivienda y Bienestar Social del Senado de Puerto Rico. Al amparo de la
+Resolución del Senado 252, la Comisión de Vivienda y Bienestar Social del Senado de
+Puerto Rico ha examinado el estado de las propiedades abandonadas, los procedimientos
+de declaración de estorbos públicos y las dificultades administrativas y jurídicas que
+impiden su rehabilitación y reincorporación al mercado de vivienda.
+Como parte de estos trabajos, el Primer Informe Parcial Conjunto sobre la
+Resolución del Senado 252 recogió los señalamientos del Centro para la Reconstrucción
+
+2
+del Hábitat, que informó que aproximadamente el setenta y un por ciento (71 %) de las
+propiedades abandonadas examinadas en su investigación presentaban problemas de
+titularidad. Asimismo, durante las vistas públicas se identificaron dificultades
+relacionadas con la falta de integración de los sistemas de información gubernamentales,
+las controversias hereditarias y los elevados costos y términos asociados con la obtención
+de documentos y la regularización de títulos de propiedad.
+Estos problemas fueron reiterados durante los trabajos celebrados en agosto de
+2026, en los cuales representantes municipales señalaron las discrepancias entre la
+información del Centro de Recaudación de Ingresos Municipales y el Registro de la
+Propiedad, así como las demoras que ocasionan los procedimientos de identificación y
+notificación de propietarios. Entre las recomendaciones examinadas figuró el desarrollo
+de mecanismos de intercambio electrónico de información entre las agencias concernidas,
+a fin de facilitar la investigación de la titularidad y la tramitación de los procedimientos
+correspondientes.
+Estos hallazgos ponen de manifiesto que la disponibilidad de viviendas no
+depende exclusivamente de la construcción de nuevas unidades, sino también de la
+capacidad del ordenamiento jurídico para facilitar la identificación de sus titulares y la
+regularización y transmisión de propiedades existentes. En ese contexto, el Registro
+Demográfico desempeña una función importante, pues custodia información sobre
+defunciones, matrimonios y otros acontecimientos del estado civil que puede resultar
+indispensable para tramitar declaratorias de herederos, adjudicaciones hereditarias y
+negocios jurídicos sobre bienes inmuebles.
+En atención a esta realidad, la presente legislación establece mecanismos de
+verificación electrónica de fallecimientos, intercambio seguro de información entre
+agencias, acceso notarial a certificaciones digitales, procedimientos consolidados de
+solicitud y términos definidos para la expedición de documentos. Asimismo, facilita la
+corrección administrativa de errores materiales y contempla medidas para reducir los
+costos documentales asociados con las gestiones de los cambios de título de propiedad
+
+3
+inmueble. Estas reformas procuran atender obstáculos identificados durante los trabajos
+legislativos de la Comisión de Vivienda y Bienestar Social, sin menoscabar la
+confidencialidad de los récords vitales, los derechos sucesorales ni las garantías que
+protegen la propiedad privada.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el inciso (12) del Artículo 2 de la Ley Núm. 24 de 22 de abril
+2 de 1931, según enmendada, para que lea como sigue:
+3 “Artículo 2. —
+4 Cuando en esta Ley se use:
+5 (1) …
+6 (2) …
+7 (3)…
+8 (4) …
+9 (5) ...
+10 (6) …
+11 (7) …
+12 (8) …
+13 (9) …
+14 (10) …
+15 (11) …
+16 (12) Parte interesada. — Significará el inscrito, si es de dieciocho (18) años de edad o
+17 mayor, su padre, su madre, sus hijos, nietos y sus abuelos, su representante legal,
+
+4
+1 custodio legal o tutor, o los herederos del inscrito. Los abogados autorizados a practicar
+2 la abogacía o notaría, siempre y cuando evidencien que representan legalmente al inscrito
+3 o a sus herederos, quienes, para cumplir con estas disposiciones, deberán acreditar ante
+4 el Registro Demográfico su carácter de parte interesada según aquí definido. Todo
+5 abogado y/o abogado notario podrá solicitar mediante una misiva suya al Registro
+6 Demográfico y copia de su identificación con foto expedida por la Oficina de
+7 Administración de Tribunales solicitudes de registros vitales, y ello bastará como
+8 acreditación de representación legal del finado y/o sus causahabientes. Será, además,
+9 cualquier menor que a su vez sea padre o madre de un menor para lo cual se autoriza la
+10 expedición de actas relacionadas tanto para su persona como para su hijo(a). “Parte
+11 interesada” será, además, la señalada mediante orden del Tribunal, en pleitos
+12 relacionados a herencia, filiación, derechos reales, o en Procedimientos Ex Parte que
+13 involucren anotaciones en el Registro Demográfico, aquellos donde, a juicio del Tribunal,
+14 revelar la identidad de las personas nombradas en el documento sea imprescindible para
+15 la solución del pleito.
+16 Los abogados podrán presentar solicitudes por medios electrónicos, identificándose mediante
+17 su número del Registro Único de Abogados y una declaración bajo su responsabilidad profesional
+18 sobre su representación o intervención autorizada. Cuando el notario no represente a una parte
+19 interesada, acreditará la encomienda y autorización de una persona que reúna esa condición. No
+20 se requerirá comparecencia presencial ni la presentación repetida de credenciales ya verificadas,
+21 sin perjuicio de que el Registro pueda solicitar información adicional por causa fundada.
+22 (13) ...”
+
+5
+1 Sección 2.- Se enmienda el Artículo 3 de la Ley Núm. 24 de 22 de abril de 1931, según
+2 enmendada, para que lea como sigue:
+3 “Artículo 3. —
+4 Por la presente se crea el Registro General Demográfico de Puerto Rico, que será
+5 establecido en la División de Registro Demográfico y Estadísticas Vitales del
+6 Departamento de Salud de Puerto Rico. Dicho Departamento tendrá a su cargo todo lo
+7 concerniente a la inscripción de los nacimientos, casamientos y defunciones que ocurran
+8 o se celebren en Puerto Rico; llevará un registro de todos los divorcios que se otorguen
+9 en Puerto Rico; preparará las instrucciones, formas, impresos y libros necesarios para
+10 obtener y conservar dichos récords y procurará que los mismos sean registrados en cada
+11 distrito primario de registro según se constituyen por esta Ley y en la División de Registro
+12 Demográfico y Estadísticas Vitales del Departamento de Salud. Toda la información
+13 recopilada por el Registro Demográfico tendrá carácter confidencial. El Registro velará
+14 que la información bajo su custodia sea divulgada, únicamente, en las circunstancias y
+15 condiciones que dispone esta ley. Se autoriza la divulgación de información pertinente a
+16 la Comisión Estatal de Elecciones para fines exclusivos de verificación y depuración del
+17 Registro General de Electores. Esta divulgación incluirá, pero no se limitará a, certificados
+18 de defunción y otros documentos necesarios para asegurar la precisión y actualidad del
+19 registro electoral. El Secretario de Salud cuidará de que esta Ley sea observada y aplicada
+20 uniformemente en todo el Estado Libre Asociado de Puerto Rico, incluyendo las islas
+21 adyacentes de Culebra y Vieques; recomendará de tiempo en tiempo la legislación
+22 adicional que sea necesaria a este propósito y dictará aquellas reglas y reglamentos que
+
+6
+1 no estén en conflicto con las disposiciones de esta Ley y que sean necesarios para
+2 complementar las disposiciones de la misma. Dichos reglamentos luego de aprobados y
+3 promulgados por el Gobernador de Puerto Rico tomarán fuerza de ley.
+4 El Secretario de Salud establecerá un mecanismo electrónico seguro para que el Centro de
+5 Recaudación de Ingresos Municipales, los municipios y el Registro de la Propiedad de Puerto Rico
+6 puedan verificar la información estrictamente necesaria sobre fallecimientos, conforme al Artículo
+7 16-B de esta Ley. Toda consulta requerirá identificación del funcionario autorizado, referencia al
+8 expediente y finalidad concreta. Queda prohibida la divulgación masiva, el acceso público o la
+9 utilización de los datos para fines ajenos a los autorizados por esta Ley.”
+10 Sección 3.- Se enmienda el Artículo 3-A de la Ley Núm. 24 de 22 de abril de 1931,
+11 según enmendada, para que lea como sigue:
+12 “Artículo 3-A. —
+13 Se faculta al Secretario de Salud a establecer, mediante reglamentación al efecto, las
+14 cantidades a ser pagadas por concepto de cualquier certificado, documento o servicio que
+15 ofrece el Registro Demográfico de Puerto Rico, sus subregistros o registros subalternos;
+16 Disponiéndose, que las cantidades a ser pagadas nunca podrán ser mayor al costo de
+17 expedición del certificado, documento o servicio que se ofrece. Cuando se soliciten copias
+18 múltiples de un mismo certificado o documento, se ofrecerá un descuento por las copias
+19 adicionales en exceso de la primera, a fin de reflejar que el costo de producir dichas copias
+20 adicionales es menor que el de la primera copia.
+21 El Secretario de Salud podrá establecer mediante reglamento tarifas reducidas y exenciones
+22 totales o parciales para la expedición de récords vitales y certificaciones solicitadas por personas de
+
+7
+1 recursos limitados que los necesiten para regularizar el título de su residencia principal, formalizar
+2 una sucesión relacionada con vivienda o acceder a programas públicos de vivienda asequible. A
+3 tales fines, podrá establecer criterios objetivos de elegibilidad y procedimientos simplificados de
+4 acreditación, sin exceder los costos autorizados por esta Ley ni imponer a los solicitantes cargas
+5 documentales desproporcionadas. La implantación de estas tarifas se ajustará a los recursos
+6 disponibles y no autorizará por sí sola la asignación de nuevos fondos públicos.”
+7 Sección 4.- Se añade un nuevo Artículo 16-B a la Ley Núm. 24 de 22 de abril de 1931,
+8 según enmendada, para que lea como sigue:
+9 “Artículo 16-B. — Notificación automática y verificación restringida de fallecimientos para
+10 fines inmobiliarios.
+11 El Registro Demográfico notificará de forma automática y por medios electrónicos al Centro
+12 de Recaudación de Ingresos Municipales toda defunción que se inscriba en dicho Registro, sin
+13 necesidad de solicitud previa. La notificación se efectuará dentro de diez (10) días laborables
+14 siguientes a la inscripción e incluirá el nombre de la persona fallecida, la fecha del fallecimiento y
+15 los datos mínimos necesarios para cotejar su identidad con los registros del CRIM. Recibida la
+16 notificación, el CRIM realizará el cotejo correspondiente y, cuando exista coincidencia confiable
+17 con un titular registrado, iniciará las gestiones administrativas que procedan dentro de sus
+18 facultades legales para actualizar sus registros y atender los asuntos contributivos relacionados
+19 con los inmuebles identificados. El Registro Demográfico notificará también cualquier corrección
+20 o cancelación de la inscripción que afecte la información previamente comunicada.
+21 Además, el Registro Demográfico establecerá un procedimiento electrónico de verificación de
+22 fallecimientos para uso exclusivo del CRIM, los municipios y el Registro de la Propiedad de Puerto
+
+8
+1 Rico, cuando resulte necesario para la identificación de titulares, regularización de títulos
+2 inmobiliarios, sucesiones o procedimientos relativos a inmuebles.
+3 Cada solicitud de verificación identificará la finca o expediente, el fundamento legal de la
+4 gestión, el funcionario solicitante y los datos mínimos necesarios para una comparación confiable.
+5 En respuesta a estas solicitudes, el Registro comunicará únicamente si consta una defunción
+6 correspondiente a la persona consultada y, cuando exista coincidencia suficiente, el nombre y la
+7 fecha del fallecimiento. Si no se logra una coincidencia confiable, indicará que no ha sido posible
+8 verificar el fallecimiento, sin que ello constituya prueba de que la persona vive.
+9 Tanto las notificaciones automáticas como las respuestas a solicitudes de verificación
+10 excluirán la causa de muerte, información médica, números de Seguro Social y datos de terceros
+11 que no resulten indispensables.
+12 El Secretario de Salud establecerá controles de autenticación, registro de notificaciones y
+13 consultas, conservación limitada, corrección de errores y auditoría. La información obtenida no
+14 será de acceso público ni podrá utilizarse para elaborar o divulgar listas de titulares fallecidos,
+15 salvo los registros internos estrictamente necesarios para cumplir los fines autorizados por este
+16 artículo. El acceso quedará limitado a funcionarios designados y el intercambio se realizará
+17 mediante convenios y protocolos de seguridad compatibles con la legislación aplicable. El Registro
+18 atenderá las solicitudes de verificación suficientemente documentadas dentro de diez (10) días
+19 laborables, salvo causa justificada que deberá notificarse al solicitante.”
+20 Sección 5.- Se enmienda el Artículo 31 de la Ley Núm. 24 de 22 de abril de 1931, según
+21 enmendada, para que lea como sigue:
+22 “Artículo 31. — Supervisión a cargo del Secretario de Salud; cambios en registros.
+
+9
+1 …
+2 Transcurridos diez (10) días desde la remisión y notificación al Ministerio Fiscal, sin
+3 que éste haya formulado objeción alguna, el tribunal entenderá y resolverá los méritos
+4 de la petición sin necesidad de celebrar vista o discrecionalmente podrá celebrar vista de
+5 estimarlo procedente y dictará el auto que proceda. El auto en que se autorice el cambio,
+6 adición o modificación de nombre o apellido se inscribirá en el antiguo Registro Civil
+7 mediante anotación extendida al margen de la inscripción de nacimiento del interesado
+8 y al margen de la partida de su matrimonio. El cambio, adición o modificación de nombre
+9 o apellido se verificará en el Registro General Demográfico tachando en el certificado de
+10 nacimiento y en la certificación de la celebración del matrimonio del interesado el nombre
+11 o apellido sustituido y consignando el nuevo nombre o apellido autorizado por el
+12 tribunal. Las tachaduras se harán de modo que siempre pueda leerse el nombre o apellido
+13 suprimido.
+14 No obstante, el Secretario de Salud o el funcionario debidamente autorizado podrá corregir
+15 administrativamente, a solicitud de parte interesada, errores manifiestos de transcripción,
+16 digitalización o carácter meramente material que consten en un récord vital archivado, cuando el
+17 dato correcto surja inequívocamente de documentos auténticos que obren en el expediente original
+18 o se presenten para su cotejo y la corrección no altere la identidad jurídica de la persona, la filiación,
+19 el estado civil ni otra circunstancia sustantiva. La corrección se hará mediante determinación
+20 escrita y fundamentada, se conservará constancia íntegra del asiento original y se notificará al
+21 solicitante. No se utilizará este procedimiento para cambios jurídicos de nombre o apellido,
+22 reconocimiento de filiación, alteraciones del estado civil ni otras modificaciones que requieran
+
+10
+1 resolución judicial. La denegatoria será susceptible de los remedios administrativos y judiciales
+2 aplicables.”
+3 Sección 6.- Se enmienda el Artículo 38 de la Ley Núm. 24 de 22 de abril de 1931, según
+4 enmendada, para que lea como sigue:
+5 “Artículo 38. — Copias certificadas de certificados.
+6 A. …
+7 B. …
+8 C. …
+9 D. …
+10 E. …
+11 F. …
+12 G. …
+13 H. …
+14 I. …
+15 J. Confidencialidad de la información contenida en los certificados Toda la
+16 información contenida en certificados de nacimiento, matrimonio o defunción y todo
+17 documento o constancia inscrita en el Registro Demográfico tendrá carácter confidencial
+18 y no podrá ser entregada a terceros, más allá de las excepciones establecidas en los incisos
+19 A y B de este Artículo y de los procedimientos estrictamente autorizados por el Artículo 16-B y
+20 los incisos K y L de este Artículo. Ninguna información que permita la identificación de
+21 personas individuales podrá ser entregada a terceros más allá de las personas definidas
+
+11
+1 como “partes interesadas” en esta Ley o de los funcionarios expresamente autorizados para las
+2 verificaciones limitadas dispuestas en el Artículo 16-B. El Registro Demográfico podrá
+3 entregar, a petición de parte o por orden de un Tribunal, aquella información estadística
+4 necesaria para la formulación de política pública, así como para mantener
+5 responsablemente informada a la ciudadanía de cualquier evento o tendencia
+6 demográfica o salubrista de interés público. Al hacer entrega de esta información, el
+7 Registro Demográfico velará por mantener la confidencialidad de los nombres, números
+8 de seguro social y cualquier otra información que permita la identificación precisa de
+9 particulares.
+10 K. Expedición y validación digital de certificaciones para trámites sucesorales e inmobiliarios.
+11 A petición de parte interesada, o de su abogado o notario autorizado conforme al Artículo 2 de
+12 esta Ley, el Registro Demográfico expedirá certificaciones y transcripciones electrónicas
+13 autenticadas de nacimiento, matrimonio y defunción para procedimientos sucesorales, escrituras
+14 de transmisión y cierres hipotecarios. Estos documentos tendrán el mismo valor legal y probatorio
+15 que sus equivalentes certificados en papel, y podrán verificarse mediante firma electrónica,
+16 identificador único u otro mecanismo de autenticación segura. Con autorización de la parte
+17 interesada, podrán remitirse directamente al notario interviniente, al tribunal o a la oficina pública
+18 competente. La mera autenticación no autorizará el acceso de terceros a información confidencial.
+19 L. Solicitud y certificación consolidada para trámites sucesorales.
+20 Cuando varios récords vitales sean necesarios para un mismo trámite sucesoral o de
+21 regularización de un título inmobiliario, la parte interesada podrá solicitarlos conjuntamente
+22 mediante una sola gestión y recibir los documentos certificados en un expediente electrónico único.
+
+12
+1 El Registro podrá emitir una certificación consolidada de los eventos que efectivamente consten en
+2 sus archivos, identificando su fuente, sin que ello constituya determinación de herederos,
+3 declaración del estado civil fuera de los hechos inscritos, ni prueba de la inexistencia de otros
+4 eventos no registrados. El acceso a cada récord individual continuará sujeto a los requisitos de
+5 legitimación y confidencialidad dispuestos en esta Ley.
+6 M. Término de expedición.
+7 Toda solicitud completa de las certificaciones comprendidas en los incisos K y L, debidamente
+8 identificada como necesaria para una gestión sucesoral o transacción inmobiliaria, se atenderá
+9 dentro de diez (10) días laborables desde su recibo. Si los datos fueran insuficientes o el récord
+10 requiriera verificación extraordinaria, el Registro informará la deficiencia o causa de demora dentro
+11 de cinco (5) días laborables y comunicará el plazo razonable para completar el trámite.”
+12 Sección 7.- Implantación y reglamentación.
+13 El Departamento de Salud, en coordinación con el Departamento de Justicia, el
+14 Centro de Recaudación de Ingresos Municipales y los municipios, adoptará las medidas
+15 administrativas y los protocolos necesarios para implementar esta Ley. Las medidas
+16 incluirán mecanismos seguros de autenticación y acceso, trazabilidad de consultas,
+17 verificación electrónica de certificaciones, criterios de reducción de tarifas y
+18 procedimientos de rectificación administrativa. El Registro Demográfico deberá habilitar
+19 una vía electrónica segura o, mientras se completa su desarrollo, un procedimiento
+20 electrónico transitorio de solicitudes autenticadas. La reglamentación se adoptará
+21 conforme a las leyes aplicables y no podrá ampliar los usos de información confidencial
+22 permitidos en esta Ley.
+
+13
+1 Sección 8.- Separabilidad.
+2 Si cualquier disposición de esta Ley fuera declarada nula o inconstitucional por un
+3 tribunal con jurisdicción y competencia, tal determinación no afectará las restantes
+4 disposiciones, que permanecerán en pleno vigor.
+5 Sección 9.- Vigencia.
+6 Esta Ley comenzará a regir ciento ochenta (180) días después de su aprobación.

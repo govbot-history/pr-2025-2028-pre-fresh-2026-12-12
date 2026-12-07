@@ -1,0 +1,434 @@
+Title: 
+Official Title: 
+Source: versions - 1er Informe Comisión rendido sin enmiendas
+Media Type: application/pdf
+
+================================================================================
+
+ORIGINAL
+/ttr,
+GOBIERNO DE PUERTO RICO rd4fi:ffis sti,ulo rs
+20 -u Asamblea 4tu Sesi6n
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1506
+INFORME POSITIVO
+(
+de noviembre de 2026
+AL SENADO DE PUERTO RICO:
+La Comisi6n de Seguridad Priblica y Asuntos del Veterano del Senado de puerto
+Rico, previo estudio y consideraci6n del Proyecto del Senado 1506 (P. del S. 1505),
+recomienda a este Alto Cuerpo su aprobaci6n sin enmiendas.
+ALCANCE DE LA MEDIDA
+El P. del S. 1506 propone enmendar la Ley Nrim. 158-2019, segrin enmendada,
+conocida como "Ley de Armas de Puerto Rico de 2020", a los fines de disponer que toda
+licencia de armas v6lida y vigente pueda ser visualizada, accedidi y verificada
+-Gobierno
+electr6nicamente por su titular mediante la plataforma CESCo Digital del de
+Puerto Rico, de manera similar a la licencia de conducir; reconocer la representaci6n
+electr6nica de dicha licencia como evidencia oficial de su existencia y vigencia; disponer
+ia conexi6n entre los sistemas de informaci6n gubernamentales relacionados con las
+licencias de armas y CESCO Digital; establecer mecanismos de autenticaci6n, seguridad
+y confidencialidad y para otros fines relacionados.
+INTRODUCCION
+. srrg", de la Exposici6n de Motivos de ra medida que, ra modernizaci6n de ros
+servici. os ptblicos mediante el uso de herramientas digiiales constituye una politica
+"u
+priblica dirigida a facilitar el acceso a los ciudadanor lo, doc,r*errtos y servicios
+
+)
+gubemamentales, reducir la dependencia de documentos fisicos y promover procesos
+mds eficientes, agiles y seguros.
+El Gobierno de Puerto Rico ya cuenta con plataformas digitales que permiten a los
+ciudadanos acceder a documentos oficiales desde sus dispositivos electr6nicos. Un
+eiemplo de ello es CESCO Digital, plataforma mediante la cual los ciudadanos pueden
+acceder a la representaci6n electr6nica de su licencia de conducir, permitiendo su
+presentaci6n y verificaci6n de manera digital.
+De igual forma, el Gobierno de Puerto Rico ha utilizado mecanismos tecnol6gicos
+para permitir el acceso electr6nico a certificaciones oficiales. Entre estas se encuentra la
+certificaci6n relacionada con la vacunaci6n contra el COVID-19, la cual estuvo disponible
+mediante herramientas digitales para facilitar su presentaci6n y verificaci6n.
+En el caso de las licencias de armas, existe una diferencia fundamental que debe ser
+reconocida por esta Asamblea Legislativa: la presente medida no pretende crear una
+licencia de armas digital.
+La licencia de armas ya es expedida por el Gobiemo de Puerto Rico y su informaci6n
+ya forma parte de los sistemas y regiskos oficiales correspondientes. Por tanto, el objetivo
+de esta legislaci6n es mucho mds sencillo y pr6ctico: permitir que el ciudadano que ya
+posee una licencia de armas viilida y vigente pueda acceder a la informaci6n oficial de su
+licencia mediante CESCo Digital, de la misma manera que actualmente puede acceder a
+su licencia de conducir.
+La integraci6n de esta informaci6n a CESCO Digital no altera los requisitos
+establecidos por la Ley de Armas para la obtenci6n, renovaci6n suspensi6ry revocaci6n o
+cancelaci6n de una licencia. Tampoco crea derechos adicionales para portar armas ni
+modifica las obligaciones que corresponden al titular de una licencia.
+se trata, exclusivamente, de reconocer una realidad tecnol6gica y utilizar las
+herramientas gubernamentales existentes para facilitar el acceso a un documento oficial
+que ya existe.
+La disponibilidad de la licencia de armas mediante CESCo Digital permitiria que el
+ciudadano pueda llevar consigo una representaci6n electr6nici de su licencia sin
+depender exclusivamente de un documento ffsico. Esto resulta particularmente
+importante para ciudadanos que, por razones raborales, profesionalei o personales,
+deben desplazarse frecuentemente o que pueden extraviai, deterioraru olrridr, ,r,
+documentos fisicos.
+Asimismo, la disponibilidad electr6nica facilita la labor de las autoridades, pues
+perrnite establecer mecanismos de verificaci6n que determinen de manera riipida si una
+licencia es v61ida y vigente.
+La medida mantiene, adem6s, ros principios de seguridad y confidencialidad que
+deben regir la informaci6n relacionadi .o., l* licencias de armas. El acceso a la
+
+3
+informaci6n deber6 estar limitado al titular de la licencia y a las autoridades que tengan
+facultad legal para verificarla.
+Segrin ia exposici6n de motivos, no resulta necesario crear una plataforma adicional
+ni duplicar recursos gubernamentales para alcanzar este objetivo. CESCO Digital ya
+constituye una herramienta tecnol6gica mediante la cuai el Gobierno ofrece documentos
+oficiales a sus ciudadanos. Por consiguiente, la soluci6n m6s eficiente consiste en utilizar
+la infraestructura tecnol6gica existente y permitir la interoperabilidad necesaria para
+incorporar la licencia de armas v6lida y vigente.
+ANALISIS Y DISCUSION DE LA MEDIDA
+La Comisi6n de Seguridad Priblica y Asuntos del Veterano, atendiendo su
+responsabilidad y deber ministerial en el estudio y evaluaci6n del P. del S. 1506, solicit6
+memoriales explicativos a las siguientes agencias o entidades: Puerto Rico Innovation
+(y and Technology Service, Policia de Puerto Rico, Oficina de Gerencia y Presupuesto,
+Departamento de Justicia, Asociaci6n de Armeros, CODEPOLA.
+Al momento de la redacci6n de este informe, s6lo contamos con la ponencia escrita
+de la Puerto Rico Innovation and Technology Service (PRITS), a continuaci6n,
+presentamos sus expresiones y comentarios.
+PUERTO RICO TNNOVATTON AND TECHNOLOGY SERVICE (PRITS)
+La Puerto Rico Innovation and Technology Service (PRITS), no favoreci6 la
+aprobaci6n del P del s. 1506. De entrada, PRITS reconoce el inter6s de esta Asamblea
+Legislativa en facilitar e1 acceso de los ciudadanos a sus documentos oficiales. Ahora bien,
+entienden que la incorporaci6n propuesta re(ne servicios de naturaleza distinta y aflade
+a CESCo Digital una carga tecnol6gica, operacional y econ6mica que debe conside.a.s"
+en funci6n de su impacto sobre la plataforma y los servicios que ya ofrece.
+_ cESCo Digital se ha desarrollado para facilitar las transacciones y gestiones
+relacionadas con el DToP, particularmente los servicios al conductor y 1os trinites de
+vefuculos de motor. La licencia de armas, por su parte, responde a un servicio de
+seguridad priblica administrado por 1a policia de puerto Rico. Aunque ambos
+documentos ,puedan presenta.rse en formato digitai, sus prop6sitos, p.o."ro, y
+qec91{1des de operaci6n son distintos. por ello, entiende pRITb que, la disponibilidad
+de CESCo como herramienta deacceso ciudadano no justirica, por si sora, incorpo.u, ,.ru
+funci6n ajena a la naturaleza de ros servicios para ros cuares se ha desarrolado.
+En ese contexto, destacan que ya se ha desarrolado una aplicaci6n para facilitar el
+acceso electr6nico a las Iicencias de armas, cuyo lanzamiento il pribtico estd pr6ximo.
+
+I
+Para su desarrollo se han invertido fondos priblicos, por lo que la necesidad que persigue
+atender esta medida ya estd siendo atendida mediante una herramienta concebida para
+ese Prop6sito. Este esfuerzo y la inversi6n rcalizada deben considerarse al evaluar la
+conveniencia de ordenar que esa misma funcionalidad se incorpore a CESCO Digital.
+Ante esa realidad, entiende PRITS que incorporar esta funcionalidad a CESCO
+Digital, adem6s de apartarse de la naturaleza de los servicios para los cuales se desarroll6
+la plataforma, supondria una duplicaci6n innecesaria de esfuerzos y gastos. Destinar
+fondos adicionales a desarrollar y mantener en CESCO Digital una funcionalidad para la
+cual ya se ha realizado una inversi6n priblica constituiria un uso ineficiente de los
+recursos gubernamentales. Ello tampoco seria c6nsono con el objetivo de evitar la
+duplicaci6n de plataformas, gastos y procesos administrativos que recogen los Articulos
+5 y 8 del propio proyecto. Por tanto, entendemos que lo adecuado es aprovechar la
+aplicaci6n desarrollada y dar continuidad a su lanzamiento al priblico.
+Segrin la Agencia, desde la perspectiva tecnol6gica, la incorporaci6n de la licencia
+de armas ampliaria las funciones y conexiones que CESCO tendria que sostener. Las
+consultas de informaci6n, la autenticaci6n de usuarios y el intercambio de datos con los
+sistemas de la Policia afladirian exigencias de procesamiento, comunicaci6n y monitoreo.
+Esa carga adicional podria incidir en el rendimiento, los tiempos de respuesta y la
+disponibilidad de la plataforma, con posibles efectos sobre ios servicios que actualmente
+utilizan los ciudadanos.
+Seflala PRITS que, de igual forma, las obligaciones continuarian luego de habilitar
+la funcionalidad. Seria necesario mantener las conexiones entre los sistemas, atender
+incidencias, actualizar los componentes tecnol6gicos y realizar pruebas de
+compatibilidad y seguridad. Los cambios futuros en CESCO Digital o en los sistemas de
+licencias de armas tambi6n requeririan trabajos para conservar su funcionamiento
+conjunto. Todo ello supone una responsabilidad permanente de mantenimiento y apoyo
+tdcnico que se sumaria a las tareas de CESCO.
+La Agencia expresa preocupaci6n, adem6s, acerca de la carga econ6mica que esta
+medida afladiria a CESCO Digital. E1 hecho de que la plataforma ya exista no elimina los
+gastos de incorporar Ia licencia de armas ni el mantenimiento que requeriria en adelante.
+El proyecto no identifica fondos para atender esas necesidades, por lo que su
+implantaci6n podria comprometer recursos destinados a sostener y mejorar los servicios
+propios de CESCo. Entendemos que esos recursos deben concentrarse en asegurar el
+buen funcionamiento de la platalorma y la continuidad de los servicios que la ciuiadania
+recibe a trav6s de ella.
+La Agencia expiica que, el Articulo 6, incisos (cc) y (fQ, de la Ley Nnm. 75-2019,
+segtn enmendada, conocida como la "Ley de 1a puerto Rico Innovation and Technology
+service", encomienda a PRITS reducir la redundancia y duplicaci6n de costos y evaluar
+
+)
+los proyectos tecnol6gicos de las agencias. A la luz de esas responsabilidades, entienden
+mds adecuado concentrar los esfuerzos y recursos de CESCO Digital en fortalecer sus
+servicios y asegurar su mantenimiento y continuidad, a la vez que se aprovecha la
+inversi6n realizada en la aplicaci6n desarrollada para las licencias de armas. De esta
+manera, se atiende la necesidad de acceso electr6nico sin afladir a CESCO Digital las
+obligaciones tecnol6gicas y econ6micas que propone esta medida.
+PRITS concluye que, en atenci6n a los fundamentos expuestos, no favorece la
+incorporaci6n de la licencia de armas a CESCO Digital y, respetuosamente, no
+recomienda la aprobaci6n del Proyecto del Senado 1506. La medida afladiria a la
+plataforma un servicio de naturaleza distinta, con exigencias adicionales de capacidad,
+mantenimiento y financiamiento recurrente.
+Asimismo, seflal6 que debe considerarse que ya se han invertido fondos priblicos
+en una aplicaci6n dirigida a atender esta necesidad, pr6xima a lanzarse a la ciudadania.
+Incorporar la misma funcionalidad a CESCO Digital supondria duplicar esfuerzos y
+gastos, en detrimento del uso eficiente de los recursos gubernamentales
+CONSIDERACIONES DE LA COMISION
+La Comisi6n de Seguridad Ptblica y Asuntos del Veterano reconoce y ha
+ponderado detenidamente los planteamientos formulados por la Puerto Rico Innovation
+and Technology Service (PRITS), particularmente aquellos relacionados con los costos de
+implementaci6n y mantenimiento, la posible duplicaci6n de esfuerzos gubernamentales
+y la existencia de una aplicaci6n desarrollada especificamente para facilitar el acceso
+electr6nico a las licencias de armas.
+No obstante, luego de evaluar dichos seflalamientos frente al prop6sito y alcance
+del P. del S. 1506, esta Comisi6n entiende que las objeciones presentadas, aunque merecen
+consideraci6n durante el proceso de implantaci6n, no desvirtfan el m6rito de la politica
+priblica que promueve la medida ni justifican abandonar el objetivo legislativo de facilitar
+al ciudadano un mecanismo adicional, seguro y accesible para consultar y acreditar
+electr6nicamente una licencia de armas v61ida y vigente.
+La comisi6n entiende que la existencia de una herramienta tecnol6gica
+desarrollada especificamente para las licencias de armas no impide que la Asamblea
+Legislativa establezca como politica priblica que dicha informaci6n pueda estar
+disponible mediante CESCo Digital, particularmente cuando la medida procura ampliar
+y facilitar el acceso ciudadano a documentos oficiales utilizando mecanismos
+tecnol6gicos gubernamentales.
+
+6
+Esta determinaci6n resulta, adem6s, c6nsona con la politica ptblica de
+kansformaci6n digital impulsada por la presente Administraci6n, dirigida a utilizar la
+tecnologia para facilitar los tr6mites gubernamentales y promover un Gobierno m6s
+eficiente, accesible y conectado. Bajo ese principio, la Comisi6n entiende que la
+integraci6n ordenada de documentos oficiales a herramientas tecnol6gicas de acceso
+ciudadano constituye una evoluci6n natural de los servicios pdblicos. El P. del S. 1506 se
+inserta precisamente en esa direcci6n disponiendo que una licencia que ya ha sido
+v6lidamente expedida y cuya informaci6n obra en los sistemas oficiales del Gobierno
+pueda ser visualizada y verificada electr6nicamente, sin alterar los requisitos sustantivos
+de la Ley de Armas ni transferir las facultades que corresponden a las agencias
+concernidas.
+En ese balance, la Comisi6n estima que las preocupaciones t6cnicas levantadas por
+PRITS deben atenderse mediante una implantaci6n coordinada que aproveche, en la
+medida posible, la infraestructura tecnol6gica gubernamental existente, preserve los
+estdndares de ciberseguridad y confidencialidad y evite la duplicaci6n innecesaria de
+recursos. La existencia de retos de interoperabilidad, mantenimiento o coordinaci6n
+interagencial no debe impedir que la Asamblea Legislativa establezca una politica
+priblica orientada a ampliar y modernizar el acceso ciudadano a documentos
+gubemamentales oficiales. Por consiguiente, tras ponderar la posici6n de PRITS y los
+objetivos de modernizaci6n, eficiencia y accesibilidad que persigue la medida, esta
+Comisi6n considera que el inter6s priblico que promueve el P. del S. 1506 justifica su
+aprobaci6n y, en consecuencia, recomienda favorablemente la medida.
+IMPACTO FISCAL MUNICIPAL
+En cumplimiento con el Articulo 1.007 de ia Ley Nrim. "107-2020, segln
+enmendada, conocida como "C6digo Municipal de Puerto Rico", la Comisi6n de
+seguridad Prlblica y Asuntos del veterano del senado de Puerto Rico, certifica que el p.
+del s. 1506 no impone una obligaci6n econ6mica en el presupuesto de los gobiernos
+municipales.
+CONCLUSION
+La Comisi6n de seguridad Riblica y Asuntos del Veterano reconoce las
+preocupaciones expresadas por la Puerto Rico Innovation and rechnology service
+respecto de los costos de implementaci6n y mantenimiento, la capacidad operacional de
+cESCo Digital y la posible duplicaci6n de esfuerzos gubernamentales. No obstante,
+entiende que tales seflalamientos corresponden piincipalmente al proceso de
+implantaci6n tecnol6gica de la medida y pueden ser atendidos mediante una
+coordinaci6n adecuada entre las agencias concernidas, el aprovechamiento de la
+
+7
+infraestructura existente y la adopci6n de est6ndares apropiados de interoperabilidad,
+autenticaci6ry ciberseguridad y protecci6n de la informaci6n.
+La Comisi6n determina que el P. del S. 1506 adelanta una politica priblica legitima
+de modernizaci6n gubernamental al facilitar que el titular de una licencia de armas vdlida
+y vigente Pueda acceder a su representaci6n electr6nica mediante una plataforma oficial
+del Gobierno de Puerto Rico. La medida no crea una nueva licencia, no modifica los
+requisitos sustantivos establecidos en la Ley de Armas ni amplia los derechos de los
+tifulares, sino que establece un mecanismo adicional para acceder y verificar
+electr6nicamente informaci6n que ya consta en los registros oficiales.
+POR TODO LO ANTES EXPUESTO, la Comisi6n de Seguridad Priblica y Asuntos
+del Veterano del Senado de Puerto Rico, previo estudio y consideraci6n del Proyecto del
+Senado 1506, recomienda a este Alto Cuerpo su aprobaci6n, sin enmiendas.
+Respetuosame sometido,
+B. Matias Rosario
+Presidente
+Comisi6n de Seguridad Priblica y Asuntos de1 Veterano
+
+GOBIERNO DE PUERTO RICO
+20ma Asamblea 4ta. Sesión
+Legislativa O rdinaria
+SENADO DE PUERTO RICO
+P. del S. 1506
+8 de octubre de 2026
+Presentado por el señor Colon La Santa
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para enmendar la Ley Núm. 168-2019, según enmendada, conocida como “Ley de
+Armas de Puerto Rico de 2020”, a los fines de disponer que toda licencia de armas
+válida y vigente pueda ser visualizada, accedida y verificada electrónicamente por
+su titular mediante la plataforma CESCO Digital del Gobierno de Puerto Rico, de
+manera similar a la licencia de conducir; reconocer la representación electrónica de
+dicha licencia como evidencia oficial de su existencia y vigencia; disponer la
+conexión entre los sistemas de información gubernamentales relacionados con las
+licencias de armas y CESCO Digital; establecer mecanismos de autenticación,
+seguridad y confidencialidad; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La modernización de los servicios públicos mediante el uso de herramientas
+digitales constituye una política pública dirigida a facilitar el acceso a los ciudadanos a
+los documentos y servicios gubernamentales, reducir la dependencia de documentos
+físicos y promover procesos más eficientes, agiles y seguros.
+El Gobierno de Puerto Rico ya cuenta con plataformas digitales que permiten a los
+ciudadanos acceder a documentos oficiales desde sus dispositivos electrónicos. Un
+ejemplo de ello es CESCO Digital, plataforma mediante la cual los ciudadanos pueden
+
+2
+acceder a la representación electrónica de su licencia de conducir, permitiendo su
+presentación y verificación de manera digital.
+De igual forma, el Gobierno de Puerto Rico ha utilizado mecanismos tecnológicos
+para permitir el acceso electrónico a certificaciones oficiales. Entre estas se encuentra la
+certificación relacionada con la vacunación contra el COVID-19, la cual estuvo
+disponible mediante herramientas digitales para facilitar su presentación y verificación.
+En el caso de las licencias de armas, existe una diferencia fundamental que debe
+ser reconocida por esta Asamblea Legislativa: la presente medida no pretende crear una
+licencia de armas digital.
+La licencia de armas ya es expedida por el Gobierno de Puerto Rico y su
+información ya forma parte de los sistemas y registros oficiales correspondientes. Por
+tanto, el objetivo de esta legislación es mucho más sencillo y práctico: permitir que el
+ciudadano que ya posee una licencia de armas válida y vigente pueda acceder a la
+información oficial de su licencia mediante CESCO Digital, de la misma manera que
+actualmente puede acceder a su licencia de conducir.
+La integración de esta información a CESCO Digital no altera los requisitos
+establecidos por la Ley de Armas para la obtención, renovación suspensión, revocación
+o cancelación de una licencia. Tampoco crea derechos adicionales para portar armas ni
+modifica las obligaciones que corresponden al titular de una licencia.
+Se trata, exclusivamente, de reconocer una realidad tecnológica y utilizar las
+herramientas gubernamentales existentes para facilitar el acceso a un documento oficial
+que ya existe.
+La disponibilidad de la licencia de armas mediante CESCO Digital permitiría que
+el ciudadano pueda llevar consigo una representación electrónica de su licencia sin
+depender exclusivamente de un documento físico. Esto resulta particularmente
+importante para ciudadanos que, por razones laborales, profesionales o personales,
+
+3
+deben desplazarse frecuentemente o que pueden extraviar, deteriorar u olvidar sus
+documentos físicos.
+Asimismo, la disponibilidad electrónica facilita la labor de las autoridades, pues
+permite establecer mecanismos de verificación que determinen de manera rápida si una
+licencia es válida y vigente.
+La medida mantiene, además, los principios de seguridad y confidencialidad que
+deben regir la información relacionada con las licencias de armas. El acceso a la
+información deberá estar limitado al titular de la licencia y a las autoridades que tengan
+facultad legal para verificarla.
+La Asamblea legislativa entiende que no resulta necesario crear una plataforma
+adicional ni duplicar recursos gubernamentales para alcanzar este objetivo. CESCO
+Digital ya constituye una herramienta tecnológica mediante la cual el Gobierno ofrece
+documentos oficiales a sus ciudadanos. Por consiguiente, la solución mas eficiente
+consiste en utilizar la infraestructura tecnológica existente y permitir la
+interoperabilidad necesaria para incorporar la licencia de armas válida y vigente.
+Esta legislación representa, por tanto, un paso adicional en la digitalización de los
+servicios públicos y en la eliminación de trámites y documentos físicos innecesarios,
+manteniendo intactos los requisitos de seguridad pública establecidos por la Ley de
+Armas.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Licencia de Armas Digital.
+2 Se reconoce como representación electrónica de una licencia de armas aquella
+3 información oficial correspondiente a una licencia de armas válida y vigente que se
+4 encuentre registrada en los sistemas oficiales del Gobierno de Puerto Rico y que
+5 pueda ser visualizada por su titular mediante la plataforma CESCO Digital.
+
+4
+1 La representación electrónica de la licencia de armas no constituirá una nueva
+2 licencia ni requerirá la expedición de un documento adicional. La misma será una
+3 representación digital de la licencia que ya ha sido válidamente expedida por la
+4 autoridad competente.
+5 Artículo 2.- Integración de la Licencia de Armas a CECSCO Digital.
+6 La Policía de Puerto Rico, en coordinación con el Departamento de
+7 Transportación y Obras Públicas y la Puerto Rico Innovation and Technology Service
+8 (PRITS), establecerá los mecanismos tecnológicos necesarios para que las personas
+9 que posean una licencia mediante la plataforma CESCO Digital.
+10 PRITS tendrá a su cargo la coordinación tecnológica y de interoperabilidad
+11 necesaria para facilitar la integración de los sistemas de información de las agencias
+12 concernidas con CESCO Digital, conforme a las políticas, estándares, protocolos de
+13 seguridad y arquitectura tecnológica del Gobierno de Puerto Rico.
+14 Artículo 3.- Responsabilidades de las agencias.
+15 La Policía de Puerto Rico, será responsable de la integridad, exactitud,
+16 actualización y validez de la información relacionada con las licencias de armas que
+17 obre en los sistemas oficiales bajo su custodia.
+18 El Departamento de Transportación y Obras Publicas será responsable de
+19 facilitar la incorporación y disponibilidad de dicha información dentro de CESCO
+20 Digital, conforme a las capacidades y requerimientos técnicos de la plataforma.
+21 La Puerto Rico Innovation and Technology Service (PRITS) será responsable
+22 de coordinar la interoperabilidad entre los sistemas de información de las agencias
+
+5
+1 concernidas, establecer o validar los estándares tecnológicos aplicables y asistir en la
+2 implementación de los mecanismos necesarios para la comunicación segura de datos
+3 entre dichos sistemas.
+4 Ninguna de las disposiciones de este Artículo transferirá a PRITS la facultad
+5 de expedir, renovar, suspender, revocar, cancelar o adjudicar una licencia de armas.
+6 Dichas facultades permanecerán en las agencias que actualmente las ostentan
+7 conforme a la legislación aplicable.
+8 Artículo 4.- Interoperabilidad y actualización de información.
+9 Las agencias concernidas, con el apoyo técnico de PRITS, establecerán los
+10 mecanismos de interoperabilidad necesarios para que la información oficial sobre las
+11 licencias de armas pueda ser consultada de manera segura mediante CESCO Digital.
+12 La información disponible deberá mantenerse sincronizada, de manera que
+13 cualquier cambio en el estado de una licencia, incluyendo su expedición, renovación,
+14 vencimiento, suspensión, revocación o cancelación, pueda reflejarse oportunamente
+15 en la representación electrónica disponible al ciudadano.
+16 PRITS podrá establecer los estándares técnicos, protocolos de intercambio de
+17 información, mecanismos de autenticación y controles de seguridad necesarios para
+18 garantizar la integridad, confidencialidad y disponibilidad de la información.
+19 Artículo 5.- Uso de infraestructura tecnológica existente.
+20 La implementación de esta Ley deberá procurar el aprovechamiento de las
+21 plataformas, sistemas, infraestructura tecnológica y mecanismos de
+
+6
+1 interoperabilidad existentes en el Gobierno de Puerto Rico, incluyendo CESCO
+2 Digital y aquellas herramientas administradas o coordinadas por PRITS.
+3 Las agencias concernidas evitaran, en la medida posible, la creación de
+4 sistemas tecnológicos duplicados cuando las funcionalidades requeridas puedan ser
+5 provistas mediante infraestructura gubernamental existente.
+6 Artículo 6 – Seguridad y Protección de la Información.
+7 PRITS, en coordinación con las agencias concernidas, establecerá los
+8 parámetros tecnológicos y de seguridad necesarios para proteger la información
+9 relacionada con las licencias de armas contra acceso no autorizado, alteración,
+10 divulgación o utilización indebida.
+11 El acceso a la información deberá cumplir con las leyes, reglamentos, políticas
+12 y estándares de seguridad de información aplicables al Gobierno de Puerto Rico.
+13 Artículo 7.- Seguridad y confidencialidad.
+14 El acceso a la representación electrónica de la licencia de armas estará sujeto a
+15 mecanismos de autenticación y seguridad adecuados para verificar la identidad del
+16 titular y evitar al acceso no autorizado.
+17 La información relacionada con las licencias de armas continuara sujeta a las
+18 disposiciones de confidencialidad, seguridad y protección de información
+19 establecidas por las leyes y reglamentos aplicables.
+20 Nada de lo dispuesto en esta Ley autoriza la divulgación pública de
+21 información confidencial relacionada con el titular de una licencia de armas.
+22 Artículo 8.- Interoperabilidad o conexión de información.
+
+7
+1 La Policía de Puerto Rico y el Departamento de Trasportación y Obras
+2 Publicas establecerán los mecanismos de interoperabilidad o conexión de
+3 información necesarios para permitir la comunicación segura entre los sistemas
+4 oficiales que contienen la información de las licencias de armas y la plataforma
+5 CESCO Digital.
+6 Las agencias podrán utilizar sistemas, infraestructura, recursos tecnológicos
+7 existentes, procurando evitar la duplicación innecesaria de plataformas, gastos y
+8 procesos administrativos.
+9 Artículo 9.- No creación de una nueva licencia.
+10 Se establece expresamente que esta Ley no crea una nueva categoría de
+11 licencia de armas ni modifica los requisitos sustantivos establecidos en la Ley Num.
+12 168-2019, según enmendada.
+13 La licencia de armas que se visualice mediante CESCO Digital será la misma
+14 licencia previamente expedida por la autoridad competente y que consta en los
+15 registros oficiales del Gobierno de Puerto Rico.
+16 Artículo 10.- Reglamentación y procedimientos.
+17 La Policía de Puerto Rico y el Departamento de Transportación y Obras
+18 Publicas podrán adoptar los procedimientos administrativos y técnicos necesarios
+19 para implementar las disposiciones de esta Ley.
+20 Los procedimientos deberán procurar que la funcionalidad aquí establecida
+21 sea incorporada a CESCO Digital utilizando, en la medida posible, la infraestructura
+22 tecnológica existente.
+
+8
+1 Artículo 11. – Cumplimiento.
+2 Las agencias concernidas deberán realizar las gestiones necesarias para que la
+3 funcionalidad dispuesta en esta Ley esté disponible en CESCO Digital dentro de un
+4 término no mayor de ciento ochenta (180) días contados a partir de su aprobación.
+5 Artículo 12. – Separabilidad.
+6 Si cualquier disposición de esta Ley fuere declarada nula o inconstitucional
+7 por un tribunal con jurisdicción competente, dicha determinación no afectará las
+8 demás disposiciones de la Ley.
+9 Artículo 13. – Vigencia
+10 Esta Ley comenzará a regir inmediatamente después de su aprobación.

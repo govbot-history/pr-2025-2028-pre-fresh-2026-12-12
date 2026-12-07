@@ -1,0 +1,975 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(15 DE OCTUBRE DE 2026)
+A-128
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1403
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago; la señora Jiménez Santoni; los
+señores Matías Rosario, Morales Rodríguez; la señora Barlucea Rodríguez; los señores Colón
+La Santa, González López; las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto; el señor
+Reyes Berríos; la señora Román Rodríguez; los señores Rosa Ramos, Sánchez Álvarez, Santos
+Ortiz; las señoras Soto Aguilú, Soto Tolentino; y el señor Toledo López
+Referido a la Comisión de Vivienda y Bienestar Social
+LEY
+Para enmendar la Ley Núm. 97 de 10 de Junio de 1972, según enmendada, conocida
+como “Ley Orgánica del Departamento de la Vivienda”; a los fines de añadirle un
+nuevo Artículo 4–D; establecer el Programa de Desarrollo, Mejoras de Vivienda,
+Administración de Terrenos de Vivienda y Títulos de Propiedad; establecer las
+facultades y deberes sobre los terrenos del Departamento de la Vivienda; agilizar
+los procesos de usufructo, arrendamiento y otorgación de títulos; realizar
+enmiendas técnicas; derogar la Ley 35 de 14 de junio de 1969, según enmendada;
+derogar Ley Núm. 132 de 1 de julio de 1975, según enmendada; derogar la Ley 286
+de 21 de agosto de 1999; derogar los Artículos 73-A, 73-A-1, 74, 75, 76, 76-A, 76-B, 76-
+C, 76-D, 77, 78 y 79 y se reenumeran los actuales Artículos 79-A a 80-B como 73 a 73-
+N y los Artículos 81 a 89 como 74 a 82, respectivamente de la Ley Núm. 26 de 12 de
+abril de 1941; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La política pública de vivienda en Puerto Rico ha sido importante para fomentar la
+estabilidad familiar, el bienestar social y el desarrollo ordenado de nuestras
+comunidades. A tales efectos, existen diversas leyes dirigidas a facilitar el acceso de las
+familias de recursos limitados a un terreno o parcela propia. Entre estas se destacan la
+
+2
+Ley Núm. 35 de 14 de junio de 1969, relacionada con la venta de parcelas a
+usufructuarios u ocupantes; la Ley Núm. 132 de 1 de julio de 1975, conocida como la
+Ley de Viviendas Enclavadas en Terrenos Ajenos; y la Ley Núm. 286 de 21 de agosto de
+1999, la cual atiende el traspaso o arrendamiento de solares y la concesión de títulos de
+propiedad. De igual modo, la Ley Núm. 26 de 12 de abril de 1941, denominada como la
+“Ley de Tierras de Puerto Rico”, ha servido de marco para la cesión de terrenos en
+usufructo y la creación de comunidades.
+No obstante, con el pasar del tiempo ha surgido la necesidad de revisar y
+reestructurar dichos estatutos para armonizarlos con el marco institucional vigente y los
+criterios socioeconómicos actuales. Parte de estas leyes contiene procedimientos
+fragmentados, estructuras administrativas inexistentes, requisitos económicos obsoletos
+o referencias a entidades que han sido eliminadas o fusionadas con otras agencias, como
+ocurrió con la antigua Administración de Desarrollo y Mejoras de Vivienda, traspasada
+al Departamento de la Vivienda mediante el Boletín Administrativo OE-2006-03.
+Asimismo, figuras como el Banco de la Vivienda ya fueron sustituidas, mediante
+legislación posterior, por la Autoridad para el Financiamiento de la Vivienda de Puerto
+Rico, lo que hace necesario corregir y actualizar dichas referencias.
+De igual manera, el Departamento de la Vivienda atiende hoy, mediante su
+Secretaría Auxiliar de Gerencia y Desarrollo de Proyectos de Vivienda, más de 1,000
+comunidades y alrededor de 400,000 familias, las cuales utilizan sus servicios y
+programas. La Ley Núm. 132 supra, por ejemplo, dispone un límite anual de ingresos de
+$21,100 para familias elegibles, cifra que no guarda relación con la realidad económica
+actual, con las guías del Departamento de Vivienda Federal (HUD) ni con la política
+pública del Gobierno de Puerto Rico vinculada al salario mínimo, la cual alcanza los
+$10.50 por hora conforme a la Ley Núm. 47-2021. Mantener límites de ingresos no
+actualizados provoca exclusiones injustificadas y limita el acceso de familias necesitadas
+a programas que, por intención legislativa, les corresponden.
+
+3
+De igual manera, se han identificado situaciones en las que solares originalmente
+reservados para fines de vivienda han perdido su utilidad por factores naturales,
+riesgos ambientales o incumplimiento de obligaciones por parte de beneficiarios
+anteriores. La falta de procedimientos uniformes para la rehabilitación de estos predios,
+conforme a los requerimientos de la Ley de Procedimiento Administrativo Uniforme,
+retrasa soluciones en comunidades donde existe necesidad apremiante de vivienda y
+genera incertidumbre sobre la titularidad de los terrenos.
+La falta de uniformidad regulatoria también afecta la capacidad del Departamento
+para manejar oportunamente situaciones relacionadas con abandono de propiedades o
+fragmentación de solares que impiden o dificultan su aprovechamiento para vivienda.
+Por lo anterior, resulta necesario consolidar en un solo marco legal las facultades,
+responsabilidades y programas relacionados con la administración de terrenos de
+vivienda y procesos de titularidad. La Ley Orgánica del Departamento de la Vivienda,
+Ley Núm. 97 de 10 de junio de 1972, según enmendada, debe convertirse en el estatuto
+rector que agrupe y armonice todos estos esfuerzos. Para lograrlo, la presente medida
+crea un nuevo Artículo 4-D que establece el Programa de Desarrollo, Mejoras de
+Vivienda, Administración de Terrenos de Vivienda y Títulos de Propiedad, a través del
+cual se agilizarán los procesos, se garantizará el cumplimiento de la planificación
+vigente y se protegerá el patrimonio inmobiliario público.
+Asimismo, corresponde derogar y sustituir las disposiciones que han sido
+superadas por nuestra realidad actual. Con esta Ley se deroga la Ley Núm. 35 de 14 de
+junio de 1969, según enmendada, la Ley Núm. 132 de 1 de julio de 1975, según
+enmendada, la Ley Núm. 286-1999, y varias secciones de la Ley Núm. 26 de 12 de abril
+de 1941, según enmendada, cuyos principios y objetivos quedarán debidamente
+recogidos y modernizados conforme a la visión integrada del Departamento de la
+Vivienda. Ello permitirá un sistema más organizado, claro, ágil y accesible para las
+familias puertorriqueñas, al tiempo que mejorará la gestión gubernamental y reforzará
+la función social asociada al derecho a la vivienda.
+
+4
+Esta Administración reafirma su compromiso con el desarrollo urbano
+responsable, la protección de las comunidades vulnerables y la buena administración de
+los recursos públicos. La aprobación de esta Ley fortalecerá la gestión de vivienda en
+Puerto Rico, creará uniformidad en los procesos legales y administrativos, y asegurará
+que la política pública responda a las realidades de nuestra gente.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añade un Artículo 4-D a la Ley Núm. 97 de 10 de junio de 1972,
+2 según enmendada, para que lea como sigue:
+3 “Artículo 4-D.—Programa de Desarrollo, Mejoras de Vivienda,
+4 Administración de Terrenos de Vivienda y Títulos de Propiedad.
+5 a. Creación del Programa, facultades y responsabilidades:
+6 i. Por la presente se establece la responsabilidad del
+7 Departamento de la Vivienda de llevar a cabo y desarrollar
+8 los programas de desarrollo y construcción de viviendas para
+9 comunidades rurales, en cuanto a terrenos que adquirió el
+10 Departamento mediante la Ley Núm. 26 de 12 de abril de 1941,
+11 según enmendada, conocida como “Ley de Tierras de Puerto
+12 Rico”.
+13 ii. Será responsabilidad del Secretario(a) tomar las medidas
+14 administrativas y programáticas para cumplir con estas
+15 disposiciones, lo cual podrá ser delegado por el propio Secretario(a)
+16 en otro funcionario del Departamento de la Vivienda.
+
+5
+1 iii. Se autoriza al Secretario(a) a conceder título de propiedad sobre los
+2 terrenos que le sean transferidos por entidades gubernamentales,
+3 sobre los terrenos pertenecientes o que en el futuro adquieran para
+4 los fines de esta ley el Departamento de la Vivienda y sus organismos
+5 adscritos a los ocupantes o usufructuarios, que tengan constituida en
+6 estos su vivienda, sujeto al cumplimiento de los requisitos
+7 establecidos en esta Ley y su reglamentación.
+8 iv. Se autoriza al Secretario(a) a establecer, mediante reglamento,
+9 procedimientos para disponer de aquellos solares o parcelas que por
+10 razón de alguna ley o reglamento se encuentren gravados, o
+11 afectados de tal manera que se impida, restrinja o imposibilite la
+12 disposición o uso adecuado de los mismos en favor de los
+13 beneficiarios de los programas de interés social que el Departamento
+14 administra. El reglamento establecerá los criterios y procedimientos
+15 aplicables para determinar la procedencia de dicha disposición y
+16 deberá considerar, entre otros factores, la naturaleza y alcance del
+17 gravamen o afectación, la viabilidad del uso del terreno para fines de
+18 vivienda, las condiciones físicas y ambientales del predio, la
+19 planificación aplicable, la existencia de derechos de terceros y las
+20 alternativas razonables disponibles para conservar el terreno para los
+21 fines de esta Ley. Toda determinación deberá constar por escrito y
+22 estar debidamente fundamentada.
+
+6
+1 v. Se faculta al Secretario(a) a administrar el programa de venta de los
+2 solares a que se refiere esta ley a través de los organismos adecuados
+3 del Departamento de la Vivienda.
+4 vi. Se autoriza al Secretario(a) a ceder en arrendamiento, mediante
+5 contrato debidamente otorgado, y discrecionalmente velando
+6 por los mejores intereses del Estado, los solares a los ocupantes
+7 que no puedan, o no deseen comprarlos, utilizando para ello el
+8 procedimiento reglamentario que se adopte a tales efectos.
+9 vii. El Secretario(a) no podrá ceder el título de propiedad sobre terrenos
+10 públicos a más de una familia que ocupe más de una vivienda en los
+11 mismos.
+12 viii. En el caso de los terrenos cubiertos bajo estas disposiciones, que
+13 hayan perdido su utilidad según los propósitos de esta Ley,
+14 impidiendo su utilización para los fines de esta, ya sea por causas
+15 naturales o actos de los ocupantes, el Secretario(a) de la Vivienda
+16 podrá disponer de dichos terrenos, previa determinación escrita y
+17 fundamentada de que el terreno no resulta razonablemente apto para
+18 los propósitos de esta Ley. Para dicha determinación, el Secretario(a)
+19 considerará, entre otros factores, las condiciones físicas o ambientales
+20 del predio, la existencia de riesgos para la seguridad, las limitaciones
+21 legales o de planificación aplicables, los actos u omisiones de los
+22 ocupantes, la viabilidad de su rehabilitación y la existencia de usos
+
+7
+1 públicos alternos compatibles con la política pública de vivienda. La
+2 disposición del terreno deberá realizarse conforme al procedimiento
+3 establecido por reglamento y velando por los mejores intereses del
+4 pueblo de Puerto Rico.
+5 ix. Se procurará resolver el problema de titularidad a favor del
+6 poseedor u ocupante que cumpla con los requisitos de esta Ley. La
+7 mera ocupación no conferirá, por sí sola, derecho al título de
+8 propiedad. En caso de reclamaciones sobre un mismo predio, el
+9 Secretario(a) resolverá conforme a las disposiciones de esta Ley y
+10 demás leyes aplicables, sin menoscabar derechos de terceros.
+11 x. Será responsabilidad del Secretario(a) establecer un registro digital
+12 unificado, que incluya la información que recopilen las oficinas
+13 regionales, la información que recopilan los diferentes programas y la
+14 información sobre los beneficiarios.
+15 xi. Será responsabilidad del Secretario(a), desarrollar un inventario
+16 digital actualizado, que incluya las propiedades del Departamento y
+17 sus entidades adscritas.
+18 xii. Se establece que todas propiedades objeto de esta Ley, pertenecen al
+19 Departamento de la Vivienda, y el Secretario(a) podrá realizar
+20 transferencias internas, mediante Orden Administrativa.
+21 b. Definiciones:
+
+8
+1 i. Familia — Tendrá el mismo significado dispuesto para este
+2 concepto en las normas aplicables al Programa de Vivienda
+3 Pública del Departamento de la Vivienda, e incluirá tanto
+4 personas solas elegibles bajo dicho programa como grupos
+5 familiares.
+6 ii. Familia de escasos recursos económicos — Significa toda familia
+7 compuesta de padres e hijos cuyo ingreso bruto ajustado no
+8 exceda de la cantidad que determine el Secretario(a) de la
+9 Vivienda mediante orden administrativa. Esta suma incluirá el
+10 ingreso tanto del jefe de familia como de su cónyuge. El
+11 Secretario(a) de la Vivienda, tendrá la facultad de evaluar, y
+12 cambiar la cuantía del ingreso bruto ajustado, mediante orden
+13 administrativa, cuando lo estime necesario tomando en
+14 consideración las guías de ingresos aplicables a los programas
+15 de vivienda, la composición del núcleo familiar y las
+16 condiciones económicas prevalecientes en Puerto Rico.
+17 No se considerarán ingresos las ayudas provenientes de becas
+18 de estudio; las compensaciones o pagos globales a veteranos; las
+19 adjudicaciones judiciales o administrativas o transacciones
+20 extrajudiciales; así como la asistencia federal recibida por
+21 concepto del Programa de Asistencia Nutricional, Seguro Social,
+22 beneficios de retiro o incapacidad.
+
+9
+1 Para el cómputo del ingreso bruto ajustado, se deducirán del
+2 ingreso bruto anual aquellos créditos que el Secretario(a) de la
+3 Vivienda establezca mediante reglamento.
+4 iii. Familia monoparental: es aquella formada por un solo progenitor
+5 (madre o padre) y sus hijos, quienes dependen económicamente
+6 y conviven con esa figura parental, debido a circunstancias
+7 como divorcio, separación, viudez, o elección personal,
+8 adopción, entre otros.
+9 iv. Ocupante — Es la familia que entró en posesión, en o antes del
+10 31 de diciembre de 2002, de un solar o parte de este,
+11 perteneciente al Departamento de la Vivienda o a una agencia o
+12 instrumentalidad pública y susceptible de ser transferido al
+13 Departamento conforme a esta Ley, con o sin autorización, y
+14 cuya posesión se ha permitido por tolerancia del titular del
+15 terreno.
+16 Se considerará igualmente ocupante aquella familia que, con
+17 posterioridad al 31 de diciembre de 2002, haya adquirido
+18 mediante transferencia, herencia, donación, permuta, cesión o
+19 compraventa, la vivienda o estructura enclavada en el solar de
+20 quien la poseía en o antes de dicha fecha.
+
+10
+1 La mera residencia en una vivienda mediante contrato de
+2 arrendamiento no conferirá la condición de ocupante para fines
+3 de la concesión de un título de propiedad.
+4 No será ocupante una familia que disfrute o se haya beneficiado
+5 de la adquisición de un solar o terreno bajo alguno de los
+6 programas del Departamento de la Vivienda o de sus
+7 organismos adscritos.
+8 v. Precio — Cantidad determinada conforme a esta Ley, la cual
+9 toma en consideración la tasación básica del solar y los ingresos
+10 devengados por su ocupante. El precio podrá fluctuar desde un
+11 dólar ($1) por solar hasta el total de la tasación básica.
+12 vi. Tasación básica — Valoración del solar realizada por peritos,
+13 tomando en consideración el efecto que en dicho valor tiene el
+14 hecho de que el terreno se encuentre ocupado, así como las
+15 circunstancias particulares del área, forma y tamaño del solar.
+16 vii. Terrenos, parcelas o solares — La finca donde se encuentra
+17 enclavada la vivienda, lotificada de conformidad con los
+18 términos de esta Ley.
+19 viii. Usufructo - Es un derecho real que recae sobre un bien
+20 perteneciente al Departamento de la Vivienda, mediante el cual
+21 se faculta a una persona (usufructuario) a usar y disfrutar
+22 temporalmente dicho bien, con la obligación de conservar su
+
+11
+1 forma, sustancia y destino. Este derecho no confiere facultades
+2 de enajenar ni gravar el bien, ni permite modificaciones que
+3 alteren su naturaleza. Además, el derecho de usufructo no
+4 podrá cederse ni transferirse a terceros, salvo en los casos
+5 expresamente autorizados por esta Ley y previa autorización
+6 escrita del Secretario(a) de la Vivienda.
+7 ix. Usufructuario — Persona a quien se le otorga un contrato de
+8 usufructo sobre un solar o vivienda, según lo dispuesto por esta
+9 Ley.
+10 x. Vivienda — Estructura capaz de albergar seres humanos
+11 dedicada al uso residencial de una familia.
+12 c. Transferencia de terrenos públicos:
+13 Se ordena a la Autoridad de Tierras, a la Administración de Terrenos,
+14 al Departamento de Transportación y Obras Públicas (DTOP), a la
+15 Compañía de Fomento Industrial, a la Administración de Servicios
+16 Generales y a cualquier otra instrumentalidad pública a transferir al
+17 Departamento de la Vivienda, libre de costo, el título de propiedad de
+18 los predios de terrenos públicos en los cuales se halle enclavada una
+19 vivienda. La transferencia de los terrenos al Departamento de la
+20 Vivienda por las agencias u organismos a que se refiere será
+21 totalmente gratuita y podrá realizarse por certificación. Previo a la
+22 transferencia, la agencia o instrumentalidad titular y el Departamento
+
+12
+1 de la Vivienda deberán certificar la titularidad del predio, las
+2 circunstancias de la ocupación, la viabilidad de su uso para fines de
+3 vivienda y que el terreno no esté destinado a un uso público
+4 incompatible. La mera ocupación del terreno no conferirá, por sí sola,
+5 derecho a su transferencia ni a la concesión de título de propiedad.
+6 d. Materiales de Construcción, Edificios Comunales y otros Servicios
+7 Públicos:
+8 El Departamento de la Vivienda podrá proveer a los
+9 usufructuarios de las comunidades establecidas bajo esta Ley, de las
+10 fincas individuales establecidas bajo la Ley Núm. 26 de 12 de abril de
+11 1941, según enmendada, de los solares de las urbanizaciones con
+12 facilidades mínimas, y en otros lugares de la zona rural, materiales de
+13 construcción al costo o a un valor de menos del costo y bajo las
+14 condiciones de pago que señale el Departamento , así como la
+15 supervisión técnica necesaria para que dichos usufructuarios
+16 construyan sus hogares con los referidos materiales, sujeto a la
+17 disponibilidad de fondos y a las condiciones aplicables a la fuente de
+18 financiamiento. El Departamento podrá invertir dinero en establecer,
+19 en las comunidades que le fueron transferidas bajo la Ley Núm. 26 de
+20 12 de abril de 1941, las fincas, las urbanizaciones con facilidades
+21 mínimas y en otros lugares de la zona rural, edificios comunales y
+22 asimismo podrá invertir dinero para proveer y cooperar con otras
+
+13
+1 agencias, instrumentalidades del gobierno y municipios, para que se
+2 provea a estas comunidades o a las fincas individuales, a las
+3 urbanizaciones con facilidades mínimas o en otros lugares de la zona
+4 rural, de aquellos otros servicios públicos que el Departamento
+5 estime conveniente. El Secretario(a) establecerá mediante reglamento
+6 los criterios y condiciones aplicables a la concesión de estos beneficios
+7 y a la colaboración con otras entidades gubernamentales.
+8 e. Tierras para Hogares:
+9 Para promover el bienestar, la libertad económica y la justicia social de
+10 las personas y familias con necesidad de vivienda, el Departamento
+11 promoverá el acceso a terrenos adecuados para levantar y establecer
+12 permanentemente sus hogares, sujeto a los requisitos de esta Ley, la
+13 disponibilidad de terrenos y recursos y la planificación aplicable.
+14 El Departamento de la Vivienda llevará a cabo investigaciones de los
+15 sitios más adecuados que estén localizados a lo largo o cerca de las
+16 carreteras estatales o de los caminos municipales que hayan sido
+17 construidos para el tránsito, o en sitios cercanos a núcleos de
+18 población, a segundas unidades rurales y/o centros médicos. El objeto
+19 de estas investigaciones será determinar los sitios donde puedan
+20 repartirse parcelas de no menos de un cuadro ni más de tres cuerdas
+21 de terreno a familias, según se define este término en esta Ley, que
+22 deseen poseer tales parcelas para el establecimiento de sus hogares.
+
+14
+1 Dichos terrenos serán adquiridos por el Departamento de Vivienda
+2 mediante procedimiento de expropiación forzosa o mediante
+3 negociación directa con sus dueños.
+4 f. Arrendamientos y Solares para Propósitos Varios:
+5 i. El Departamento de la Vivienda señalará vías de paso o de
+6 tránsito y separará solares para ser arrendados a comerciantes y
+7 a establecimientos industriales en los cuales puedan trabajar los
+8 beneficiarios de esta Ley o para ser cedidos al Gobierno Estatal;
+9 o al Gobierno Federal; o a los Gobiernos Municipales, para
+10 dispensarios médicos, puestos de policía, escuelas, centros de
+11 recreo, o para cualquier otro fin que el Departamento considere
+12 conveniente para los ocupantes de los predios mencionados en
+13 la sección anterior, o que sea para el beneficio social de los
+14 mismos.
+15 ii. El Departamento de la Vivienda podrá separar en las
+16 comunidades que establezca, solares cuya cabida no sea menor
+17 de trescientos cincuenta metros cuadrados, según las realidades
+18 de cada comunidad, para arrendarse con arreglo a términos y
+19 condiciones que al efecto determinare, a iglesias, ministros de la
+20 religión, establecimientos de cooperativas de consumo y
+21 producción, empleados públicos de cualquiera de las tres ramas
+22 de Gobierno incluyendo instrumentalidades, corporaciones
+
+15
+1 públicas y municipios, y a cualesquiera otras organizaciones
+2 educativas, sociales, religiosas, cívicas o caritativas, de fines no
+3 pecuniarios siempre y cuando que a ella pertenezcan y/o que
+4 con ella se beneficien los residentes de la comunidad.
+5 iii. En el caso de aquellos empleados públicos cuyo ingreso
+6 mensual no exceda lo establecido, mediante disposición
+7 administrativa por el Secretario(a) de Vivienda, y que reúnan
+8 los requisitos para ser usufructuarios, según lo establecido en
+9 esta Ley, podrá concedérseles el solar en usufructo.
+10 iv. El Departamento de la Vivienda no podrá dar en
+11 arrendamiento, más de un solar, ni venderles más de un solar, a
+12 cada una de las mencionadas organizaciones educativas,
+13 sociales, religiosas, cívicas o caritativas. En ningún caso se
+14 cederán o arrendarán solares en sitios diferenciados o
+15 privilegiados de tales comunidades rurales. Además, en los
+16 contratos de arrendamientos de dichos solares, deberá
+17 estipularse específicamente que los mismos no podrán ser
+18 subarrendados, excepto con la previa aprobación del
+19 Secretario(a) de la Vivienda, persona en que el Secretario(a)
+20 delegue esa función, y siempre y cuando dichos
+21 subarrendamientos sean para los mismos fines que el
+22 arrendamiento original.
+
+16
+1 v. El Departamento de la Vivienda podrá separar en las
+2 comunidades rurales que establezca esta Ley, un solar para
+3 arrendarse con arreglo a términos y condiciones que a tal efecto
+4 determine para facilidades para el uso común de organizaciones
+5 obreras. La cabida del solar no podrá ser menor de trescientos
+6 cincuenta metros, según las realidades de cada comunidad.
+7 vi. Se faculta al Secretario(a) de la Vivienda para vender dichos
+8 solares y/o parcelas a las personas o entidades a las cuales
+9 fueron arrendadas, conforme a lo dispuesto anteriormente. La
+10 determinación del precio y de las condiciones mediante las
+11 cuales se venderán los solares y/o parcelas arrendadas se hará
+12 tomando en consideración el uso al cual esté destinado el solar o
+13 parcela, su valor en el mercado determinado mediante tasación
+14 pericial y cualesquiera otros factores que el Secretario(a)
+15 establezca mediante reglamento.
+16 vii. Todos los gastos de otorgamiento de escritura que surjan como
+17 consecuencia de las ventas de solares y/o parcelas que se
+18 autorizan en este artículo, serán por cuenta exclusiva del
+19 comprador.
+20 viii. El Secretario(a) de la Vivienda no venderá más de una parcela a
+21 un mismo usufructuario u ocupante. En aquellos casos en que la
+22 Autoridad para el Financiamiento de la Vivienda haya
+
+17
+1 concedido un préstamo garantizado con el usufructo y con la
+2 edificación que en dicha parcela se hubiese construido, la
+3 hipoteca se extenderá automáticamente al pleno dominio de la
+4 parcela en cuestión, tal como si así se hubiere otorgado
+5 originalmente.
+6 g. Cesión Gratuita de Terreno en Usufructo:
+7 En las comunidades a establecerse, el Departamento de la Vivienda
+8 cederá en usufructo gratuitamente a las familias y personas que
+9 cualifiquen, una parcela de terreno de un área no menor de trescientos
+10 cincuenta metros cuadrados de acuerdo con la parcelación y
+11 segregación de los terrenos que el Departamento de la Vivienda haya
+12 determinado conveniente efectuar para llevar a cabo los fines de la ley.
+13 No obstante, que en aquellas fincas dedicadas o a dedicarse a los
+14 propósitos de esta Ley, pero que estén localizadas adyacentes a áreas
+15 urbanas, que estén radicadas en zonas donde el alto costo del terreno
+16 y/o la densidad de la población, o la topografía lo justifiquen, el
+17 Departamento de la Vivienda podrá, sin tener que contar con la
+18 aprobación de la Oficina de Gerencia de Permisos, establecer parcelas
+19 de un área menor de un cuarto de cuerda, o efectuar nuevos diseños o
+20 subdivisiones en aquellas comunidades ya establecidas en que esté
+21 presente cualquiera de los tres factores ya mencionados. A la familia o
+22 persona, que hubiere recibido una parcela en usufructo se le otorgará
+
+18
+1 un contrato de usufructo que preparará al efecto el Departamento de la
+2 Vivienda, el cual tendrá fuerza de ley, y en el cual se establecerán las
+3 cláusulas y penalidades que el Departamento de la Vivienda entienda
+4 son necesarias y conveniente imponer para el caso de que se viole el
+5 contrato. El usufructuario no podrá, bajo pena de nulidad absoluta,
+6 vender, transferir, permutar, alquilar, ceder, asignar, donar, arrendar
+7 ni en modo alguno enajenar o gravar en todo o en parte, el derecho de
+8 usufructo que se le conceda, ni la parcela de terreno sobre la cual se le
+9 conceda dicho derecho, ni las edificaciones, accesiones o mejoras
+10 existentes, o que en el futuro levante o introduzca en la misma, ni
+11 ningún derecho, título o privilegio derivado del contrato de usufructo
+12 salvo que medie autorización previa y escrita del Secretario(a) de la
+13 Vivienda conforme a esta Ley. Cualquier violación a esta prohibición
+14 constituirá causa para la cancelación del usufructo conforme al
+15 procedimiento dispuesto en esta Ley y no conferirá derecho alguno
+16 sobre el terreno a quien adquiera, reciba o pretenda adquirir el derecho
+17 de usufructo sin la autorización requerida. El Secretario(a) de la
+18 Vivienda en el ejercicio de su discreción, podrá autorizar expresamente
+19 y por escrito a un usufructuario a transferir, ceder, permutar o asignar
+20 su derecho de usufructo a otra persona que cualifique como tal
+21 usufructuario, esta autorización deberá obtenerse previamente a
+22 realizar cualquiera de dichos negocios jurídicos. Cualquier derecho de
+
+19
+1 usufructo sobre una parcela, así como cualquier casa, mejora,
+2 plantación, siembra o edificación enclavada en la misma, que como
+3 consecuencia de una violación a las disposiciones de esta sección
+4 revierta o pase a ser propiedad del Departamento de la Vivienda,
+5 podrá ser reasignado, para los fines de esta Ley, o para cualquier otro
+6 programa que el Departamento de la Vivienda estime necesario, y
+7 cumpla con su política pública. El derecho de usufructo aquí creado es
+8 uno de carácter personalísimo, que no se transfiere automáticamente
+9 con la muerte del usufructuario. Los sucesores del usufructuario
+10 podrán reclamar los derechos que legalmente les correspondan sobre
+11 las mejoras realizadas en la parcela, pero no adquirirán por ese solo
+12 hecho el derecho de usufructo. El Departamento podrá adjudicar el
+13 usufructo a un sucesor que cumpla con los requisitos de esta Ley y su
+14 reglamentación. En aquellos casos en que el usufructuario de la parcela
+15 haya dejado de ocuparla total o parcialmente, y que otra persona no
+16 autorizada por el Departamento esté ocupando total o parcialmente
+17 dicha parcela, se presumirá que ha habido una cesión ilegal por parte
+18 del usufructuario de sus derechos sobre dicha parcela, con las
+19 correspondientes consecuencias a que se hace referencia en esta Ley.
+20 La familia o persona que hubiere recibido una parcela deberá trasladar
+21 su casa o construir una en la misma dentro de ciento veinte (120) días,
+22 después de haber firmado el contrato del usufructo, y, de no hacerlo, el
+
+20
+1 contrato podrá ser cancelado sin necesidad de declaración judicial al
+2 efecto, y la familia o persona, deberá abandonar la parcela, dejándola a
+3 la libre disposición del Departamento de la Vivienda sin que esta
+4 venga obligada a indemnizarles por concepto alguno. Este término de
+5 ciento veinte (120) días podrá ser prorrogado según se determine por
+6 reglamento.
+7 La cesión gratuita de terrenos en usufructo que se dispone en esta
+8 sección será extensiva en los mismos términos y condiciones a todos
+9 los empleados públicos que sean jefe de familia, que no posean
+10 terrenos en calidad de dueño, cuyos hogares se encuentren en casa y
+11 terrenos ajenos o en casa propia levantada en terreno ajeno, y que no
+12 tengan suficiente capital o cuyos ingresos, a juicio del Departamento
+13 de la Vivienda no les permita adquirir tierra. En aquellos casos en que
+14 un empleado público sin ser usufructuario se hallare poseyendo una
+15 parcela en la cual enclave su única vivienda, sin que haya mediado
+16 violencia, engaño, treta, fraude o intención de estas, para obtener dicha
+17 posesión, podrá solicitar al Departamento de la Vivienda el título de
+18 propiedad y esta podrá concederle dicho título luego de determinar
+19 que cumple con los demás requisitos de ley y reglamento aplicables.
+20 El Departamento de la Vivienda deberá ejercer un riguroso control en
+21 la adjudicación de estos terrenos para que los adjudicatarios llenen los
+22 requisitos de esta Ley y se cumplan con los propósitos de esta.
+
+21
+1 h. Contrato de Usufructo; Violación y Procedimiento de Vista:
+2 El Departamento de la Vivienda otorgará un Contrato de Usufructo, a
+3 favor de aquellas personas, que cumplan con los requisitos de Ley y
+4 reglamentarios aplicables. Cuando medie una violación al contrato de
+5 usufructo, el Departamento de la Vivienda procederá a notificar por
+6 correo o mediante entrega personal al usufructuario de la intención de
+7 resolver dicho contrato. La notificación deberá expresar en qué se basa
+8 la violación o violaciones al contrato de usufructo e informará al
+9 usufructuario de su derecho a solicitar una vista, dentro de los treinta
+10 (30) días siguientes al recibo de la notificación, para exponer las
+11 razones por las cuales no debe cancelarse el usufructo.
+12 Cuando un usufructuario haga la solicitud de vista, ante el
+13 Secretario(a) de la Vivienda, este nombrará un oficial examinador
+14 quien celebrará la vista, a la cual podrá asistir el usufructuario por sí o
+15 representado por abogado. La vista administrativa se regirá por el
+16 procedimiento que mediante reglamento adopte el Secretario(a) de la
+17 Vivienda con las debidas garantías del procedimiento de ley. El
+18 usufructuario podrá solicitar la reconsideración de la determinación
+19 del Secretario(a) dentro de un término de veinte (20) días desde la
+20 fecha de archivo en autos de la notificación de la resolución u orden, y
+21 según las disposiciones de la Ley 38 de 30 de junio de 2017, según
+
+22
+1 enmendada, conocida como Ley de Procedimiento Administrativo
+2 Uniforme del Gobierno de Puerto Rico, o ley sucesora.
+3 Se podrá solicitar una revisión judicial ante el Tribunal de Apelaciones,
+4 dentro de un término de treinta (30) días contados a partir de la fecha
+5 del archivo en autos de la copia de la notificación de la orden o
+6 resolución final, y según las disposiciones de la Ley 38 de 30 de junio
+7 de 2017, según enmendada, conocida como Ley de Procedimiento
+8 Administrativo Uniforme del Gobierno de Puerto Rico.
+9 i. Cancelación de Usufructo por Abandono de Estructuras y Proceso de
+10 Reposesión:
+11 El Departamento de la Vivienda tendrá facultad para cancelar el
+12 contrato de usufructo de aquellas parcelas donde el usufructuario haya
+13 edificado algunas estructuras y tanto la parcela como dichas
+14 estructuras o mejoras se encuentren en estado de abandono por
+15 espacio de un (1) año o más; luego de que las gestiones hechas por los
+16 funcionarios de la agencia para localizar al usufructuario, a los efectos
+17 de que muestre causa por la cual no deba cancelarse el contrato de
+18 usufructo, hayan resultado infructuosas. El término de un (1) año
+19 deberá interpretarse de manera tal cual, que evite que los
+20 usufructuarios utilicen subterfugios, para interrumpir el término, lo
+21 anterior tomando en cuenta que el propósito de que dicha parcela sea
+22 su residencia principal. El Secretario(a) de la Vivienda, o persona en
+
+23
+1 quien se delegue, autorizará en los casos, donde no se puede dar con el
+2 paradero del usufructuario u ocupante, para que bajo su firma se cite
+3 mediante edictos a dichas personas. En un término de diez (10) días se
+4 publicarán una vez por semana dichos edictos en un periódico de
+5 circulación general en Puerto Rico.
+6 Copia de edicto publicado le será enviada por correo a su última
+7 dirección conocida. Transcurridos diez (10) días desde la publicación
+8 del último edicto, el usufructuario tendrá que comparecer por sí o
+9 representado por abogado ante el Secretario(a) de la Vivienda o la
+10 persona en quien este delegue para exponer las razones por las cuales
+11 no debe serle cancelado el contrato de usufructo. La determinación
+12 podrá ser apelada en un proceso administrativo ante el Secretario(a) de
+13 la Vivienda o la persona en quien este delegue; las determinaciones
+14 finales del Secretario(a) podrán ser objeto de revisión ante el Tribunal
+15 de Apelaciones, dentro de un término de treinta (30) días contados a
+16 partir de la fecha del archivo en autos de la copia de la notificación de
+17 la orden o resolución final, y según las disposiciones de la Ley 38 de
+18 30 de junio de 2017, según enmendada, conocida como Ley de
+19 Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico.
+20 Para la celebración de la vista administrativa el Secretario(a) de la
+21 Vivienda adoptará mediante un reglamento un procedimiento con las
+22 debidas garantías del proceso de ley. De no comparecer el
+
+24
+1 usufructuario se procederá a tasar las mejoras y las mismas se
+2 venderán a la persona que resulte elegible a la concesión del usufructo.
+3 La suma de dinero obtenida por concepto de la venta de las mejoras
+4 será depositada en un fondo de reserva creado a esos fines, suma que
+5 procederá a entregarse al dueño de la estructura cuando este así lo
+6 solicitare dentro de un término de tres (3) años. En caso de no mediar
+7 reclamación alguna en el término antes dispuesto, dicho dinero pasará
+8 a engrosar los fondos establecidos en esta Ley.
+9 En los casos de reposesiones de parcela, que los terrenos hayan
+10 perdido su utilidad según los propósitos de esta Ley, y que impidan
+11 utilizar las parcelas reposeídas, ya sea por causas naturales, actos del
+12 usufructuario negligentes o ilegales, el Secretario(a) de la Vivienda
+13 podrá disponer de dichos terrenos, a su discreción, velando por los
+14 mejores intereses del pueblo de Puerto Rico.
+15 j. Personas para cualificar:
+16 Todo jefe de familia y aquellas personas solas que cualifiquen que
+17 residan en la zona rural, cuyo hogar se encuentre en casa y terreno
+18 ajenos o en casa propia levantada en terreno ajeno, que sea una familia
+19 de escasos recursos económicos y que no posea terreno en calidad de
+20 dueño. Para propósitos de esta Ley se utilizará el término “familia de
+21 escasos recursos económicos”, establecida por el Secretario(a) de la
+
+25
+1 Vivienda mediante orden administrativa a los fines de determinar el
+2 ingreso bruto ajustado.
+3 El Secretario(a) de la Vivienda adoptará mediante orden
+4 administrativa o reglamento aquellos otros requisitos para
+5 cualificación, que entienda necesarios.
+6 k. Limite un Solo Predio; Enajenación de o Gravamen Sobre el Predio:
+7 No se podrá otorgar más de un predio a un jefe de familia y aquellas
+8 personas solas que cualifiquen. Estos beneficiarios no podrán
+9 traspasarlo, venderlo, transferirlo, donarlo, permutarlo, alquilarlo,
+10 cederlo, asignarlo, prestarlo, arrendarlo ni en modo alguno enajenarlo
+11 o gravarlo en todo o en parte, bajo pena de nulidad absoluta, sin antes
+12 haber obtenido previamente, el consentimiento por escrito del
+13 Secretario(a) de la Vivienda, y en cumplimiento de los reglamentos
+14 adoptados para tales fines.
+15 l. Extensión de Beneficios:
+16 El Departamento de la Vivienda podrá discrecionalmente extender los
+17 beneficios de este programa a personas, que, llenando los demás
+18 requisitos, residan en las zonas urbanas siempre que las mismas
+19 tengan la necesidad de vivienda, y las comunidades sean propiedad
+20 del Departamento; y a aquellas personas residentes en la zona urbana
+21 cuyas viviendas fuesen adquiridas por el Gobierno mediante compra o
+22 expropiación para llevar a cabo algún proyecto de interés, utilidad o
+
+26
+1 propósito público, y a los veteranos de las Fuerzas Armadas de los
+2 Estados Unidos, incluyendo la Guardia Costanera, siempre que no
+3 posean propiedades y sus ingresos, conforme a los criterios
+4 establecidos por el Departamento de la Vivienda, no les permitan
+5 resolver su problema de vivienda a través de la industria privada.
+6 m. Título de Propiedad a Usufructuarios u Ocupantes:
+7 i. En el caso de aquellos usufructuarios que actualmente poseen
+8 una parcela, bien sea esta rural o urbana, y que no hayan
+9 violado lo dispuesto en esta Ley, el Secretario(a) de la Vivienda
+10 les venderá, si estos así lo solicitan, la parcela por la suma de un
+11 dólar ($1), siempre que cumplan con los siguientes requisitos:
+12 1) Hayan construido en o trasladado su casa a dicha parcela y
+13 residan en la misma, aunque para así hacerlo se hayan
+14 excedido del término de ciento veinte (120) días.
+15 2) Soliciten el título de propiedad al Secretario(a) de la Vivienda,
+16 en cualquier momento durante la vigencia de esta Ley.
+17 3) Paguen, como precio de compraventa, la suma de un dólar
+18 ($1) al Secretario(a) de Hacienda al momento de otorgarse la
+19 escritura.
+20 4) Para los efectos de esta sección no se considerará que viola, el
+21 ocupante de una parcela que la usa como residencia única
+22 que, aunque para el 1ro de junio de 1968 no tuviera título de
+
+27
+1 usufructo, reunía los requisitos de la Ley y de reglamento
+2 para cualificar como usufructuario, o si para esa misma fecha
+3 había adquirido, por cesión o traspaso, una parcela o parte de
+4 una parcela de un usufructuario que tiene con él lazos de
+5 consanguinidad o afinidad hasta el cuarto grado.
+6 5) Cualquier otro requisito que el Secretario(a) de la Vivienda
+7 adopte mediante orden administrativa o reglamento.
+8 ii. Los adquirentes deberán utilizar la propiedad como su
+9 residencia principal. Todo usufructuario al que se le haya
+10 otorgado un título de propiedad por el precio de un dólar ($1),
+11 conforme a las disposiciones de esta Ley, y venda o en alguna
+12 forma enajene el mismo, en o antes de los diez (10) años, desde
+13 que ocurrió dicho otorgamiento, devolverá parte del valor del
+14 solar al momento de la venta al Departamento de Vivienda, a
+15 base de una tasación pericial, de acuerdo con los siguientes
+16 parámetros:
+17 1. Primer año noventa por ciento (90%)
+18 2. Segundo año ochenta por ciento (80%)
+19 3. Tercer año setenta por ciento (70%)
+20 4. Cuarto año sesenta por ciento (60%)
+21 5. Quinto año cincuenta por ciento (50%)
+22 6. Sexto año cuarenta por ciento (40%)
+
+28
+1 7. Séptimo año treinta por ciento (30%)
+2 8. Octavo año veinte por ciento (20%)
+3 9. Noveno año diez por ciento (10%)
+4 10. Décimo año un porciento (1%)
+5 iii. El término venta incluye otras formas de enajenación, tales
+6 como permuta, gravámenes, hipotecas, alquiler u ofrecer
+7 garantías con la propiedad como colateral. La devolución se
+8 hará al momento del otorgamiento al funcionario que
+9 comparezca a la venta en representación del Departamento de
+10 la Vivienda, quien será responsable de recibir la cantidad
+11 correspondiente en el acto. Solo quedará exceptuado del
+12 cumplimiento de la obligación aquí dispuesta, todo aquel
+13 usufructuario que haya sido así eximido por el Secretario(a) del
+14 Departamento de la Vivienda. Esta cláusula restrictiva será
+15 incluida en toda certificación o escritura de compraventa que se
+16 expida o se suscriba al amparo de esta Ley y se extenderá a sus
+17 sucesores en derecho del adquirente. La exención otorgada por
+18 el Secretario(a) del Departamento de la Vivienda será mediante
+19 certificación escrita en la cual se hará constar el cumplimiento
+20 con alguna de las circunstancias detalladas a continuación.
+21 iv. El Departamento de la Vivienda eximirá a la persona o familia
+22 de pagar dicho dinero por la venta del solar o enajenación
+
+29
+1 (hipoteca, garantías, alquiler, gravamen) del solar, antes del
+2 periodo establecido de diez (10) años, por las siguientes
+3 causales:
+4 1. Divorcio, cuando uno de los cónyuges le ceda su
+5 participación en el solar a la otra parte que adquirirá la parte
+6 correspondiente del solar con las mismas restricciones del
+7 cónyuge cedente y tendrá el deber de cumplir con las mismas,
+8 como acuerdo en el divorcio de estos, sin recibir participación
+9 de dinero o bienes a cambio.
+10 2. Herencia, de adquirirse el bien por parte del dueño de la
+11 propiedad causante que deje en herencia la misma a sus
+12 dependientes o causahabientes, los cuales adquirirán el solar
+13 con las mismas restricciones del causante y se verán en la
+14 obligación de cumplir con las mismas.
+15 3. Enfermedad grave, o terminal, según certificado por
+16 facultativo al efecto. Siempre que la condición del propietario o
+17 dependientes de éste que convivan en el mismo solar lo obligue
+18 a disponer o enajenar el solar para obtener tratamiento médico.
+19 4. Formalización de préstamos hipotecarios para efectuar
+20 mejoras a la propiedad, sin que quede un sobrante; y
+21 5. Cualquier otra situación que el Secretario(a) entienda
+22 meritoria.
+
+30
+1 Toda persona que se exima por las razones expresadas
+2 anteriormente no tendrá el derecho de beneficiarse nuevamente
+3 del Programa bajo que establezca el Departamento, y para venta
+4 de Parcelas a usufructuarios u ocupantes. El dinero recobrado
+5 será utilizado para el Programa de Rehabilitación de Viviendas
+6 existente en el Departamento.
+7 v. En el caso de aquellos usufructuarios que hayan violado lo
+8 dispuesto en esta Ley o en el Contrato de Usufructo, el
+9 Secretario(a) de la Vivienda optará por retener el título de
+10 propiedad sobre estas parcelas o por venderlas.
+11 1. El Secretario(a) retendrá el título de propiedad en aquellos
+12 casos en que existan planes específicos por parte de las
+13 agencias e instrumentalidades del Gobierno de Puerto Rico,
+14 para dedicar dichas parcelas a un fin o uso público tales
+15 como: carreteras, hospitales, escuelas, áreas recreativas o
+16 cualquier proyecto o facilidad gubernamental.
+17 2. Con excepción de los casos antes mencionados, el
+18 Secretario(a) a su entera discreción podrá vender las parcelas
+19 conforme a la reglamentación que al efecto adopte. La
+20 determinación del precio y de las condiciones mediante las
+21 cuales se venderá la parcela se hará tomando en
+22 consideración entre otros, los siguientes factores: la
+
+31
+1 naturaleza, gravedad, motivación y circunstancias en que se
+2 produjo la violación al Usufructo; el uso que se le esté dando
+3 a la parcela; el tiempo que lleve el ocupante, en la parcela; la
+4 situación económica del ocupante de la parcela; el valor en el
+5 mercado de la parcela, determinado a base de tasación
+6 pericial.
+7 En los casos en que el usufructuario u ocupante no llene los
+8 requisitos establecidos en la reglamentación que adopte el
+9 Secretario(a), o no interese comprar la parcela al precio y
+10 bajo las condiciones que este fije, el Secretario(a) podrá
+11 vender la parcela al mejor postor.
+12 vi. Solo podrá concederse título de propiedad a aquellas personas
+13 que al momento de aprobar esta Ley estén en posesión u ocupen
+14 la parcela sobre la cual solicitan título de propiedad, que no
+15 sean transgresores, que no hayan obtenido la ocupación
+16 mediante treta, engaño o fraude al Gobierno de Puerto Rico, que
+17 no tengan deudas con el Gobierno de Puerto Rico.
+18 n. Títulos de Propiedad a Viviendas Enclavadas en Terrenos
+19 Ajenos:
+20 i. Los beneficiarios o solicitantes que interesen obtener un
+21 título de propiedad en virtud de las disposiciones de esta
+22 Ley deberán reunir los requisitos que el Secretario(a) del
+
+32
+1 Departamento de la Vivienda establezca mediante orden
+2 administrativa o reglamento.
+3 ii. La concesión de títulos que por esta Ley se autoriza se
+4 efectuará conforme a las disposiciones de esta Ley y a las
+5 condiciones, restricciones y disposiciones contenidas en el
+6 reglamento que a estos efectos adopte el Secretario(a) de la
+7 Vivienda. El Departamento solicitará documentos que
+8 estime necesarios, relacionados a la capacidad financiera o
+9 aquellos relacionados a la composición de la unidad
+10 familiar de los participantes, y cualquier otro documento
+11 imprescindible para asegurar que el participante esté
+12 debidamente cualificado y pueda alcanzar los fines del
+13 programa, deberán ser presentados.
+14 iii. El Secretario(a) de la Vivienda retendrá el título de aquellos
+15 terrenos que este determine, previa consulta con los
+16 organismos públicos pertinentes, que existe un interés
+17 público superior al de disponer de estos terrenos a tenor
+18 con esta Ley. Cuando el comienzo de las obras no se
+19 contemple en un futuro cercano y la fecha de dicho
+20 comienzo exceda de un periodo de diez (10) años, el
+21 Secretario(a) podrá conceder el título de propiedad a favor
+22 de las familias que tengan constituidas sus viviendas en los
+
+33
+1 solares afectados por una determinación de interés público
+2 superior.
+3 iv. El Secretario(a) de la Vivienda podrá autorizar el traspaso
+4 del título de propiedad de aquellos solares que resulten
+5 vacantes luego de completado el rediseño de los terrenos
+6 ocupados. En la adjudicación de dichos solares vacantes, el
+7 Secretario(a) dará preferencia a las familias o personas
+8 comprendidas en las siguientes prioridades: primera, las
+9 familias ocupantes que resulten afectadas por el proceso de
+10 rediseño de los terrenos; y segunda, las familias afectadas
+11 por una determinación de interés público superior al de
+12 disponer de los solares. Sí, una vez atendidas las
+13 prioridades antes mencionadas, aún queden solares
+14 vacantes, el Secretario(a) podrá adjudicar en usufructo los
+15 solares restantes a favor de familias de escasos recursos
+16 económicos que carezcan de un lugar adecuado para la
+17 construcción de sus viviendas.
+18 v. Solo podrá concederse título de propiedad a aquellas
+19 personas que al momento de aprobar esta Ley estén en
+20 posesión u ocupen la parcela sobre la cual solicitan título de
+21 propiedad, que no sean transgresores, que no hayan
+22 obtenido la ocupación mediante treta, engaño o fraude al
+
+34
+1 Gobierno de Puerto Rico, que no tengan deudas con el
+2 Gobierno de Puerto Rico.
+3 vi. En caso de una persona que anteriormente hubiese recibido
+4 un título de propiedad y por razón de algún divorcio,
+5 fallecimiento, separación, emigración, podrá concedérsele
+6 otro título si su nuevo núcleo familiar reúne los requisitos
+7 establecidos en el reglamento de adjudicación de solares, de
+8 lo contrario, pagará por el solar el justo valor en el mercado.
+9 o. Certificación de Título de Propiedad, contenido:
+10 i. El título de propiedad se les concederá a los ocupantes
+11 mediante certificación, expedida por el Secretario(a) de la
+12 Vivienda, en la cual aparecerá el nombre del adquirente, el
+13 tiempo que ocupa el solar, la fecha del traspaso, la cabida y
+14 la descripción del solar, la nota de su inscripción en el
+15 Registro de la Propiedad y cualquier otro dato que el
+16 Secretario(a) de la Vivienda estime pertinente y necesario.
+17 Los adquirentes deberán utilizar la propiedad como su
+18 residencia principal.
+19 ii. Los adquirentes de solares de conformidad con esta Ley
+20 deberán reunir los siguientes requisitos:
+21 1. Ser ocupante del solar y residir en la vivienda enclavada
+22 en el mismo.
+
+35
+1 2. Tener constituido en dicha vivienda su domicilio
+2 permanente.
+3 3. No poseer otra vivienda de ninguna índole.
+4 4. Estar residiendo en la vivienda al momento de la
+5 aprobación de esta Ley.
+6 5. Cualquier otro requisito que establezca el Secretario(a) de
+7 la Vivienda por Orden Administrativa o Reglamento.
+8 iii. Toda persona o familia a la que se le haya otorgado un título
+9 de propiedad por el precio de un dólar ($1), conforme a las
+10 disposiciones de esta Ley, y que venda o enajene el mismo
+11 en o antes de los diez (10) años desde que ocurrió dicho
+12 otorgamiento, devolverá parte del valor del solar, al
+13 momento de la venta, al Departamento de la Vivienda, a
+14 base de una tasación pericial, de acuerdo con los siguientes
+15 parámetros:
+16 1. Primer año noventa por ciento (90%)
+17 2. Segundo año ochenta por ciento (80%)
+18 3. Tercer año setenta por ciento (70%)
+19 4. Cuarto año sesenta por ciento (60%)
+20 5. Quinto año cincuenta por ciento (50%)
+21 6. Sexto año cuarenta por ciento (40%)
+22 7. Séptimo año treinta por ciento (30%)
+
+36
+1 8. Octavo año veinte por ciento (20%)
+2 9. Noveno año diez por ciento (10%)
+3 10. Décimo año un porciento (1%)
+4 iv. El término venta incluye otras formas de enajenación tales como
+5 permuta, gravámenes, alquiler, hipoteca y ofrecer garantías con
+6 la propiedad como colateral. La devolución se hará al momento
+7 del otorgamiento al funcionario que comparezca a la venta en
+8 representación del Departamento de la Vivienda, quien será
+9 responsable de recibir la cantidad correspondiente en el acto.
+10 Solo quedará exceptuado del cumplimiento de la obligación
+11 aquí dispuesta, toda aquella persona o familia que haya sido así
+12 eximida por el Secretario(a) del Departamento de la Vivienda.
+13 La exención otorgada por el Secretario(a) del Departamento de
+14 la Vivienda, será mediante certificación escrita, en la cual se
+15 hará constar el cumplimiento con alguna de las circunstancias
+16 detalladas a continuación. Esta cláusula restrictiva será incluida
+17 en toda certificación expedida, conforme a las disposiciones de
+18 esta Ley, y se extenderá a los sucesores en derecho del
+19 adquirente. Los Registradores de la Propiedad deberán inscribir
+20 dicha certificación o escritura de compraventa y llevar a cabo la
+21 inscripción del título a favor del adquirente, libre de derechos.
+
+37
+1 v. El Departamento de la Vivienda eximirá a la persona o familia
+2 de pagar dicho dinero por la venta del solar o enajenación
+3 (hipoteca, garantías, alquiler, gravamen) del solar, antes del
+4 periodo establecido de diez (10) años, por las siguientes
+5 causales:
+6 1. Divorcio, cuando uno de los cónyuges le ceda su participación
+7 en el solar, a la otra parte, que adquirirá la parte
+8 correspondiente del solar con las mismas restricciones del
+9 cónyuge cedente y tendrá el deber de cumplir con las mismas,
+10 como acuerdo en el divorcio de estos, sin recibir participación
+11 de dinero o bienes a cambio.
+12 2. Herencia, de adquirirse el bien por parte del dueño de la
+13 propiedad causante que deje en herencia la misma a sus
+14 dependientes o causahabientes, los cuales adquirirán el solar
+15 con las mismas restricciones del causante y se verán en la
+16 obligación de cumplir con las mismas.
+17 3. Enfermedad grave o terminal, según certificado por un
+18 facultativo al efecto. Siempre que la condición del propietario o
+19 dependientes de éste que convivan en el mismo solar lo obligue
+20 a disponer o enajenar el solar para obtener tratamiento médico.
+21 4. Formalización de préstamos hipotecarios para efectuar mejoras
+22 a la propiedad, sin que quede un sobrante.
+
+38
+1 5. Cualquier otra situación que el Secretario(a) entienda meritoria.
+2 Toda persona que se exima por las razones expresadas
+3 anteriormente no tendrá el derecho de beneficiarse nuevamente
+4 del programa bajo de viviendas enclavadas en terrenos ajenos.
+5 El dinero recobrado será utilizado para el Programa de
+6 Rehabilitación de Viviendas existente en el Departamento.
+7 p. Precio de venta—Fórmula
+8 La concesión del título se efectuará por la suma de un dólar ($1) en
+9 aquellos casos en que sean familias de escasos recursos económicos
+10 según se definen en esta Ley. La concesión del título a las familias que
+11 por sus ingresos estén fuera de la definición de familias de escasos
+12 recursos económicos se hará por el precio que se determine según la
+13 fórmula que establezca el Secretario(a) mediante reglamento.
+14 q. Solares Inservibles o Remanentes:
+15 En caso de solares aledaños inservibles o remanentes, se le concederá
+16 prioridad al vecino inmediato. De haber más de un vecino, se recurrirá
+17 a la venta al mejor postor. En el caso de solares inservibles que no sean
+18 aledaños a otros solares, o en los que ningún vecino esté interesado, el
+19 Secretario(a) de la Vivienda, podrá disponer de estos,
+20 discrecionalmente. En toda escritura pública o certificación de título
+21 que sobre los solares inservibles se expida, se consignará que no
+22 podrán construirse en ellos estructuras dedicadas a vivienda o
+
+39
+1 comercio, y que todos los gastos necesarios para tramitar la venta de
+2 estos solares inservibles serán responsabilidad del comprador. La
+3 disposición mencionada en este inciso será de entera discreción del
+4 Secretario(a) de la Vivienda, velando por los mejores intereses del
+5 Estado.
+6 r. Los solares descritos en esta Ley, que han sido transferidos, y/o ya son
+7 propiedad del Departamento de la Vivienda, no serán objeto de
+8 prescripción adquisitiva, comúnmente conocida como usucapión.
+9 s. El Departamento de la Vivienda dará preferencia y tendrá facultad
+10 especial, para el Programa anteriormente creado, independientemente
+11 de sus ingresos anuales siempre y cuando no posean propiedades,
+12 para atender los siguientes casos de necesidad de vivienda:
+13 1. Veteranos de las Fuerzas Armadas de los Estados Unidos,
+14 incluyendo la Guardia Costanera.
+15 2. Víctimas de violencia doméstica.
+16 3. Personas con impedimentos.
+17 4. Familias monoparentales.
+18 5. Empleados públicos de cualquiera de las tres ramas de
+19 Gobierno incluyendo instrumentalidades, corporaciones
+20 públicas y municipios.
+21 Para atender estas preferencias, el Secretario de la Vivienda, adoptara la
+22 reglamentación necesaria.”
+
+40
+1 Sección 2. - Se deroga la Ley 35 de 14 de junio de 1969, según enmendada.
+2 Sección 3.- Se deroga la Ley Núm. 132 de 1 de julio de 1975, según enmendada.
+3 Sección 4.- Se deroga la Ley Núm. 286 de 21 de agosto de 1999.
+4 Sección 5.- Se derogan los Artículos 73-A, 73-A-1, 74, 75, 76, 76-A, 76-B, 76-C, 76-D,
+5 77, 78 y 79 y se reenumeran los actuales Artículos 79-A a 80-B como 73 a 73-N y los
+6 Artículos 81 a 89 como 74 a 82, respectivamente de la Ley Núm. 26 de 12 de abril de 1941,
+7 según enmendada.
+8 Sección 6.- Se ordena al Departamento de la Vivienda adoptar la Reglamentación
+9 necesaria para cumplir con los propósitos de esta Ley.
+10 Sección 7.- Si cualquier cláusula, párrafo, subpárrafo, artículo, disposición, sección
+11 o parte de esta Ley fuere anulada o declarada inconstitucional, la sentencia a tal efecto
+12 dictada no afectará, perjudicará, ni invalidará el resto de esta Ley. El efecto de dicha
+13 sentencia quedará limitado a la cláusula, párrafo, subpárrafo, artículo, disposición,
+14 sección o parte de esta que así hubiere sido anulada o declarada inconstitucional.
+15 Sección 8.- Esta Ley entrará en vigor inmediatamente después de su aprobación.

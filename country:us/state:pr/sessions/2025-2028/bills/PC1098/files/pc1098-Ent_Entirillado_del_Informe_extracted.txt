@@ -1,0 +1,180 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+(TEXTO DE APROBACIÓN FINAL POR LA CÁMARA)
+(28 DE MAYO DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+CÁMARA DE REPRESENTANTES
+P. de la C. 1098
+2 DE FEBRERO DE 2026
+Presentado por el representante Pérez Cordero
+Referido a la Comisión de lo Jurídico
+LEY
+Para enmendar las Reglas 9.1, y 9.2 y 37.4 de las Reglas de Procedimiento Civil de 2009,
+según enmendadas, a los fines de remover la obligación de notificar el número de
+fax como medio de comunicación entre las partes; para definir el término
+“dirección electrónica” y hacer otras enmiendas técnicas; para enmendar la Regla
+37.4 de las Reglas de Procedimiento Civil de 2009, según enmendadas, a los fines
+de para definir el término “documentos” y hacer enmiendas técnicas.
+EXPOSICIÓN DE MOTIVOS
+En esta medida se hacen correcciones técnicas a las Reglas 9.1 y 9.2 de Procedimiento
+Civil de 2009 para remover la obligación de incluir algún número de fax como método de
+notificación. Al menos en esta jurisdicción, ese método de notificación perdió relevancia
+y cada vez es menos común. Esto no impide que las partes lo incluyan, si así lo estiman
+pertinente. Cónsono con esto resulta necesario definir el término “dirección electrónica”
+que se reitera en las Reglas 9.1 y 9.2. Con tal definición se abarca cualquier medio
+electrónico presente o futuro que cumpla con los requisitos esenciales de la notificación
+procesal: confiabilidad en la transmisión, trazabilidad del envío, y razonable certeza de
+recepción por el destinatario.
+
+2
+El avance de la inteligencia artificial generativa ha causado cuestionamientos sobre la
+viabilidad del ordenamiento jurídico tanto a nivel federal como a nivel estatal y territorial
+para atender la autenticación y admisibilidad de prueba que pudiera haber sido creada o
+manipulada mediante inteligencia artificial generativa. El 1 de agosto de 2025 entró en
+vigor una ley del estado de Louisiana, que enmendó sus reglas de procedimiento civil
+para atender esto.1 Tal ley estatal es más abarcadora de lo que se hace en esta Ley, en la
+cual se Esta Ley enmienda la Regla 37.4 para definir el término “documentos”. Esta
+definición incluye a los fines de incluir cualquier información almacenada
+electrónicamente o información en formato digital, independientemente del medio
+tecnológico utilizado para su creación, procesamiento, almacenamiento o transmisión.
+Esta amplia definición requiere que las controversias sobre evidencia manipulada con
+inteligencia artificial generativa o cualquier otra tecnología que permita modificar prueba
+se señalen y atiendan antes del juicio en el informe preliminar entre abogados y abogadas
+salvo justa causa. Por el momento, entendemos que el resto de nuestras reglas están
+redactadas para lidiar con esta controversia tecnológica sin requerir las demás enmiendas
+que entraron en vigor en el estado de Louisiana.
+Esta Asamblea Legislativa tiene la facultad de enmendar las Reglas de Procedimiento
+Civil de 2009. Así, se mejora la redacción de las reglas para ayudar a que las partes y los
+tribunales puedan esclarecer la verdad de las controversias judiciales de una manera
+justa. También se atemperan las reglas a los cambios inevitables que traen los avances
+tecnológicos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. Se enmienda la Regla 9.1 de las Reglas de Procedimiento Civil de
+2 2009, según enmendadas, para que se lea como sigue:
+3 “Regla 9.1. Firma e información de los escritos.
+4 Cuando la parte en el pleito tenga representación legal, todo escrito será firmado al
+5 menos por un abogado o abogada de autos, quien incluirá en el escrito su nombre, su
+6 número de abogado(a) ante el Tribunal Supremo de Puerto Rico, número de teléfono,
+7 dirección postal y dirección electrónica, según consten en el registro del Tribunal
+1 Véase Schlegel, Scott, Breaking legal news for Louisiana! (June 23, 2025), [sch] Legal Tech,
+https://judgeschlegel.substack.com/p/breaking-legal-news-for-louisiana.
+
+3
+1 Supremo de Puerto Rico.
+2 Además, en el primer escrito que presente el abogado o abogada, deberá notificar la
+3 dirección física y postal, la dirección electrónica, y el número de teléfono de la parte
+4 que representa. Cuando una persona natural sea parte en el pleito y no esté
+5 representada por abogado o abogada, firmará su escrito y expresará su número de
+6 teléfono, su dirección postal y dirección electrónica, si los tiene.
+7 El abogado o abogada o la parte deberá notificar inmediatamente al tribunal, mediante
+8 una moción bajo el epígrafe del caso, cualquier cambio en su número de teléfono,
+9 dirección postal o dirección electrónica.
+10 Para fines de estas reglas, “dirección electrónica” significa, la dirección de correo
+11 electrónico registrada ante el Tribunal Supremo de Puerto Rico en el caso de los abogados
+12 y abogadas, la dirección de correo electrónico que conste en el registro del Tribunal Supremo de
+13 Puerto Rico y, en el caso de las partes, la que haya sido informada en el expediente judicial. En
+14 su defecto, cualquier otro medio electrónico autorizado por ley, por reglamento, por
+15 el Tribunal Supremo de Puerto Rico o por orden expresa del tribunal, que permita
+16 acreditar de manera fehaciente la transmisión y la recepción de la notificación.
+17 …
+18 Si un escrito se firma en violación de esta regla, el tribunal, a moción de parte o a
+19 iniciativa propia, impondrá a la persona que lo firmó, a la parte representada o a
+20 ambas, cualquier sanción conforme lo dispuesto en la Regla 9.3. El tribunal podrá
+21 incluir una orden para pagar a la otra parte o partes una suma razonable en concepto
+22 de gastos incurridos con motivo de la presentación del escrito, incluso una cantidad
+
+4
+1 razonable para honorarios de abogado.
+2 Si se determina que un escrito se ha presentado con información falsa, simulada,
+3 difamatoria o indecorosa o se utiliza lenguaje ofensivo o soez, el tribunal impondrá
+4 cualquier sanción conforme lo dispuesto en la Regla 9.3.”
+5 Sección 2. Se enmienda la Regla 9.2 de las Reglas de Procedimiento Civil de
+6 2009, según enmendadas, para que se lea como sigue:
+7 “Regla 9.2. Representación legal.
+8 El abogado o abogada que asuma la representación profesional de una parte en un
+9 procedimiento pendiente ante el tribunal deberá presentar una moción a esos efectos.
+10 Incluirá su número de abogado(a) ante el Tribunal Supremo de Puerto Rico, número
+11 de teléfono, dirección postal y dirección electrónica.
+12 Cuando un abogado o abogada que haya comparecido ante un tribunal en
+13 representación de un(a) cliente(a) solicite renunciar a esa representación, deberá
+14 presentar una moción por escrito a tal efecto. El abogado o abogada expondrá las
+15 razones por las cuales debe permitirse su renuncia e informará el número de teléfono,
+16 la dirección electrónica, y la dirección postal de quien represente. Hará constar,
+17 además, que ha notificado la renuncia a su cliente(a) y que ha cumplido con las
+18 exigencias de las Reglas de Conducta Profesional de Puerto Rico. El tribunal tendrá
+19 facultad para rechazar la renuncia solicitada en aquellos casos excepcionales en que
+20 estime que los derechos de una parte podrían verse seriamente lesionados o que se
+21 retrasaría indebidamente el procedimiento.”
+22 Sección 3. Se enmienda la Regla 37.4 de las Reglas de Procedimiento Civil de
+
+5
+1 2009, según enmendadas, para que se lea como sigue:
+2 “Regla 37.4. Reunión en preparación para la conferencia con antelación al juicio.
+3 En los casos señalados para conferencia con antelación al juicio, los abogados o
+4 abogadas de las partes se reunirán entre sí informalmente de manera telematica o
+5 presencial por lo menos quince (15) días antes de la fecha señalada para la conferencia.
+6 Esto, con el propósito de preparar, con arreglo al Informe para el Manejo del Caso, a
+7 los acuerdos en la orden de calendarización y de los incidentes posteriores a éstos, un
+8 Informe Preliminar entre Abogados y Abogadas que incluya lo siguiente:
+9 (a) Nombres, direcciones, teléfonos y dirección electrónica de los abogados y abogadas
+10 que intervendrán en representación de las partes en la vista en su fondo del caso.
+11 (b) ...
+12 (c) ...
+13 (d) ...
+14 (e) Un resumen del derecho aplicable a los hechos específicos del caso, y un resumen
+15 de las cuestiones de derecho que las partes anticipen habrán de plantearse o que ya se
+16 hayan planteado. Señalarán aquellas cuestiones en que exista desacuerdo y sus
+17 opiniones, y la jurisprudencia específica aplicable.
+18 (f) Una relación detallada de la prueba documental debidamente identificada, lo cual
+19 incluirá las deposiciones u otra prueba que se ofrecerá y respecto a cuya admisión en
+20 evidencia no exista controversia.
+21 (g) Una relación de la prueba documental que ofrecerá cada parte y respecto a cuya
+22 admisión en evidencia exista controversia, lo cual incluirá una sucinta exposición de
+
+6
+1 los fundamentos en que se base la objeción.
+2 (h) Una lista de cada parte con los nombres y las direcciones de las personas testigos,
+3 incluso los(las) peritos(as) de ocurrencia, que testificarán en el juicio (excepto testigos
+4 de impugnación o de refutación). La lista incluirá un resumen de su testimonio.
+5 (i) Una lista de cada parte con los nombres de las personas peritas que testificarán en
+6 el juicio, lo cual incluye un resumen de su testimonio.
+7 (j) ...
+8 (k) Una lista de todas las mociones presentadas y aquellas que consideren presentar,
+9 sujeto a la discreción del tribunal, para permitirlas en esta etapa del procedimiento.
+10 (l) ...
+11 (m) ...
+12 (n) ...
+13 (o) ...
+14 Los abogados o abogadas de las partes podrán discutir los asuntos requeridos en el
+15 informe mediante teléfono, teleconferencia, dirección electrónica o cualquier otro
+16 método.
+17 Los abogados o abogadas de las partes entregarán al tribunal el informe aquí
+18 requerido diez (10) días antes de la fecha señalada para la conferencia con antelación
+19 al juicio.
+20 A menos que se demuestre justa causa, el tribunal no permitirá la presentación en el
+21 juicio de aquellos documentos, testigos o controversias no identificadas conforme lo
+22 requiere esta regla. Tendrá por renunciadas aquellas objeciones y defensas que no
+
+7
+1 hayan sido especificadas en el informe.
+2 Para propósitos de esta regla, el término "documentos" incluirá, además, cualquier
+3 información almacenada electrónicamente o información en formato digital,
+4 independientemente del medio tecnológico utilizado para su creación, procesamiento,
+5 almacenamiento o transmisión.”
+6 Sección 4. Separabilidad.
+7 Si cualquier cláusula, párrafo, artículo, sección, inciso o parte de esta ley fuere
+8 declarada inconstitucional por un tribunal competente, la sentencia a tal efecto dictada
+9 no afectará, perjudicará ni invalidará el resto de esta. El efecto de dicha sentencia
+10 quedará limitado a la cláusula, párrafo, artículo, sección, inciso o parte de esta que así
+11 hubiere sido declarada inconstitucional.
+12 Sección 5. Vigencia.
+13 Esta Ley comenzará a regir inmediatamente después de su aprobación.

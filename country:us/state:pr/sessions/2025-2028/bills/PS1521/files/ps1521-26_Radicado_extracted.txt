@@ -1,0 +1,176 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1521
+14 de octubre de 2026
+Presentado por el señor González López
+Referido a la Comisión de
+LEY
+Para añadir un nuevo Artículo 2-A a la Ley Núm. 293 de 21 de agosto de 1999, según
+enmendada, conocida como la “Ley de la Junta Interagencial para el Manejo de las
+Playas de Puerto Rico”, a los fines de crear la “Alerta Azul”, como mecanismo de
+notificación de emergencia mediante tecnologías de telecomunicaciones y
+geolocalización, dirigido a advertir sobre condiciones marítimas peligrosas a las
+personas que se encuentren o aproximen a las playas y balnearios afectados;
+disponer su integración con el sistema federal de alertas inalámbricas de emergencia
+(Wireless Emergency Alerts); y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Puerto Rico, por su condición geográfica como archipiélago, cuenta con
+numerosas playas y balnearios que constituyen espacios fundamentales para la
+recreación, el turismo, el desarrollo económico y el disfrute de residentes y visitantes. Sin
+embargo, las condiciones marítimas pueden representar riesgos significativos para la
+vida y seguridad de las personas, particularmente ante la presencia de corrientes de
+resaca, oleaje peligroso, marejadas y otros fenómenos naturales que pueden surgir o
+intensificarse de manera repentina. Esta realidad plantea la necesidad de continuar
+fortaleciendo los mecanismos de prevención y de aprovechar los adelantos tecnológicos
+para garantizar que las advertencias sobre condiciones peligrosas lleguen oportunamente
+a quienes puedan encontrarse expuestos a ellas.
+
+2
+Las estadísticas disponibles reflejan la magnitud de esta problemática. Conforme
+a los datos de mortalidad correspondientes a los años 2020 a 2022, se identificaron ciento
+diecisiete (117) defunciones clasificadas bajo los códigos W69, W73 y W74 de la
+Clasificación Internacional de Enfermedades, relacionados con ahogamientos y
+sumersiones. De estas, treinta y nueve (39) corresponden al año 2020, cuarenta y cuatro
+(44) al año 2021 y treinta y cuatro (34) al año 2022, para un promedio de treinta y nueve
+(39) defunciones anuales. Aunque estas clasificaciones comprenden distintas
+circunstancias de ahogamiento y no exclusivamente incidentes ocurridos en playas,
+constituyen un indicador importante de la necesidad de fortalecer las estrategias de
+seguridad acuática.
+La situación continúa siendo motivo de preocupación. Según cifras del Instituto
+de Ciencias Forenses divulgadas públicamente, durante el año 2025 se reportaron
+cuarenta y seis (46) muertes por ahogamiento en Puerto Rico. Asimismo, para principios
+de junio de 2026, se habían contabilizado veintiséis (26) muertes adicionales, cifra que
+aumentó a por lo menos veintisiete (27) tras los últimos incidentes reportados. Estos
+datos, que incluyen incidentes en distintos cuerpos de agua, evidencian que los
+ahogamientos continúan representando un problema de seguridad pública que requiere
+medidas preventivas sostenidas.
+En cuanto a los incidentes específicamente relacionados con nuestras costas,
+estudios del Programa Sea Grant de la Universidad de Puerto Rico han documentado
+históricamente un promedio aproximado de treinta (30) muertes anuales por
+ahogamiento en zonas costeras durante el período de 1999 a 2010. Entre los factores
+identificados se encuentran la ausencia de salvavidas en numerosas playas, el
+desconocimiento de los riesgos asociados con las corrientes de resaca y las limitaciones
+de los mecanismos de educación y prevención. Estos hallazgos demuestran que la
+seguridad acuática no depende exclusivamente de la capacidad de respuesta ante una
+emergencia, sino también de la información y orientación que reciben las personas antes
+de ingresar al agua.
+
+3
+Reconociendo esta realidad, el Gobierno de Puerto Rico ha desarrollado iniciativas
+dirigidas a fortalecer la prevención y promover una cultura de seguridad acuática. Entre
+estas se destaca SwimSafe PR, impulsada por la Compañía de Turismo de Puerto Rico
+desde agosto de 2025, en colaboración con agencias gubernamentales, municipios y
+organizaciones especializadas. Como parte de este esfuerzo, se ha promovido la
+divulgación de información sobre las condiciones del mar, el significado de las banderas
+de seguridad, la identificación de corrientes de resaca y las recomendaciones que deben
+observar los bañistas. Asimismo, se han desarrollado iniciativas de orientación,
+capacitación en resucitación cardiopulmonar y colocación de rotulación preventiva en
+distintas playas y balnearios.
+Estos esfuerzos se ampliaron el 4 de junio de 2026 con la presentación de SwimSafe
+PR 2.0, una plataforma tecnológica que permite consultar información sobre viento,
+oleaje, mareas, corrientes marítimas, pronósticos y niveles de riesgo. La iniciativa
+representa un avance importante en la utilización de herramientas digitales para facilitar
+que residentes y visitantes conozcan las condiciones de las playas antes de utilizarlas. De
+igual manera, la Compañía de Turismo ha promovido mecanismos de suscripción a
+notificaciones y la integración de información procedente de fuentes oficiales, incluyendo
+la Administración Nacional Oceánica y Atmosférica y el Servicio Nacional de
+Meteorología.
+No obstante, aun reconociendo el valor de estas iniciativas, persiste un desafío
+fundamental: lograr que la información llegue directamente a las personas que se
+encuentran próximas a una playa, sin depender exclusivamente de que estas consulten
+voluntariamente una plataforma digital o se hayan suscrito previamente a un servicio de
+notificaciones. Una persona puede desconocer que existen condiciones marítimas
+peligrosas en determinada localidad, aun cuando las autoridades hayan emitido
+advertencias oficiales. Por ello, resulta conveniente complementar los mecanismos
+existentes con tecnologías capaces de comunicar alertas de manera automática y
+geográficamente dirigida.
+
+4
+Los adelantos en materia de telecomunicaciones permiten atender esta necesidad
+mediante sistemas de alertas inalámbricas de emergencia, como el Wireless Emergency
+Alerts (WEA), integrado al Integrated Public Alert and Warning System (IPAWS),
+administrado por la Agencia Federal para el Manejo de Emergencias. Esta tecnología
+permite transmitir advertencias oficiales de emergencia a dispositivos móviles
+compatibles que se encuentren dentro de áreas geográficas previamente delimitadas, sin
+requerir que los usuarios descarguen una aplicación o proporcionen información
+personal. Su utilización para situaciones de seguridad acuática deberá cumplir con los
+criterios federales aplicables a las amenazas graves e inmediatas.
+De manera complementaria, las tecnologías de geolocalización y delimitación de
+perímetros virtuales, conocidas como geofencing, permiten desarrollar mecanismos de
+notificación preventiva que se activen cuando una persona se aproxime o ingrese a
+determinada playa o balneario, mediante aplicaciones móviles y los permisos
+tecnológicos correspondientes. Estas herramientas permitirían comunicar información
+sobre corrientes de resaca, condiciones del oleaje, niveles de riesgo identificados
+mediante banderas de seguridad y disponibilidad de salvavidas, de acuerdo con las
+circunstancias particulares de cada localidad.
+La presente medida procura integrar estas capacidades a los esfuerzos
+gubernamentales existentes, mediante un modelo de coordinación que permita utilizar
+la información ambiental y oceanográfica del Departamento de Recursos Naturales y
+Ambientales, las advertencias oficiales del Servicio Nacional de Meteorología y los datos
+operacionales de los municipios o administradores de playas y balnearios. Asimismo,
+contempla la participación del Negociado para el Manejo de Emergencias y
+Administración de Desastres en la coordinación de los protocolos necesarios para la
+utilización de los sistemas federales de alertas inalámbricas de emergencia, cuando
+corresponda.
+Esta legislación no pretende sustituir las iniciativas existentes, particularmente
+SwimSafe PR, ni crear una infraestructura independiente de telecomunicaciones. Por el
+contrario, persigue fortalecer las herramientas ya disponibles mediante una integración
+
+5
+tecnológica que permita evolucionar de un modelo en el cual el ciudadano debe procurar
+la información, hacia otro en el que las advertencias puedan llegar oportunamente a
+quienes se encuentren en las zonas de riesgo.
+En consideración a lo anterior, esta Asamblea Legislativa entiende necesario crear
+la “Alerta Azul”, como un mecanismo de notificación de emergencia que, mediante el
+uso de tecnologías de telecomunicaciones y geolocalización, permita advertir
+directamente a las personas que se encuentren o aproximen a playas y balnearios cuyas
+condiciones marítimas representen un peligro para la vida y seguridad humana. Esta
+iniciativa aprovechará la infraestructura tecnológica existente y fortalecerá la
+coordinación interagencial para facilitar la transmisión de alertas geográficamente
+dirigidas, conforme a la reglamentación federal aplicable. Con ello, Puerto Rico
+continuará avanzando hacia una política pública de prevención que integre información
+oficial y tecnología, con el propósito primordial de proteger vidas humanas y reducir los
+accidentes y ahogamientos en nuestras playas y balnearios.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.— Se añade un nuevo Artículo 2-A a la Ley Núm. 293 de 21 de agosto de 1999,
+2 según enmendada, para que lea como sigue:
+3 “Artículo 2-A.— Alerta Azul. Se crea la «Alerta Azul», como mecanismo de notificación de
+4 emergencia dirigido a advertir a las personas que se encuentren o aproximen a las playas y
+5 balnearios de Puerto Rico sobre condiciones marítimas peligrosas que representen una amenaza
+6 grave e inminente para la vida o seguridad humana.
+7 La Junta Interagencial para el Manejo de las Playas de Puerto Rico, en coordinación con el
+8 Negociado para el Manejo de Emergencias y Administración de Desastres, el Departamento de
+9 Recursos Naturales y Ambientales, la Compañía de Turismo de Puerto Rico, el Servicio Nacional
+10 de Meteorología y los municipios, establecerá los protocolos necesarios para su implementación.
+
+6
+1 La Alerta Azul utilizará el sistema federal de alertas inalámbricas de emergencia (Wireless
+2 Emergency Alerts o WEA), mediante los mecanismos de telecomunicaciones y delimitación
+3 geográfica disponibles, para transmitir advertencias a los dispositivos móviles compatibles que se
+4 encuentren dentro de las zonas afectadas, incluyendo aquellos que ingresen a dichas zonas durante
+5 la vigencia de la alerta, conforme a las capacidades técnicas del sistema y la reglamentación federal
+6 aplicable.
+7 La activación de la alerta procederá únicamente cuando las condiciones marítimas constituyan
+8 una emergencia que cumpla con los criterios federales aplicables. Su emisión corresponderá a las
+9 autoridades debidamente autorizadas, conforme a los protocolos establecidos.”
+10 Artículo 2.— Reglamentación.
+11 La Junta Interagencial para el Manejo de las Playas de Puerto Rico, en coordinación con
+12 el Negociado para el Manejo de Emergencias y Administración de Desastres y las demás
+13 entidades concernidas, adoptará los reglamentos y protocolos necesarios para la
+14 implementación de esta Ley dentro de los ciento ochenta (180) días siguientes a su
+15 aprobación.
+16 Artículo 3.— Cláusula de separabilidad.
+17 Si cualquier disposición de esta Ley o su aplicación fuere declarada inconstitucional o
+18 inválida por un tribunal competente, dicha determinación no afectará la validez de las
+19 restantes disposiciones.
+20 Artículo 4.— Vigencia.
+21 Esta Ley comenzará a regir inmediatamente después de su aprobación.

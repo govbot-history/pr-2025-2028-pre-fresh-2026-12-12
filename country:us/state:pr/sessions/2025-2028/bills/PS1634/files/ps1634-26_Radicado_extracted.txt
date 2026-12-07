@@ -1,0 +1,131 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1634
+11 de noviembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a:
+LEY
+Para añadir un nuevo Artículo 5-A a la Ley 131-2003, según enmendada, conocida como
+“Ley para Autorizar al Gobierno del Estado Libre Asociado de Puerto Rico a Contratar con
+las Organizaciones Comunitarias y de Base Religiosa”, a los fines de establecer un índice
+electrónico centralizado de convocatorias de fondos públicos comprendidas en dicha Ley,
+disponer su actualización mediante coordinación interagencial y facilitar el acceso
+uniforme a la información; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Las organizaciones comunitarias, caritativas, de base religiosa y demás entidades sin
+fines de lucro constituyen colaboradoras importantes en la prestación de servicios sociales
+y económicos en Puerto Rico. Su participación en programas de asistencia gubernamental
+permite ampliar la capacidad de respuesta institucional y acercar los recursos disponibles
+a comunidades que enfrentan necesidades de diversa naturaleza. Para que esa
+colaboración sea efectiva, las entidades interesadas deben conocer oportunamente las
+convocatorias, condiciones y procedimientos aplicables.
+La Ley 131-2003, según enmendada, reconoce la posibilidad de contratar con
+organizaciones comunitarias y de base religiosa bajo las condiciones establecidas en dicho
+estatuto. Su Artículo 5(2) ya obliga a las agencias gubernamentales a adoptar protocolos de
+divulgación, orientación y acceso a información sobre los fondos disponibles. Por tanto, la
+presente medida no pretende crear nuevamente la obligación de informar ni alterar los
+criterios de elegibilidad o adjudicación previstos en las leyes que gobiernan cada
+programa.
+1
+
+No obstante, el cumplimiento mediante publicaciones dispersas entre distintas
+agencias puede dificultar la consulta integral de oportunidades abiertas, particularmente
+para organizaciones pequeñas cuyos recursos administrativos son limitados. Un índice
+electrónico centralizado, alimentado con información oficial de las entidades responsables,
+puede facilitar la identificación de convocatorias sin sustituir los portales, expedientes ni
+procesos sustantivos de las agencias otorgantes.
+La Ley 75-2019, según enmendada, creó la Puerto Rico Innovation and Technology
+Service (PRITS) y le atribuyó funciones de coordinación tecnológica en la Rama Ejecutiva.
+Esa estructura permite examinar una solución de integración digital que aproveche
+herramientas existentes, evite duplicar sistemas de solicitudes y establezca
+responsabilidades concretas sobre la actualización de la información publicada.
+Esta Asamblea Legislativa considera pertinente complementar las normas de
+divulgación existentes con un mecanismo accesible, actualizado y verificable. La medida
+se limita a las convocatorias comprendidas en el ámbito de la Ley 131-2003, respeta las
+condiciones particulares de los programas federales y no convierte la publicación en
+promesa de adjudicación ni en sustituto de las notificaciones oficiales.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añade un nuevo Artículo 5-A a la Ley 131-2003, según enmendada, para
+2 que lea como sigue:
+3 “Artículo 5-A.- Índice electrónico centralizado de convocatorias de fondos públicos.
+4 (a) La Puerto Rico Innovation and Technology Service (PRITS), en coordinación con la
+5 Oficina de Gerencia y Presupuesto y las agencias gubernamentales sujetas a esta Ley, habilitará
+6 y mantendrá un índice electrónico centralizado de consulta pública sobre las convocatorias de
+7 fondos que las agencias publiquen para programas de asistencia social y económica comprendidos
+8 en esta Ley. El índice podrá operar mediante la integración o reutilización de plataformas
+9 gubernamentales existentes.
+10 (b) Cada agencia que publique una convocatoria comprendida en esta Ley suministrará,
+2
+
+1 mediante un procedimiento uniforme, la información necesaria para su incorporación al índice no
+2 más tarde de cinco (5) días laborables después de su publicación oficial. La agencia notificará
+3 asimismo, dentro de dicho término, toda modificación sustantiva, prórroga, suspensión o
+4 cancelación.
+5 (c) El índice contendrá, como mínimo, la identificación de la agencia administradora, nombre
+6 y propósito del programa, fuente general de fondos cuando su divulgación sea permitida, cuantía
+7 anunciada si estuviera determinada, requisitos y documentos de elegibilidad, fecha de apertura y
+8 cierre, datos oficiales de contacto, estado de la convocatoria y enlace al anuncio y al mecanismo
+9 oficial de solicitud.
+10 (d) Las agencias conservarán íntegramente sus facultades de diseñar convocatorias, evaluar
+11 solicitudes, adjudicar recursos, administrar fondos y ejercer fiscalización conforme a las leyes,
+12 reglamentos y condiciones federales aplicables. En caso de discrepancia entre el índice y el anuncio
+13 oficial, prevalecerá este último; el índice deberá ofrecer un enlace visible al documento oficial
+14 actualizado.
+15 (e) El índice deberá ser accesible a personas con impedimentos conforme a las normas
+16 aplicables, podrá consultarse sin registro de cuenta y no publicará información personal
+17 confidencial ni expedientes individuales de solicitudes. Las agencias serán responsables de la
+18 exactitud y actualización de los datos que suministren.
+19 (f) La obligación dispuesta en este Artículo se aplicará en la medida compatible con los
+20 términos y restricciones de los programas federales administrados por las agencias. No alterará la
+21 elegibilidad, las prioridades, las salvaguardas de los beneficiarios ni las obligaciones de no
+22 discrimen dispuestas por esta Ley y demás legislación pertinente.
+23 (g) Los municipios podrán compartir voluntariamente información de convocatorias que
+24 administren, mediante los mecanismos de interoperabilidad que se establezcan, sin que esta
+3
+
+1 disposición imponga obligaciones presupuestarias o tecnológicas nuevas a los gobiernos
+2 municipales.”
+3 Sección 2.- Protocolos técnicos para la implementación.
+4 PRITS, en coordinación con la Oficina de Gerencia y Presupuesto, adoptará dentro de
+5 los ciento ochenta (180) días siguientes a la vigencia de esta Ley los protocolos técnicos de
+6 transmisión, actualización y publicación de la información, utilizando preferentemente
+7 sistemas gubernamentales ya disponibles.
+8 Sección 3.- Designación de funcionarios responsables.
+9 Las agencias de la Rama Ejecutiva comprendidas en esta Ley identificarán un
+10 funcionario responsable de transmitir y verificar la información correspondiente, sin que
+11 esta disposición autorice la creación automática de plazas ni altere las competencias
+12 administrativas de las agencias.
+13 Sección 4.- Implantación y término de cumplimiento.
+14 El índice de consulta pública deberá estar habilitado dentro de los trescientos sesenta
+15 (360) días siguientes a la vigencia de esta Ley. Su implantación se realizará conforme a las
+16 asignaciones presupuestarias y recursos tecnológicos legalmente disponibles, sin
+17 menoscabar las obligaciones de divulgación que actualmente rigen.
+18 Sección 5.- Salvaguardas e impacto fiscal municipal.
+19 Esta Ley no establece obligaciones contributivas ni mandatos de gasto a los municipios;
+20 por tanto, no tiene impacto fiscal municipal directo. Su implantación respetará la
+21 legislación aplicable a la contratación pública, la protección de datos y las condiciones del
+22 financiamiento federal.
+23 Sección 6.- Informes de cumplimiento.
+4
+
+1 PRITS, en coordinación con la Oficina de Gerencia y Presupuesto, remitirá a las
+2 Secretarías del Senado y de la Cámara de Representantes, dentro de los ciento ochenta (180)
+3 días contados desde la vigencia de esta Ley, un informe de preparación técnica y, dentro
+4 de los trescientos sesenta (360) días, un informe de implantación que detalle la herramienta
+5 utilizada, agencias integradas, mecanismos de actualización y costos identificados.
+6 Sección 7.- Separabilidad.
+7 Si alguna disposición de esta Ley fuere declarada nula o inconstitucional por un
+8 tribunal competente, las restantes disposiciones conservarán su validez y eficacia en la
+9 medida en que puedan aplicarse independientemente.
+10 Sección 8.- Vigencia.
+11 Esta Ley entrará en vigor a los ciento ochenta (180) días después de su aprobación.
+5

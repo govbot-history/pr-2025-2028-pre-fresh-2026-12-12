@@ -1,0 +1,558 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1447
+31 de agosto de 2026
+Presentado por el señor Rivera Schatz (Por Petición Jugando Pelota Dura)
+Referido a la Comisión de Innovación, Reforma y Nombramientos
+LEY
+Para enmendar el inciso (a) del Artículo 3.1 y el Artículo 3.3 de la Ley Núm. 2-2018, según
+enmendada, conocida como el “Código Anticorrupción para el Nuevo Puerto
+Rico”, a los fines de incluir a los consorcios municipales en la definición de “agencias
+ejecutivas”; incorporar al Código de Ética para Contratistas, Suplidores y
+Solicitantes de Incentivos Económicos del Gobierno de Puerto Rico una la
+prohibición absoluta de honorarios contingentes relacionados con en la
+contratación pública gubernamental, establecer las definiciones de “honorario
+contingente”, “honorario contingente prohibido” y “contrato gubernamental”, sus
+excepciones y las consecuencias contractuales y administrativas de su incumplimiento; y
+para añadir un inciso (f) al Artículo 4.3 de la Ley Núm. 1-2012, según enmendada,
+conocida como la “Ley Orgánica de la Oficina de Ética Gubernamental de Puerto
+Rico” a los fines de prohibir esa práctica e imponer responsabilidades; añadir un
+nuevo Artículo 254-A a la Ley Núm. 146-2012, según enmendada, conocida como el
+“Código Penal de Puerto Rico”, a los fines de tipificar el delito de intervención indebida
+mediante honorarios contingentes; para enmendar el Artículo 2.014 de añadir un
+nuevo Artículo 2.014-A a la Ley Núm. 107-2020, según enmendada, conocida como
+el “Código Municipal de Puerto Rico”, a los fines de hacer extensiva dicha
+prohibición a la contratación municipal; requerir la inclusión de una cláusula de
+certificación en todo contrato gubernamental y municipal; establecer una definición
+uniforme del concepto de “honorario contingente”; prohibir el pago, ofrecimiento,
+solicitud o aceptación de fondos, comisiones, porcentajes, corretajes, honorarios u
+otras remuneraciones o beneficios de valor económico, cuyo pago esté
+condicionado al éxito en obtener, procurar, gestionar, facilitar o asegurar la
+adjudicación, enmienda, extensión, permuta o renovación de un contrato
+gubernamental o municipal; establecer certificaciones obligatorias, remedios
+
+2
+contractuales, administrativos, éticos y penales; ordenar la adopción de la
+reglamentación correspondiente; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Hace 27 años, el El 15 de diciembre de 1999, la Oficina del Contralor de Puerto
+Rico emitió un informe titulado: “Recomendaciones para Combatir la Corrupción y
+Fomentar Buenas Prácticas de Administración Pública”. Dicho informe, suscrito por el
+entonces contralor Manuel Díaz Saldaña, advertía sobre la necesidad de prohibir una
+práctica perjudicial para el interés público denominada honorarios contingentes.
+Los honorarios contingentes se refieren a la compensación cuyo pago está condicionado
+al pago u otorgamiento de beneficios, con fondos o bienes públicos, a personas
+naturales o jurídicas, como compensación por la adjudicación de determinados
+contratos, licitaciones o servicios públicos. Esa práctica está prohibida en el gobierno
+federal de los Estados Unidos en lo relativo al uso de fondos federales, así como en 43
+estados de la Unión. Esa prohibición, sin embargo, no existe en Puerto Rico.
+Esa laguna legal ha permitido que, en muchas ocasiones, los accesos privilegiados
+o los contactos en el gobierno sean la razón principal de la adjudicación de una parte
+significativa de los contratos que se otorgan, así como de la asignación de fondos y la
+prestación de servicios. Esto afecta la transparencia y el uso prudente de los fondos
+públicos.
+Esa modalidad de cabildeo ocurre de la siguiente manera: una persona natural o
+jurídica que realiza funciones de cabildero acuerda con un tercero quien, a su vez, es un
+proponente o contratista de servicios, un beneficio económico mediante un acuerdo de
+determinado porcentaje de ganancia del monto total de la asignación de fondos
+públicos o mediante una reserva de pago, por parte del contratista o proveedor de
+servicios. Ese pago se convierte en una compensación como resultado de las gestiones
+que el primero realiza para lograr la adjudicación de contratos o lograr la adjudicación
+de procesos de licitación.
+
+3
+De esa forma, esa persona natural o jurídica en común acuerdo con el contratista,
+proponente o proveedor de servicios puede obtener, como compensación, cantidades
+impredecibles e ilimitadas de fondos públicos sin que ninguno de ellos esté sujeto a
+normas o regulaciones gubernamentales. Además de lo improcedente de esta práctica,
+este modelo de compensación puede provocar ausencia de transparencia, intervención
+indebida en los procesos públicos o incrementos en los costos de proyectos y servicios,
+toda vez que el contratista o proveedor de servicios, comúnmente, incrementa el costo
+de sus propuestas para compensar el requerimiento del cabildero o gestor.
+La confianza de la ciudadanía en sus instituciones depende en gran medida de que
+las decisiones relacionadas con el uso de fondos públicos respondan exclusivamente al
+interés público y a criterios objetivos de necesidad, capacidad, experiencia, así como
+costos y beneficios para el gobierno. Ningún proceso de contratación pública debe estar
+condicionado, directa o indirectamente, por incentivos o bonificaciones económicas
+pagadas con fondos públicos de manera que puedan fomentar la influencia indebida o
+convertir la obtención de un contrato gubernamental en una fuente de comisiones o
+remuneraciones económicas dependiendo del resultado de gestiones realizadas ante
+funcionarios públicos.
+Esta preocupación ha sido reconocida durante décadas en el ordenamiento federal.
+El “Federal Acquisition Regulation”, conocido como “FAR”, contiene una política
+expresamente dirigida a prevenir y prohibir el uso de honorarios contingentes para
+procurar u obtener contratos gubernamentales.
+La sección 3.401 de dicho estatuto federal define el honorario contingente
+(contingent or success fee) como cualquier pago, comisión, porcentaje, corretaje u otro
+honorario condicionado al éxito de una persona o entidad en asegurar un contrato
+gubernamental. A su vez, la ley federal la sección 3.402 del FAR reconoce que los
+acuerdos para pagar honorarios contingentes por solicitar u obtener contratos
+gubernamentales han sido considerados contrarios a la política pública, debido a la
+relación directa que existe entre esa modalidad y el trato privilegiado.
+
+4
+Además de la aplicación de la ley federal, los procedimientos de política pública
+del gobierno de los Estados Unidos requieren una certificación bajo juramento mediante
+el “Covenant Against Contingent Fees”. Esta certificación equivale a una declaración
+jurada en la que El FAR requiere, además, que todo contrato negociado incluya una cláusula,
+conocida como “Covenant Against Contingent Fees”, mediante la cual el contratista o
+proveedor de servicios garantiza que no ha contratado a personas o entidades para
+solicitar u obtener el contrato mediante un acuerdo de honorarios contingentes. Su
+incumplimiento puede ser razón suficiente para imponer sanciones muy serias que
+incluyen la cancelación del contrato, la recuperación de fondos y la imposición de
+sanciones civiles o penales faculta al gobierno federal a anular el contrato sin incurrir en
+responsabilidad, o a deducir del precio del contrato o recobrar de otro modo la totalidad del
+honorario contingente.
+Los fundamentos que sustentan esta política federal resultan igualmente
+pertinentes para Puerto Rico. La contratación gubernamental debe realizarse de manera
+que reduzca, en la mayor medida posible, aquellos beneficios o incentivos económicos
+que puedan comprometer o crear la apariencia de incumplir con la objetividad, la
+independencia y la transparencia de las decisiones públicas.
+Puerto Rico cuenta con un amplio marco jurídico orientado a proteger la
+integridad de la función pública. Algunas de ellas son: la Ley 146-2012, según
+enmendada, conocida como el Código Penal de Puerto Rico, que tipifica como delito el
+uso inadecuado de fondos públicos; la Ley 1-2012, según enmendada, conocida como la
+Ley Orgánica de la Oficina de Ética Gubernamental de Puerto Rico, que establece
+deberes y prohibiciones aplicables a los servidores públicos; la Ley 73-2019, según
+enmendada, conocida como la Le Ley de Compras, que establece el marco para la
+centralización y regulación de las compras gubernamentales; la Ley 2-2018, según
+enmendada, conocida como el “Código Anticorrupción para el Nuevo Puerto Rico”,
+que contiene el Código de Ética aplicable a contratistas, suplidores y solicitantes de
+incentivos económicos del Gobierno de Puerto Rico; las diferentes órdenes ejecutivas
+emitidas; y, finalmente, la Ley 107-2020, según enmendada, conocida como el Código
+
+5
+Municipal de Puerto Rico, Ley 107-2020, que regula los procesos de contratación de los
+municipios.
+A pesar de esos esfuerzos, lo cierto es que bajo nuestro ordenamiento jurídico no
+existe una prohibición expresa y uniforme, comparable a la política establecida en el
+ordenamiento federal, específicamente dirigida a evitar acuerdos mediante los cuales el
+derecho a recibir una compensación dependa del éxito en obtener, procurar o asegurar
+un contrato público.
+La existencia de disposiciones generales sobre ética, corrupción, conflictos de
+intereses y contratación gubernamental no sustituye la utilidad de una norma que
+identifique claramente esta práctica, la defina y establezca sus consecuencias. Una
+prohibición específica provee certeza tanto a los funcionarios responsables de los
+procesos de contratación como a los licitadores, proponentes, contratistas, consultores,
+intermediarios y demás personas que participan en dichos procesos. Las reglas tienen
+que estar claras para todas las partes.
+La profesión de cabildeo o gestor de servicios, si bien es legal en Puerto Rico, debe
+realizarse con el mayor sentido de responsabilidad y transparencia hacia los procesos
+gubernamentales. En ese sentido, la Asamblea Legislativa está llamada a velar por la
+protección de los recursos y bienes del pueblo de Puerto Rico en todo proceso de
+asignación de fondos.
+Consciente de esa responsabilidad, esta Asamblea Legislativa tiene el deber de
+aprobar legislación que prohíba esta práctica y, de esa forma, defender la
+administración de los bienes y recursos del pueblo sin menoscabar el derecho de una
+entidad a reclutar asesores o consultores. Cónsono con ello, la prohibición aquí
+establecida se limita al desembolso de fondos públicos como instrumento de
+compensación económica derivada o a cambio de la obtención de determinados
+contratos y servicios a los acuerdos en los que la compensación depende del éxito en obtener un
+contrato gubernamental.
+La contingencia dentro del gobierno, se permite en ciertos actos y bajo ciertas
+normas. A manera de ejemplo, cuando un gobierno contrata a una entidad con la
+
+6
+expectativa de recuperar deudas contributivas o procurar ahorros en los gastos
+públicos, el concepto de contingencia está permitido siempre que la remuneración esté
+debidamente reconocida entre las partes y la compensación acordada responda al valor
+promedio del servicio en el mercado. La práctica a la que hacemos referencia, no se
+refiera refiere a este tipo de acuerdo, sino a aquel que, utilizando el acceso o el trato
+privilegiado, exige un porciento de ganancia, por el mero hecho de orar lograr la
+otorgación de un contrato.
+De otra parte, la prohibición que aquí se propone se extenderá a todo el gobierno
+de Puerto Rico, incluyendo todos los departamentos, agencias, instrumentalidades,
+corporaciones públicas, municipios, consorcios municipales y toda entidad de carácter
+público o cuasi público que reciba fondos locales o federales. Asimismo, las
+prohibiciones se aplicarán a todas las partes participantes, a saber: el contratista o
+potencial proveedor de servicios; el cabildero, representante, intermediario o gestor de
+contratos; y el funcionario público que, a sabiendas, otorgue un contrato que viabilice
+dicha práctica.
+Esta ley establece una definición uniforme del concepto “honorario contingente”,
+tomando como referencia los principios desarrollados en el ordenamiento federal. Se
+considerará honorario contingente cualquier pago, comisión, porcentaje, corretaje,
+honorario, remuneración, participación económica u otra compensación cuyo
+desembolso, total o parcial, esté condicionado al éxito de una persona natural o jurídica
+en obtener, procurar, gestionar, facilitar o asegurar la adjudicación, enmienda, extensión
+o renovación de un contrato gubernamental.
+La definición atiende al contenido específico del acuerdo económico y no
+meramente a la denominación utilizada por las partes. En ese sentido, la política pública
+establecida mediante esta ley evita que la misma pierda efectividad o pueda evadirse
+utilizando como escudo el denominar un pago como “consultoría”, “asesoría”,
+“desarrollo de negocios”, “comisión”, “bono por éxito”, “representación”,
+“participación” o cualquier otro concepto, cuando, en realidad, el derecho a recibir la
+compensación depende del éxito en obtener un contrato gubernamental.
+
+7
+Asimismo, la prohibición no se limitará exclusivamente a la adjudicación inicial
+del contrato. Los mismos riesgos pueden presentarse cuando una compensación
+depende del éxito en procurar una enmienda, extensión o renovación.
+Por tal razón, esta ley comprende esos actos y evita que la prohibición pueda ser
+eludida trasladando el evento que activa el pago hacia una etapa posterior de la relación
+contractual.
+La política pública aquí establecida debe aplicarse independientemente de la
+fuente de los fondos públicos utilizados. Eso incluye: el Fondo General, fondos
+municipales, fondos especiales, subvenciones o asignaciones federales. Asimismo,
+cuando sean aplicables requisitos federales más estrictos, estos seguirán teniendo plena
+vigencia.
+Finalmente, esta legislación también extiende la prohibición a los municipios de
+Puerto Rico. Los municipios gestionan recursos públicos y llevan a cabo procedimientos
+de adquisición y contratación para prestar servicios esenciales a sus comunidades.
+Los principios de transparencia, integridad y protección del erario que justifican
+esta política para el Gobierno central son igualmente aplicables a la contratación
+municipal. La uniformidad constituye uno de los propósitos esenciales de esta
+legislación. Por ello, la definición sustantiva de honorario contingente será
+esencialmente la misma bajo el Código Penal, la Ley de Ética Gubernamental, la
+legislación de compras gubernamentales, el Código Anticorrupción y el Código
+Municipal, prohibido será la que se establece en el Código Anticorrupción, el Código Penal y el
+Código Municipal, aunque las consecuencias jurídicas se adapten a la naturaleza
+particular de cada estatuto.
+En el ámbito penal, la Ley atiende la conducta intencional de solicitar, aceptar,
+ofrecer, pagar o acordar un honorario contingente prohibido y la lo penaliza de igual
+forma que una malversación o apropiación ilegal de fondos públicos. En el ámbito ético,
+esta ley establece una prohibición específica de que los servidores públicos participen
+en o faciliten contrataciones cuando conozcan la existencia de dichos acuerdos tipifica en
+el Código Penal como el delito de intervención indebida mediante honorarios contingentes.
+
+8
+Igualmente, penaliza al funcionario o empleado público que, con conocimiento de dichos
+acuerdos, otorgue o recomiende el contrato. En el ámbito de los contratistas y suplidores,
+convierte expresamente esta práctica en una violación de sus obligaciones contractuales
+y éticas; y en materia de compras gubernamentales y municipales, se establecen
+mecanismos preventivos, certificaciones y remedios destinados a proteger directamente
+el procedimiento contractual y el erario.
+Al mismo tiempo, siguiendo el modelo federal, esta ley reconoce que no toda
+compensación relacionada con actividades ordinarias de contratación, venta o
+desarrollo comercial constituye un honorario contingente prohibido. Se preservan
+excepciones limitadas, como aspectos de naturaleza legal, controversias relaciones
+comerciales legítimas, y se asegura que la compensación no constituya un mecanismo
+para ejercer influencia indebida sobre funcionarios públicos. Igualmente, en caso de
+utilizarse fondos públicos para este tipo de servicios, los mismos deberán reflejar que
+los pagos son conformes con los precios o tarifas en el mercado relacionados con ese
+servicio en particular.
+Nada de lo dispuesto en esta ley sustituye ni limita las disposiciones relativas a los
+delitos de soborno, fraude, los conflictos de interés, el tráfico de influencias, la ética
+gubernamental, los delitos contra la función pública o cualquier otra conducta
+prohibida. Sus disposiciones serán complementarias al estado de derecho vigente. Con
+la aprobación de esta ley, Puerto Rico adopta una política pública clara y uniforme
+contra los honorarios contingentes en la contratación gubernamental y municipal, y se
+coloca a la vanguardia de la fiscalización de los bienes públicos, con el interés de
+proteger el erario, promover la competencia justa, prevenir la influencia indebida y
+fortalecer la confianza ciudadana en las instituciones gubernamentales.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Se enmienda el inciso (a) del Artículo 3.1 de la Ley Núm. 2-2018, según
+2 enmendada, conocida como el “Código Anticorrupción para el Nuevo Puerto Rico”, para que lea
+3 como sigue:
+
+9
+1 “Artículo 3.1. — Definiciones.
+2 Para fines de este Título, los siguientes términos tendrán el significado que a
+3 continuación se expresa, a menos que del contexto surja claramente otro significado:
+4 (a) Agencias ejecutivas: los organismos y entidades de la Rama ejecutiva del Gobierno de
+5 Puerto Rico, incluyendo a las corporaciones públicas, departamentos, agencias, oficinas,
+6 municipios, consorcios municipales u otras instrumentalidades.
+7 …”
+8 Artículo 1 2.- Se enmienda el Artículo 3.3 de la Ley Núm. 2-2018, según
+9 enmendada, conocida como el “Código Anticorrupción para el Nuevo Puerto Rico”,
+10 para añadir lo siguiente que lea como sigue:
+11 “Artículo 3.3. — Contratos.
+12 Este Título será aplicable a toda persona que, en su vínculo con las agencias,
+13 departamentos, instrumentalidades, y corporaciones públicas adscritas a la Rama
+14 Ejecutiva [ejecutivas] del Gobierno de Puerto Rico, así como a los municipios y consorcios
+15 municipales, que participen de licitaciones y subastas, le presente cotizaciones, interese
+16 perfeccionar contratos con ellas o procure recibir la concesión de cualquier incentivo
+17 económico. Este Título será de aplicabilidad a toda persona que, en su vínculo con las agencias
+18 ejecutivas del Gobierno de Puerto Rico, participe de licitaciones en subastas, le presente
+19 cotizaciones, interese perfeccionar contratos con ellas o procure recibir la concesión de cualquier
+20 incentivo económico. Será requisito indispensable para contratar con el Gobierno que toda
+21 persona se comprometa a regirse por las disposiciones de este Código de Ética. Tal
+22 hecho se hará constar en todo contrato entre las agencias ejecutivas y contratistas o
+
+10
+1 suplidores de servicios, y en toda solicitud de incentivo económico provisto por el
+2 gobierno. Además, la persona natural o jurídica que desee participar de la adjudicación
+3 de una subasta o en el otorgamiento de algún contrato, con cualquier agencia o
+4 instrumentalidad gubernamental, corporación pública, municipio, o con la Rama
+5 Legislativa o Rama Judicial, para la realización de servicios o la venta o entrega de
+6 bienes, someterá una declaración jurada, ante notario público, en la que informará si la
+7 persona natural o jurídica o cualquier presidente, vicepresidente, director, director
+8 ejecutivo, o miembro de una junta de oficiales o junta de directores, o personas que
+9 desempeñen funciones equivalentes para la persona jurídica, ha sido convicta o se ha
+10 declarado culpable de cualquiera de los delitos enumerados en la Sección 6.8 de la Ley
+11 8-2017, según enmendada, conocida como “Ley Administración y Transformación de
+12 los Recursos Humanos en el Gobierno de Puerto Rico”, o por cualquiera de los delitos
+13 contenidos en este Código.
+14 Asimismo, se establece una prohibición absoluta prohíbe a toda persona natural o
+15 jurídica, cabildero, representante, intermediario o gestor que, a propósito, o con conocimiento,
+16 solicite, acepte, pague, ofrezca pagar o acuerde pagar o recibir, directa o indirectamente, un
+17 honorario contingente con el propósito de obtener, procurar, gestionar, facilitar o asegurar para
+18 sí o para un tercero la adjudicación, enmienda, extensión o renovación de un contrato
+19 gubernamental, que envuelva fondos públicos.
+20 Para propósitos de este Artículo, ‘honorario contingente’ significa cualquier comisión,
+21 porcentaje, corretaje, honorario, remuneración, participación económica, pago o promesa de pago
+22 u otra compensación cuyo pago, total o parcial, esté condicionado al éxito de una persona natural
+
+11
+1 o jurídica en obtener, procurar, gestionar, facilitar o asegurar la adjudicación, enmienda,
+2 extensión o renovación de un contrato gubernamental que implique la derogación erogación de
+3 fondos públicos estatales, municipales o federales y que no esté comprendido en las excepciones
+4 dispuestas en este Artículo.
+5 La naturaleza de la compensación se determinará por el valor de la propuesta, el servicio y
+6 beneficio a la ciudadanía sin que medie ninguna otra razón ajena al interés público. Para
+7 propósitos de este Artículo, ‘contrato gubernamental’ significa cualquier contrato, subcontrato,
+8 orden de compra, cambio de órdenes de compra, acuerdo, concesión u otro instrumento de
+9 naturaleza contractual celebrado por cualquier agencia, departamento, instrumentalidad,
+10 corporación pública, municipio, consorcio municipal u otra entidad gubernamental o cuasi
+11 púbica pública que reciba fondos públicos independientemente de que sea sufragado total o
+12 parcialmente con fondos estatales, municipales, federales o de cualquier otra procedencia.
+13 Para fiscalizar el uso adecuado de los fondos públicos y asegurarse que se cumpla con la
+14 intención legislativa de la presente ley, el gobierno de Puerto Rico requerirá, en los casos que
+15 sean necesarios, que todo contratista mantenga el depósito de fondos públicos en cuentas
+16 bancarias separadas de cualquier otro ingreso, de forma que pueda ser auditado. Toda persona
+17 que viole las disposiciones de este Artículo estará sujeta a las penas correspondientes establecidas
+18 para el delito de malversación de fondos públicos según establecido en La Ley 146-2012, según
+19 enmendada, conocida como el Código Penal de Puerto Rico delito tipificado en el Artículo 254-A
+20 de la Ley 146-2012, según enmendada, conocida como el “Código Penal de Puerto Rico”;
+21 asimismo, a la restitución obligatoria de los fondos, la cancelación del contrato vigente y, de
+22 resultar convicta o declararse culpable del delito tipificado en el referido Artículo 254-A, la
+
+12
+1 prohibición permanente al cabildero, contratista y/o proveedor de servicios de representar o hacer
+2 negocios con el gobierno de Puerto Rico. Además, el Gobierno, a través del Secretario de Justicia,
+3 podrá reclamar indemnización al amparo del Artículo 5.2 de este Código; todo ello sin perjuicio
+4 de cualquier otra responsabilidad administrativa, ética, contractual, civil o criminal que sea
+5 aplicable.
+6 Esta prohibición no será extensiva a las compensaciones ordinarias pagada pagadas a un
+7 empleado bona fide de la persona o entidad contratante ni a una entidad comercial o de ventas
+8 bona fide que mantenga una relación comercial continua con ésta, siempre que la compensación
+9 responda a servicios legítimos prestados en el curso ordinario de dicha relación, bajo los
+10 estándares reconocidos en las tarifas del mercado y no constituya un mecanismo dirigido a
+11 ejercer influencia indebida, trato preferencial o ventaja sobre un proceso gubernamental o un
+12 funcionario, servidor o empleado público. Igualmente, esta prohibición no se extenderá a aquellos
+13 acuerdos del gobierno en los cuales la contingencia está esté vinculada a la producción de nuevos
+14 ingresos o ahorro de fondos públicos, siempre y cuando los términos económicos de compensación
+15 estén debidamente establecidos y avalados por el estado de derecho vigente. Tampoco se extenderá
+16 a los honorarios por servicios legales prestados en procedimientos administrativos o judiciales de
+17 revisión, impugnación o reclamación relacionados con un contrato gubernamental, siempre que
+18 dichos servicios no incluyan gestiones ante funcionarios o empleados públicos fuera de tales
+19 procedimientos.
+20 Nada de lo dispuesto en este Artículo se interpretará como un impedimento para los
+21 contratos o acuerdos de naturaleza contingente expresamente autorizados por ley, incluidos los
+22 autorizados por el Artículo 1.018(r) de la Ley 107-2020, según enmendada, conocida como el
+
+13
+1 “Código Municipal de Puerto Rico”, siempre que se cumplan los requisitos y las limitaciones
+2 aplicables.
+3 Artículo 2.- Enmienda a la Ley de Ética Gubernamental.
+4 Se añade un nuevo inciso (f) al Artículo 4.3 de la Ley Núm. 1-2012, según
+5 enmendada, conocida como la “Ley Orgánica de la Oficina de Ética Gubernamental de
+6 Puerto Rico”, para que lea como sigue:
+7 “Artículo 4.3— Prohibiciones relacionadas con otros empleos, contratos o
+8 negocios.
+9 ...
+10 (a)…
+11 (b)…
+12 (c)…
+13 (d)…
+14 (e)…
+15 (f)… Asimismo, se establece una prohibición absoluta a toda persona natural o jurídica,
+16 cabildero, representante, intermediario o gestor que, a propósito, o con conocimiento, solicite,
+17 acepte, pague, ofrezca pagar o acuerde pagar o recibir, directa o indirectamente, un honorario
+18 contingente con el propósito de obtener, procurar, gestionar, facilitar o asegurar para sí o para un
+19 tercero la adjudicación, enmienda, extensión o renovación de un contrato gubernamental, que
+20 envuelva fondos públicos.
+21 Para propósitos de este Artículo, ‘honorario contingente’ significa cualquier comisión,
+22 porcentaje, corretaje, honorario, remuneración, participación económica, pago o promesa de pago
+
+14
+1 u otra compensación cuyo pago, total o parcial, esté condicionado al éxito de una persona natural
+2 o jurídica en obtener, procurar, gestionar, facilitar o asegurar la adjudicación, enmienda,
+3 extensión o renovación de un contrato gubernamental que implique la derogación de fondos
+4 públicos estatales, municipales o federales.
+5 La naturaleza de la compensación se determinará por el valor de la propuesta, el servicio y
+6 beneficio a la ciudadanía sin que medie ninguna otra razón ajena al interés público. Para
+7 propósitos de este Artículo, ‘contrato gubernamental’ significa cualquier contrato, subcontrato,
+8 orden de compra, cambio de órdenes de compra, acuerdo, concesión u otro instrumento de
+9 naturaleza contractual celebrado por cualquier agencia, departamento, instrumentalidad,
+10 corporación pública, municipio, consorcio municipal u otra entidad gubernamental o cuasi
+11 púbica que reciba fondos públicos independientemente de que sea sufragado total o parcialmente
+12 con fondos estatales, municipales, federales o de cualquier otra procedencia.
+13 Para fiscalizar el uso adecuado de los fondos públicos y asegurarse que se cumpla con la
+14 intención legislativa de la presente ley, el gobierno de Puerto Rico requerirá, en los casos que
+15 sean necesarios, que todo contratista mantenga el depósito de fondos públicos en cuentas
+16 bancarias separadas de cualquier otro ingreso, de forma que pueda ser auditado. Toda persona
+17 que viole las disposiciones de este Artículo estará sujeta a las penas correspondientes establecidas
+18 para el delito de malversación de fondos públicos según establecido en La Ley 146-2012, según
+19 enmendada, conocida como el Código Penal de Puerto Rico; asimismo, la restitución obligatoria
+20 de los fondos, la cancelación del contrato vigente y la prohibición permanente al cabildero,
+21 contratista y/o proveedor de servicios de representar o hacer negocios con el gobierno de Puerto
+
+15
+1 Rico; todo ello sin perjuicio de cualquier otra responsabilidad administrativa, ética, contractual,
+2 civil o criminal que sea aplicable.
+3 Esta prohibición no será extensiva a las compensaciones ordinarias pagada a un empleado
+4 bona fide de la persona o entidad contratante ni a una entidad comercial o de ventas bona fide que
+5 mantenga una relación comercial continua con ésta, siempre que la compensación responda a
+6 servicios legítimos prestados en el curso ordinario de dicha relación, bajo los estándares
+7 reconocidos en las tarifas del mercado y no constituya un mecanismo dirigido a ejercer influencia
+8 indebida, trato preferencial o ventaja sobre un proceso gubernamental funcionario, servidor o
+9 empleado público. Igualmente, esta prohibición no se extenderá a aquellos acuerdos del gobierno
+10 en los cuales la contingencia está vinculada a la producción de nuevos ingresos o ahorro de
+11 fondos públicos, siempre y cuando los términos económicos de compensación estén debidamente
+12 establecidos y avalados por el estado de derecho vigente.
+13 Artículo 3.- Se añade un nuevo Artículo 254-A a la Ley 146-2012, según enmendada,
+14 conocida como el “Código Penal de Puerto Rico”, para que lea como sigue:
+15 “Artículo 254-A. — Intervención indebida mediante honorarios contingentes.
+16 Toda persona que, a propósito, o con conocimiento, solicite, acepte, pague, ofrezca pagar o
+17 acuerde pagar o recibir, directa o indirectamente, un honorario contingente, con el propósito de
+18 obtener, procurar, gestionar, facilitar o asegurar, para sí o para un tercero, la adjudicación,
+19 enmienda, extensión o renovación de un contrato gubernamental, será sancionada con pena de
+20 reclusión por un término fijo de tres (3) años. Si la persona convicta es una persona jurídica, será
+21 sancionada con pena de multa de hasta diez mil dólares ($10,000).
+
+16
+1 Si se obtiene la adjudicación, enmienda, extensión o renovación del contrato
+2 gubernamental, será sancionada con pena de reclusión por un término fijo de ocho (8) años. Si la
+3 persona convicta es una persona jurídica será sancionada con pena de multa hasta treinta mil
+4 dólares ($30,000).
+5 Todo funcionario o empleado público que, con conocimiento de la existencia de un
+6 acuerdo de honorario contingente, apruebe, adjudique, otorgue, enmiende, extienda o renueve el
+7 contrato gubernamental relacionado con dicho acuerdo, o recomiende que se haga, será
+8 sancionado con pena de reclusión por un término fijo de ocho (8) años.
+9 El tribunal ordenará el comiso del honorario contingente prohibido recibido. Además,
+10 impondrá la pena de restitución cuando se produzca la pérdida de propiedad o fondos públicos.
+11 En cualquier otra circunstancia, el tribunal podrá imponer la pena de restitución
+12 discrecionalmente.
+13 Para propósitos de este Artículo, los términos ‘honorario contingente’ y ‘contrato
+14 gubernamental’ tendrán el significado dispuesto en el Artículo 3.3 de la Ley 2-2018, según
+15 enmendada, conocida como el ‘Código Anticorrupción para el Nuevo Puerto Rico’.”
+16 Artículo 3 4.- Enmienda al Código Municipal de Puerto Rico.
+17 Se añade un nuevo párrafo al Artículo 2.014-A a la Ley Núm. 107-2020, según
+18 enmendada, conocida como el “Código Municipal de Puerto Rico”, para que lea como
+19 sigue:
+20 “Artículo 2.014-A. Prohibición de honorarios contingentes en la contratación
+21 municipal.
+
+17
+1 Las disposiciones sobre honorarios contingentes del Artículo 3.3 de la Ley 2-2018, según
+2 enmendada, conocida como el “Código Anticorrupción para el Nuevo Puerto Rico”, aplicarán a
+3 toda contratación de los municipios y consorcios municipales, incluida la contratación de
+4 servicios dispuesta en el artículo anterior. El municipio no podrá otorgar, enmendar, extender ni
+5 renovar un contrato cuando conozca que se ha pagado, ofrecido o acordado un honorario
+6 contingente para obtenerlo. Todo contrato que se otorgue, enmiende, extienda o renueve en
+7 contravención a lo dispuesto en este Artículo será nulo y no tendrá efecto, y los fondos públicos
+8 invertidos en su administración o ejecución serán recobrados a nombre del municipio.
+9 Para propósitos de este Artículo, el término “honorario contingente” significa el
+10 honorario contingente que se solicite, acepte, pague, ofrezca o acuerde con el propósito de obtener,
+11 procurar, gestionar, facilitar o asegurar la adjudicación, enmienda, extensión o renovación de un
+12 contrato gubernamental, y que no esté comprendido en las excepciones dispuestas en el referido
+13 Artículo 3.3. Los términos “honorario contingente” y “contrato gubernamental” tendrán el
+14 significado dispuesto en dicho Artículo. Nada de lo aquí dispuesto impedirá los contratos de
+15 naturaleza contingente autorizados por el Artículo 1.018(r) de este Código, siempre que se
+16 cumpla con los requisitos y límites allí establecidos.”
+17 Asimismo, se establece una prohibición absoluta a toda persona natural o jurídica,
+18 cabildero, representante, intermediario o gestor que, a propósito, o con conocimiento, solicite,
+19 acepte, pague, ofrezca pagar o acuerde pagar o recibir, directa o indirectamente, un honorario
+20 contingente con el propósito de obtener, procurar, gestionar, facilitar o asegurar para sí o para un
+21 tercero la adjudicación, enmienda, extensión o renovación de un contrato gubernamental, que
+22 envuelva fondos públicos.
+
+18
+1 Para propósitos de este Artículo, ‘honorario contingente’ significa cualquier comisión,
+2 porcentaje, corretaje, honorario, remuneración, participación económica, pago o promesa de pago
+3 u otra compensación cuyo pago, total o parcial, esté condicionado al éxito de una persona natural
+4 o jurídica en obtener, procurar, gestionar, facilitar o asegurar la adjudicación, enmienda,
+5 extensión o renovación de un contrato gubernamental que implique la derogación de fondos
+6 públicos estatales, municipales o federales.
+7 La naturaleza de la compensación se determinará por el valor de la propuesta, el servicio y
+8 beneficio a la ciudadanía sin que medie ninguna otra razón ajena al interés público. Para
+9 propósitos de este Artículo, ‘contrato gubernamental’ significa cualquier contrato, subcontrato,
+10 orden de compra, cambio de órdenes de compra, acuerdo, concesión u otro instrumento de
+11 naturaleza contractual celebrado por cualquier agencia, departamento, instrumentalidad,
+12 corporación pública, municipio, consorcio municipal u otra entidad gubernamental o cuasi
+13 púbica que reciba fondos públicos independientemente de que sea sufragado total o parcialmente
+14 con fondos estatales, municipales, federales o de cualquier otra procedencia.
+15 Para fiscalizar el uso adecuado de los fondos públicos y asegurarse que se cumpla con la
+16 intención legislativa de la presente ley, el gobierno de Puerto Rico requerirá, en los casos que
+17 sean necesarios, que todo contratista mantenga el depósito de fondos públicos en cuentas
+18 bancarias separadas de cualquier otro ingreso, de forma que pueda ser auditado. Toda persona
+19 que viole las disposiciones de este Artículo estará sujeta a las penas correspondientes establecidas
+20 para el delito de malversación de fondos públicos según establecido en La Ley 146-2012, según
+21 enmendada, conocida como el Código Penal de Puerto Rico; asimismo, la restitución obligatoria
+22 de los fondos, la cancelación del contrato vigente y la prohibición permanente al cabildero,
+
+19
+1 contratista y/o proveedor de servicios de representar o hacer negocios con el gobierno de Puerto
+2 Rico; todo ello sin perjuicio de cualquier otra responsabilidad administrativa, ética, contractual,
+3 civil o criminal que sea aplicable.
+4 Esta prohibición no será extensiva a las compensaciones ordinarias pagada a un empleado
+5 bona fide de la persona o entidad contratante ni a una entidad comercial o de ventas bona fide que
+6 mantenga una relación comercial continua con ésta, siempre que la compensación responda a
+7 servicios legítimos prestados en el curso ordinario de dicha relación, bajo los estándares
+8 reconocidos en las tarifas del mercado y no constituya un mecanismo dirigido a ejercer influencia
+9 indebida, trato preferencial o ventaja sobre un proceso gubernamental funcionario, servidor o
+10 empleado público. Igualmente, esta prohibición no se extenderá a aquellos acuerdos del gobierno
+11 en los cuales la contingencia está vinculada a la producción de nuevos ingresos o ahorro de
+12 fondos públicos, siempre y cuando los términos económicos de compensación estén debidamente
+13 establecidos y avalados por el estado de derecho vigente.
+14 Artículo 4 5.- Cláusula contractual obligatoria.
+15 Todo contrato gubernamental o municipal sujeto a las disposiciones de esta Ley deberá
+16 incluir una cláusula sustancialmente similar a la siguiente:
+17 “PROHIBICIÓN DE HONORARIOS CONTINGENTES. — El Contratista certifica y
+18 garantiza que no ha empleado, contratado o utilizado a persona natural o jurídica alguna para
+19 solicitar, procurar, gestionar, facilitar o asegurar la adjudicación de este Contrato mediante un
+20 acuerdo de honorarios contingentes prohibido por las leyes de Puerto Rico.
+21 Para estos efectos, ‘honorario contingente’ significa cualquier comisión, porcentaje, corretaje,
+22 honorario, remuneración, participación económica, pago o promesa de pago u otra compensación
+
+20
+1 cuyo pago, total o parcial, esté condicionado al éxito de una persona natural o jurídica en
+2 obtener, procurar, gestionar, facilitar o asegurar la adjudicación, enmienda, extensión o
+3 renovación de este Contrato.
+4 El Contratista certifica además que no ha pagado, ofrecido pagar, recibido ni acordado pagar o
+5 recibir ningún honorario contingente prohibido por ley.
+6 Esta certificación tendrá carácter continuo durante la vigencia del Contrato y cualquier
+7 enmienda, extensión o renovación.
+8 La falsedad de esta certificación o el incumplimiento de esta cláusula constituirá un
+9 incumplimiento material del Contrato y facultará a la entidad gubernamental, sujeto al debido
+10 proceso de ley aplicable, a resolverlo y recuperar o deducir del precio contractual la totalidad del
+11 honorario contingente, sin perjuicio de cualquier otro remedio disponible en ley.”
+12 Artículo 5 6.- Reglamentación.
+13 La Administración de Servicios Generales, la Oficina de Ética Gubernamental y
+14 las demás entidades gubernamentales con autoridad reglamentaria sobre procesos de
+15 contratación pública deberán adoptar, enmendar o armonizar sus reglamentos,
+16 formularios, certificaciones y procedimientos conforme a las disposiciones de esta Ley
+17 dentro de treinta (30) ciento ochenta (180) días siguientes a la aprobación de la presente
+18 ley. Los municipios deberán, dentro del mismo término, adoptar o enmendar sus
+19 reglamentos y procedimientos de compras y contratación para cumplir con las
+20 disposiciones aquí establecidas. El incumplimiento de los términos administrativos aquí
+21 descritos no será impedimento para que la Ley entre en efecto en todo su alcance y
+22 vigor.
+
+21
+1 Artículo 6 7.- Separabilidad.
+2 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, disposición, artículo,
+3 sección, subsección o parte de esta Ley fuera declarada nula o inconstitucional por un
+4 tribunal con jurisdicción competente, dicha determinación no afectará ni invalidará las
+5 disposiciones restantes de esta Ley. El efecto de la determinación judicial quedará
+6 limitado exclusivamente a la disposición específica declarada nula o inconstitucional.
+7 Artículo 7 8.- Vigencia.
+8 Esta Ley comenzará a regir inmediatamente después de su aprobación y las
+9 modificaciones a reglamentos, formularios y procedimientos necesarios para su
+10 implantación, tanto en el gobierno de Puerto Rico, sus instrumentalidades,
+11 corporaciones públicas y los municipios deberán actualizarse en un término no mayor
+12 de treinta (30) ciento ochenta (180) días. El retraso de estos procesos no será causa para
+13 evadir su cumplimiento, vigencia y aplicación. Las disposiciones de esta Ley aplicarán a los
+14 contratos gubernamentales y municipales que se otorguen, enmienden, extiendan o renueven a
+15 partir de su vigencia.

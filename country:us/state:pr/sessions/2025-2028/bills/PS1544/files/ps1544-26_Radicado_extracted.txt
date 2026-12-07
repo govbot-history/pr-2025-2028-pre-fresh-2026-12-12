@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1544
+15 de octubre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para enmendar los Artículos 103 y 105 de la Ley 55-2020, según enmendada, conocida
+como “Código Civil de Puerto Rico”, a los fines de aclarar la validez, eficacia e
+impugnabilidad de los actos jurídicos realizados por personas sujetas a procesos de
+incapacitación absoluta o parcial; distinguir los efectos jurídicos de la ausencia total
+de discernimiento y de los vicios de la voluntad; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La capacidad jurídica y la capacidad de obrar constituyen presupuestos esenciales
+para la eficacia de los actos jurídicos. En el ámbito de los procedimientos judiciales de
+incapacitación, el ordenamiento debe atender, de una parte, la protección de la persona
+cuya capacidad se cuestiona o se restringe judicialmente y, de otra, la seguridad jurídica
+de los terceros que contratan o se relacionan de buena fe con una persona que aparenta
+actuar con discernimiento suficiente. El Código Civil debe ofrecer reglas claras para
+ambos escenarios, sin crear inmunidades artificiales para actos jurídicos defectuosos ni
+incertidumbre innecesaria sobre su validez.
+Los Artículos 103 y 105 del Código Civil de Puerto Rico de 2020 regulan los efectos
+de los actos jurídicos realizados por personas sujetas a incapacitación absoluta o parcial.
+Sin embargo, la redacción vigente puede generar confusión sobre las consecuencias
+jurídicas de dichos actos antes de la sentencia de incapacitación, durante el proceso
+
+2
+judicial y aun durante el estado de incapacitación, particularmente cuando se alega
+ausencia total de discernimiento o vicios en la voluntad. Esa imprecisión puede conducir
+a la lectura equivocada de que la existencia de una apariencia de lucidez o la etapa
+procesal en que se encuentre el procedimiento de incapacitación limita indebidamente
+las causas ordinarias de nulidad, anulabilidad o impugnación reconocidas por el propio
+Código.
+Esta Ley aclara que la ausencia total de discernimiento y los vicios de la voluntad
+responden a categorías jurídicas distintas. La ausencia total de discernimiento supone
+que no existe una voluntad jurídicamente eficaz al momento de realizar el acto. Los vicios
+de la voluntad, en cambio, presuponen una manifestación de voluntad existente, pero
+afectada por error, dolo, violencia o intimidación. Por ello, la protección de terceros de
+buena fe no debe interpretarse como una barrera absoluta frente a la impugnación de
+actos realizados sin discernimiento o mediante una voluntad jurídicamente viciada,
+cuando tales extremos puedan probarse conforme a derecho.
+La enmienda al Artículo 103 preserva la regla de presunción de validez respecto
+de terceros que desconocen la condición de la persona y actúan de buena fe, pero aclara
+que, en caso de ausencia total de discernimiento, aplican las normas del Código sobre
+falta de voluntad. Además, dispone expresamente que esa regla no impide la
+impugnación del acto cuando se demuestre un vicio de la voluntad reconocido por el
+Código. De este modo, se evita que la presunción de validez sea utilizada para convalidar
+actos jurídicos celebrados sin voluntad eficaz o mediante una voluntad defectuosa.
+La enmienda al Artículo 105 persigue una finalidad similar en cuanto a los actos
+realizados por personas parcialmente incapaces antes de la sentencia que restringe su
+capacidad de obrar. La norma vigente reconoce que esos actos no pueden impugnarse
+por razón de la incapacitación, salvo que se pruebe vicio en la voluntad. Esta Ley aclara
+que también podrán ser impugnados cuando se demuestre ausencia total de
+discernimiento al momento de realizar el acto jurídico. Asimismo, al añadir el término
+“también”, se precisa que los actos posteriores a la citación y el emplazamiento para el
+proceso de incapacitación son impugnables por lesión grave como una causa adicional,
+
+3
+sin excluir las demás causas de nulidad, anulabilidad o impugnación reconocidas por el
+Código.
+Con estas enmiendas, esta Asamblea Legislativa procura armonizar la protección
+de la persona vulnerable con la estabilidad de las relaciones jurídicas y la buena fe de
+terceros. La medida no elimina la presunción de validez de los actos realizados en estado
+lúcido ni convierte la mera presentación de un procedimiento de incapacitación en
+fundamento automático para invalidar actos jurídicos. Su alcance es más preciso:
+asegurar que, durante todas las etapas relevantes, permanezcan disponibles las acciones
+ordinarias cuando se demuestre falta de voluntad, ausencia total de discernimiento, vicio
+en la voluntad o lesión grave en los supuestos expresamente contemplados. Así se
+fortalece la coherencia interna del Código Civil, se promueve certeza jurídica y se
+garantiza una protección más efectiva de las personas cuya capacidad se encuentra
+judicialmente cuestionada o restringida.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 103 de la Ley 55-2020, según enmendada,
+2 conocida como “Código Civil de Puerto Rico”, para que lea como sigue:
+3 “Artículo 103. — Actos realizados por el incapaz absoluto.
+4 Los actos jurídicos que realizan las personas señaladas en el artículo anterior, antes
+5 de la declaración de incapacidad y aún durante su estado de incapacitación, si actúan
+6 en estado lúcido, se presumen válidos respecto de los terceros que desconocen la
+7 condición y actúan de buena fe.
+8 En caso de ausencia total de discernimiento de la persona que realiza el acto jurídico,
+9 es de aplicación lo dispuesto en este Código para los actos jurídicos en que falta la
+10 voluntad. Lo anterior no impedirá que dichos actos puedan ser impugnados, según
+
+4
+1 corresponda, cuando se demuestre la existencia de error, dolo, violencia, intimidación u otro
+2 vicio de la voluntad reconocido por este Código.”
+3 Sección 2.- Se enmienda el Artículo 105 de la Ley 55-2020, según enmendada,
+4 conocida como “Código Civil de Puerto Rico”, para que lea como sigue:
+5 “Artículo 105. — Impugnación de los actos del parcialmente incapaz.
+6 Los actos jurídicos realizados por las personas descritas en los incisos (b), (c), (d) y
+7 (e) del artículo anterior antes de la sentencia que restringe su capacidad de obrar, no
+8 pueden ser impugnados por razón de su incapacitación, a menos que se pruebe vicio
+9 en la voluntad o ausencia total de discernimiento al momento de realizar el acto jurídico.
+10 Los actos posteriores a la citación y el emplazamiento para el proceso de
+11 incapacitación son también impugnables, si de ellos resulta lesión grave para los
+12 intereses que la sentencia coloca bajo tutela. La lesión grave constituirá una causa adicional
+13 de impugnación y no excluirá las demás causas de nulidad, anulabilidad o impugnación
+14 reconocidas por este Código.”
+15 Sección 3. — Separabilidad.
+16 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, artículo, inciso,
+17 subinciso, sección o parte de esta Ley fuere declarada nula, inválida o inconstitucional
+18 por un tribunal con jurisdicción competente, dicha determinación no afectará,
+19 menoscabará ni invalidará las restantes disposiciones de esta Ley.
+20 El efecto de tal determinación quedará limitado exclusivamente a la cláusula,
+21 párrafo, subpárrafo, oración, palabra, artículo, inciso, subinciso, sección o parte
+22 específica que hubiese sido declarada nula, inválida o inconstitucional. Las demás
+
+5
+1 disposiciones continuarán en pleno vigor y efecto, siempre que puedan ejecutarse de
+2 manera independiente y conforme a la intención legislativa.
+3 Sección 4. — Vigencia.
+4 Esta Ley entrará en vigor inmediatamente después de su aprobación.

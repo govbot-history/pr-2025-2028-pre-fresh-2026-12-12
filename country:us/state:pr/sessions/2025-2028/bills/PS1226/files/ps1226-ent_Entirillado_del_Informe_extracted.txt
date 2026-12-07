@@ -1,0 +1,529 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENTIRILLADO ELECTRÓNICO
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1226
+5 de mayo de 2026
+Presentado por la señora Moran Trinidad
+Referido a las Comisiones de Desarrollo Económico, Pequeños Negocios, Banca, Comercio,
+Seguros y Cooperativismo; y de Ciencia, Tecnología e Inteligencia Artificial
+LEY
+Para establecer la “Ley de Transparencia y Supervisión en el Uso de la Inteligencia
+Artificial en las Reclamaciones la Industria de Seguros”; enmendar el Artículo 1.120
+y añadir un nuevo Capítulo 55 en la Ley Núm. 77 de 19 de junio de 1957, según
+enmendada, conocida como “Código de Seguros de Puerto Rico”, a los fines de
+instituir la política pública que regirá para salvaguardar los derechos fundamentales
+de los ciudadanos, prevenir decisiones arbitrarias o injustas, mitigar los riesgos
+inherentes al uso de la inteligencia artificial y a los sesgos algorítmicos y promover
+la transparencia, la rendición de cuentas y la confianza pública en el sistema de
+seguros de Puerto Rico, durante los procesos de reclamaciones de los consumidores
+de seguros; requerir a las aseguradoras y demás entidades sujetas a dicho Código que
+establezcan mecanismos de gobernanza, supervisión y gestión de riesgos sobre los sistemas
+de inteligencia artificial que utilicen en las actividades reguladas del ciclo de vida del seguro;
+enmendar el Artículo 2.040 de la Ley 194-2011, según enmendada, conocida como “Código
+de Seguros de Salud de Puerto Rico”, con el propósito de atemperar sus disposiciones con la
+presente; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La Constitución de Puerto Rico establece en su Artículo II, Sección 7, que ninguna
+persona será privada de su propiedad sin el debido proceso de ley. En ese contexto, una
+reclamación de seguros constituye un interés propietario legítimo, en la medida en que
+involucra beneficios económicos, acceso a servicios médicos y compensaciones que
+
+2
+inciden directamente en la estabilidad financiera, la salud y el bienestar de los
+ciudadanos. Asimismo, el Artículo II, Sección 1, de la Constitución dispone que la
+dignidad del ser humano es inviolable y que todas las personas son iguales ante la ley.
+Estas garantías fundamentales imponen al Estado el deber ineludible de asegurar que
+toda determinación que afecte derechos sustanciales de los individuos sea adoptada
+mediante procesos justos, razonables, no arbitrarios y libres de discrimen.
+La industria de seguros cumple una función esencial en la protección económica,
+médica y social de las personas en Puerto Rico. A través de los seguros, los ciudadanos
+buscan resguardo frente a pérdidas, accidentes, enfermedades, daños a la propiedad,
+incapacidades, emergencias médicas y otros eventos que pueden afectar directamente su
+estabilidad, su salud, su patrimonio y su calidad de vida. Por ello, la evaluación de una
+reclamación de seguros no es un mero trámite administrativo, sino un proceso que puede
+incidir sustancialmente sobre derechos, beneficios y necesidades fundamentales de una
+persona o familia.
+En años recientes, el desarrollo acelerado de tecnologías automatizadas, incluyendo
+algoritmos, sistemas de inteligencia artificial y mecanismos de aprendizaje automático,
+ha transformado la forma en que distintas industrias procesan información y toman
+decisiones. La industria de seguros no ha sido la excepción. Estas herramientas pueden
+ser útiles para agilizar procesos, organizar datos, identificar patrones y asistir en la
+administración de reclamaciones. Sin embargo, su utilización sin salvaguardas
+adecuadas puede generar serios riesgos para los consumidores, particularmente cuando
+dichas tecnologías se emplean como fundamento exclusivo para denegar, reducir o
+limitar reclamaciones.
+Una determinación adversa en una reclamación de seguros puede afectar el acceso
+de una persona a tratamientos médicos, servicios de salud, compensación económica,
+reparación de daños o beneficios necesarios para su sustento. Cuando tal determinación
+se produce exclusivamente mediante un sistema automatizado, sin la intervención de un
+profesional humano calificado, se corre el riesgo de que el reclamante quede sujeto a una
+
+3
+decisión opaca, impersonal, descontextualizada o basada en criterios que no
+necesariamente reflejan las circunstancias particulares de su caso.
+Una reclamación de seguros puede constituir un interés propietario legítimo, en la
+medida en que involucra dinero, servicios, compensaciones contractuales, beneficios
+médicos o indemnizaciones a las cuales una persona puede tener derecho conforme a una
+póliza o contrato de seguro. Por tanto, cualquier determinación que reduzca, limite o
+deniegue dichos beneficios debe estar sujeta a un proceso justo, transparente, verificable
+y razonado.
+El uso exclusivo de inteligencia artificial o sistemas automatizados en la
+adjudicación de reclamaciones plantea preocupaciones particulares. Estos sistemas
+pueden operar con datos incompletos, criterios no divulgados, modelos difíciles de
+explicar o patrones históricos que reproduzcan desigualdades existentes. De igual forma,
+pueden generar resultados incorrectos, inconsistentes o injustos cuando no se consideran
+adecuadamente las particularidades médicas, económicas, sociales o contractuales de
+cada reclamante.
+Esta Asamblea Legislativa reconoce que la innovación tecnológica no debe ser
+rechazada, pero sí debe ser regulada de forma responsable cuando incide sobre derechos
+fundamentales. La eficiencia administrativa no puede prevalecer sobre la dignidad
+humana, la transparencia, el debido proceso ni la igualdad ante la ley. La tecnología debe
+servir como herramienta de apoyo, no como sustituto absoluto del juicio profesional
+humano en decisiones que afectan derechos sustanciales.
+Por ello, esta Ley establece salvaguardas mínimas para el uso de algoritmos,
+inteligencia artificial y sistemas de aprendizaje automático en el manejo de reclamaciones
+de seguros. En particular, dispone que ninguna aseguradora, organización de servicios
+de salud, plan médico o entidad regulada, incluyendo cualquier intermediario, contratista,
+administrador de beneficios, tercero administrador o entidad delegada que actúe directa o
+indirectamente en representación o por delegación de dicha aseguradora, organización de servicios
+
+4
+de salud, plan médico o entidad regulada, podrá utilizar dichos sistemas como la única base
+para denegar total o parcialmente una reclamación, reducir un pago o limitar beneficios.
+Toda determinación adversa deberá ser revisada y adoptada por un profesional humano
+calificado, quien tendrá el deber de evaluar la información pertinente, considerar las
+circunstancias individuales del reclamante y fundamentar la decisión de manera
+razonada.
+Además, esta Ley promueve la transparencia mediante la obligación de mantener
+registros, documentar el uso de sistemas automatizados y divulgar información relevante
+en las comunicaciones de denegación o reducción de reclamaciones. Estas medidas
+permitirán una fiscalización más efectiva por parte de las agencias reguladoras y
+brindarán a los reclamantes mayor claridad sobre las razones de una determinación
+adversa.
+La presente legislación también busca prevenir decisiones arbitrarias, inconsistentes
+o discriminatorias, así como mitigar el riesgo de sesgos algorítmicos. Al requerir
+supervisión humana obligatoria, documentación adecuada y mecanismos de
+fiscalización, se fortalece la confianza pública en el sistema de seguros y se garantiza que
+la modernización tecnológica ocurra dentro de los límites constitucionales y legales
+aplicables.
+En consecuencia, esta Asamblea Legislativa declara como política pública del
+Gobierno de Puerto Rico que, el uso de tecnologías automatizadas en la industria de
+seguros debe estar subordinado a los principios de dignidad humana, igualdad, debido
+proceso, transparencia, razonabilidad y responsabilidad. Así como, a los derechos y
+obligaciones contractuales del asegurado y la aseguradora. Ningún ciudadano debe
+perder beneficios médicos, compensación económica o protección contractual por una
+decisión tomada exclusivamente por una máquina.
+Por todo lo anterior, resulta necesario aprobar esta Ley, dirigida a garantizar que
+toda determinación adversa en una reclamación de seguros sea objeto de revisión
+
+5
+humana efectiva, que las aseguradoras rindan cuentas por el uso de tecnologías
+automatizadas y que los reclamantes reciban un trato justo, digno y conforme a derecho.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Título.
+2 Esta Ley se conocerá como “Ley de Transparencia y Supervisión en el Uso de la
+3 Inteligencia Artificial en las Reclamaciones la Industria de Seguros”.
+4 Sección 2.- Se enmienda Artículo 1.120 de la Ley Núm. 77 de 19 de junio de 1957, según
+5 enmendada, para que lea como sigue:
+6 “Artículo 1.120. — Carta de Derechos del Consumidor de Seguros.
+7 El Consumidor de Seguros de Puerto Rico disfrutará de todos los derechos que le son
+8 reconocidos en las leyes y reglamentos que les sean aplicables, incluyendo, pero sin
+9 limitarse a los siguientes:
+10 (a)…
+11 …
+12 (p) Aquellas aseguradoras o entidades sujetas a este Código que utilicen algoritmos o sistemas
+13 de inteligencia artificial como herramientas de apoyo en el procesamiento de reclamaciones,
+14 vendrán obligados a proveerle al consumidor de seguros, los siguientes derechos:
+15 i. El consumidor tendrá derecho a una revisión por parte de un ser humano, sobre
+16 cualquier denegación, o reducción de reclamación o determinación adversa que pueda
+17 afectar el acceso del paciente a beneficios, servicios de salud o medicamentos cubiertos.
+18 ii. Recibir dicha revisión dentro de un término no mayor de quince (15) días calendario
+19 hábiles desde la solicitud.
+20 iii. Obtener una explicación detallada, clara y fundamentada en derecho y hechos.
+
+6
+1 iv. Ninguna aseguradora o entidad sujeta a este Código podrá limitar, renunciar o
+2 condicionar este derecho.
+3 [(p)] (q)…”
+4 Sección 3.- Se añade un nuevo Capítulo 55 en la Ley Núm. 77 de 19 de junio de 1957,
+5 según enmendada, que leerá como sigue:
+6 “CAPÍTULO 55.- TRANSPARENCIA Y SUPERVISIÓN EN EL USO DE LA
+7 INTELIGENCIA ARTIFICIAL EN LAS RECLAMACIONES LA INDUSTRIA DE
+8 SEGUROS
+9 Artículo 55.010. — Propósito.
+10 Este Capítulo se conocerá como la “Ley de Transparencia y Supervisión en el Uso de la
+11 Inteligencia Artificial en las Reclamaciones la Industria de Seguros” y su propósito es garantizar
+12 que el uso de tecnologías automatizadas en la industria de seguros esté sujeto a límites claros,
+13 mecanismos de supervisión efectiva y criterios de responsabilidad humana.
+14 Artículo 55.020.- Declaración de Política Pública
+15 Es la política pública del Gobierno de Puerto Rico garantizar que toda determinación adversa
+16 en el procesamiento de reclamaciones de seguros se realice de manera justa, transparente y
+17 fundamentada en el juicio independiente de un profesional humano cualificado.
+18 La Asamblea Legislativa reconoce que, la industria de seguros ha incorporado el uso de
+19 tecnologías automatizadas, incluyendo algoritmos, sistemas de inteligencia artificial y aprendizaje
+20 automático, para asistir en la evaluación y procesamiento de reclamaciones. Si bien dichas
+21 herramientas pueden contribuir a la eficiencia administrativa, su uso sin controles adecuados
+22 plantea riesgos significativos, tales como, la toma de decisiones opacas, la reproducción de sesgos
+
+7
+1 algorítmicos, la ausencia de criterios individualizados y la deshumanización de procesos que
+2 impactan derechos fundamentales.
+3 La Asamblea Legislativa reconoce que delegar exclusivamente en sistemas automatizados
+4 decisiones relacionadas con la denegación, reducción o limitación de reclamaciones de seguros
+5 puede resultar en actuaciones arbitrarias, inconsistentes o discriminatorias, en contravención de
+6 los principios constitucionales del debido proceso de ley, la igualdad ante la ley, la protección de la
+7 dignidad humana y, los derechos y obligaciones establecidos. Por consiguiente, es esta política
+8 pública de Puerto Rico persigue garantizar que el uso de tecnologías automatizadas en la industria
+9 de seguros esté sujeto a límites claros, mecanismos de supervisión efectiva y criterios de
+10 responsabilidad humana. A tales efectos, se establece que ninguna determinación adversa a un
+11 reclamante, incluyendo la denegación total o parcial de una reclamación, o la reducción de
+12 beneficios, o el acceso del paciente a beneficios, servicios de salud o medicamentos cubiertos, podrá
+13 fundamentarse exclusivamente en sistemas automatizados, requiriéndose la intervención de un
+14 profesional humano calificado que lleve a cabo una evaluación integral, razonada y conforme a
+15 derecho.
+16 Esta política pública tiene como propósito, salvaguardar los derechos fundamentales de los
+17 ciudadanos, prevenir decisiones arbitrarias o injustas, mitigar los riesgos inherentes a los sesgos
+18 algorítmicos y promover la transparencia, la rendición de cuentas y la confianza pública en el
+19 sistema de seguros. De igual forma, persigue armonizar el uso de tecnologías emergentes con los
+20 principios constitucionales que rigen nuestro ordenamiento jurídico, asegurando que la
+21 innovación tecnológica no menoscabe las garantías esenciales de los individuos.
+
+8
+1 En fin, el Estado reafirma su compromiso de que toda persona que presente una reclamación
+2 de seguros sea tratada con dignidad, equidad y justicia, y que toda determinación que afecte sus
+3 derechos esté sujeta a revisión humana efectiva y a los más altos estándares de legalidad y
+4 razonabilidad.
+5 Artículo 55.030.- Definiciones
+6 Para fines de este Capítulo, los términos que se incluyen a continuación tendrán el siguiente
+7 significado:
+8 (a) Algoritmo: Proceso matemático estructurado diseñado para generar resultados mediante
+9 reglas predefinidas.
+10 (b) Asegurador: El término “asegurador” tendrá el mismo significado que se establece en el
+11 Artículo 1.030 de este Código, e incluirá a las organizaciones de servicios de salud, según definidas
+12 por el Artículo 19.020 de este Código. Incluye planes médicos, sus intermediarios actuando como
+13 ellos (PBM’s y TPA’s) y cualquier modalidad empresarial (persona natural o jurídica), que actúe
+14 en los servicios de salud.
+15 (c) Intermediario de Beneficios de Salud: Significa toda persona natural o jurídica que,
+16 mediante contrato o delegación de autoridad, actúe en representación de una aseguradora,
+17 organización de servicios de salud, plan médico o asegurador para administrar, procesar, revisar,
+18 evaluar, autorizar, denegar o gestionar reclamaciones, beneficios o servicios relacionados con la
+19 prestación de servicios médicos o farmacéuticos. Incluye, pero no se limita a, Pharmacy Benefit
+20 Managers (PBM), Third Party Administrators (TPA), Utilization Management Organizations
+21 (UMO), entidades de revisión clínica, contratistas de autorización previa, entidades delegadas
+
+9
+1 para administración de beneficios de farmacia o médicos y/o cualquier otra entidad que participe
+2 en la toma de decisiones relacionadas con reclamaciones o beneficios cubiertos.
+3 (d) Intervención significativa de un profesional humano cualificado: Se refiere a la evaluación
+4 independiente, documentada y razonada del expediente pertinente, la póliza aplicable, la
+5 recomendación del proveedor tratante, y de las circunstancias particulares del reclamante. Cuando
+6 la determinación involucre necesidad médica o nivel de cuidado, la revisión debe ser realizada por
+7 un profesional licenciado y clínicamente cualificado para evaluar el servicio en controversia.
+8 (b) (e) Sistema de inteligencia artificial: Sistema automatizado capaz de generar predicciones,
+9 recomendaciones o decisiones basadas en datos.
+10 (c) (f) Sistema de aprendizaje automático: Subcategoría de inteligencia artificial que permite al
+11 sistema aprender de datos sin programación explícita.
+12 (d) (g) Profesional humano cualificado: Persona autorizada bajo el este Código de Seguros de
+13 Puerto Rico para ajustar, evaluar o denegar reclamaciones.
+14 Artículo 55.040.- Uso Permitido
+15 Las aseguradoras o entidades sujetas a este Código, según se definen en este Código, podrán
+16 utilizar algoritmos o sistemas de inteligencia artificial, únicamente como herramientas de apoyo
+17 en el procesamiento de reclamaciones dentro del ciclo de vida del seguro, incluyendo, entre otros,
+18 el diseño y desarrollo de productos, mercadeo, distribución, suscripción, clasificación de riesgos,
+19 tarificación, emisión, administración de pólizas, servicio al consumidor, detección de fraude,
+20 administración, procesamiento y ajuste de reclamaciones, investigación de reclamaciones y demás
+21 actividades reguladas.
+
+10
+1 A tales efectos, deberán establecer mecanismos razonables de gobernanza, supervisión y gestión
+2 de riesgos apropiados a la naturaleza, complejidad y alcance de los sistemas utilizados. No obstante,
+3 continuarán siendo plenamente responsables por toda decisión o acción que afecte a consumidores,
+4 asegurados, reclamantes, solicitantes, proveedores o terceros, independientemente de que dicha
+5 decisión haya sido tomada directamente por una persona o mediante el uso de sistemas de
+6 inteligencia artificial o tecnologías automatizadas.
+7 Artículo 55.050.- Aplicabilidad
+8 Esta Ley aplicará Las disposiciones de este Capítulo aplicarán a quien se dedique a la
+9 contratación de seguros según se define en el Artículo 1.050 de este Código. Sin limitar el sentido
+10 general de la anterior definición, una asociación de seguro recíproco, una asociación mutualista,
+11 una organización de servicios de salud o un grupo de cualquier clase, organizado con fines
+12 pecuniarios o sin ellos, dedicado al negocio de otorgar contratos de seguros, es un “asegurador”.
+13 Se exceptúan de sus disposiciones, aquellas entidades que operen bajo el programa federal de
+14 Medicare Advantage, conforme establecido en el Título XVIII de la Ley del Seguro Social (42
+15 U.S.C. § 1395w-21 et seq.), en la medida en que dichas entidades estén sujetas a regulación federal
+16 por parte de los Centers for Medicare & Medicaid Services (CMS).
+17 Artículo 55.060.- Prohibiciones
+18 Ninguna aseguradora o entidad sujeta a este Código, incluyendo cualquier intermediario,
+19 contratista, administrador de beneficios, tercero administrador o entidad delegada que actúe
+20 directa o indirectamente en representación o por delegación de una aseguradora, organización de
+21 servicios de salud o plan médico, podrá:
+
+11
+1 (a) Denegar, total o parcialmente, una reclamación ni reducir el pago de la misma basándose
+2 exclusivamente o predominantemente en algoritmos, sistemas de inteligencia artificial o sistemas
+3 de aprendizaje automático, sin la intervención significativa de un profesional humano cualificado.
+4 (b) Delegar la toma de decisiones finales sobre reclamaciones a sistemas automatizados sin
+5 realizar una revisión humana independiente, documentada y razonada.
+6 (c) Emitir decisiones automatizadas sin verificar la exactitud, confiabilidad y pertinencia de
+7 los datos utilizados por dichos sistemas.
+8 (d) Omitir, alterar u ocultar información sobre la participación de sistemas automatizados en
+9 el proceso de evaluación de reclamaciones.
+10 (e) Negarse a proveer al asegurado una explicación clara, específica y fundamentada sobre las
+11 razones de la denegación o reducción de la reclamación.
+12 (f) Limitar, obstaculizar o condicionar el derecho del asegurado a solicitar una revisión humana
+13 independiente conforme a este artículo.
+14 (g) Tomar represalias, directa o indirectamente, contra un asegurado por ejercer sus los
+15 derechos bajo esta Ley reconocidos en este Capítulo, incluyendo la solicitud de revisión humana o
+16 la impugnación de una decisión.
+17 (h) Mantener prácticas o políticas internas que incentiven o promuevan la denegación
+18 automatizada de reclamaciones sin el debido análisis humano.
+19 (i) Incumplir con la obligación de mantener récords completos, veraces y accesibles sobre las
+20 decisiones tomadas conforme a este Capítulo.
+
+12
+1 (j) Utilizar sistemas automatizados cuyos criterios, parámetros o funcionamiento no puedan
+2 ser explicados razonablemente por la aseguradora o entidad sujeta a este Código o validados por
+3 un profesional humano cualificado.
+4 (k) Negarse o impedir la validación externa de sus sistemas automatizados para el
+5 procesamiento de reclamaciones por parte de los organismos reguladores.
+6 Artículo 55.070.- Revisión Obligatoria
+7 Antes de emitir una denegación o reducción, el profesional humano cualificado deberá:
+8 (a) Analizar independientemente los hechos y la póliza aplicable.
+9 (b) Evaluar la exactitud de cualquier recomendación automatizada.
+10 (c) Determinar, mediante juicio propio, la procedencia de la denegación o reducción.
+11 Artículo 55.080.- Registro Obligatorio
+12 Las aseguradoras o entidades sujetas a este Código deberán mantener récords detallados que
+13 incluyan: identificación del profesional que tomó la decisión, fecha y hora de la determinación,
+14 justificación de la decisión y participación de sistemas automatizados en el análisis; el nombre de
+15 cualquier tercero o contratista que participe en el proceso decisional, el algoritmo, sistema
+16 automatizado o inteligencia artificial utilizada, modelo predictivo o herramienta de aprendizaje
+17 automático; nombre del sistema, proveedor, versión, tipo de modelo, variables relevantes, fecha de
+18 última validación; cuál fue el rol de dicha herramienta en la determinación; cuáles fueron los
+19 criterios principales que influyeron en la decisión, la identidad del profesional humano responsable
+20 de validar la determinación final; base clínica, contractual o factual de la determinación; y qué
+21 derecho tiene el paciente o proveedor a solicitar revisión y documentación adicional. Asimismo,
+
+13
+1 toda comunicación de denegación o reducción deberá identificar si intervino un tercero u otra
+2 entidad delegada.
+3 Nada de lo anterior requerirá la divulgación de secretos comerciales o información propietaria,
+4 siempre que la explicación provista sea suficiente para permitir al asegurado comprender la base
+5 de la determinación y ejercer sus derechos.
+6 Artículo 55.090.- Derecho del Asegurado a una Revisión Humana Obligatoria
+7 Todo asegurado tendrá derecho a:
+8 (a) Solicitar una revisión de un ser humano independiente de cualquier denegación o reducción
+9 de reclamación.
+10 (b) Recibir dicha revisión dentro de un término no mayor de quince (15) días calendario hábiles
+11 desde que fuese sometida la solicitud.
+12 (c) Obtener una explicación detallada, clara y fundamentada en derecho y hechos.
+13 (d) Ninguna A que ninguna aseguradora o entidad sujeta a este Código limite, renuncie o
+14 condicione los derechos aquí otorgados podrá limitar, renunciar o condicionar este derecho.
+15 Artículo 55.100.- Penalidades
+16 Además de la denegación, revocación o suspensión de la licencia del certificado de autoridad o
+17 en lugar de las mismas, a cualquier asegurador o entidad sujeta a este Código, que violare las
+18 disposiciones de este Capítulo podrá imponérsele cualquiera de las siguientes sanciones:
+19 (a) Denegación de la licencia del certificado de autoridad en cualquier capacidad autorizada
+20 permitida con arreglo a este Código por un término que no excederá de cinco (5) años.
+21 (b) Multas administrativas no menores de $5,000 ni mayores de $25,000 por cada violación.
+
+14
+1 (c) Cualquiera de dichas penalidades podrá ser impuesta en sustitución de o en conjunto con
+2 cualquiera otra provista por Ley.
+3 (d) Las aseguradoras, organización de servicios de salud, plan médico o entidad contratante
+4 responderá solidariamente por cualquier incumplimiento de este Capítulo cometido por un
+5 intermediario, administrador de beneficios o tercero contratado para actuar en su representación.
+6 Artículo 55.110.- Penalidades Derecho a Acción Privada
+7 Todo asegurado o consumidor de seguros afectado por una violación a las disposiciones de este
+8 Capítulo podrá:
+9 (a) Incoar una acción civil contra una aseguradora o entidad sujeta a este Código por los daños
+10 sufridos de haber sufrido daños a consecuencia de violaciones a este Capítulo.
+11 (b) Reclamar daños reales, daños estatutarios y honorarios de abogado.
+12 (c) Solicitar remedios equitativos, incluyendo la revisión de la reclamación.
+13 Este derecho será independiente de cualquier acción administrativa ante la Oficina del
+14 Comisionado de Seguros de Puerto Rico.
+15 Artículo 55.120.- Presunción de Arbitrariedad
+16 Se presumirá que una denegación o reducción de reclamación es arbitraria y caprichosa cuando:
+17 (a) La aseguradora o entidad sujeta a este Código no pueda demostrar revisión humana
+18 independiente; o
+19 (b) No existan récords adecuados conforme a este Capítulo; o
+20 (c) La decisión se base exclusiva o predominantemente en sistemas automatizados sin
+21 validación humana documentada.
+
+15
+1 Esta presunción será rebatible, pero impondrá el peso de la prueba sobre la aseguradora o
+2 entidad sujeta a este Código, mediante la presentación de prueba específica que, como mínimo,
+3 incluya, registros de la revisión humana, identificación del profesional responsable, fecha y hora
+4 de la determinación, justificación individualizada, criterios clínicos o contractuales aplicados,
+5 documentación sobre el rol del sistema automatizado y evidencia suficiente de que el modelo fue
+6 validado y utilizado conforme a controles razonables.
+7 Artículo 55.130. - Notificación del Asegurado
+8 Toda comunicación de denegación deberá incluir:
+9 (a) Información de contacto del profesional responsable.
+10 (b) Declaración expresa de que la decisión no fue tomada exclusivamente por ningún sistema
+11 automatizado basado en inteligencia artificial.
+12 Artículo 55.140. – Manuales de las Aseguradoras
+13 Las aseguradoras o entidades sujetas a este Código deberán documentar en sus manuales
+14 internos la manera en que utilizan los sistemas automatizados y los procedimientos que utilizan
+15 para garantizar el cumplimiento de este Capítulo.
+16 Artículo 55.150.- Política de gobernanza, supervisión y gestión de riesgos
+17 (a) Las aseguradoras o entidades sujetas a este Código, que utilicen sistemas de inteligencia
+18 artificial para apoyar, influenciar o tomar decisiones relacionadas con actividades reguladas por
+19 este Código, deberán establecer mecanismos razonables de gobernanza, supervisión y gestión de
+20 riesgos apropiados a la naturaleza, complejidad y alcance de los sistemas utilizados.
+21 (b) Además, adoptarán controles razonables para asegurar que los sistemas utilizados no
+22 produzcan resultados:
+
+16
+1 1.- Inexactos o materialmente erróneos;
+2 2.- Arbitrarios o caprichosos;
+3 3.- Discriminatorios de manera injusta;
+4 4.- Engañosos o inconsistentes con las representaciones realizadas al consumidor;
+5 5.- Contrarios a las disposiciones de este Código; y
+6 6.- Incompatibles con los estándares regulatorios aplicables al manejo, investigación,
+7 ajuste y resolución de reclamaciones.
+8 (c) De igual manera, mantendrán controles y mecanismos de supervisión apropiados para
+9 identificar, evaluar y corregir posibles sesgos, errores, distorsiones o resultados discriminatorios
+10 que puedan surgir del uso de modelos predictivos, algoritmos o sistemas de inteligencia artificial.
+11 (d) Se considerarán como controles razonables aquellos procesos y mecanismos diseñados para
+12 identificar, prevenir, monitorear y corregir riesgos asociados con el uso de sistemas de inteligencia
+13 artificial, incluyendo, entre otros:
+14 1.- Procesos de validación de modelos antes de su implementación.
+15 2.- Revisiones periódicas para evaluar la precisión, desempeño, estabilidad y
+16 confiabilidad de los resultados generados.
+17 3.- Evaluaciones para detectar posibles sesgos, discriminación injusta o impactos
+18 desproporcionados sobre grupos de consumidores.
+19 4.- Supervisión humana apropiada sobre decisiones significativas relacionadas con
+20 suscripción, determinación de primas, renovación, cancelación, reclamaciones u otras
+21 decisiones que puedan afectar materialmente a consumidores o asegurados.
+
+17
+1 5.- Controles sobre la calidad, integridad, actualidad, pertinencia y procedencia de los
+2 datos utilizados.
+3 6.- Inventarios actualizados de modelos, algoritmos y sistemas de inteligencia artificial
+4 utilizados por la entidad.
+5 7.- Procedimientos para documentar, explicar y justificar decisiones apoyadas o
+6 influenciadas por sistemas de inteligencia artificial.
+7 8.- Monitoreo continuo para identificar desviaciones en el desempeño de modelos,
+8 errores sistémicos, resultados inesperados o deterioro en la precisión de los resultados.
+9 9.- Procesos de gestión de cambios cuando se modifiquen modelos, algoritmos,
+10 parámetros o fuentes de datos.
+11 10.- Auditorías internas, revisiones independientes o mecanismos equivalentes de
+12 evaluación periódica.
+13 11.- Procesos de debida diligencia, supervisión y monitoreo de proveedores externos que
+14 suministren modelos, datos o plataformas de inteligencia artificial.
+15 12.- Controles para proteger información no pública, información personal y demás
+16 datos confidenciales utilizados por dichos sistemas.
+17 13.- Procedimientos para investigar, remediar, documentar y corregir incidentes,
+18 errores o resultados adversos identificados.
+19 14.- Programas de capacitación apropiados para el personal responsable de la
+20 implementación, supervisión y utilización de sistemas de inteligencia artificial.
+21 (e) La naturaleza y alcance de los controles adoptados deberá ser proporcional al nivel de riesgo
+22 presentado por cada sistema utilizado, considerando la importancia de las decisiones que apoya o
+
+18
+1 influye, el grado de autonomía del sistema, el potencial impacto sobre consumidores y asegurados,
+2 la sensibilidad de la información utilizada y la magnitud de los riesgos operacionales, regulatorios,
+3 financieros y reputacionales asociados.
+4 Artículo 55.150 55.160.- Poder de reglamentación
+5 El Comisionado de Seguros adoptará la reglamentación necesaria para asegurar la cabal
+6 implantación de las disposiciones de este Capítulo, tomando en cuenta la establecida en el Model
+7 Bulletin on the Use of Artificial Intelligence Systems by Insurers de 2023 o en cualquier otra ley
+8 o normativa sucesora o aplicable.
+9 Sin que se entienda como una limitación, dicha reglamentación incluirá:
+10 (a) La facultad para crear y requerir el registro de sistemas automatizados utilizados por
+11 aseguradoras en reclamaciones, autorización previa, manejo de utilización y determinaciones de
+12 necesidad médica.
+13 (b) Facultad para requerir documentación técnica, pruebas de validación, métricas de
+14 desempeño, análisis de sesgo, protocolos de monitoreo, políticas de gobernanza, contratos
+15 relevantes con terceros y evidencia de remediación cuando se identifiquen deficiencias.
+16 (c) Realización de auditorías periódicas sobre el uso de sistemas de inteligencia artificial en
+17 procesos de reclamaciones.
+18 (d) Requerir durante la realización de exámenes financieros, exámenes de conducta de mercado,
+19 investigaciones regulatorias o requerimientos de información, documentación relacionada con:
+20 1. Inventarios de sistemas de inteligencia artificial, modelos predictivos, algoritmos y
+21 demás herramientas automatizadas utilizadas por la entidad.
+22 2. Políticas, procedimientos, programas y estructuras de gobernanza aplicables.
+
+19
+1 3. Evaluaciones de riesgo.
+2 4. Validaciones de modelos.
+3 5. Auditorías internas o externas.
+4 6. Monitoreo de desempeño.
+5 7. Evaluaciones de discriminación injusta, sesgo o impactos desproporcionados sobre
+6 consumidores.
+7 8. Información relacionada con las fuentes de datos utilizadas, su procedencia, calidad,
+8 integridad, actualidad, representatividad y mecanismos utilizados para evaluar y mitigar
+9 sesgos.
+10 9. Contratos con terceros.
+11 10.- Evidencia de cumplimiento con políticas, procedimientos, protocolos y controles
+12 internos relacionados con inteligencia artificial.
+13 11.- Evidencia de cumplimiento con la Regla Núm. 108 del Reglamento del Código de
+14 Seguros de Puerto Rico sobre “Normas de Ciberseguridad para la Industria de Seguros”,
+15 Número 9590 del 10 de septiembre de 2024 y demás disposiciones aplicables de este Código.
+16 12.- Documentación relacionada con incidentes, errores, desviaciones operacionales o
+17 resultados adversos asociados con sistemas de inteligencia artificial.
+18 13.- Cualquier otra información que la Oficina del Comisionado de Seguros estime
+19 razonablemente necesaria para evaluar el cumplimiento regulatorio de la entidad.
+20 Artículo 55.170.- Interpretación
+21 La Oficina del Comisionado de Seguros de Puerto Rico interpretará las disposiciones
+22 contenidas en este Capítulo, de forma compatible con leyes y reglamentos federales aplicables,
+
+20
+1 incluyendo Medicare, Medicaid, HIPAA y ERISA cuando aplique, y los procesos administrados
+2 por la Administración de Seguros de Salud (ASES), conforme a su ley habilitadora.”
+3 Sección 4.- Se enmienda el Artículo 2.040 de la Ley 194-2011, según enmendada, para que lea
+4 como sigue:
+5 “Artículo 2.040.- Aplicabilidad del Código de Seguros de Puerto Rico y otras leyes
+6 especiales.
+7 Las disposiciones del Código de Seguros de Puerto Rico serán de aplicación a los
+8 planes médicos y a las entidades reguladas por este Código, en todo aquello que no sea
+9 incompatible con las disposiciones de éste.
+10 Las disposiciones contenidas en el Artículo 1.120 y en el Capítulo 55 del Código de Seguros
+11 de Puerto Rico relacionadas con el uso de algoritmos, sistemas de inteligencia artificial, sistemas
+12 de aprendizaje automático o tecnologías automatizadas en el procesamiento, evaluación, reducción,
+13 denegación o limitación de reclamaciones o beneficios de seguros, serán igualmente aplicables a los
+14 planes médicos y entidades reguladas por este Código, incluyendo determinaciones adversas que
+15 puedan afectar el acceso del asegurado, suscriptor o paciente a beneficios, servicios de salud o
+16 medicamentos cubiertos, en todo aquello que no sea incompatible con este Código, con las leyes o
+17 reglamentos federales aplicables, incluyendo Medicare, Medicaid, HIPAA y ERISA cuando
+18 aplique, o con los procedimientos que administran, conforme a sus respectivas leyes habilitadoras,
+19 la Oficina del Procurador del Paciente o la Administración de Seguros de Salud de Puerto Rico.
+20 Nada de lo dispuesto en este Código se entenderá como una enmienda o derogación
+21 a las leyes, reglamentos o procedimientos que administran, de conformidad con sus leyes
+22 habilitadoras, la Oficina del Procurador del Paciente o la Administración de Seguros de
+
+21
+1 Salud de Puerto Rico (ASES).
+2 Los aseguradores que contraten con la ASES para ofrecer, mercadear o administrar
+3 el Plan de Salud del Gobierno (PSG) cumplirán con los requisitos y disposiciones de este
+4 Código, además, cumplirán con los requisitos y las disposiciones legales, reglamentarias
+5 y contractuales establecidas por ASES, con excepción de los asuntos relativos a la
+6 autorización o licencia requerida para hacer negocios de seguros en Puerto Rico, aquellos
+7 pertinentes al cumplimiento y fiscalización con este Código, y aquellos pertinentes a la
+8 solvencia económica, para los cuales será de aplicación el Código de Seguros de Puerto
+9 Rico y este Código.”
+10 Sección 4 5.- Separabilidad.
+11 Si cualquier artículo, inciso, parte, párrafo o cláusula de esta Ley o su aplicación a
+12 cualquier persona o circunstancia, fuera declarada inconstitucional por un Tribunal
+13 competente, la sentencia dictada no afectará ni invalidará sus demás disposiciones. El
+14 efecto de dicha sentencia quedará limitado a la cláusula, párrafo, artículo, sección o parte
+15 de esta que así hubiere sido declarada inconstitucional o inválida.
+16 Sección 5 6.- Vigencia
+17 Esta Ley entrará en vigor inmediatamente después de su aprobación. No obstante, se
+18 conceden ciento ochenta (180) días a la Oficina del Comisionado de Seguros de Puerto Rico, para
+19 adoptar aquella reglamentación necesaria para asegurar la cabal implantación de las disposiciones
+20 de esta Ley, y a las aseguradoras o entidades sujetas al Código de Seguros de Puerto Rico o al
+21 Código de Seguros de Salud de Puerto Rico, para que puedan desarrollar procesos internos,
+22 modificar sus sistemas tecnológicos, actualizar manuales operacionales, adiestrar personal y
+
+22
+1 establecer controles de cumplimiento.

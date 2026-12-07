@@ -1,0 +1,108 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1203
+16 de abril de 2026
+Presentado por el señor Reyes Berríos
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para añadir un nuevo inciso (dd) y rediseñar el actual inciso (dd) como inciso (ee)al Artículo
+5 del Artículo 5 de la Ley 83-2025, según enmendada, conocida como la “Ley de la
+Policía de Puerto Rico”, a los fines de requerir el desarrollo e implementación de
+campañas educativas sobre las consecuencias legales de las denuncias falsas,
+incluyendo aquellas realizadas mediante inteligencia artificial; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Gobierno de Puerto Rico tiene la responsabilidad indelegable de garantizar la
+seguridad pública y el uso adecuado de los recursos destinados a la protección de la vida
+y la propiedad. En este contexto, la radicación de denuncias falsas o la simulación de
+delitos representa una amenaza significativa al funcionamiento eficiente de las agencias
+del orden público, al desviar recursos esenciales y potencialmente poner en riesgo la vida
+de ciudadanos y agentes del orden.
+El ordenamiento jurídico penal vigente tipifica como delito el acto de proveer
+información falsa o simular la comisión de un delito a sabiendas (Artículo 268 de la Ley
+146-2012, según enmendada, conocida como “Código Penal de Puerto Rico). No obstante, el
+acelerado desarrollo de tecnologías emergentes, particularmente la inteligencia artificial,
+
+2
+ha facilitado la creación y difusión de contenido falso o manipulado, incluyendo
+imágenes, videos y audios que pueden inducir a error a las autoridades y provocar
+respuestas innecesarias del aparato de seguridad pública.
+Esta realidad exige una respuesta proactiva que no se limite al ámbito punitivo, sino
+que también incorpore estrategias de prevención mediante la educación ciudadana.
+Resulta indispensable orientar a la ciudadanía sobre las consecuencias legales de estas
+conductas, así como fomentar la capacidad de identificar contenido falso o manipulado
+que pueda afectar la seguridad pública.
+Asimismo, la integración de los municipios, a través de los comisionados de la
+Policía Municipal, resulta esencial para maximizar el alcance de estas iniciativas
+educativas, promoviendo una estrategia coordinada y efectiva a nivel comunitario. De
+igual forma, la coordinación con el Negociado de Sistemas de Emergencias 9-1-1 permitirá que las
+campañas se nutran de la experiencia de quienes reciben y atienden las llamadas de emergencia.
+En atención a lo anterior, esta Asamblea Legislativa entiende necesario enmendar la
+Ley de la Policía de Puerto Rico para establecer como deber del Superintendente el
+desarrollo e implementación de campañas educativas dirigidas a prevenir la radicación
+de denuncias falsas y el uso indebido de tecnologías emergentes en perjuicio de la
+seguridad pública.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. - Se añade un nuevo inciso (dd) y se rediseña el actual inciso (dd) como
+2 inciso (ee)al Artículo 5 del Artículo 5 de la Ley 83-2025, según enmendada, conocida como
+3 la Ley de la Policía de Puerto Rico, que leerála “Ley de la Policía de Puerto Rico”, para que
+4 lea como sigue:
+5 “Artículo 5.- Superintendente; Facultades y Deberes.
+
+3
+1 El Superintendente, como administrador y director de la Policía, tendrá las
+2 siguientes facultades y deberes:
+3 (a) …
+4 …
+5 “(dd) Desarrollar e implementar, en coordinación con los comisionados de la Policía
+6 Municipal de los municipios de Puerto Rico, y con el Negociado de Sistemas de Emergencia 9-1-1
+7 del Departamento de Seguridad Pública, campañas educativas continuas dirigidas a la ciudadanía
+8 sobre el uso adecuado de los sistemas de emergencia y la radicación de querellas, incluyendo las
+9 consecuencias legales de proveer información falsa o simular la comisión de un delito a sabiendas,
+10 conforme a las disposiciones aplicables del Código Penal de Puerto Rico. En particular su Artículo
+11 268 sobre la declaración o alegación falsa sobre delito. El contenido sobre las consecuencias legales
+12 se preparará en consulta con el Departamento de Justicia.
+13 Dichas campañas deberán incluir orientación sobre la identificación y manejo responsable
+14 de información falsa o manipulada, incluyendo contenido generado mediante inteligencia artificial,
+15 tales como imágenes, videos, audios u otros medios tecnológicos, que puedan inducir a error a las
+16 autoridades o provocar la activación indebida de recursos de seguridad pública.
+17 Para el cumplimiento de este inciso, el Superintendente utilizará medios digitales, redes
+18 sociales, material audiovisual y cualquier otra plataforma de comunicación que estime pertinente,
+19 y fomentará la participación activa de los municipios para maximizar el alcance de las campañas.
+20 Así mismo, podrá apoyarse en sus programas de alcance comunitario, como la Liga Atlética
+21 Policiaca, y en los canales de comunicación de los municipios que voluntariamente participen. Las
+22 campañas se desarrollarán con cargo a los recursos disponibles en el presupuesto de la Policía.
+
+4
+1 El Superintendente rendirá un informe anual al Gobernador de Puerto Rico y a la
+2 Asamblea Legislativa, por conducto de las Secretarías de ambos Cuerpos y no más tarde del 30 de
+3 septiembre de cada año, sobre la implementación, alcance y efectividad de estas campañas
+4 educativas. El informe incluirá, como mínimo, las campañas realizadas y los medios utilizados; su
+5 alcance estimado; y los datos disponibles sobre querellas, llamadas o denuncias falsas detectadas,
+6 incluidas las que involucren contenido generado mediante inteligencia artificial, así como los
+7 recursos operacionales empleados en atenderlas. La policía podrá solicitar la colaboración del
+8 Instituto de Estadísticas de Puerto Rico para el diseño de los indicadores y la evaluación de las
+9 campañas.”
+10 [(dd)] (ee) Podrá ejercer toda facultad o poder necesario para el buen funcionamiento de la
+11 Policía siempre que no esté en conflicto con otras disposiciones específicas de esta Ley.”
+12 Sección 2.- Reglamentación
+13 La Policía de Puerto Rico adoptará o enmendará la reglamentación necesaria para
+14 cumplir con esta Ley dentro de un término de noventa (90) días contados a partir de su
+15 aprobación.
+16 Sección 3. – Separabilidad
+17 Si cualquier disposición de esta Ley fuere declarada nula o inconstitucional por un
+18 tribunal con jurisdicción, la sentencia dictada no afectará, perjudicará ni invalidará las
+19 demás disposiciones de la misma.
+20 Sección 4.- Vigencia
+21 Esta Ley comenzará a regir inmediatamente después de su aprobación.
