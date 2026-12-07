@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0295",
   "title": "Para a\u00f1adir una nueva Secci\u00f3n 4030.29 a la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d a los fines de eximir del pago del impuesto sobre venta y uso estatal a los art\u00edculos destinados a ser utilizados o consumidos por infantes, durante un periodo de dos (2) d\u00edas en el mes de julio y en el mes de enero, sobre la venta al detal de art\u00edculos destinados o consumidos por infantes seg\u00fan aqu\u00ed se definen; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

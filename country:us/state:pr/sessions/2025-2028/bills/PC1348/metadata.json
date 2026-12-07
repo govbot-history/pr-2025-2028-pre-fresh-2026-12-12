@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1348",
   "title": "Para a\u00f1adir un nuevo subinciso (72) y renumerar los subincisos (72) y (73) como subincisos (73) y (74), respectivamente, del inciso (b) del Art\u00edculo 2.04 de la Ley N\u00fam. 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a fin de disponer que el Secretario del Departamento de Educaci\u00f3n establezca e incorpore en el curr\u00edculo escolar la ense\u00f1anza del deporte del domin\u00f3; y para ordenar al Departamento de Educaci\u00f3n a que establezca un reglamento conjunto con el Departamento de Recreaci\u00f3n y Deportes en el que se incorpore el deporte del domin\u00f3 como disciplina en la Liga Atl\u00e9tica Escolar.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

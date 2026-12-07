@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Seguridad P\u00fablica a dise\u00f1ar un Plan de Seguridad Nacional que\nfacilite la distribuci\u00f3n de alimentos y seguridad alimentaria ante cualquier evento o emergencia; y\npara otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

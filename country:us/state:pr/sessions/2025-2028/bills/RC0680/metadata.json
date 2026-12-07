@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0680",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes que realice una investigaci\u00f3n sobre la administraci\u00f3n, operaci\u00f3n y funcionamiento de la Oficina del Contralor de Puerto Rico (OCPR), incluyendo, pero sin limitarse, a la contrataci\u00f3n y remoci\u00f3n de personal de confianza o de carrera, solicitud y autorizaci\u00f3n de empleados en destaque, eliminaci\u00f3n o creaci\u00f3n de nuevas plazas, reubicaci\u00f3n de empleados, degradaciones de puestos, n\u00f3mina de empleados regulares y de confianza, pago de diferenciales, estatus de toda querella o reclamo ante la Junta de Apelaciones de la OCPR, enmiendas o derogaciones de cualquier reglamento interno, contrataci\u00f3n de servicios profesionales, adquisici\u00f3n de bienes muebles e inmuebles, arrendamiento o compraventa de propiedades, manejo de presupuesto, as\u00ed como cualquier otro asunto que implique erogaci\u00f3n o uso de fondos p\u00fablicos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

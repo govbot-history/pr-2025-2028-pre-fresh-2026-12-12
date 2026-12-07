@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0967",
   "title": "Para enmendar el Art\u00edculo 19.150 de la Ley N\u00fam. 77 de 19 de junio de 1957, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Puerto Rico\u201d a fin de que sea una pr\u00e1ctica prohibida de las compa\u00f1\u00edas aseguradoras que ofrecen planes de cuidado de salud desautorizar una orden m\u00e9dica provista a un suscriptor; enmendar el Art\u00edculo 35 de la Ley N\u00fam. 139 de 1 de agosto de 2008, seg\u00fan enmendada, conocida como la Ley de la Junta de Licenciamiento y Disciplina M\u00e9dica para definir como pr\u00e1ctica ilegal de la medicina el que una persona que no sea m\u00e9dico pase juicio sobre una orden m\u00e9dica como parte de un proceso de autorizaci\u00f3n de cubierta de seguro y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,23 +50,43 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:26Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:11Z"
+      }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-10-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:11Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],
@@ -81,6 +101,17 @@
         }
       ],
       "date": "2025-11-06",
+      "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159385/PC0967-n.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-21",
       "classification": ""
     }
   ],
@@ -100,7 +131,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:28Z",
+    "logs_latest_update": "2026-12-07T16:35:11Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.379189Z"

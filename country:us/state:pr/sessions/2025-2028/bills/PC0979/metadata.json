@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0979",
   "title": "Para enmendar las Secciones 4010.01 y 6080.15 de la Ley 1-2011, seg\u00fan enmendada conocida como \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d; para enmendar el Art\u00edculo 4 de la Ley 182-1996, seg\u00fan enmendada, conocida como \u201cLey del Promotor de Espect\u00e1culos P\u00fablicos\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,35 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:24Z"
       }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
+      "date": "2026-10-28T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],
@@ -92,7 +112,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:28Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.981381Z"

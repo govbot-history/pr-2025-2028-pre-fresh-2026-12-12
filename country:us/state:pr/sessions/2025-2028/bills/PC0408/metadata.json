@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0408",
   "title": "Para crear la \u201cLey de Asistencia Sicol\u00f3gica En Eventos Deportivos a Menores\u201d con el fin de garantizar que los menores de edad tengan asistencia sicol\u00f3gica en todo evento y/o competencia deportiva; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -316,19 +316,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

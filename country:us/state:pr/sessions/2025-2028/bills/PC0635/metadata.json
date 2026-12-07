@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0635",
   "title": "Para enmendar el Art\u00edculo 12.02 de la Ley 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de eximir de la inspecci\u00f3n del sistema de control de emisiones de gases, incluyendo el convertidor catal\u00edtico y piezas relacionadas, todo autom\u00f3vil antiguo, cl\u00e1sico y cl\u00e1sico modificado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

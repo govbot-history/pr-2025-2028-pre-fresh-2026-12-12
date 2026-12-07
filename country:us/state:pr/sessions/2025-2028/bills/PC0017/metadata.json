@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0017",
   "title": "Para aprobar la \"Ley de Administraci\u00f3n y Conservaci\u00f3n de Documentos P\u00fablicos para el Siglo XXI\"; derogar la Ley N\u00fam. 5 de 8 de diciembre de 1955, seg\u00fan enmendada, conocida como \"Ley de Administraci\u00f3n de Documentos P\u00fablicos de Puerto Rico\"; instaurar la nueva estructura del Archivo General de Puerto Rico; establecer la pol\u00edtica p\u00fablica sobre la identificaci\u00f3n, manejo, protecci\u00f3n y conservaci\u00f3n de los documentos p\u00fablicos; crear el Programa de Gesti\u00f3n de Documentos P\u00fablicos para el Gobierno, que aplicar\u00e1 a la Rama Ejecutiva, as\u00ed como a las corporaciones p\u00fablicas y los municipios del Estado Libre Asociado de Puerto Rico; delinear las funciones del referido Programa y los procedimientos de conservaci\u00f3n de documentos e informaci\u00f3n p\u00fablica; establecer penalidades por el incumplimiento de esta Ley o de la reglamentaci\u00f3n adoptada en su virtud; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -260,19 +260,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     },
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

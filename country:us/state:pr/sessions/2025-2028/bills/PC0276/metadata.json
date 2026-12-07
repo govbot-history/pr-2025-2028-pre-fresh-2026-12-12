@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0276",
   "title": "Para enmendar el Art\u00edculo 3 de la Ley N\u00fam. 91 de 21 de junio de 1966, seg\u00fan enmendada, conocida como \u201cLey del Fondo de Emergencia\u201d, con el prop\u00f3sito de a\u00f1adir tsunamis y el sargazo excesivo como situaciones de emergencia con acceso a la cubierta del Fondo de Emergencia; establecer la cubierta supletoria sobre obligaciones y cargos para atender emergencias ambientales cuando el Fondo de Emergencias Ambientales sea insuficiente o insolvente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

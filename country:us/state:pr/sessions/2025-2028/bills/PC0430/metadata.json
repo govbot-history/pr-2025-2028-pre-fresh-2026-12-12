@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0430",
   "title": "Para enmendar el inciso (v) del Art\u00edculo 1.018 de la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico\", a los fines de establecer que, cuando se declare un estado de emergencia en un municipio, el Alcalde o su representante deber\u00e1 notificar a la corporaci\u00f3n publica correspondiente, con al menos veinticuatro (24) horas de anticipaci\u00f3n al inicio de cualquier trabajo dirigido a normalizar o restablecer el sistema de energ\u00eda el\u00e9ctrica o instalaciones de suministro y tratamiento de agua potable y aguas residuales; establecer el contenido para dicha notificaci\u00f3n; disponer la responsabilidad de formalizar acuerdos colaborativos conforme a los requisitos federales aplicables; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -312,11 +312,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

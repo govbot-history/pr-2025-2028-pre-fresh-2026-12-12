@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0030",
   "title": "Para expresar el m\u00e1s contundente respaldo de la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico al proyecto de ley federal H.R. 5168, la cual busca aprobar el \u201cPuerto Rico Nutrition Assistance Fairness Act\u201d, con el fin de incorporar a Puerto Rico al Programa de Asistencia Nutricional Suplementaria (SNAP, por sus siglas en ingl\u00e9s) en beneficio de los residentes de Puerto Rico.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     }
   ],

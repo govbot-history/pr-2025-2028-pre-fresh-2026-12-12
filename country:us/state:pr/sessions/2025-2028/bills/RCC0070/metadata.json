@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0070",
   "title": "Para declarar una moratoria durante la cual se le proh\u00edbe al Departamento de Educaci\u00f3n de Puerto Rico aprobar el establecimiento o expansi\u00f3n de Escuelas P\u00fablicas Alianza hasta que la agencia cumpla con las disposiciones de esta resoluci\u00f3n conjunta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -84,27 +84,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

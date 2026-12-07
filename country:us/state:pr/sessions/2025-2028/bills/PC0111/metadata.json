@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0111",
   "title": "Para enmendar el Art\u00edculo 8 de la Ley N\u00fam. 254 de 27 de julio de 1974, seg\u00fan enmendada, que confiere al Negociado de la Polic\u00eda del Departamento de Seguridad P\u00fablica de Puerto Rico la autoridad para emitir los denominados \u201ccertificados de antecedentes penales\u201d, a los fines de disponer que corresponder\u00e1 a dicho organismo gubernamental colectar y utilizar para cubrir gastos administrativos, aquellos dineros derivados del cobro de la expedici\u00f3n de los mismos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -206,15 +206,59 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:19Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Derrotada por el Senado en Votaci\u00f3n Final",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],
@@ -296,6 +340,17 @@
       ],
       "date": "2026-06-26",
       "classification": ""
+    },
+    {
+      "note": "Derrotada por el Senado en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152739/PC111vot.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-29",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -314,7 +369,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:14Z",
     "text_extraction_latest_update": "2026-07-22T04:15:39.114100Z"
   }
 }

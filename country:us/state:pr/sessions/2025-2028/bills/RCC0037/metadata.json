@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0037",
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por virtud de la Ley 26-2017, seg\u00fan enmendada, conocida como \u2018Ley de Cumplimiento con el Plan Fiscal\u2019, evaluar conforme a las disposiciones de la ley y el reglamento, la transferencia, usufructo o cualquier otro negocio jur\u00eddico contemplado en dicha Ley, de las facilidades de las antiguas escuelas Adolfo Grana Rivera, La Gelpa, Felipe Qui\u00f1ones y Enrique \"Quique\" Ruiz, al Gobierno Municipal de Pe\u00f1uelas, con el fin de que all\u00ed se instituyan diversos programas de servicios comunitarios, actividades recreativas y educativas para ni\u00f1os, j\u00f3venes y adultos, talleres de capacitaci\u00f3n, refugios comunitarios, y para otros fines relacionados..",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -226,15 +226,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:21Z"
       }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],
@@ -316,6 +326,17 @@
       ],
       "date": "2025-06-24",
       "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153239/rcc0037-Inf(negativo).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-15",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -334,7 +355,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-07-22T04:51:30.399738Z"
   }
 }

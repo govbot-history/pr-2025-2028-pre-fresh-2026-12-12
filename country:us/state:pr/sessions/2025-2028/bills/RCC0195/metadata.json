@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0195",
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico a establecer, dise\u00f1ar e implantar un programa, dentro del Programa de Salud Escolar, que pueda concienciar y sensibilizar a los estudiantes sobre la necesidad de donar sangre; visibilizar la problem\u00e1tica sobre los abastos de sangre; y estimular la creatividad, participaci\u00f3n y liderazgo de los estudiantes en sus comunidades promoviendo la donaci\u00f3n de sangre como mecanismo esencial para salvar vidas; permitir la colaboraci\u00f3n con otras entidades en el desarrollo de este programa; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -50,15 +50,49 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:24Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:13Z"
+      }
+    },
+    {
+      "description": "Entirillado del Informe",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:13Z"
+      }
+    },
+    {
+      "description": "Remitido a Comisi\u00f3n de Calendarios de la C\u00e1mara",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:13Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],
@@ -73,6 +107,28 @@
         }
       ],
       "date": "2025-09-10",
+      "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158371/RCC0195-i.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-12",
+      "classification": ""
+    },
+    {
+      "note": "Entirillado del Informe",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158371/RCC0195-ee.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-12",
       "classification": ""
     }
   ],
@@ -92,7 +148,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "logs_latest_update": "2026-12-07T16:35:13Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.344739Z"

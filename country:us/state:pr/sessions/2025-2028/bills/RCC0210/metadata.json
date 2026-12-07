@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0210",
   "title": "Para ordenar a la Autoridad de Acueductos y Alcantarillados (AAA) llevar a cabo, dar a conocer y ejecutar un plan detallado y coordinado de obras y mejoras a la infraestructura propia del sistema de acueductos y alcantarillado que sirve a los abonados residentes en las comunidades que comprenden el Distrito Representativo N\u00fam. 16 - Isabela, San Sebasti\u00e1n, y sector Guerrero en Aguadilla -; incluyendo la construcci\u00f3n y/o reparaci\u00f3n de nuevas y mejores plantas de bombeo, mejoras a plantas de filtraci\u00f3n existentes y reparaci\u00f3n de salideros de agua, entre otras obras y mejoras necesarias.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

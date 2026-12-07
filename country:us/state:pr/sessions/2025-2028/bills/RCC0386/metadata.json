@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0386",
   "title": "Para expresar el m\u00e1s en\u00e9rgico repudio de la Asamblea Legislativa de Puerto Rico al desarrollo del denominado \u201cProyecto Esencia\u201d, propuesto por Cabo Rojo Land Acquisition, LLC en el Barrio Boquer\u00f3n del Municipio Aut\u00f3nomo de Cabo Rojo, en su configuraci\u00f3n, escala e intensidad actualmente propuestas; repudiar la concesi\u00f3n de incentivos y exenciones contributivas ascendentes a aproximadamente cuatrocientos noventa y ocho millones de d\u00f3lares ($498,000,000) a un desarrollo predominantemente residencial de lujo, sin que se haya demostrado un beneficio p\u00fablico proporcional para el Municipio Aut\u00f3nomo de Cabo Rojo y para Puerto Rico; repudiar la negativa del proponente a producir la informaci\u00f3n requerida mediante requerimiento legislativo; consignar que la aprobaci\u00f3n de la Consulta de Ubicaci\u00f3n n\u00fam. 2026-693109-CUB-013470 no constituye una autorizaci\u00f3n final de construcci\u00f3n u operaci\u00f3n; exhortar a las agencias, instrumentalidades, corporaciones p\u00fablicas y entidades concernidas a abstenerse de emitir autorizaciones finales mientras no se demuestre, mediante evidencia t\u00e9cnica, cient\u00edfica, documental y fiscal verificable, la disponibilidad sostenible del recurso de agua, la capacidad energ\u00e9tica, el manejo de desperdicios s\u00f3lidos, la suficiencia de las rutas de acceso y evacuaci\u00f3n, el cumplimiento ambiental y arqueol\u00f3gico y la razonabilidad fiscal del proyecto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

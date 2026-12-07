@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0240",
   "title": "Para ordenar al Secretario del Departamento de Hacienda de Puerto Rico a emitir una Determinaci\u00f3n Administrativa con el objetivo de establecer las reglas contributivas bajo la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d, aplicables a las distribuciones en efectivo por raz\u00f3n del cierre del Gobierno Federal (\u201cDistribuciones Elegibles\u201d), tanto de fideicomisos de empleados establecidos por el patrono cualificados bajo la Secci\u00f3n 1081.01 del C\u00f3digo (\u201cPlanes de Retiro\u201d) como de cuentas de retiro individual establecidas bajo la Secci\u00f3n 1081.02 del C\u00f3digo (\u201cCuentas IRA\u201d); establecer las responsabilidades impuestas a los fiduciarios, administradores y proveedores de servicios de los Planes de Retiro y de Cuentas IRA en cuanto al cumplimiento de sus responsabilidades como agente retenedor en Distribuciones Elegibles; establecer las tasas contributivas preferenciales aplicables a residentes de Puerto Rico que reciban Distribuciones Elegibles; y establecer las reglas aplicables a pr\u00e9stamos a participantes en Planes de Retiro, como medida de alivio ante el cierre del gobierno federal; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

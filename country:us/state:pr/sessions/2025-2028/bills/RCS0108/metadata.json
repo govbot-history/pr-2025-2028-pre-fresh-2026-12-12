@@ -4,7 +4,7 @@
   "title": "Para facultar y ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas del Gobierno de Puerto Rico a transferir al Gobierno Municipal de Luquillo, el t\u00edtulo de propiedad, libre de costo, incluyendo as\u00ed la condonaci\u00f3n de cualquier deuda, si alguna, el Balneario La Monserrate del mencionado municipio, para que constituya t\u00edtulo y derecho inscribible y otorgar as\u00ed los t\u00edtulos de propiedad al Gobierno Municipal Luquillo.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -130,27 +130,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     },
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 A. Santiago Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 A. Santiago Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera\"}",
       "organization_id": null
     }
   ],

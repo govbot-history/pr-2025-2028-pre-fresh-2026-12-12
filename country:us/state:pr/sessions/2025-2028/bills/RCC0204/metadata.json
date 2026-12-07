@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0204",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas del Gobierno de Puerto Rico, transferir al Municipio de Naranjito la administraci\u00f3n y titularidad registral de las instalaciones descritas en el Acuerdo de Entrada, Uso y Ocupaci\u00f3n, Secci\u00f3n de Contratos-DTOP, con n\u00famero de registro interno 2025-000370, (\"R\u00daSTICA: Parcela de terreno radicada en el Barrio Lomas, Sector La Jagua del t\u00e9rmino municipal de Naranjito, Puerto Rico, con un \u00e1rea superficial de 20,285.67 metros cuadrados, equivalente a 5.1612 cuerdas, en lindes por el NORTE, con camino vecinal; por el SUR y ESTE, con carretera municipal asfaltada; y por el Oeste, con terrenos de la Sucn. de Sebasti\u00e1n Ramos. Inscrita al Folio 268, del Tomo 87 de Naranjito, Finca 6,029\u201d) con el prop\u00f3sito de formalizar la posesi\u00f3n de la propiedad que el Municipio ha mantenido por m\u00e1s de treinta (30) a\u00f1os y permitir el desarrollo de proyectos que generar\u00e1n un impacto positivo transformador en la comunidad.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -292,11 +292,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

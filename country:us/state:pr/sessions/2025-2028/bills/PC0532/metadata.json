@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0532",
   "title": "Para crear la \u201cLey de Igualdad de Oportunidades Deportivas Para Personas con Impedimentos\u201d; a los fines de establecer que el desarrollo y la construcci\u00f3n de gimnasios al aire libre que sean financiados con fondos p\u00fablicos garanticen la igualdad en acceso a todas las personas, incluyendo pero sin limitarse a las personas de diversidad funcional o con impedimentos; establecer acceso a m\u00e1quinas de ejercicio para personas de diversidad funcional o con impedimentos; establecer sanciones por incumplimiento con esta Ley; establecer la facultad de la Defensor\u00eda de las Personas con Impedimientos para hacer cumplir esta Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

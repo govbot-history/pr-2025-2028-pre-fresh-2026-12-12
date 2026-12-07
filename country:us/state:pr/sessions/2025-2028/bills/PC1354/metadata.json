@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1354",
   "title": "Para crear la \u201cLey de Re\u00faso Seguro de Aguas Tratadas y Econom\u00eda Circular del Agua de Puerto Rico\u201d; establecer un marco integrado para producir, distribuir y utilizar agua reclamada conforme al prop\u00f3sito autorizado; disponer clasificaci\u00f3n de usos, planes de re\u00faso para plantas, estudios de viabilidad para grandes usuarios, acuerdos de servicio, tarifas, infraestructura identificada, controles de conexiones cruzadas, monitoreo, respuesta a incidentes, informaci\u00f3n p\u00fablica y protecci\u00f3n ambiental; autorizar proyectos piloto de recarga gestionada y re\u00faso potable indirecto sujetos a m\u00faltiples barreras, revisi\u00f3n independiente y participaci\u00f3n p\u00fablica; aclarar que esta Ley no autoriza re\u00faso potable directo; establecer coordinaci\u00f3n, financiamiento, reglamentaci\u00f3n e informes a la Asamblea Legislativa; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

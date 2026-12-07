@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0213",
   "title": "Para ordenar a la Autoridad de los Puertas del Gobierno de Puerto Rico a designar el Muelle 15 en la Bah\u00eda de San Juan con el nombre de Carlos Fernando Chard\u00f3n, quien fue distinguido por su servicio como soldado condecorado en el Ej\u00e9rcito de los Estados Unidos durante la Segunda Guerra Mundial, as\u00ed como por su desempe\u00f1o en cargos p\u00fablicos, incluyendo Secretario de Estado y Ayudante General de la Guardia Nacional de Puerto Rico, y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

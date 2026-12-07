@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0172",
   "title": "Para enmendar los subincisos (a)(l) y (a)(5) del inciso F del Art\u00edculo 4 de la Ley 203- 2007, seg\u00fan enmendada, conocida como \"Carta de Derechos del Veterano Puertorrique\u00f1o del Siglo XXI\", a los fines de aclarar que la preferencia de los veteranos en su nombramiento o concesi\u00f3n de ascenso para cualquier cargo, empleo u oportunidad de trabajo se extiende a todo tipo de oportunidad de trabajo disponible; aclarar que la obligaci\u00f3n de notificar a la Oficina del Procurador del Veterano, todas las oportunidades disponibles de libre competencia para empleo para las cuales se proponga realizar cualquier tipo de nombramiento incluye, adem\u00e1s de entes gubernamentales, a personas privadas, naturales o jur\u00eddicas; y otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

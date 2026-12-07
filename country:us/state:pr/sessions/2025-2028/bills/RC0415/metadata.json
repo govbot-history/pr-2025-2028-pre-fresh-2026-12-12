@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0415",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre los trabajos de rehabilitaci\u00f3n contratados por el Departamento de Recreaci\u00f3n y Deportes en el Parque Luis Hugo Su\u00e1rez del Municipio de Maunabo, cuyas obras permanecen inconclusas, con el fin de evaluar las causas de su paralizaci\u00f3n, delimitar las responsabilidades correspondientes y definir un plan viable para la culminaci\u00f3n del proyecto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -162,11 +162,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

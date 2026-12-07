@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0082",
   "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la situaci\u00f3n  actual del Negociado de la Polic\u00eda de Puerto Rico, incluyendo los principales retos que enfrenta, tales como su composici\u00f3n, la retenci\u00f3n de agentes graduados de las m\u00e1s recientes academias, el \u00e9xodo de agentes en los \u00faltimos a\u00f1os, la cantidad de agentes elegibles para el retiro durante este cuatrienio, el proceso de reclutamiento, las pol\u00edticas, condiciones laborales e incentivos y el impacto proyectado de un posible retiro masivo en el a\u00f1o 2025, con el fin de desarrollar estrategias para su fortalecimiento.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

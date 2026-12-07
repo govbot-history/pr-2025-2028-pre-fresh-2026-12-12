@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0052",
   "title": "Para ordenar al Secretario del Departamento de Agricultura del Estado Libre Asociado de Puerto Rico a crear un plan decenal de acuerdo con su responsabilidad para establecer y aumentar la seguridad alimentaria de los puertorrique\u00f1os y puertorrique\u00f1as mediante la disponibilidad de productos agr\u00edcolas; y para que lleve a cabo todos los acuerdos colaborativos que sean necesarios para lograr cumplir con los objetivos de esta pieza legislativa.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

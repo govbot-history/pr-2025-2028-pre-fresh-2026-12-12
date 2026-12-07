@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1210",
   "title": "Para crear el \u201cPrograma de Incentivo de Sistemas de Bater\u00eda Solar Residencial para el Personal del Negociado del Cuerpo de Bomberos de Puerto Rico\u201d; establecer los par\u00e1metros para la concesi\u00f3n de incentivos o vales para la adquisici\u00f3n e instalaci\u00f3n de sistemas de almacenamiento de energ\u00eda en las residencias principales del personal bomberil; asignar responsabilidades administrativas para la implementaci\u00f3n del programa; disponer requisitos de elegibilidad y fiscalizaci\u00f3n; y para otros fines relacionados..",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

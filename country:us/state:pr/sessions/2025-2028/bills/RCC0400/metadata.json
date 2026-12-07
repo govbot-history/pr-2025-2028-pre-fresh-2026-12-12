@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0400",
   "title": "Para establecer un albergue-hogar para mujeres maltratadas, adscrito al Departamento de la Familia, en la regi\u00f3n geogr\u00e1fica que comprende los municipios propios del Distrito Representativo N\u00fam. 16, Isabela, San Sebasti\u00e1n y Aguadilla; facultar al Departamento de la Familia para implementar esta ley; y para asignar fondos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

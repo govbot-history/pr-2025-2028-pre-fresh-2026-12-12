@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0546",
   "title": "Para ordenar a las Comisiones de Salud y Seguridad de la C\u00e1mara de Representantes del Gobierno de Puerto Rico que realice una investigaci\u00f3n exhaustiva sobre la viabilidad de implementar transfusiones de sangre en el \u00e1mbito prehospitalario por parte de los servicios de ambulancias en Puerto Rico, en casos de gravedad donde se vea amenazada la vida del paciente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

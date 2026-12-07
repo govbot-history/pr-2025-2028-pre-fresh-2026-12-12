@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0266",
   "title": "Para ordenar al Departamento de Hacienda del Gobierno de Puerto Rico la preparaci\u00f3n y publicaci\u00f3n anual de un Informe de Gasto Tributario Municipal comenzando con el a\u00f1o 2025, que incluya el examen del impacto que las distintas excepciones, exenciones, cr\u00e9ditos, deducciones, exclusiones y tasas preferenciales creadas por legislaci\u00f3n del Gobierno Central y municipal tienen sobre los recaudos municipales, su base imponible, su estabilidad fiscal y sobre su capacidad para prestar servicios esenciales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

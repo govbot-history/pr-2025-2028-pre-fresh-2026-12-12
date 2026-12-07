@@ -36,6 +36,58 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:45:13Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n proponiendo la confirmaci\u00f3n",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Remitido a la Comisi\u00f3n de Reglas y Calendario del Senado",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Confirmado por Senado",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Notificado a la Gobernadora",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -50,6 +102,39 @@
         }
       ],
       "date": "2026-09-28",
+      "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n proponiendo la confirmaci\u00f3n",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162411/0485- Lcda. Nina Ballester Vargas-informe.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-19",
+      "classification": ""
+    },
+    {
+      "note": "Confirmado por Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162411/0485-vot.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-19",
+      "classification": ""
+    },
+    {
+      "note": "Notificado a la Gobernadora",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162411/NM485-NOT.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-19",
       "classification": ""
     }
   ],
@@ -69,7 +154,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:45:13Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-10-01T11:48:21.754239Z"
   }
 }

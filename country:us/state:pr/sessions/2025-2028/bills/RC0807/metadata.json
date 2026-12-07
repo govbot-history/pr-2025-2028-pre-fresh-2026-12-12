@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0807",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n exhaustiva sobre la contrataci\u00f3n por parte de la Autoridad de Acueductos y Alcantarillados (AAA) de la empresa Seeding Operations & Atmospheric Research (SOAR) para llevar a cabo operaciones de siembra de nubes en Puerto Rico; evaluar el proceso de contrataci\u00f3n, el costo y alcance de los servicios, la metodolog\u00eda utilizada, el fundamento cient\u00edfico, los permisos y autorizaciones aplicables, los posibles efectos sobre la salud y el ambiente, los resultados obtenidos y cualquier otro asunto relacionado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

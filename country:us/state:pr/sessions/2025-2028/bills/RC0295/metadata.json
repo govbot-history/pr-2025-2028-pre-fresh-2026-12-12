@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0295",
   "title": "Para ordenar a la Comisi\u00f3n de Banca, Seguros y Comercio de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n abarcadora sobre la posible p\u00e9rdida de acreditaci\u00f3n de la Oficina del Comisionado de Seguros de Puerto Rico por parte de la Asociaci\u00f3n Nacional de Seguros (NAIC); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Domingo  J. Torres Garc\u00eda - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Domingo  J. Torres Garc\u00eda",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
       "organization_id": null
     }
   ],

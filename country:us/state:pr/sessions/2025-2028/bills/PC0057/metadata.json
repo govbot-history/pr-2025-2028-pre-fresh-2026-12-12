@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0057",
   "title": "Para prohibir la utilizaci\u00f3n de fondos p\u00fablicos para la adquisici\u00f3n o confecci\u00f3n de fotograf\u00edas o retratos oficiales de cualquier funcionario electo o nombrado en las ramas Ejecutiva y Legislativa del Gobierno del Estado Libre Asociado de Puerto Rico as\u00ed como sus corporaciones p\u00fablicas y los Municipios; para establecer penalidades por su violaci\u00f3n; vigencia y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

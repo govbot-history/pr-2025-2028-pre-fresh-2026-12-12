@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0182",
   "title": "Para crear la \u201cLey Especial para el Establecimiento y Desarrollo de las Ciudades Amigables\u201d; a los fines de establecer una pol\u00edtica p\u00fablica precisa, transparente y ordenada, as\u00ed como garantizar de manera prioritaria la asignaci\u00f3n de fondos recurrentes bajo el \u201cPrograma de Revitalizaci\u00f3n de la Ciudad\u201d, financiado con los fondos federales CDBG-DR, adscrito al Departamento de la Vivienda del Estado Libre Asociado de Puerto Rico, conforme a las normas y reglamentaci\u00f3n tanto locales como federales para la construcci\u00f3n de obras o mejoras a v\u00edas p\u00fablicas, facilidades, viviendas, sistemas de transportaci\u00f3n colectiva o estructuras f\u00edsicas, entre otros, y la implantaci\u00f3n de sistemas o procesos necesarios para garantizar servicios adaptados a las personas de edad avanzada o con diversidad funcional en nuestros municipios como parte de los \u201cProyectos o Modelos de Ciudad Amigable\u201d; asimismo, atemperar esta pol\u00edtica p\u00fablica a lo dispuesto por la Ley 71-2021, conocida como \u201cLey para la Tramitaci\u00f3n Expedita en los Procedimientos relacionados exclusivamente a los Fondos Federales conferidos bajo el Programa de CDBG-DR\u201d con el prop\u00f3sito de establecer procesos particulares para la evaluaci\u00f3n y concesi\u00f3n de endosos, permisos, certificaciones u otros documentos necesarios en las agencias o entidades gubernamentales para dichos proyectos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

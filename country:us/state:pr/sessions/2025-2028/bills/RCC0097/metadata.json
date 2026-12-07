@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0097",
   "title": "Para ordenar a la Autoridad de Carreteras y Transportaci\u00f3n y al Departamento de\nTransportaci\u00f3n y Obras P\u00fablicas de Puerto Rico, realizar un estudio de transito entre la Carretera \nEstatal PR-177 (Avenida Los Filtros) y la intersecci\u00f3n con la Carretera Estatal PR-833 (\u00e1rea del \nsem\u00e1foro donde ubica el \"Hogar Crea\") en el Municipio de Guaynabo, con el prop\u00f3sito de identificar \nalternativas viables dirigidas a descongestionar el tr\u00e1nsito de veh\u00edculos de motor en dicha \u00e1rea; y \npara otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

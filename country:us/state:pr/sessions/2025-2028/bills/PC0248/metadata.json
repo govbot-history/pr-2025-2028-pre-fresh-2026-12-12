@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0248",
   "title": "Para enmendar las Secciones 2.1, 2.4, 2.8 y a\u00f1adir una nueva Secci\u00f3n 2.21 en la Ley 38-2017, seg\u00fan enmendada, mejor conocida como la \u201cLey de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\u201d; a fin de establecer t\u00e9rminos razonables para la redacci\u00f3n y aprobaci\u00f3n de reglas y reglamentos por parte de las agencias; disponer que la ausencia de reglas o reglamentos no ser\u00e1 ni podr\u00e1 interpretarse como un obst\u00e1culo para la total y cabal implementaci\u00f3n de las leyes; y establecer las responsabilidades de los directivos de agencias en caso de no cumplir a tiempo las disposiciones de esta ley, entre otras cosas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -274,11 +274,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

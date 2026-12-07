@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RC0453",
-  "title": "Para ordenar a la Comisi\u00f3n de Turismo de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n sobre el estado de la industria de juegos en Puerto Rico, la posible saturaci\u00f3n de este sector econ\u00f3mico, as\u00ed como la captaci\u00f3n del gobierno de los ingresos provenientes de los distintos segmentos de la industria; y para otros fines relacionados.-",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a la Comisi\u00f3n de Turismo de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n sobre el estado de la industria de juegos en Puerto Rico, la posible saturaci\u00f3n de este sector econ\u00f3mico, as\u00ed como la captaci\u00f3n del gobierno de los ingresos provenientes de los distintos segmentos de la industria; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -84,15 +84,69 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:23Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobada por C\u00e1mara por unanimidad",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],
@@ -130,6 +184,17 @@
       ],
       "date": "2025-11-19",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158771/RC0453-ta.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-16",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -148,7 +213,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.304406Z"

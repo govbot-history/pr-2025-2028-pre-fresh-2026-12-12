@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0109",
   "title": "Para ordenar al Departamento de Salud requerir cr\u00e9ditos de educaci\u00f3n continua a proveedores y profesionales de salud en tem\u00e1ticas de concientizaci\u00f3n y sensibilidad con las personas con discapacidades en todas sus modalidades.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

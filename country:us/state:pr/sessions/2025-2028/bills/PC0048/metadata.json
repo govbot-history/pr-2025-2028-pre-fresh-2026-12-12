@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0048",
   "title": "Para enmendar el Art\u00edculo 5 de la Ley N\u00fam. 77 de 19 de junio de 1979, seg\u00fan enmendada, conocida como \u201cLey de la Administraci\u00f3n de Asuntos Federales de Puerto Rico\u201d, a los fines de establecer cierta informaci\u00f3n m\u00ednima a ser incluida en el informe anual presentado por la Administraci\u00f3n de Asuntos Federales de Puerto Rico ante el Gobernador de Puerto Rico, la Asamblea Legislativa y el Comisionado Residente de Puerto Rico en Washington; disponer para la creaci\u00f3n de un registro de cabilderos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

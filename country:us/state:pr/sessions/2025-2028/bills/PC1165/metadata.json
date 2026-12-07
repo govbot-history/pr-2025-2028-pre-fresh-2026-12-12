@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1165",
   "title": "Para crear la \u201cLey de Transparencia Operacional del Servicio de Agua Potable de Puerto Rico\u201d; establecer la obligaci\u00f3n de la Autoridad de Acueductos y Alcantarillados de proveer informaci\u00f3n p\u00fablica continua sobre interrupciones del servicio, trabajos programados y m\u00e9tricas de desempe\u00f1o operacional; enmendar la Secci\u00f3n 20A de la Ley N\u00fam. 40 de 1 de mayo de 1945, seg\u00fan enmendada, conocida como \u201cLey de la Autoridad de Acueductos y Alcantarillados de Puerto Rico\u201d; y para otros fines relacionados.\u201d",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -168,19 +168,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

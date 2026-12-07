@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Salud cumplir con lo dispuesto en el Art\u00edculo 5 de la Ley 23-\n2023, que requiere la aprobaci\u00f3n y publicaci\u00f3n de un reglamento para uniformar la provisi\u00f3n del\nservicio de etiquetas parlantes a pacientes ciegas o con discapacidad visual en las farmacias\nestablecidas en Puerto Rico.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -142,19 +142,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0177",
   "title": "Para ordenar al Departamento de Educaci\u00f3n y al Departamento de Recreaci\u00f3n y Deportes viabilizar la construcci\u00f3n de un techo para la cancha de la Escuela Eduardo Neumann Gand\u00eda en Ponce; identificar los fondos estatales y/o federales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  A. Fourquet Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
       "organization_id": null
     }
   ],

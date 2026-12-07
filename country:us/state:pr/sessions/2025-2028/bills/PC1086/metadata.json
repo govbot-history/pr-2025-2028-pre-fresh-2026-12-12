@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1086",
   "title": "Para enmendar el Art\u00edculo 6 y 8 de la Ley 20-2015, seg\u00fan enmendada, conocida como \u201cLey de Fondos Legislativos para Impacto Comunitario\u201d, con el prop\u00f3sito de establecer un tope m\u00ednimo de dos mil (2,000) d\u00f3lares, en las subvenciones a ser otorgadas a las organizaciones receptoras de Fondos Legislativos para Impacto Comunitario; y para informar sobre cualquier donativo o asignaci\u00f3n proveniente de fondos estatales, federales y/o municipales recibido o solicitado el a\u00f1o fiscal de la propuesta presentada antes la Comisi\u00f3n Especial Conjunta de Fondos Legislativos para Impacto Comunitario y el a\u00f1o fiscal inmediatamente anterior de la presentaci\u00f3n de dicha propuesta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -200,11 +200,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

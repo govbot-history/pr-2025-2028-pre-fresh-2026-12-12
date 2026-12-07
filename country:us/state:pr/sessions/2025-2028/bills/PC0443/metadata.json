@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0443",
   "title": "Para enmendar la Secci\u00f3n 2091.01 de la Ley 60-2019, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Incentivos de Puerto Rico\u201d, a los fines de eliminar el requisito de pauta, distribuci\u00f3n o exhibici\u00f3n comercial al p\u00fablico en general fuera de Puerto Rico para los proyectos f\u00edlmicos que comprendan series en episodios, mini series, y programas de televisi\u00f3n de naturaleza similar, incluyendo pilotos y aquellos producidos para distribuci\u00f3n digital y para proyectos de televisi\u00f3n, incluyendo pero sin limitarlo a programas de tele-realidad, conocidos en ingl\u00e9s como \u201creality shows\u201d, de entrevistas, noticiosos, programas de juegos, entretenimiento, comedia y aquellos dirigidos a ni\u00f1os y de variedad, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -216,11 +216,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

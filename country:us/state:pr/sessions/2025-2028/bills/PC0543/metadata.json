@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0543",
   "title": "Para enmendar el Art\u00edculo 10 de la Ley 148-2015, conocida como, \"Ley para la Protecci\u00f3n de las V\u00edctimas de Violencia Sexual en Puerto Rico\" a los fines de tipificar como delito grave el incumplimiento de \u00f3rdenes de protecci\u00f3n emitidas a favor de v\u00edctimas de violencia sexual; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -452,11 +452,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

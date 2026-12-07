@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0452",
   "title": "Para requerir a todo asegurador y organizaciones de servicios de salud constituidos conforme a la Ley N\u00fam. 77 de 19 de junio de 1957, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Puerto Rico\u201d, planes de seguros que brinden servicios en nuestro Archipi\u00e9lago y cualquier otra entidad contratada para ofrecer beneficios de salud localmente, as\u00ed como a la Administraci\u00f3n de Seguros de Salud, y a cualquier entidad contratada para ofrecer servicios de salud o de seguros de salud en Puerto Rico, a trav\u00e9s de la Ley 72-1993, seg\u00fan enmendada, conocida como \u201cLey de la Administraci\u00f3n de Seguros de Salud de Puerto Rico\u201d, que incluyan, como parte de sus cubiertas, la musicoterapia cl\u00ednica como uno de los tratamientos interdisciplinarios o complementarios autorizados para la prevenci\u00f3n, tratamiento y recuperaci\u00f3n de la salud en las dimensiones f\u00edsicas, cognitivas, emocionales, y psicol\u00f3gicas de los pacientes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -76,27 +76,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

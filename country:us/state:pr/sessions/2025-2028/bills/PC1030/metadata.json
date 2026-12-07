@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1030",
   "title": "Para crear la Ley de Reflexi\u00f3n y Meditaci\u00f3n en los Departamentos, Agencias, Negociados, Oficinas y Corporaciones P\u00fablicas del Gobierno de Puerto Rico; establecer la pol\u00edtica p\u00fablica del Gobierno de Puerto Rico; disposiciones administrativas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -84,19 +84,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

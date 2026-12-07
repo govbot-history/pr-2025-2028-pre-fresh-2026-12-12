@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1322",
   "title": "Para crear la \u201cMedalla de la Juventud Puertorrique\u00f1a de la C\u00e1mara de Representantes de Puerto Rico\u201d; establecer su prop\u00f3sito, categor\u00edas, proceso de nominaci\u00f3n y selecci\u00f3n; disponer sobre su administraci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

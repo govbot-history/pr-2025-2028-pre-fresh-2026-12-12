@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0247",
   "title": "Para ordenar al Departamento de Salud a incluir la enfermedad neuromuscular de origen autoinmune conocida como Miastenia Gravis dentro listado taxativo de enfermedades catastr\u00f3ficas remediables que cualifican al amparo de la Ley 150-1996, tambi\u00e9n conocida como \u201cLey del Derecho a la Salud en Puerto Rico\u201d, ello seg\u00fan lo establecido mediante la Secci\u00f3n 4 de la Ley 70-2024; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     },
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

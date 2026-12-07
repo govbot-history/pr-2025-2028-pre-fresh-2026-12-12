@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0048",
   "title": "Para reasignar al Departamento de Salud la cantidad de ochocientos mil (800,000) d\u00f3lares provenientes de asignaciones previas al Departamento de Salud para establecer el Banco P\u00fablico de Sangre de Cord\u00f3n Umbilical de Puerto Rico, en el Centro Comprensivo de C\u00e1ncer en colaboraci\u00f3n y consulta con el Recinto de Ciencias M\u00e9dicas en la Resoluci\u00f3n Conjunta 60-2016 y en las Resoluciones Conjuntas del Presupuesto del Gobierno del Fondo General desde el A\u00f1o Fiscal 2017-2018 al 2022-2023 certificado por la Junta de Supervisi\u00f3n y Administraci\u00f3n Financiera; para la renovaci\u00f3n de la nevera de cad\u00e1veres, la renovaci\u00f3n de la sala de embalsamado, el establecimiento del laboratorio de plastinaci\u00f3n para preservaci\u00f3n de espec\u00edmenes disectados, compra de equipo, establecimiento de laboratorios y otros gastos de funcionamiento de la Junta de Disposici\u00f3n de Cuerpos, \u00d3rganos y Tejidos Humanos mejor conocida como la Junta de Donaciones Anat\u00f3micas de Puerto Rico adscrita al Recinto de Ciencias M\u00e9dicas de la Universidad de Puerto Rico.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

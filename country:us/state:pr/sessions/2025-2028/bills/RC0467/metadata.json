@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0467",
   "title": "Para expresar el m\u00e1s en\u00e9rgico repudio de la C\u00e1mara de Representantes de Puerto Rico a la campa\u00f1a de censura realizada por el gobierno de los Estados Unidos de Am\u00e9rica, su presidente, Donald J. Trump, y funcionarios interviniendo con, o cancelando, el contenido de expresiones vertidas por individuos, instituciones cient\u00edficas, acad\u00e9micas y medios de comunicaci\u00f3n; as\u00ed como la promoci\u00f3n de ambientes que propenden a la \u201cautocensura\u201d, en contravenci\u00f3n con el derecho humano a la libertad de expresi\u00f3n, sus propios principios constitucionales y la jurisprudencia que interpreta la Primera Enmienda.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

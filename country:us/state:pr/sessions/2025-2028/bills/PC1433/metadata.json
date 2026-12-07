@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1433",
   "title": "Para crear el Cl\u00faster de Infraestructura y Ciudades Inteligentes de Puerto Rico, adscrito a la Oficina del(la) Gobernador(a) de Puerto Rico, con el prop\u00f3sito de fomentar el desarrollo urbano sostenible, resiliente, digital y eficiente mediante la colaboraci\u00f3n estrat\u00e9gica entre el gobierno, el sector privado, la academia y las organizaciones comunitarias; trazar sus objetivos; establecer su composici\u00f3n; disponer sus funciones, poderes y fuentes de financiamiento; y ordenar reglamentaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

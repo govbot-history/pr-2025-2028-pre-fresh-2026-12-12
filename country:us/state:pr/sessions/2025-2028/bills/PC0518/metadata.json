@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0518",
   "title": "Para establecer la \u201cLey de Autorizar a los Municipios a Convertirse en Agentes Cobradores de las Corporaciones P\u00fablicas del Gobierno de Puerto Rico y de Entidades Privadas que Rinden Servicios P\u00fablicos Esenciales\u201d; a los fines de que todo municipio pueda entrar en convenios, acuerdos o contratos con las corporaciones p\u00fablicas del Gobierno de Puerto Rico y con entidades privadas que rinden servicios p\u00fablicos esenciales a la ciudadan\u00eda, con el fin espec\u00edfico de poder convertirse en agentes cobradores de lasmismas y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

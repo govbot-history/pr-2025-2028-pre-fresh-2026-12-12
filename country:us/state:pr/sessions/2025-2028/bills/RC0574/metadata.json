@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0574",
   "title": "Para ordenar a la Comisi\u00f3n de Infraestructura, Ordenaci\u00f3n Territorial y Transportaci\u00f3n de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre los planes de ordenaci\u00f3n territorial, la concesi\u00f3n de nuevos permisos de usufructo y del desarrollo acelerado de establecimientos comerciales y oficinas de servicios en la carretera estatal PR-107, en el barrio Borinquen del municipio de Aguadilla; examinar el cumplimiento con la reglamentaci\u00f3n vigente, la capacidad vial, la seguridad p\u00fablica, la disponibilidad de infraestructura, y el impacto socioecon\u00f3mico y la seguridad vial de dicho crecimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0474",
   "title": "Para enmendar el Art\u00edculo 2.48 de la Ley N\u00fam. 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d a fines de excluir a los gestores debidamente autorizados de la clasificaci\u00f3n de \u201centidades comerciales\u201d a la que refiere dicho art\u00edculo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -108,11 +108,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

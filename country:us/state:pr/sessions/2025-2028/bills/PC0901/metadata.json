@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0901",
   "title": "Para enmendar el inciso (l) del Art\u00edculo 3.025 de la Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de agrupar y consolidar dentro de dicha Ley, todas las disposiciones relativas al Programa de Educaci\u00f3n y Adiestramiento para la Prevenci\u00f3n y Manejo de la Violencia Dom\u00e9stica para todos los polic\u00edas municipales, con el prop\u00f3sito de facilitar y simplificar su aplicaci\u00f3n; enmendar el Art\u00edculo 1.2 de la Ley 54 del 15 de agosto de 1989, seg\u00fan enmendada; derogar la Ley 59-2020, conocida como \u201cLey para la Educaci\u00f3n, Prevenci\u00f3n y Manejo de la Violencia Dom\u00e9stica para los Municipios de Puerto Rico\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -196,23 +196,55 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:19Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Entirillado del Informe",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Remitido a la Comisi\u00f3n de Reglas y Calendario del Senado",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],
@@ -272,6 +304,28 @@
       ],
       "date": "2026-06-18",
       "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158957/pc0901-Inf.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-05",
+      "classification": ""
+    },
+    {
+      "note": "Entirillado del Informe",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158957/pc0901-ent.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-05",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -290,7 +344,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-08-08T06:15:42.596973Z"
   }
 }

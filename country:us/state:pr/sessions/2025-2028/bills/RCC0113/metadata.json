@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0113",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP), a la Autoridad de Carreteras y Transportaci\u00f3n de Puerto Rico (ACT), y al Departamento de Recursos Naturales y Ambientales (DRNA), a establecer un \u00e1rea designada para el estacionamiento de remolques pertenecientes a embarcaciones de pescadores debidamente autorizados para la pesca en el \u00e1rea del Rompeolas en Aguadilla; para establecer medidas que aseguren el acceso seguro de los pescadores al canal de navegaci\u00f3n; y para crear un mecanismo de multas para penalizar la obstrucci\u00f3n indebida del canal.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -270,27 +270,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

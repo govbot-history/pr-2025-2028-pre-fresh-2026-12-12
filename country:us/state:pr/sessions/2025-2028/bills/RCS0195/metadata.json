@@ -4,7 +4,7 @@
   "title": "Para asignar la cantidad de cuatro millones setecientos veintiocho mil doscientos \nsesenta y cinco con noventa centavos ($4,728,265.90) provenientes de los fondos \ncorrespondientes a la participaci\u00f3n de los municipios en los ingresos generados por \nlas M\u00e1quinas de Juegos de Azar en Ruta, en virtud de la Secci\u00f3n 29 de la Ley N\u00fam. \n11 de 22 de agosto de 1933, seg\u00fan enmendada, conocida como \u201cLey de M\u00e1quinas de \nJuegos de Azar\u201d, certificados por la Comisi\u00f3n de Juegos del Gobierno de Puerto Rico \nal 15 de junio de 2026, para ser distribuidos entre los gobiernos municipales de \nPuerto Rico con el prop\u00f3sito de atender operaciones municipales; proveer los \nservicios esenciales; para sufragar obras y mejoras permanentes; mejoras de capital; \nproyectos de desarrollo econ\u00f3mico; mantenimiento de infraestructura cr\u00edtica; la \nsalud y la seguridad p\u00fablica de los municipios del Gobierno de Puerto Rico; \nautorizar el desembolso de dichos fondos; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -242,11 +242,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

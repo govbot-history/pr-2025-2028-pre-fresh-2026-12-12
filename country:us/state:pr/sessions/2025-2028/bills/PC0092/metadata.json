@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0092",
   "title": "Para a\u00f1adir un segundo p\u00e1rrafo al inciso \u201cb\u201d de la Regla 51.7 de Procedimiento Civil, a los fines de fijar un tipo m\u00ednimo en las subastas en venta p\u00fablica de bienes inmuebles cuando la deuda por cobrar no est\u00e9 garantizada por hipoteca.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -218,11 +218,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

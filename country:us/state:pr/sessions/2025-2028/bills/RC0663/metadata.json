@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0663",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar un examen en torno a las causas y consecuencias del avance acelerado de la erosi\u00f3n costera en la zona de Guanajibo y otros sectores por los que transcurre la carretera PR-102, Municipio de Mayag\u00fcez, que afectan de manera desfavorable y nociva la infraestructura y seguridad; ello, con el prop\u00f3sito de identificar y establecer posibles soluciones estables y sostenibles.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

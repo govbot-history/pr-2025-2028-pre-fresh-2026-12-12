@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0911",
-  "title": "Para a\u00f1adir un nuevo Art\u00edculo 1.118 y renumerar los subsiguientes; a\u00f1adir nuevos Art\u00edculos 10.27, 10.28 y 10.29 a la Ley N\u00fam. 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de prohibir la pr\u00e1ctica conocida como \u201cvoceteo\u201d en horario nocturno, reconocer la facultad de las legislaturas municipales para regular dicha pr\u00e1ctica; establecer sanciones administrativas; establecer la facultad de reglamentaci\u00f3n para el Estado y los distintos municipios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para a\u00f1adir un nuevo Art\u00edculo 1.118 y renumerar los actuales art\u00edculos del 1.118 al 1,127, como los art\u00edculos del 1.119 al 1.128, respectivamente; y a\u00f1adir unos nuevos art\u00edculos 10.27 y 10.28 a la Ley 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de definir y prohibir la pr\u00e1ctica conocida como \u201cvoceteo\u201d en horario nocturno, y en determinadas zonas escolares o de tranquilidad; reconocer la facultad de las legislaturas municipales para regular dicha pr\u00e1ctica; establecer sanciones administrativas; disponer sobre la facultad de reglamentaci\u00f3n del Departamento de Transportaci\u00f3n y Obras P\u00fablicas, la Polic\u00eda de Puerto Rico y los municipios; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -292,15 +292,75 @@
       "_processing": {
         "log_file_created": "2026-08-25T05:48:54Z"
       }
+    },
+    {
+      "description": "Cuerpo de Origen concurre con enmiendas",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Se dispone que sea enrolado",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Firmado por el Presidente de la C\u00e1mara",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Firmado por el Presidente del Senado",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Ley 233-2026",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],
@@ -393,6 +453,39 @@
       ],
       "date": "2026-08-24",
       "classification": ""
+    },
+    {
+      "note": "Cuerpo de Origen concurre con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159023/PC0911 Conc..pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-02",
+      "classification": ""
+    },
+    {
+      "note": "Se dispone que sea enrolado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159023/PC0911 enrolado.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-02",
+      "classification": ""
+    },
+    {
+      "note": "Ley 233-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159023/Ley 233-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -411,7 +504,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-25T05:48:54Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-08-25T05:53:38.241242Z"
   }
 }

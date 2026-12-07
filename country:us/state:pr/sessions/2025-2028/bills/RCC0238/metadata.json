@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0238",
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico y la Autoridad de Edificios P\u00fablicos atender de inmediato la construcci\u00f3n de la cancha bajo techo de la Escuela Intermedia Jardines de Ponce en dicho municipio por representar un peligro inminente para toda la comunidad escolar; evaluar la construcci\u00f3n de un muro de contenci\u00f3n debido a los deslizamientos de terreno que ponen en peligro la perdida de infraestructura del plantel escolar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Domingo  J. Torres Garc\u00eda - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Domingo  J. Torres Garc\u00eda",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
       "organization_id": null
     }
   ],

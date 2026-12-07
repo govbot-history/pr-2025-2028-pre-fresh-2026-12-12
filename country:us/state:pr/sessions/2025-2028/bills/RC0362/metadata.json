@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0362",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes delGobierno de Puerto Rico, realizar una investigaci\u00f3n e inmediata sobre las reiteradas fallas operacionales y la gesti\u00f3n del sistema el\u00e9ctrico a cargo de LUMA Energy, LLC y GENERA PR, incluyendo los eventos ocurridos en la Unidad CT-1 de EcoEl\u00e9ctrica y las unidades de Costa Sur, as\u00ed como cualquier otra interrupci\u00f3n o deficiencia en el servicio el\u00e9ctrico que pueda estar relacionada con la gesti\u00f3n de dichas entidades.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0738",
   "title": "Para enmendar el inciso \u00d1 del Art\u00edculo 5, a\u00f1adir un nuevo Art\u00edculo 6 y renumerar el actual Art\u00edculo 6 como 7 de la Ley 237-2004, seg\u00fan enmendada, conocida como la \u201cLey para Establecer Par\u00e1metros Uniformes en los Procesos de Contrataci\u00f3n de Servicios Profesionales y Consultivos para las Agencias y Entidades Gubernamentales del ELA\u201d, a los fines de prohibir el beneficio econ\u00f3mico de la contrataci\u00f3n gubernamental a favor de personas que hayan declarado o admitido que han cometido delitos contra la integridad p\u00fablica, de malversaci\u00f3n de fondos p\u00fablicos o delitos sujetos al Registro creado mediante el Art\u00edculo 6.2 de la Ley 2-2018, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo Anticorrupci\u00f3n para el Nuevo Puerto Rico\u201d, independientemente de si fueron procesados por las conductas delictivas, incluir la obligaci\u00f3n de certificar el hecho de no haber declarado o admitido los delitos se\u00f1alados como parte de las cl\u00e1usulas mandatorias de estos contratos, ampliar las consecuencias por violar las disposiciones de la ley, espec\u00edficamente no beneficiarse en forma alguna de la contrataci\u00f3n gubernamental realizada a favor de personas jur\u00eddicas con quienes mantengan relaciones laborales, contractuales o como accionista y para la devoluci\u00f3n inmediata de todo ingreso o beneficio producto del contrato con el Gobierno del Estado Libre Asociado de Puerto Rico y sus instrumentalidades por violaci\u00f3n de estas disposiciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -84,15 +84,95 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:23Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aprobado por C\u00e1mara en Votaci\u00f3n Final",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final enviado al Senado",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aparece en Primera Lectura del Senado",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],
@@ -130,6 +210,28 @@
       ],
       "date": "2026-04-23",
       "classification": ""
+    },
+    {
+      "note": "Aprobado por C\u00e1mara en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/156586/PC0738 votacion.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final enviado al Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/156586/PC0738-ta.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -148,7 +250,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.972784Z"

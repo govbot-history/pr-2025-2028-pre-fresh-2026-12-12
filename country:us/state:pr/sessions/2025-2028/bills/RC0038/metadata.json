@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0038",
   "title": "Para ordenar a la Comisi\u00f3n de Turismo llevar a cabo una investigaci\u00f3n sobre todo asunto relacionado con la promoci\u00f3n y fomento de la industria del turismo como parte esencial del crecimiento econ\u00f3mico de Puerto Rico; sobre aquellas investigaciones y estudios que permitan definir, implementar, dirigir y enfocar la pol\u00edtica gubernamental sobre el turismo; sobre la asistencia t\u00e9cnica, incentivos y aspectos relacionados al turismo; sobre el manejo, funcionamiento y conservaci\u00f3n de los hoteles, paradores y otras facilidades tur\u00edsticas; los servicios y atractivos tur\u00edsticos; las escuelas hoteleras y el sector laboral de la industria tur\u00edstica; los juegos de azar, los cruceros, las zonas costeras y portuarias, el turismo gastron\u00f3mico, m\u00e9dico, de lujo, deportivo, el ecoturismo, el turismo grupal; las entidades gubernamentales y privadas relacionadas con el turismo; el fortalecimiento y la expansi\u00f3n de la industria tur\u00edstica en general; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -134,19 +134,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

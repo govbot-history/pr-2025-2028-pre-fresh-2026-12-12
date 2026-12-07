@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas del Estado Libre\nAsociado de Puerto Rico y a la Autoridad de Carreteras y Transportaci\u00f3n a tomar las\nmedidas necesarias y prioritarias para corregir cualquier deficiencia sobre los puentes\n2994 y 2858 de la Carretera PR-2, en la jurisdicci\u00f3n del Municipio de Ponce, que\nimpidan el libre tr\u00e1nsito y provoquen la reducci\u00f3n de velocidad y se garantice la\nseguridad de quienes recorren dicha v\u00eda; y para otros fines.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marially  Gonz\u00e1lez Huertas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

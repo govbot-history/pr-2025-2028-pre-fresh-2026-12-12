@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0285",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el estado de limpieza del R\u00edo Guanajibo, los resultados en su crecida durante los tiempos de extensas lluvias, el impacto de las crecidas en las viviendas e infraestructura cercana a sus riberas y cuencas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

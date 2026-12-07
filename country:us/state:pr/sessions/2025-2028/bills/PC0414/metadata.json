@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0414",
   "title": "Para crear la \u201cLey del Cuerpo de J\u00f3venes Vigilantes Voluntarios del Departamento de Recursos Naturales y Ambientales\u201d a los fines de establecer un programa de servicio voluntario bajo la direcci\u00f3n del Departamento de Recursos Naturales y Ambientales que permita a j\u00f3venes entre 18 y 29 a\u00f1os asistir a los oficiales del Cuerpo de Vigilantes en la protecci\u00f3n y conservaci\u00f3n de los recursos naturales; disponer incentivos para los voluntarios; ordenar la adopci\u00f3n de un reglamento para la implementaci\u00f3n del programa; establecer disposiciones de inmunidad para el Estado y sus funcionarios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -262,19 +262,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0017",
   "title": "Para solicitar a la Administradora de los Centros de Servicios Medicare y Medicaid (CMS, por sus siglas en ingl\u00e9s), Stephanie Carlton, que atienda con premura la disparidad de fondos que pone en riesgo el acceso a beneficios de salud para los beneficiarios del programa Medicare Advantage (MA) en Puerto Rico. Asimismo, se solicita que se consideren todas aquellas medidas o esfuerzos dirigidos a asegurar la continuidad de los servicios y un trato igualitario para nuestros ciudadanos en la Isla.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -88,19 +88,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

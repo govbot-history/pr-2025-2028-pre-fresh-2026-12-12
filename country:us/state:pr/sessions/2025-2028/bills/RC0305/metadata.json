@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0305",
   "title": "Para ordenar a la Comisi\u00f3n del Trabajo y Asuntos Laborales y a la Comisi\u00f3n de Hacienda de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre aquellos patronos que utilizan la figura del contratista independiente como subterfugio para evitar conceder derechos y beneficios que como empleado tendr\u00eda derecho una persona que labore para este; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

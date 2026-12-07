@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0193",
   "title": "Para ordenar a la Comisi\u00f3n de Adultos Mayores y Bienestar Social de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre la viabilidad de lograr la adaptaci\u00f3n de todos los Balnearios de Puerto Rico con facilidades para el disfrute de personas con diversidad funcional.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -212,11 +212,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     }
   ],

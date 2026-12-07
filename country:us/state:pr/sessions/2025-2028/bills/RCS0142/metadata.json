@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas y a la Autoridad de Carreteras y\nTransportaci\u00f3n, a culminar la realizaci\u00f3n de la segunda y tercera fase de la carretera PR-9, que\nconectar\u00eda eventualmente a las carreteras PR-10, PR-123, PR-132 y la Avenida Baramaya en\njurisdicci\u00f3n del municipio de Ponce; y a realizar las gestiones necesarias para lograr cualquier\nasignaci\u00f3n de fondos que puedan ser de aplicaci\u00f3n bajo programas federales.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jamie  Barlucea  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

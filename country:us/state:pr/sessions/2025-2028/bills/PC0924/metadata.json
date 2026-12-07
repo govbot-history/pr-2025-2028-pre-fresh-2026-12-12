@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0924",
   "title": "Para enmendar el Art\u00edculo 6.6 de la Ley N\u00fam. 57 de 27 de mayo de 2014, seg\u00fan enmendada, conocida como la \"Ley de Transformaci\u00f3n y ALIVIO Energ\u00e9tico de Puerto Rico\", a los fines de reestructurar la composici\u00f3n del Negociado de Energ\u00eda de Puerto Rico para designar que uno de los puestos de comisionado sea ocupado por el Secretario(a) incumbente del Departamento de Asuntos del Consumidor o por una persona que haya ocupado dicho cargo en el pasado, en representaci\u00f3n de los consumidores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

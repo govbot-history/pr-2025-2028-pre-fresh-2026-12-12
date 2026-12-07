@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0356",
   "title": "Para asignar la cantidad de trece mil ciento setenta y cuatro millones setecientos tres mil (13,174,703,000) d\u00f3lares, con cargo al Fondo General del Tesoro Estatal del Gobierno de Puerto Rico, para gastos ordinarios de funcionamiento de los programas y agencias que componen la Rama Ejecutiva y los programas que componen la Rama Judicial y la Rama Legislativa durante el a\u00f1o fiscal que concluye el 30 de junio de 2027, las siguientes cantidades o la porci\u00f3n de estas fuese necesario; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -306,19 +306,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

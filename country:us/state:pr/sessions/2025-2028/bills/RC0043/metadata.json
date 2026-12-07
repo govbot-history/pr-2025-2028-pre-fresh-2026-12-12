@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0043",
   "title": "Para ordenar a la Comisi\u00f3n de Agricultura de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre todo asunto que atienda las necesidades y propenda al mejor desarrollo de la  industria agr\u00edcola de Puerto Rico; la reglamentaci\u00f3n, supervisi\u00f3n e inspecci\u00f3n de actividades y productos agr\u00edcolas; la mecanizaci\u00f3n agr\u00edcola; el mercadeo y distribuci\u00f3n de productos agr\u00edcolas, capital y cr\u00e9dito agr\u00edcola; los servicios educativos en t\u00e9cnicas agr\u00edcolas para la mejor explotaci\u00f3n econ\u00f3mica de la agricultura, conservaci\u00f3n, rescate y utilizaci\u00f3n de terrenos agr\u00edcolas; la experimentaci\u00f3n e investigaci\u00f3n agr\u00edcola; y la agricultura en general.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -174,19 +174,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

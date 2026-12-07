@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0047",
   "title": "Para ordenar a la Autoridad de Acueductos y Alcantarillados, al Departamento de Recursos Naturales y Ambientales y a la Autoridad de Energ\u00eda El\u00e9ctrica a gestionar y solicitar fondos federales para el dragado de los embalses bajo su administraci\u00f3n, con el prop\u00f3sito de restaurar su capacidad de almacenamiento de agua; para establecer las condiciones  de  dicho  proceso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -332,11 +332,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

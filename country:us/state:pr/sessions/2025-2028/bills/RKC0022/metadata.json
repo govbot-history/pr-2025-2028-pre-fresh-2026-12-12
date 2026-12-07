@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0022",
   "title": "Para solicitar a la Gobernadora de Puerto Rico, Hon. Jenniffer N. Gonz\u00e1lez Col\u00f3n, que declare un estado de emergencia sobre la infraestructura de suministro de agua potable en los municipios de Dorado, Vega Alta y Vega Baja, a los fines de facilitar medidas urgentes, asignar los recursos necesarios y agilizar los procesos administrativos y los proyectos prioritarios que garanticen el acceso constante al agua potable a las comunidades afectadas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

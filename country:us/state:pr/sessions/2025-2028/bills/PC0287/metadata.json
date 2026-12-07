@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0287",
   "title": "Para designar con el nombre de \u201cPaseo de las Artes\u201d, el tramo de la Avenida Jos\u00e9 de Diego o carretera treintaisiete (PR-37) que discurre, desde la convergencia con la Avenida Ponce De Le\u00f3n hasta el comienzo de la Calle Europa en el Municipio Aut\u00f3nomo de San Juan. Eximir tal designaci\u00f3n de las disposiciones de la Ley N\u00fam. 99 de 22 de junio de 1961, seg\u00fan enmendada, conocida como \u201cLey de la Comisi\u00f3n Denominadora de Estructuras y V\u00edas P\u00fablicas\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

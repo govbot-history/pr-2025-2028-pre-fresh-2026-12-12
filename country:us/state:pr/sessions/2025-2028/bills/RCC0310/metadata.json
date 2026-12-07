@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0310",
-  "title": "Para ordenar a la Autoridad de Tierras de Puerto Rico a proceder con la liberaci\u00f3n de las condiciones y restricciones de la Finca I, Proyecto La Victoria S-21-B en el Municipio de Camuy, Barrio Quebrada, en la Carretera 455, Km 0.4 a los fines de permitir la segregaci\u00f3n de esta finca a favor de los poseedores usufructuarios don Porfirio Gal\u00e1n Rodr\u00edguez y do\u00f1a mar\u00eda Ram\u00edrez Torres; consider\u00e1ndose las restricciones y condiciones de uso agr\u00edcola al remanente de la finca.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a la Autoridad de Tierras de Puerto Rico a proceder con la liberaci\u00f3n de las condiciones y restricciones de la Finca I, Proyecto La Victoria S-21-B en el Municipio de Camuy, Barrio Quebrada, en la Carretera 455, Km 0.4 a los fines de permitir la segregaci\u00f3n de esta finca a favor de los poseedores usufructuarios don Porfirio Gal\u00e1n Rodr\u00edguez y do\u00f1a Mar\u00eda Ram\u00edrez Torres; consider\u00e1ndose las restricciones y condiciones de uso agr\u00edcola al remanente de la finca.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -206,15 +206,59 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:22Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Derrotada por el Senado en Votaci\u00f3n Final",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],
@@ -296,6 +340,17 @@
       ],
       "date": "2026-06-25",
       "classification": ""
+    },
+    {
+      "note": "Derrotada por el Senado en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160717/rcc310 vot.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -314,7 +369,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-07-22T02:21:04.920656Z"
   }
 }

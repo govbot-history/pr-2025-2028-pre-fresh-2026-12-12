@@ -4,7 +4,7 @@
   "title": "Para designar el tramo de la carretera estatal PR-902 desde el kil\u00f3metro 12.1 hasta el \nkil\u00f3metro 15.6, en el Municipio de Yabucoa, con el nombre de \u201cHipolito \u2018Polo\u2019 P\u00e9rez, \nen reconocimiento a su trayectoria como l\u00edder comunitario y socio fundador de la \nCooperativa de Yabucoa; y para otros fines relacionados",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  D. Col\u00f3n  La Santa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  D. Col\u00f3n  La Santa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
       "organization_id": null
     }
   ],

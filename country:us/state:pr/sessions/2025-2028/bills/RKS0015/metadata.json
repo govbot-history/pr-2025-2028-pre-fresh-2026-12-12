@@ -4,7 +4,7 @@
   "title": "\u201cPara exigir al Gobierno de Puerto Rico y de Estados Unidos de Am\u00e9rica la protecci\u00f3n y seguridad\nde los tripulantes de la Flotilla de la Libertad y la toma de medidas concretas para detener el\ngenocidio en Gaza.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     }
   ],

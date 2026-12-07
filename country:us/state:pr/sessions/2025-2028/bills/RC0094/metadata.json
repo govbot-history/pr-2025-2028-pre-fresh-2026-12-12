@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0094",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Este; y del Trabajo y Asuntos Laborales de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la tasa de desempleo y sus causas y las posibles fuentes de empleo y oportunidades de desarrollo para los municipios de Las Piedras, Humacao, Naguabo que componen el Distrito 35.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

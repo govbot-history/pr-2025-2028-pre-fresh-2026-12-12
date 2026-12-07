@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0231",
   "title": "Para ordenar a la Corporaci\u00f3n de Puerto Rico para la Difusi\u00f3n P\u00fablica, en conjunto con la Comisi\u00f3n de Seguridad en el Tr\u00e1nsito, el Departamento de Transportaci\u00f3n y Obras P\u00fablicas, la Autoridad de Carreteras y Transportaci\u00f3n, y la Polic\u00eda de Puerto Rico, dise\u00f1ar y ofrecer una campa\u00f1a educativa dirigida a todos los conductores y peatones, sobre las enmiendas introducidas a la Ley 22-2000, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a trav\u00e9s de la Ley 110-2025 para prohibir las carreras y maniobras en las v\u00edas p\u00fablicas y sobre la Ley 154-2024, conocida como \u201cLey Natalia Nicole Ayala Rivera\u201d, para proteger a los peatones del riesgo sustancial provocado por un conductor negligente que abandone la escena.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

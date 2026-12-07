@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0315",
   "title": "Para ordenar al Departamento de Hacienda suspender temporalmente el arbitrio a la gasolina y al \u201cdiesel oil\u201d establecido en los incisos (1) y (3) del apartado (a) de la Secci\u00f3n 3020.06 de la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d, durante el periodo de cuarenta y cinco (45) d\u00edas a partir de la aprobaci\u00f3n de esta Resoluci\u00f3n Conjunta; ordenar a la Oficina de Gerencia y Presupuesto a implementar, en coordinaci\u00f3n con la Autoridad de Asesor\u00eda Financiera y Agencia Fiscal, las medidas de reducci\u00f3n de gastos necesarias para garantizar la neutralidad fiscal de esta Resoluci\u00f3n Conjunta, incluyendo ajustes en n\u00f3mina de empleados de confianza, gastos publicitarios y servicios profesionales, y reasignar los fondos necesarios provenientes de sobrantes de n\u00f3mina, a los fines de alcanzar veinticinco (25) millones de d\u00f3lares para sufragar la suspensi\u00f3n del arbitrio; disponer sobre los m\u00e1rgenes de ganancia bruta en todos los niveles de distribuci\u00f3n y mercadeo en la venta de gasolina, gas licuado de petr\u00f3leo y di\u00e9sel mientras dure la suspensi\u00f3n del arbitrio, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

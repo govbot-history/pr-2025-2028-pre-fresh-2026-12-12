@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0801",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno realizar una investigaci\u00f3n exhaustiva en torno al contrato entre el Gobierno de Puerto Rico y el certamen de Miss Universo, sus cl\u00e1usulas y condiciones, el proceso de desembolso de fondos p\u00fablicos. As\u00ed como toda evidencia requerida u obtenida por parte del Departamento de Finanzas de la Compa\u00f1\u00eda de Turismo en torno a la inversi\u00f3n por parte de la compa\u00f1\u00eda de Miss Universo internacional y el desembolso por parte del Gobierno de Puerto Rico, as\u00ed como todo lo relacionado con esta contrataci\u00f3n y el certamen ha concretarse en Puerto Rico en noviembre del a\u00f1o en curso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

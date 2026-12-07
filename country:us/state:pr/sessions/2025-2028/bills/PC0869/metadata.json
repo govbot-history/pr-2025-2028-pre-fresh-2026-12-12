@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0869",
   "title": "Para enmendar el Art\u00edculo 23.08 de la Ley N\u00fam. 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de establecer un tope m\u00e1ximo anual de seiscientos (600) d\u00f3lares en las multas administrativas impuestas mediante el Sistema Autom\u00e1tico de Control de Tr\u00e1nsito (AutoExpreso); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -118,11 +118,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

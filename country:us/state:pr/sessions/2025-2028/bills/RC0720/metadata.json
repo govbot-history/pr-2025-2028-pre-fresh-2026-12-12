@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0720",
   "title": "Para reconocer la contribuci\u00f3n hist\u00f3rica de Espa\u00f1a, de Puerto Rico y de los pueblos hispanos a la independencia de los Estados Unidos de Am\u00e9rica; reafirmar la importancia del idioma espa\u00f1ol como elemento esencial de la historia y la cultura de los Estados Unidos de Am\u00e9rica y de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -132,11 +132,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

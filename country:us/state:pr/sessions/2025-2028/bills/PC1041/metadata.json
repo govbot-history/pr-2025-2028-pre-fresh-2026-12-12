@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1041",
   "title": "Para crear la \u201cLey Andrea Ruiz \u2013 Protocolo de Auxilio Discreto en Espacios de Esparcimiento\u201d; declarar como pol\u00edtica p\u00fablica la prevenci\u00f3n y atenci\u00f3n temprana de situaciones de acoso, intimidaci\u00f3n, hostigamiento o peligro en establecimientos de expendio de bebidas alcoh\u00f3licas y otros espacios de esparcimiento abiertos al p\u00fablico; establecer un protocolo de auxilio discreto mediante una palabra o se\u00f1al clave; imponer deberes de capacitaci\u00f3n, se\u00f1alizaci\u00f3n y coordinaci\u00f3n interagencial; facultar al Departamento de Asuntos del Consumidor, la Oficina de la Procuradora de las Mujeres y a la Polic\u00eda de Puerto Rico para su implantaci\u00f3n y fiscalizaci\u00f3n; establecer sanciones administrativas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

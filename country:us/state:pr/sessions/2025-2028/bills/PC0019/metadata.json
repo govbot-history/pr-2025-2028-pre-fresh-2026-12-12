@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0019",
   "title": "Para crear la \"Ley de Est\u00e1ndares de Seguridad de Gomas y Neum\u00e1ticos\", a los fines de reglamentar la \nventa y utilizaci\u00f3n de neum\u00e1ticos en Puerto Rico; establecer unos est\u00e1ndares m\u00ednimos de calidad \npara los neum\u00e1ticos puestos a la venta; imponer al Secretario del Departamento de Transportaci\u00f3n y \nObras P\u00fablicas (DTOP), en consulta con el Departamento de Recursos Naturales y Ambientales (ORNA), \nla responsabilidad de promulgar aquella reglamentaci\u00f3n que entienda necesaria para asegurar su \nefectiva consecuci\u00f3n; enmendar el Art\u00edculo 19 de la Ley 41-2009, seg\u00fan enmendada, conocida como \n\"Ley para el Manejo Adecuado de Neum\u00e1ticos Desechados de Puerto Rico\", con el prop\u00f3sito de \natemperarla a \u00e9sta; e imponer penalidades.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -278,35 +278,35 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     },
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     },
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

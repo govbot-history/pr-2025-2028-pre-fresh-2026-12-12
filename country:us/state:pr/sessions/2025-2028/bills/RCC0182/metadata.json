@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0182",
   "title": "Para ordenar a la Autoridad de Energ\u00eda El\u00e9ctrica de Puerto Rico llevar a cabo, dar a conocer y ejecutar un plan detallado y coordinado de mantenimiento, obras y mejoras a la infraestructura propia del sistema de energ\u00eda el\u00e9ctrica, primordialmente a las estructuras e instalaciones que posibilitan y sustentan el buen funcionamiento de las estaciones de bombeo de agua potable y plantas de filtraci\u00f3n, propiedad de la Autoridad de Acueductos y Alcantarillados, y que sirven a los abonados residentes en los barrios, sectores y comunidades sitas en el Municipio de Mayag\u00fcez; incluyendo la empresa, cuido y conservaci\u00f3n de las instalaciones, estructuras, sistemas con todas sus partes y pertenencias, adem\u00e1s, derechos sobre los mismos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

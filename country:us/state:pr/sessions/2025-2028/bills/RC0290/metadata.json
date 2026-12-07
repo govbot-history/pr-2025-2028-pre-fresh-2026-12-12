@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0290",
   "title": "Para ordenar a las comisiones de Asuntos Federales y Veteranos; y de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n con car\u00e1cter de urgencia, sobre el alegado aumento significativo que representar\u00eda para las rentas de vivienda p\u00fablica en Puerto Rico, la aplicaci\u00f3n de las nuevas gu\u00edas del Departamento de Vivienda y Desarrollo Urbano de los Estados Unidos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

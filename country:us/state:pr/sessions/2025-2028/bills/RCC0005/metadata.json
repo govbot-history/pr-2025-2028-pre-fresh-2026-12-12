@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0005",
   "title": "Para ordenar a la Autoridad de Tierras de Puerto Rico y a la Junta de Planificaci\u00f3n de acuerdo con lo establecido a liberar de las restricciones y condiciones sobre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas seg\u00fan dispuesto en la Ley 107 del 3 de julio de 1974, seg\u00fan enmendada, del predio de terreno marcado con el N\u00famero 28 en el Plano de Subdivisi\u00f3n de la finca Martineau, sita en el barrio Florida del t\u00e9rmino municipal de Vieques, Puerto Rico; compuesta de trece cuerdas con doscientos noventa y dos diez mil\u00e9simas de otra (13.0292), equivalentes a cincuenta y un mil doscientos nueve metros Cuadrados con nueve mil ciento siete diezmil\u00e9simas (51,209.9107). Colinda al Norte, con finca individual n\u00famero 27; por el Sur, con finca individual-n\u00famero 29; por el Este, con camino que los separa de las fincas individuales n\u00fameros 34 y 33 y por Oeste, con finca individual n\u00famero 22.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -268,27 +268,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

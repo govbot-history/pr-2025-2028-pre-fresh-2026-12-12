@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1159",
   "title": "Para establecer la \u201cLey para Equiparar los Impuestos sobre Productos de Vapeo y Cigarrillos Electr\u00f3nicos\u201d para que haya una igualdad del aporte contributivo entre los cigarrillos electr\u00f3nicos, vaporizadores y sus l\u00edquidos, al de los cigarrillos tradicionales derivados del tabaco; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     },
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

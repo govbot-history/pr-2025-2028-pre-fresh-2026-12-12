@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0158",
   "title": "Para ordenar al Negociado de Energ\u00eda de Puerto Rico a agilizar los tr\u00e1mites sobre proyectos y solicitudes presentados ante esa entidad por la Autoridad de Energ\u00eda El\u00e9ctrica, la Autoridad para las Alianzas P\u00fablico Privadas, as\u00ed como los operadores privados para la red de transmisi\u00f3n y distribuci\u00f3n, al igual que generaci\u00f3n y los contratos de servicio pendiente a evaluaci\u00f3n, y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -200,11 +200,11 @@
   ],
   "sponsorships": [
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

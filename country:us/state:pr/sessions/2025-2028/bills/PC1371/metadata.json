@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1371",
   "title": "Para enmendar los incisos (n) y (o) del Art\u00edculo 5 de la Ley 83-2025, seg\u00fan enmendada, conocida como \u201cLey de la Polic\u00eda de Puerto Rico\u201d a los fines de expresamente ordenar al Superintendente de la Polic\u00eda remitir a los Alcaldes de los municipios que son parte de cada \u00e1rea polic\u00edaca copia de los informes mensuales que se remiten al Gobernador(a) sobre los delitos reportados, seg\u00fan la naturaleza de \u00e9stos y los r\u00e9cords porcentuales en materia de esclarecimiento de actos delictivos; as\u00ed como copia de los informes anuales de auditor\u00edas sobre el modelo de recopilaci\u00f3n, compilaci\u00f3n y reporte de las estad\u00edsticas de la actividad criminal detallada, seg\u00fan la naturaleza del delito, los r\u00e9cords porcentuales en materia de esclarecimiento de actos delictivos y los mecanismos para asegurar que se mantengan los m\u00e1s altos criterios de control de calidad en la informaci\u00f3n estad\u00edstica que se recopila y se divulga; ordenar a la Polic\u00eda de Puerto Rico establecer las directrices, \u00f3rdenes y adoptar o atemperar la reglamentaci\u00f3n necesaria a estos prop\u00f3sitos; as\u00ed como para otros asuntos relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

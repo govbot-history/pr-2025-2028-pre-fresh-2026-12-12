@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0997",
   "title": "Para enmendar el Art\u00edculo 1.032 de la Ley N\u00fam. 107 de 13 de agosto de 2020, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de que la cuant\u00eda de dieta, que establezcan las Legislaturas Municipales, no podr\u00e1 ser mayor a la cuant\u00eda que tenga establecido la Asamblea Legislativa de Puerto Rico, para sus miembros; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

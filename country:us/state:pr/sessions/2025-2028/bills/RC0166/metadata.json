@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0166",
   "title": "Para ordenar la asignaci\u00f3n de fondos al Puesto n\u00famero 47 de la Legi\u00f3n Americana en Cabo Rojo para la construcci\u00f3n de una fosa y un monumento en honor a Demensio Rivera, \u00fanico soldado caborroje\u00f1o condecorado con la Medalla de Honor del Congreso de los Estados Unidos, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

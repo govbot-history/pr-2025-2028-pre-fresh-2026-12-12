@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0313",
   "title": "Para ordenar a las comisiones de Asuntos Federales y Veteranos; y de la Regi\u00f3n Sur de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n exhaustiva sobre las asignaciones presupuestarias destinadas a atender los asuntos de los veteranos puertorrique\u00f1os en los municipios de Arroyo, Guayama, Salinas y Santa Isabel, sobre el uso de estos fondos, la disponibilidad de oficinas de servicio, los servicios actualmente disponibles, los programas o proyectos existentes en la Isla dirigidos a los veteranos y veteranas, los derechos que les corresponden por ley en cuanto a empleo, educaci\u00f3n, trabajo, salud y vivienda, los esfuerzos gubernamentales y comunitarios dirigidos a apoyar esta poblaci\u00f3n y el an\u00e1lisis del funcionamiento de la Oficina del Procurador del Veterano; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -148,15 +148,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:20Z"
       }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],
@@ -205,6 +215,17 @@
       ],
       "date": "2025-09-11",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/155736/RC0313 - Enmendada por RC0672.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -223,7 +244,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.624749Z"

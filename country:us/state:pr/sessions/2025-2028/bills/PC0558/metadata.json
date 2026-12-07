@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0558",
   "title": "Para enmendar el Art\u00edculo 31 de la Ley 272-2003, seg\u00fan enmendada, conocida como \u201cLey del Impuesto sobre el Canon por Ocupaci\u00f3n de habitaci\u00f3n del Estado Libre Asociado de Puerto Rico\u201d a los fines de disponer una aportaci\u00f3n proporcional de recaudos para el desarrollo del Destino Tur\u00edstico Porta del Sol; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0678",
   "title": "Para ordenar a la Comisi\u00f3n de Agricultura de la C\u00e1mara de Representantes a realizar una investigaci\u00f3n sobre las estad\u00edsticas de producci\u00f3n agr\u00edcola recopiladas por el Censo de Agricultura de 2022, en comparaci\u00f3n con las estad\u00edsticas oficiales del Departamento de Agricultura de Puerto Rico y los datos que informan las empresas agr\u00edcolas, los/as agricultores/as bona fide y profesionales y acad\u00e9micos/as de las ciencias agr\u00edcolas en los informes recurrentes requeridos por leyes y programas estatales y federales, con el prop\u00f3sito de confirmar qu\u00e9 proporci\u00f3n de los alimentos que se consumen en Puerto Rico son producidos localmente y, de esa manera, calcular con precisi\u00f3n la dimensi\u00f3n del problema de seguridad alimentaria que enfrenta el pa\u00eds.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

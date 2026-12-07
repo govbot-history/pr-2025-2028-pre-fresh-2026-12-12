@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0209",
   "title": "Para ordenar a la Comisi\u00f3n de Turismo de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el estado de situaci\u00f3n de la operaci\u00f3n de las agencias h\u00edpicas en la Isla, incluyendo, pero sin limitarse, al proceso de la otorgaci\u00f3n de licencias para operar dichas agencias, as\u00ed como el marco legal y reglamentario vigente aplicable a estas operaciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

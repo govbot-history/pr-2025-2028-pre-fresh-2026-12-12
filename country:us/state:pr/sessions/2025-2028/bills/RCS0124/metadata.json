@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales dise\u00f1ar,\ndesarrollar, implantar y mantener en su portal digital un Sistema de Consulta\nP\u00fablica de Casos Administrativos para modernizar la divulgaci\u00f3n de la gesti\u00f3n\nadministrativa, garantizar la transparencia y fortalecer el derecho de acceso a la\ninformaci\u00f3n p\u00fablica.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     }
   ],

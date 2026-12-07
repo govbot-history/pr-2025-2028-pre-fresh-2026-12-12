@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1157",
   "title": "Para enmendar el subinciso 3 del inciso (b) de la Secci\u00f3n 3 de la Secci\u00f3n 92 de Ley 40-2020, seg\u00fan enmendada, conocida \u201cLey del Fideicomiso para el Retiro de la Polic\u00eda\u201d, a los fines de disponer que no se descontar\u00e1 o ajustar\u00e1 la compensaci\u00f3n individual que se remite anualmente a los Miembros Elegibles Retirados de la Polic\u00eda de Puerto Rico proveniente de la distribuci\u00f3n de este Fideicomiso por raz\u00f3n de los ingresos o pagos recibidos por concepto del Seguro Social, en conformidad con el marco legal vigente federal; as\u00ed como para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -106,27 +106,27 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     },
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

@@ -130,6 +130,18 @@
       }
     },
     {
+      "description": "Aparece en Primera Lectura de la C\u00e1mara",
+      "date": "2026-01-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
       "description": "Referido a Comisi\u00f3n(es)",
       "date": "2026-01-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
@@ -144,11 +156,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marissa   Jim\u00e9nez Santoni - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marissa   Jim\u00e9nez Santoni",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marissa   Jim\\u00e9nez Santoni - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marissa   Jim\\u00e9nez Santoni\"}",
       "organization_id": null
     }
   ],
@@ -215,7 +227,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:28Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-07-22T04:06:22.420835Z"
   }
 }

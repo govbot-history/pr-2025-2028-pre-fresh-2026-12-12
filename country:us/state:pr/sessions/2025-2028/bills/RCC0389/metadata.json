@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0389",
   "title": "Para ordenar a la Autoridad de Acueductos y Alcantarillados (AAA), en coordinaci\u00f3n con el Departamento de Recursos Naturales y Ambientales (DRNA), el Cuerpo de Ingenieros del Ej\u00e9rcito de los Estados Unidos (USACE), la Agencia Federal para el Manejo de Emergencias (FEMA) y cualquier otra agencia estatal o federal con jurisdicci\u00f3n, realizar de manera expedita todas las evaluaciones, estudios, dise\u00f1os, permisos y trabajos necesarios para el dragado del Embalse La Plata, con el prop\u00f3sito de recuperar su capacidad de almacenamiento de agua potable, fortalecer la resiliencia del sistema de abasto ante per\u00edodos de sequ\u00eda y garantizar la seguridad h\u00eddrica de Puerto Rico; disponer sobre la identificaci\u00f3n de fondos estatales y federales disponibles; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

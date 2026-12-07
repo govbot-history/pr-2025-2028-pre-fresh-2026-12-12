@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0488",
   "title": "Para enmendar el Art\u00edculo 9.01 y a\u00f1adir un nuevo Art\u00edculo 9.11 a la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de establecer el derecho del estudiantado a un periodo lectivo b\u00e1sico e irreducible durante cada semestre escolar y disponer normativas aplicables a circunstancias extraordinarias que afecten ese periodo lectivo.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

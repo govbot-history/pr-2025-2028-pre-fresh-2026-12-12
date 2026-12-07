@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0444",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n y an\u00e1lisis pleno en torno al estado de situaci\u00f3n actual del otrora Zool\u00f3gico de Puerto Rico Dr. Juan A. Rivero, sito en el Municipio de Mayag\u00fcez; y evaluar la viabilidad, pertinencia y razonabilidad de la pol\u00edtica gubernamental y de planificaci\u00f3n urbana que impulsa desarrollar el Secretario del Departamento de Recursos Naturales y Ambientales en dicha finca.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,19 +152,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     },
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

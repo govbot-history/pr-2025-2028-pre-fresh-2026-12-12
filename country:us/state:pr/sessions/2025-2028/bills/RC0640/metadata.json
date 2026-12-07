@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0640",
   "title": "Para ordenar a la Comisi\u00f3n de Hacienda de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre el impacto acumulado, actual y prospectivo del Gasto Tributario de Puerto Rico, que calcula anualmente el Departamento de Hacienda, concepto que se refiere a los recaudos no recibidos como consecuencia de las deducciones, las exenciones, los cr\u00e9ditos, las exclusiones, las tasas contributivas especiales, y los diferimientos o aplazamientos que forman parte del andamiaje contributivo del pa\u00eds. Adem\u00e1s, se le ordena a dicha Comisi\u00f3n investigar en qu\u00e9 medida el gobierno central y la Asamblea Legislativa pueden articular la pol\u00edtica p\u00fablica necesaria para reducir sustancialmente el Gasto Tributario de Puerto Rico, antes de considerar cualquier proyecto de ley de reforma contributiva.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

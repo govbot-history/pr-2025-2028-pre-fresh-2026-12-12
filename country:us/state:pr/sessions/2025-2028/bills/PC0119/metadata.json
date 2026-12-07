@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0119",
   "title": "Para enmendar la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, en su Art\u00edculo 1.02 (d) para a\u00f1adir un subinciso (11); enmendar su Art\u00edculo 2.04 (b), subincisos 15 y 42; enmendar el Art\u00edculo 2.12 (q)(4);  enmendar su Art\u00edculo 6.05 (m); enmendar el Art\u00edculo 9.02, para a\u00f1adir un nuevo inciso (h); y, enmendar el Art\u00edculo 11.01, para a\u00f1adir un inciso (h), a los fines de establecer como parte de la pol\u00edtica p\u00fablica del sistema educativo la inclusi\u00f3n de los padres, madres o encargados de los estudiantes del sistema p\u00fablico de ense\u00f1anza, en los protocolos que atienden situaciones donde se coloca en peligro la seguridad e integridad f\u00edsica de los estudiantes de las escuelas p\u00fablicas, y establecer el deber continuo de mantenerlos informados; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,27 +220,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     },
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     },
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

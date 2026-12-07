@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0609",
   "title": "Para enmendar el inciso (b) del Art\u00edculo 2 de la Ley N\u00fam. 26 de 12 de abril de 1941, seg\u00fan enmendada, conocida como \u201cLey de Tierras de Puerto Rico\u201d, con el prop\u00f3sito de facilitar los procedimientos y las tomas de decisiones de la Junta de Gobierno de la Autoridad de Tierras de Puerto Rico; hacer correcciones t\u00e9cnicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -334,11 +334,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

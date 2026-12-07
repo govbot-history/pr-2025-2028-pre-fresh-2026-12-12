@@ -4,7 +4,7 @@
   "title": "Para ordenar a la Defensor\u00eda de las Personas con Impedimentos la creaci\u00f3n de un\n\u201cC\u00f3digo Integral de derechos para la defensa de Personas con Diversidad\nFuncional\u201d que contenga toda la legislaci\u00f3n y reglamentaci\u00f3n dirigida a la\nprotecci\u00f3n de dicha poblaci\u00f3n; la redacci\u00f3n de dicho C\u00f3digo estar\u00e1 a cargo de un\ngrupo multisectorial adscrito a la Defensor\u00eda de las Personas con Impedimentos de\nPuerto Rico; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -150,15 +150,49 @@
       "_processing": {
         "log_file_created": "2026-08-25T05:48:54Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina Hon. Ricardo R. Ocasio Ramos",
+      "date": "2026-11-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido sin enmiendas",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Remitido a Comisi\u00f3n de Calendarios de la C\u00e1mara",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     }
   ],
@@ -218,6 +252,17 @@
       ],
       "date": "2026-08-17",
       "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido sin enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160548/RCS0149-i.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-11",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -236,7 +281,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-25T05:48:54Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-08-25T05:52:45.301794Z"
   }
 }

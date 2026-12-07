@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1279",
   "title": "Para enmendar los Art\u00edculos 12.04 y 12.07 de la Ley N\u00fam. 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que en los casos en que se opte por contratar la operaci\u00f3n de inspeccionar los veh\u00edculos de motor con personas o entidades privadas, el Departamento de Transportaci\u00f3n y Obras P\u00fablicas promover\u00e1 la competencia y amplia participaci\u00f3n de proveedores certificados con la intenci\u00f3n de evitar el control monopol\u00edstico de dicho sector de servicio a la ciudadan\u00eda tanto para atender la demanda de operaci\u00f3n de Estaciones de Centros de Inspecci\u00f3n como para garantizar la libre competencia en la provisi\u00f3n, venta o arrendamiento de equipos de inspecci\u00f3n; establecer controles claros para la aplicaci\u00f3n de sanciones por incurrir en las conductas dispuestas en dicho art\u00edculo; disponer sobre la facultad de cerrar o de suspender permisos para operar estaciones de inspecci\u00f3n de veh\u00edculos de motor; prohibir la discreci\u00f3n indebida en la negociaci\u00f3n de sanciones impuestas al amparo de la Ley; decretar la obligaci\u00f3n del Departamento de Transportaci\u00f3n y Obras P\u00fablicas de formalizar referidos a las autoridades correspondientes en casos de violaci\u00f3n de lo dispuesto en dicho Art\u00edculo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -114,15 +114,95 @@
       "_processing": {
         "log_file_created": "2026-09-30T11:38:38Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aprobado por C\u00e1mara en Votaci\u00f3n Final",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final enviado al Senado",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Aparece en Primera Lectura del Senado",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],
@@ -160,6 +240,28 @@
       ],
       "date": "2026-09-28",
       "classification": ""
+    },
+    {
+      "note": "Aprobado por C\u00e1mara en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161243/PC1279 votacion.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-05",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final enviado al Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161243/PC1279-ta.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-10-05",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -178,7 +280,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:45:13Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-15T15:26:17.055307Z"

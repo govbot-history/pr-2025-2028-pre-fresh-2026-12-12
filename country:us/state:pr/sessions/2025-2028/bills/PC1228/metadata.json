@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1228",
   "title": "Para a\u00f1adir el apartado (d) a la Secci\u00f3n 2083.01 en el Subcap\u00edtulo C del Cap\u00edtulo 8 de la Ley N\u00fam. 60 de 1 de julio de 2019, seg\u00fan enmendada, conocida como \"C\u00f3digo de Incentivos de Puerto Rico\", a los fines de disponer que el Permiso de Operaci\u00f3n SMDF de cumplimiento ambiental que expide el DRNA conforme a la reglamentaci\u00f3n vigente, le sea requerido a las empresas pecuarias para la obtenci\u00f3n y renovaci\u00f3n de la Certificaci\u00f3n de Agricultor Bona Fide; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

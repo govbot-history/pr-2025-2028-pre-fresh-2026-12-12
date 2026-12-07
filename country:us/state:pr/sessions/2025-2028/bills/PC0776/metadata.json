@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0776",
   "title": "Para establecer la pol\u00edtica p\u00fablica del Gobierno de Puerto Rico en torno a la instalaci\u00f3n de aires acondicionados en las escuelas del sistema p\u00fablico de ense\u00f1anza de Puerto Rico, a los fines de requerir un proceso de evaluaci\u00f3n t\u00e9cnica y de autorizaci\u00f3n previo a la instalaci\u00f3n de equipos; precisar la responsabilidad de la Oficina para el Mejoramiento de Escuelas P\u00fablicas (OMEP) y de la Autoridad de Edificios P\u00fablicos (AEP) para exigir la presentaci\u00f3n de certificaciones de capacidad el\u00e9ctrica; establecer la responsabilidad de brindar el mantenimiento preventivo a dichos equipos; establecer la responsabilidad de la Autoridad de Asesor\u00eda Financiera y Agencia Fiscal de Puerto Rico (AAFAF) para identificar fuentes de financiamiento para la adquisici\u00f3n de equipos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -252,11 +252,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0551",
   "title": "Para enmendar la Secci\u00f3n 6 del Art\u00edculo VI de la Ley 72-1993, seg\u00fan enmendada, conocida como \u201cLey de la Administraci\u00f3n de Seguros de Salud de Puerto Rico\u201d, a los fines de requerir a todas las aseguradoras y organizaciones de servicios de salud organizadas conforme a la Ley N\u00fam. 77 del 19 de junio de 1957, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Puerto Rico\u201d, y en virtud de la Ley 194\u20132011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Salud de Puerto Rico\u201d, a los planes de seguros que brinden servicios en Puerto Rico, a cualquier otra entidad contratada para ofrecer beneficios de salud en Puerto Rico y a las entidades excluidas a tenor con el Art\u00edculo 1.070 de dicha Ley, as\u00ed como a la Administraci\u00f3n de Seguros de Salud de Puerto Rico y a cualquier entidad contratada para ofrecer servicios de salud o de seguros de salud en Puerto Rico, a trav\u00e9s de la Ley 72-1993, seg\u00fan enmendada, conocida como \u201cLey de la Administraci\u00f3n de Seguros de Salud de Puerto Rico\u201d, que provean, como parte de su cubierta b\u00e1sica y beneficios m\u00ednimos, servicios de maternidad, incluyendo la utilizaci\u00f3n y administraci\u00f3n de anestesia epidural durante el parto; y para decretar otras disposiciones complementarias.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,27 +64,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

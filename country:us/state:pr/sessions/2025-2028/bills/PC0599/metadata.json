@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0599",
   "title": "Para enmendar el inciso (b) 1 a la Secci\u00f3n 207 de la Ley N\u00fam. 62 de 23 de junio de 1969, seg\u00fan enmendada, conocida como \"C\u00f3digo Militar de Puerto Rico\", a los fines de facultar al Gobernador o Gobernadora a ordenar la utilizaci\u00f3n de equipo, activos y personal de la Guardia Nacional de Puerto Rico a dar poyo a oficiales del orden p\u00fablico en funciones dirigidas a seguridad preventiva en \u00e1reas de alta incidencia criminal; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

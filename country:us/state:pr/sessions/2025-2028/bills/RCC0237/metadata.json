@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0237",
   "title": "Para ordenar a la Administraci\u00f3n de Servicios de Salud Mental y Contra la Adicci\u00f3n (ASSMCA) y al Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n (DCR) a desarrollar y adoptar un protocolo de psiquiatr\u00eda forense para la evaluaci\u00f3n, manejo y tratamiento de menores de edad bajo la jurisdicci\u00f3n del Tribunal General de Justicia que sean procesados como adultos cuando sean de aplicaci\u00f3n las Reglas 240 y 241 de Procedimiento Criminal; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

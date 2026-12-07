@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0129",
   "title": "Para enmendar la Secci\u00f3n 1 de la Resoluci\u00f3n Conjunta 43-2024 con el prop\u00f3sito de asignar una cantidad espec\u00edfica de seiscientos mil (600,000) d\u00f3lares al Centro de Diagn\u00f3stico y Tratamiento (CDT) del Municipio de Santa Isabel; disponer que dicha cantidad sea incluida en el presupuesto del Gobierno de Puerto Rico para los a\u00f1os fiscales venideros; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

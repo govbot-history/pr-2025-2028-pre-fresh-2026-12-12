@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1423",
   "title": "Para enmendar el inciso (b) del Art\u00edculo 3 de la Ley N\u00fam. 33 de 27 de junio de 1985, seg\u00fan enmendada, conocida como la \u201cLey para Establecer Requisitos Procesales M\u00ednimos para la Suspensi\u00f3n de Servicios P\u00fablicos Esenciales\u201d, a los fines de establecer requisitos m\u00ednimos de informaci\u00f3n y documentaci\u00f3n que deber\u00e1n incluirse en la\nnotificaci\u00f3n escrita sobre el resultado de una investigaci\u00f3n realizada como consecuencia de la objeci\u00f3n de una factura por parte de un abonado; requerir que, cuando la investigaci\u00f3n conlleve una inspecci\u00f3n f\u00edsica, se identifique a la persona que realiz\u00f3 la inspecci\u00f3n, la fecha, hora y lugar de esta, las \u00e1reas, instalaciones, equipos o componentes inspeccionados, las pruebas o verificaciones realizadas, los hallazgos obtenidos y la evidencia fotogr\u00e1fica pertinente; requerir que se explique la relaci\u00f3n entre los hallazgos y la determinaci\u00f3n notificada al abonado; promover una mayor transparencia y confianza en los procedimientos para objetar la facturaci\u00f3n de servicios p\u00fablicos esenciales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,117 @@
       "_processing": {
         "log_file_created": "2026-09-04T09:31:17Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "date": "2026-11-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Entirillado del Informe",
+      "date": "2026-11-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Remitido a Comisi\u00f3n de Calendarios de la C\u00e1mara",
+      "date": "2026-11-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-11-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-11-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Aprobado por C\u00e1mara en Votaci\u00f3n Final",
+      "date": "2026-11-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final enviado al Senado",
+      "date": "2026-11-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Aparece en Primera Lectura del Senado",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],
@@ -73,6 +175,50 @@
         }
       ],
       "date": "2026-09-01",
+      "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162080/PC1423-i.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-06",
+      "classification": ""
+    },
+    {
+      "note": "Entirillado del Informe",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162080/PC1423-ee.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-11-06",
+      "classification": ""
+    },
+    {
+      "note": "Aprobado por C\u00e1mara en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162080/PC1423 votacion.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-09",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final enviado al Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162080/PC1423-ta.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-11-09",
       "classification": ""
     }
   ],
@@ -92,7 +238,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-04T09:31:17Z",
+    "logs_latest_update": "2026-12-07T16:35:17Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.652088Z"

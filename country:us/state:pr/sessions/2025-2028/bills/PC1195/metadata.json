@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1195",
   "title": "Para enmendar el Art\u00edculo 9.022 de la Ley N\u00fam. 77 de 19 de junio de 1957, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Puerto Rico\u201d, a los fines de establecer un deber afirmativo de orientaci\u00f3n al consumidor por parte de los productores de seguros; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -336,23 +336,33 @@
       "_processing": {
         "log_file_created": "2026-09-25T10:17:44Z"
       }
+    },
+    {
+      "description": "Se accede a Conferenciar",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],
@@ -485,7 +495,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-25T10:17:44Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-09-25T10:20:48.969073Z"
   }
 }

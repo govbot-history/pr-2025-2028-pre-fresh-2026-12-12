@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0486",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el estado de cumplimiento del Departamento de Educaci\u00f3n con la Ley N\u00fam. 9-2022 y la Ley N\u00fam. 158\u20131999, seg\u00fan enmendada, conocida como la \u201cLey de la Carrera Magisterial\u201d, incluyendo el estado actual en que se encuentran las solicitudes de activaciones y reactivaciones sometidas por empleados docentes al Programa de Carrera Magisterial, as\u00ed como el estado actual de las evaluaciones de expedientes por parte de la Oficina de Carrera Magisterial, la cantidad de pagos emitidos y la cantidad de pagos pendientes al personal docente, incluyendo el estatus en que se encuentra la revisio\u0301n y pago de salario retroactivo a los an\u0303os que el Programa de Carrera Magisterial del Departamento de Educacio\u0301n no solicito\u0301 el Plan de Mejoramiento Profesional; el estatus en que se encuentra el ca\u0301lculo y la identificacio\u0301n de los fondos recurrentes necesarios para la reactivacio\u0301n del cumplimiento con la Ley N\u00fam. 158-1999; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

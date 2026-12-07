@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0274",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva en torno al ofrecimiento de tutor\u00edas a estudiantes del sistema p\u00fablico de ense\u00f1anza, as\u00ed como las distintas compa\u00f1\u00edas, corporaciones, entidades o instituciones sin fines de lucro que brindan estos servicios; los fondos utilizados y/o costos de dichos servicios; los horarios en que se ofrecen estos servicios; las m\u00e9tricas que se utilizan para asegurar una ense\u00f1anza \u00f3ptima y efectiva en el estudiantado; las actividades que se realizan en dicho periodo; la cantidad de estudiantes que se benefician de estos servicios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

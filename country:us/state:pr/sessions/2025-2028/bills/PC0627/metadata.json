@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0627",
   "title": "Para enmendar el inciso (5) de la Secci\u00f3n 1031.02 de la Ley 1-2011, a los fines de eximir del pago contribuciones los ingresos devengados por personas que presten servicios profesionales, t\u00e9cnicos, educativos, administrativos, sociales o comunitarios a una organizaci\u00f3n sin fines de lucro incluyendo ministros o sacerdotes que prestan servicios como fuente secundaria de ingreso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

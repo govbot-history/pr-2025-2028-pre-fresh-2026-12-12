@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0507",
   "title": "Para ordenar a las comisiones de Hacienda y la de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar una exhaustiva investigaci\u00f3n sobre las alternativas viables para programas de incentivos de pago a la ciudadan\u00eda por los servicios esenciales de energ\u00eda el\u00e9ctrica y agua potable, particularmente con cargo a los nuevos recaudos por reembolso federal al arbitrio del ron anunciados a partir del mes de enero de 2026, que se estiman en cien millones de d\u00f3lares ($100,000,000.00) anuales, as\u00ed como de partidas de los recaudos por impuesto sobre ventas (IVU) de internet, que se informa superan los doscientos millones de d\u00f3lares ($200,000,000.00) anuales, lo cual incluir\u00e1 el identificar las medidas necesarias, enmiendas y ajustes al marco legal vigente para establecer dichos programas e instrumentos para el uso recurrente de los recursos se\u00f1alados a dichos fines; y para otros asuntos relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

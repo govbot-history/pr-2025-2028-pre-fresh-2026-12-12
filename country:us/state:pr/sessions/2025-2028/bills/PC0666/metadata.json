@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0666",
   "title": "Para a\u00f1adir una nueva Regla 510A a las de Evidencia de Puerto Rico, adoptadas por el Tribunal Supremo de Puerto Rico el 9 de febrero de 2009 y aprobadas por la Asamblea Legislativa mediante la Ley N\u00fam. 46-2009, a fin de establecer el privilegio de la confidencialidad en la comunicaci\u00f3n entre padre e hijo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

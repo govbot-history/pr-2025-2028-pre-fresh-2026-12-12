@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar a la Autoridad de Asesor\u00eda Financiera y Agencia Fiscal de Puerto Rico, a la Oficina\nde Gerencia y Presupuesto y al Departamento de Hacienda a identificar los fondos de ley del Plan\nde Rescate Estadounidense de 2021 (HR 13-19-117) (\u201cARPA\u201d, por sus siglas en ingl\u00e9s) y asignarle\na la Fundaci\u00f3n A-Mar para Ni\u00f1os Quemados Inc., la cantidad de quinientos mil d\u00f3lares ($500,0000)\npara poder realizar mejoras a facilidades ambulatorias para tratamiento de personas quemadas y\ncostear equipo especializado de tratamiento.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0469",
   "title": "Para enmendar el art\u00edculo 4.012A de la Ley N\u00fam. 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, para disponer que en los casos en que los municipios expropien inmuebles clasificados como estorbos p\u00fablicos que puedan ser rehabilitados como residencias, y consideren venderlos, se otorgar\u00e1 la primera opci\u00f3n de compra de dichos inmuebles, en los casos en que existan ciudadanos interesados en adquirir su primer hogar, a mujeres jefas de familia, j\u00f3venes, o personas con impedimentos, as\u00ed como personas cuya oportunidad de adquirir una propiedad est\u00e9n limitadas en los procesos del mercado tradicional; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

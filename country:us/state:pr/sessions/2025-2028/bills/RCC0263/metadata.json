@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0263",
   "title": "Para ordenar a la Autoridad de los Puertos de Puerto Rico a que los ingresos que se reciban como resultado del acuerdo de arrendamiento reciente formalizado con el Gobierno de los Estados Unidos, a trav\u00e9s de sus componentes militares, para el uso de \u00e1reas o facilidades del Aeropuerto Internacional Mercedita (PSE), en Ponce, se utilicen en dicho aeropuerto para atender necesidades de mantenimiento, mejoras, modernizaci\u00f3n y fortalecimiento operacional; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  A. Fourquet Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0230",
   "title": "Para enmendar el Art\u00edculo 2.04 (1) (a) de la Ley 26-2017, seg\u00fan enmendada, conocida como la \u201cLey de Cumplimiento con el Plan Fiscal\u201d, a los fines de incluir a los Agentes de la Unidad Especializada de Investigaciones y Arrestos del Programa de Servicios con Antelaci\u00f3n a Juicio adscrito al Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n dentro de las categor\u00edas excluidas de las disposiciones de este Art\u00edculo; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

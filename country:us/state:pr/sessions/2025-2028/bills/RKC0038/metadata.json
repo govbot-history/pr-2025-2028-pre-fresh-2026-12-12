@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0038",
   "title": "Para expresar el m\u00e1s en\u00e9rgico repudio de la Asamblea Legislativa de Puerto Rico ante la interpretaci\u00f3n del himno revolucionario de Puerto Rico durante un partido del Baloncesto Superior Nacional (BSN) celebrado en el Coliseo Roberto Clemente, y censurar la inacci\u00f3n del BSN al no sancionar a la gerencia de los Cangrejeros de Santurce por permitir dicho acto en un evento deportivo oficial.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -88,19 +88,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     },
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

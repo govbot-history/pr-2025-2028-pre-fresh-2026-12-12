@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0571",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre las interrupciones en el servicio de agua potable que afectan varias comunidades del Distrito Representativo N\u00fam. 37, que comprende los municipios de Lo\u00edza, Can\u00f3vanas y R\u00edo Grande, as\u00ed como la respuesta de la Autoridad de Acueductos y Alcantarillados a esta situaci\u00f3n; as\u00ed como proponer medidas correctivas necesarias para garantizar la estabilidad de este servicio necesario y esencial en la vida de todos los residentes de nuestra isla; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

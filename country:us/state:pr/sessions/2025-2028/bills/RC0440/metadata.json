@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0440",
   "title": "Para enmendar la Secci\u00f3n 2 de la R. de la C. 77, aprobada el 31 de marzo de 2025, a los fines de extender hasta el final de la Vig\u00e9sima Asamblea Legislativa, el t\u00e9rmino otorgado a las Comisiones de la Regi\u00f3n Sur y de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico, para rendir sus informes con respecto a la medida.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -130,19 +130,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

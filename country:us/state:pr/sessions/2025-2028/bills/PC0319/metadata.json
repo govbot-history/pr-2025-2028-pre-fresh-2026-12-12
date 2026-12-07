@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0319",
-  "title": "Para enmendar el Articulo 6, inciso ff de la Ley 122-2019, conocida como \u201cLey de Datos Abiertos del Gobierno de Puerto Rico\u201d, a los fines de establecer una excepci\u00f3n en las facultades de revisi\u00f3n, evaluaci\u00f3n y aprobaci\u00f3n de cualquier proyecto de creaci\u00f3n, implantaci\u00f3n, modificaci\u00f3n, migraci\u00f3n y actualizaci\u00f3n de las bases de datos, innovaci\u00f3n, informaci\u00f3n y tecnolog\u00eda a ser adoptadas por las agencias, cuando los fondos para sufragar dichos proyectos sean subvencionados en su totalidad con fondos federales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para enmendar el Art\u00edculo 6, inciso ff de la Ley N\u00fam. 75- 2019, seg\u00fan enmendada, conocida como \"Ley de la Puerto Rico Innovation and Technology Service\" (PRITS) a los fines de establecer un t\u00e9rmino de noventa (90) d\u00edas laborables para la revisi\u00f3n, evaluaci\u00f3n y aprobaci\u00f3n de cualquier proyecto de creaci\u00f3n, implantaci\u00f3n, modificaci\u00f3n, migraci\u00f3n y actualizaci\u00f3n de las bases de datos, innovaci\u00f3n, informaci\u00f3n y tecnolog\u00eda a ser adoptadas por las agendas, cuando los fondos para sufragar dichos proyectos sean subvencionados en su totalidad con fondos federales; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -280,15 +280,35 @@
       "_processing": {
         "log_file_created": "2026-09-30T11:38:38Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Ley 209-2026",
+      "date": "2026-10-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],
@@ -403,6 +423,17 @@
       ],
       "date": "2026-09-17",
       "classification": ""
+    },
+    {
+      "note": "Ley 209-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153653/Ley 209-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-16",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -421,7 +452,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-30T11:38:38Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_latest_update": "2026-09-30T11:42:53.578182Z"
   }
 }

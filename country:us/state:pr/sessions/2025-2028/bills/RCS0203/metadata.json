@@ -4,7 +4,7 @@
   "title": "Para declarar un Estado de Emergencia en el sistema de educaci\u00f3n p\u00fablica de Puerto \nRico, con el fin de dar prioridad a la alfabetizaci\u00f3n del estudiantado en la \nplanificaci\u00f3n y ejecuci\u00f3n de los procesos de ense\u00f1anza y aprendizaje sobre los \nest\u00e1ndares y expectativas ordinarias establecidos por el Departamento de Educaci\u00f3n, \nhasta que se subsane el rezago reflejado en las destrezas de lectoescritura a ra\u00edz de \nlos huracanes, los sismos, las medidas de austeridad institucional, la pandemia \nvinculada al COVID\u201319 y el sobreest\u00edmulo efectuado por los dispositivos \nelectr\u00f3nicos entre la ni\u00f1ez",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -50,23 +50,33 @@
       "_processing": {
         "log_file_created": "2026-08-22T05:34:57Z"
       }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     }
   ],
@@ -81,6 +91,17 @@
         }
       ],
       "date": "2026-08-19",
+      "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161927/rcs203-Inf (negativo).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-11",
       "classification": ""
     }
   ],
@@ -100,7 +121,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-22T05:34:57Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-08-22T05:40:37.262123Z"
   }
 }

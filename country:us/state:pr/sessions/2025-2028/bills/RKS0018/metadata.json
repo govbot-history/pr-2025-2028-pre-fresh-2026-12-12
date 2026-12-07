@@ -4,7 +4,7 @@
   "title": "Para crear la \u201cComisi\u00f3n Especial de la Asamblea Legislativa para la Conmemoraci\u00f3n\ndel Centenario del Capitolio de Puerto Rico\u201d, disponer sobre su composici\u00f3n,\nfunciones, facultades y deberes; establecer su t\u00e9rmino y vigencia; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

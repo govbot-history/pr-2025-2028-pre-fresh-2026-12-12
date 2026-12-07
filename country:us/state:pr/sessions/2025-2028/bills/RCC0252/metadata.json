@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0252",
   "title": "Para ordenar al Secretario del Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) a que proceda inmediatamente con la rotulaci\u00f3n, demarcaci\u00f3n e instalaci\u00f3n de se\u00f1alizaci\u00f3n de \u201cZona Escolar\u201d en los centros \u201cHead Start\u201d ubicados en los municipios de Manat\u00ed, Ciales y Florida; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -296,11 +296,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

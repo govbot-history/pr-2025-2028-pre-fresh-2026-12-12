@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0687",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Federales y Veteranos de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el estado de la infraestructura, el personal, los equipos m\u00e9dicos y los servicios de la Cl\u00ednica de Veteranos de Arecibo; la gesti\u00f3n del Sistema de Salud del Caribe del Departamento de Asuntos del Veterano de los Estados Unidos en la operaci\u00f3n de dicha cl\u00ednica; y sus efectos en el acceso y la calidad de los servicios a la poblaci\u00f3n veterana en la Regi\u00f3n Norte de Puerto Rico; y someter recomendaciones y propuestas dirigidas a mejorar la calidad, eficiencia y accesibilidad de dichos servicios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

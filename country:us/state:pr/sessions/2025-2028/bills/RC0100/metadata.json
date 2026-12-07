@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0100",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre todo asunto relacionado con la preservaci\u00f3n, la utilizaci\u00f3n y el riego de los terrenos, el control de las inundaciones, la preservaci\u00f3n y el uso de las reservas de agua, de los manglares, reservas forestales, la pesquer\u00eda, la vida silvestre, los yacimientos mineros y su uso responsable y la conservaci\u00f3n de las especies animales y vegetales de mayor importancia o en peligro de extinci\u00f3n; lo relacionado a la contaminaci\u00f3n ambiental, disposici\u00f3n de desperdicios s\u00f3lidos, incluyendo el reciclaje y vertederos; los estudios e investigaciones que permitan la formulaci\u00f3n de pol\u00edtica p\u00fablica sobre la calidad ambiental, incluyendo el saneamiento de los terrenos, del agua y del aire para asegurar la m\u00e1xima calidad de vida, el control de las emisiones al aire, las descargas en el agua y sobre los terrenos, el manejo de los desperdicios, y el control y la degradaci\u00f3n de los desperdicios t\u00f3xicos para que no sean da\u00f1inos a la vida animal y vegetal, entre otros; el estudio concerniente a las determinaciones espec\u00edficas sobre mejoras permanentes y permisos de construcci\u00f3n y de uso de terrenos que ameriten estudios de impacto ambiental, en consideraci\u00f3n a los reglamentos, mapas o planos existentes, conservaci\u00f3n, fomento y aprovechamiento de recursos forestales, pesquer\u00eda y vida silvestre, yacimientos mineros y arqueol\u00f3gicos y la calidad del medioambiente en general; el cambio clim\u00e1tico y sus efectos, especialmente en las costas, infraestructura, ecosistemas, desarrollo y seguridad p\u00fablica; y sobre cualquier asunto que le delegue la C\u00e1mara de Representantes de Puerto Rico o el Presidente o la Presidenta de \u00e9sta.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -172,19 +172,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     },
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0459",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el proceso de implantaci\u00f3n y cumplimiento del sistema de \u201ctablilla \u00fanica\u201d establecido por la Ley N\u00fam. 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d conforme a las enmiendas introducidas a la misma mediante la Ley N\u00fam. 2-2016 y la Ley N\u00fam. 23-2020; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -150,15 +150,25 @@
       "_processing": {
         "log_file_created": "2026-08-27T16:39:15Z"
       }
+    },
+    {
+      "description": "Vista P\u00fablica:  Audiencias #6",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],
@@ -225,7 +235,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-27T16:39:15Z",
+    "logs_latest_update": "2026-12-07T16:35:17Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.936038Z"

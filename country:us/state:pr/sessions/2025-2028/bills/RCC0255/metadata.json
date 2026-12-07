@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0255",
   "title": "Para ordenar a la Oficina de Gerencia de Permisos (OGPe), al Departamento de Recursos Naturales y Ambientales (DRNA) y al Departamento de Agricultura de Puerto Rico, realizar un an\u00e1lisis t\u00e9cnico integral sobre los impactos, tanto positivos como negativos, de la Reserva Agr\u00edcola Costa Norte en la planificaci\u00f3n, el desarrollo econ\u00f3mico, la gesti\u00f3n agr\u00edcola y el aprovechamiento de los terrenos comprendidos en dicha reserva; determinar si procede mantener su delimitaci\u00f3n vigente, ampliarla o realizar los ajustes necesarios conforme a la realidad agr\u00edcola, social y econ\u00f3mica de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

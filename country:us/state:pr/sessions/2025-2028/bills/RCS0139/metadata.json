@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de la Familia de Puerto Rico, espec\u00edficamente a la\nAdministraci\u00f3n de Familias y Ni\u00f1os (ADFAN), rendir un informe detallado sobre\nlos recursos disponibles para adiestramientos a familias en cumplimiento de planes\nde reunificaci\u00f3n familiar, incluyendo el sistema de renglones de servicios,\nproveedores, costos y mecanismos de monitoreo de eficiencia y calidad; as\u00ed como\nsobre el n\u00famero actual de menores removidos y en albergues participando en planes\nde reubicaci\u00f3n familiar, desglosado por g\u00e9nero y edad; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -200,11 +200,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

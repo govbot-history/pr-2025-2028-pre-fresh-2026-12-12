@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0020",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Este; y de la Regi\u00f3n Metro de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre el impacto de la deserci\u00f3n escolar, sus causas y posibles acciones correctivas, en las escuelas p\u00fablicas de los municipios de Can\u00f3vanas, Carolina y Trujillo Alto, que componen el Distrito Representativo N\u00famero 38; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -160,15 +160,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:23Z"
       }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],
@@ -217,6 +227,17 @@
       ],
       "date": "2025-08-21",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152574/RC0020 - Enmendada por RC0765.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-11-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -235,7 +256,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.096057Z"

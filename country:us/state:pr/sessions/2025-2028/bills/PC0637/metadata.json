@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0637",
   "title": "Para disponer que todo establecimiento comercial que opere en Puerto Rico y se dedique a la venta de comida preparada; tenga disponible en su oferta gastron\u00f3mica; alimentos, platos u ofertas dise\u00f1adas para clientes con padecimientos de obesidad m\u00f3rbida o que se hayan sometido a cirug\u00eda bari\u00e1trica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

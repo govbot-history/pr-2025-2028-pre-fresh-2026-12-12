@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0971",
   "title": "Para enmendar el Art\u00edculo 2.048 de  la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico\" a los fines de realizar enmiendas t\u00e9cnicas para restablecer, dentro de las Condiciones Generales para el Ingreso al Servicio P\u00fablico Municipal, el requisito de que el solicitante no haya sometido ni intentado someter informaci\u00f3n falsa, incorrecta o enga\u00f1osa en solicitudes de examen, reclutamiento o empleo, reincorporando as\u00ed texto vigente previamente omitido; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -302,11 +302,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

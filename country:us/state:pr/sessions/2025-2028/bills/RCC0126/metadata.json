@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0126",
   "title": "Para designar con el nombre de Manuel L\u00f3pez Vargas, la Cancha de la Escuela Bernardo Gonz\u00e1lez Col\u00f3n ubicada en el Municipio de Utuado.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0267",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas la creaci\u00f3n de un Grupo de Trabajo Interagencial encargado de realizar un estudio t\u00e9cnico sobre la capacidad estructural de estacionamientos en Puerto Rico ante el aumento en el uso de veh\u00edculos el\u00e9ctricos.; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

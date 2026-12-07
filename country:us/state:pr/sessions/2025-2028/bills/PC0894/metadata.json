@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0894",
   "title": "Para enmendar los art\u00edculos 1037 y 1057 del C\u00f3digo Civil de Puerto Rico, ley n\u00famero 55 de 2020, seg\u00fan enmendada; para hacer extensivo los derechos de tanteo y de retracto de colindantes a predios urbanos y condominios.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

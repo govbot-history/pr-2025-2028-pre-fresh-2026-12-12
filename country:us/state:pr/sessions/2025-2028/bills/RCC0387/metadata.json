@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0387",
   "title": "Para ordenar a la Junta de Gobierno de la Autoridad de Acueductos y Alcantarillados (AAA) que destituya al presidente ejecutivo de la Autoridad, Luis R. Gonz\u00e1lez Delgado, al amparo de la Secci\u00f3n 3(p)(2) de la Ley N\u00fam. 40 de 1 de mayo de 1945, seg\u00fan enmendada, conocida como \u201cLey de Acueductos y Alcantarillados de Puerto Rico\u201d; disponer el procedimiento y el t\u00e9rmino para ello; ordenar la designaci\u00f3n de un sucesor interino y el inicio de un proceso de reclutamiento conforme a la Secci\u00f3n 3(l) de dicha Ley; requerir informes a la Asamblea Legislativa sobre la transici\u00f3n en el cargo, el manejo de la sequ\u00eda y el plan de interrupciones programadas por parte del actual presidente y durante el proceso de transici\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     }
   ],

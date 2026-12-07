@@ -4,7 +4,7 @@
   "title": "Para designar el tramo que comprende la Avenida Degetau del Municipio Aut\u00f3nomo de Caguas, desde la intersecci\u00f3n de la Avenida Luis Mu\u00f1oz Mar\u00edn hasta la carretera PR-183, con el nombre \u201cEfra\u00edn L\u00f3pez Neris\"; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -132,11 +132,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
       "organization_id": null
     }
   ],

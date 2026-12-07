@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0539",
   "title": "Para enmendar la Secci\u00f3n 4 de la Resoluci\u00f3n de la C\u00e1mara 435, aprobada el 7 de octubre de 2025, a los fines de ampliar, a ciento ochenta d\u00edas, el t\u00e9rmino concedido a la Comisi\u00f3n de Banca, Seguros y Comercio de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, para rendir el informe final producto de su investigaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar al Superintendente de la Polic\u00eda de Puerto Rico y al Secretario del\nDepartamento de Correcci\u00f3n y Rehabilitaci\u00f3n a cumplir con lo dispuesto en el\nArt\u00edculo 59 del Plan de Reorganizaci\u00f3n del Departamento de Correcci\u00f3n y\nRehabilitaci\u00f3n de 2011 (Plan 2-2011, seg\u00fan enmendado), mediante la elaboraci\u00f3n,\nadopci\u00f3n e implementaci\u00f3n de un protocolo conjunto que establezca los acuerdos\nde intervenci\u00f3n e investigaci\u00f3n de delitos y faltas dentro de las instituciones\ncorreccionales; establecer par\u00e1metros para su cumplimiento; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Brenda   P\u00e9rez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Brenda   P\u00e9rez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
       "organization_id": null
     }
   ],

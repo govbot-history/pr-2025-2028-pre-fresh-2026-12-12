@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0691",
   "title": "Para crear la \u201cLey de Seguridad en las Piscinas Residenciales en Puerto Rico\u201d, a los fines de establecer como norma m\u00ednima de seguridad que, en toda propiedad residencial de uso privado o destinada a alquiler a corto plazo en Puerto Rico que cuente con piscina, y donde pernocte o resida uno (1) o m\u00e1s menores de seis (6) a\u00f1os de edad, se requiera la instalaci\u00f3n de una valla de seguridad con alarma; ordenar al Instituto de Ciencias Forenses de Puerto Rico la elaboraci\u00f3n de un protocolo de intervenci\u00f3n en los casos en que un menor de seis (6) a\u00f1os fallezca por aparente ahogamiento en una piscina; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

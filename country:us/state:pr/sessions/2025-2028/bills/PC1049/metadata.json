@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1049",
   "title": "Para enmendar el \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d, Ley N\u00fam. 1-2011, seg\u00fan enmendada, a los fines de establecer una deducci\u00f3n contributiva de cincuenta por ciento (50%), hasta un m\u00e1ximo de cincuenta mil d\u00f3lares ($50,000), de los salarios pagados a personas diagnosticadas con autismo, s\u00edndrome de Down y otras condiciones del neurodesarrollo o discapacidades intelectuales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

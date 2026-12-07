@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0042",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno realizar una investigaci\u00f3n sobre todo asunto relacionado con la creaci\u00f3n, modificaci\u00f3n, desempe\u00f1o, divisi\u00f3n, consolidaci\u00f3n, integraci\u00f3n y supresi\u00f3n de agencias del Gobierno de Puerto Rico; legislaci\u00f3n que afecte a la Oficina propia del Gobernador y las oficinas, departamentos y agencias gubernamentales; legislaci\u00f3n relacionada a las leyes de personal y gobierno en general; la gesti\u00f3n de la digitalizaci\u00f3n del gobierno en la administraci\u00f3n p\u00fablica; alcanzar un nivel \u00f3ptimo de eficiencia mediante la maximizaci\u00f3n de las tecnolog\u00edas de informaci\u00f3n y comunicaci\u00f3n; el intercambio de informaci\u00f3n entre las entidades gubernamentales y la ciudadan\u00eda; el acceso a la informaci\u00f3n en el Gobierno;  legislaci\u00f3n de car\u00e1cter general que incida sobre el gobierno estatal; la evaluaci\u00f3n de las propuestas y formulaci\u00f3n de la pol\u00edtica energ\u00e9tica de la Isla, especialmente aquella dirigida a la reducci\u00f3n de la dependencia en los combustibles de fuentes f\u00f3siles y el fomento en la creaci\u00f3n y uso de combustible org\u00e1nico, el uso de tecnolog\u00eda de fuentes renovables, la autosuficiencia energ\u00e9tica; todo asunto concerniente a la Autoridad de Energ\u00eda El\u00e9ctrica, que incluya, sin que se entienda como una limitaci\u00f3n, los contratos, infraestructura, operaci\u00f3n, capacidad de generaci\u00f3n, productividad, desempe\u00f1o, costos, creaci\u00f3n de empleos y reducci\u00f3n de tarifas; sobre todo asunto relacionado con el C\u00f3digo Electoral; sobre toda actual y potencial legislaci\u00f3n electoral; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -358,23 +358,125 @@
       "_processing": {
         "log_file_created": "2026-09-22T10:04:37Z"
       }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
+      "date": "2026-10-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Central Aguirre, Salinas, PR",
+      "date": "2026-10-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Finca Placas Solares Marahu, Salinas PR",
+      "date": "2026-10-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Central Cambalache, Arecibo",
+      "date": "2026-10-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "1er Informe Parcial rendido",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Informe Parcial Remitido a Comisi\u00f3n de Calendarios y Reglas Especiales de Debate de la C\u00e1mara",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Cuerpo recibe 1er informe parcial rendido",
+      "date": "2026-11-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Central Costa Sur, Guayanilla PR.",
+      "date": "2026-12-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
+      "date": "2026-12-04T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],
@@ -412,6 +514,17 @@
       ],
       "date": "2025-02-13",
       "classification": ""
+    },
+    {
+      "note": "1er Informe Parcial rendido",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152948/RC0042-ip.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-05",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -430,7 +543,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-22T10:04:37Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.035399Z"

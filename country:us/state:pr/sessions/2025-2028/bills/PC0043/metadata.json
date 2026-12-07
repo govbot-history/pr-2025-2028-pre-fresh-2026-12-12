@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0043",
   "title": "Para a\u00f1adir un nuevo inciso (M) y reasignar el actual inciso (M), como (N), en el Art\u00edculo 2.050 de la Ley 194-2011, seg\u00fan enmendada, mejor conocida como el \u201cC\u00f3digo de Seguros de Salud Puerto Rico\u201d, a los fines de disponer que, los planes m\u00e9dicos del mercado individual que actualmente est\u00e1n cobijados bajo la pol\u00edtica de transici\u00f3n promulgada en noviembre de 2013 por el Departamento de Salud y Servicios Humanos de los Estados Unidos, puedan renovarse de manera indefinida y establecer requisitos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,19 +282,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

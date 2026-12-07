@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1338",
   "title": "Para a\u00f1adir un nuevo Cap\u00edtulo XXIV a la Ley 164-2009, seg\u00fan enmendada, conocida como \u201cLey General de Corporaciones\u201d, a los fines de crear las Compa\u00f1\u00edas de Responsabilidad Limitada Art\u00edstica; establecer sus requisitos de organizaci\u00f3n, administraci\u00f3n y protecci\u00f3n de propiedad intelectual; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

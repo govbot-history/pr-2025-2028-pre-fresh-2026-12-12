@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0398",
   "title": "Para ordenar al Centro de Recaudaci\u00f3n de Ingresos Municipales (CRIM) realizar y presentar un Informe sobre el Gasto Tributario Municipal en Puerto Rico, que identifique, cuantifique y analice las exenciones, exoneraciones, cr\u00e9ditos, incentivos, deducciones, descuentos y dem\u00e1s mecanismos que reduzcan o eliminen ingresos provenientes de impuestos municipales; establecer que dicho informe deber\u00e1 presentarse dentro de un t\u00e9rmino de seis (6) meses a partir de la aprobaci\u00f3n de esta Resoluci\u00f3n Conjunta; disponer que los gastos razonables y necesarios para la preparaci\u00f3n del informe ser\u00e1n sufragados con cargo a la cantidad de sesenta y seis millones de d\u00f3lares ($66,000,000) reservada del Fondo de Consolidaci\u00f3n Municipal, conforme a la Secci\u00f3n 21 del presupuesto vigente y al Plan Fiscal Certificado de 2023; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

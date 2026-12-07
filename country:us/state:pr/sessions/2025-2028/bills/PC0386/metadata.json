@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0386",
   "title": "Para enmendar el inciso (a) del Art\u00edculo 12.02 de la Ley N\u00fam. 22 de 7 de enero de 2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que la inspecci\u00f3n que es requerida para la renovaci\u00f3n de marbete podr\u00e1 efectuarse noventa (90) d\u00edas antes de la expiraci\u00f3n del marbete; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

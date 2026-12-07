@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0549",
   "title": "Para ordenar a la Comisi\u00f3n de Trabajo y Asuntos Laborales realizar una investigaci\u00f3n sobre el alcance de las contrataciones por parte del Gobierno de Puerto Rico, sus agencias e instrumentalidades, con agencias de colocaci\u00f3n de empleo parcial o temporero en Puerto Rico, que incluya pero no se limite a: como se determina la necesidad de una contrataci\u00f3n de alguna agencia de empleo para suplir la necesidad de empleados de las entidades gubernamentales; los mecanismos utilizados para notificar o invitar a las agencias de empleo temporero a participar de sus procesos de subasta o de requerimiento de propuestas; identificar los par\u00e1metros de cumplimiento en cualesquiera de las alternativas para la otorgaci\u00f3n de un contrato tales como cualificaciones, criterios de evaluaciones y adjudicaciones y quienes hacen tales determinaciones; en cumplimiento con la reglamentaci\u00f3n existente aplicable; publicidad o comunicaci\u00f3n de los procesos; e identificaci\u00f3n apropiada de los servicios requeridos; requerir de las agencias gubernamentales concernidas un r\u00e9cord hist\u00f3rico de contrataciones con tales agencias de empleo temporero y las cuant\u00edas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

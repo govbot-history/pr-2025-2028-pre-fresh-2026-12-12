@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0392",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) que designe y rotule la Carretera PR 421 del Barrio Cap\u00e1 en el Municipio de Moca, desde el kil\u00f3metro 0.0 hasta el kil\u00f3metro 0.9, con el nombre de Bienvenida \u201cBriggie\u201d Escobar Soto, en honor a su vida, legado comunitario y m\u00e1s de medio siglo de servicio p\u00fablico.; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

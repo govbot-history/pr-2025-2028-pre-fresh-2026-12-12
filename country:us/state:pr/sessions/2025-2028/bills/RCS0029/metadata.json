@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Archivo General de Puerto Rico, adscrito al Instituto de Cultura Puertorrique\u00f1a, la\nentrega de las carpetas de informaci\u00f3n de inteligencia recopiladas por la Polic\u00eda de Puerto Rico\ncontra ciudadanos puertorrique\u00f1os; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

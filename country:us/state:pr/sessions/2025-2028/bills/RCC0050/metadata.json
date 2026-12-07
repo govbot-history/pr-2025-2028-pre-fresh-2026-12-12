@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0050",
   "title": "Para designar con el nombre de \u201cEscuela Elemental Ren\u00e9 Marqu\u00e9s\u201d, a la Escuela Elemental Nueva Factor V, de la Comunidad de Factor en el Municipio de Arecibo, Puerto Rico, en honor al legado y la invaluable contribuci\u00f3n de Ren\u00e9 Marqu\u00e9s a la literatura, el pensamiento cr\u00edtico y la educaci\u00f3n en Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -280,11 +280,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

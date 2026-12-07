@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0085",
   "title": "Para enmendar el inciso n\u00famero (6) del Art\u00edculo 3.15 de la Ley 81-2019 , conocida como \u201cLey de la Comisi\u00f3n de Juegos del Gobierno de Puerto Rico\u201d, a los fines de asignar al Comit\u00e9 Ol\u00edmpico de Puerto Rico un cinco por ciento (5%)  los ingresos obtenidos por concepto de los impuestos recaudados por el Gobierno en la industria de apuestas deportivas y electr\u00f3nicas (\u201ce-sports\u201d), los cuales ser\u00e1n destinados al apoyo y desarrollo de atletas de alto rendimiento que representen a la Isla en competencias deportivas regionales e internacionales avaladas por el Comit\u00e9 Ol\u00edmpico Internacional; vigencia y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

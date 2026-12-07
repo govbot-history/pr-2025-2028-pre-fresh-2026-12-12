@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0968",
   "title": "Para crear la \u201cLey sobre el uso \u00e9tico de la inteligencia artificial en instituciones educativas de Puerto Rico\u201d; requerir que el Departamento de Educaci\u00f3n del Gobierno de Puerto Rico, as\u00ed como toda instituci\u00f3n educativa privada, establezca pol\u00edticas que incorporen normas \u00e9ticas sobre el uso de la inteligencia artificial; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

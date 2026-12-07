@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0134",
   "title": "Para ordenar a la Comisi\u00f3n de Reorganizaci\u00f3n, Eficiencia y Diligencia de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una investigaci\u00f3n exhaustiva para constatar los resultados de los procesos de implementaci\u00f3n del marbete electr\u00f3nico para los veh\u00edculos de motor por el Departamento de Transportaci\u00f3n y Obra P\u00fablicas (DTOP), la efectividad de estos, los ajustes, si alguno, que ameritan y la cantidad de veh\u00edculos que transitan en nuestras v\u00edas p\u00fablicas sin dicho marbete electr\u00f3nico que dando desprovistos de servicios y\ncubiertas en caso de accidente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

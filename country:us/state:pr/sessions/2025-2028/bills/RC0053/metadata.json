@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0053",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre nuestro actual sistema de cuidado de salud mental, particularmente si el mismo incorpora todos aquellos avances en el campo de la salud mental que fortalezcan los aspectos de recuperaci\u00f3n y rehabilitaci\u00f3n como parte integrante del tratamiento, as\u00ed como la prevenci\u00f3n, tanto en la poblaci\u00f3n adulta, como en los menores de edad y si resulta necesaria la aprobaci\u00f3n de un nuevo marco legal que responda a la necesidad imperiosa que tiene nuestra sociedad de mejorar la salud mental de sus ciudadanos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -226,11 +226,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

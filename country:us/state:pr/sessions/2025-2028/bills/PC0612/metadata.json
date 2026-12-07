@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0612",
   "title": "Para enmendar los Art\u00edculos 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 22, 23, 24, 25, eliminar la actual PARTE VI y su Art\u00edculo 26 y sustituirla por una nueva PARTE VI y un nuevo Art\u00edculo 26, enmendar los Art\u00edculos 28, 29, 30, 31, 32, 33 y 34 de la Ley 355 de 2 de diciembre de 1999, seg\u00fan emendada, conocida como la \u201cLey Uniforme de R\u00f3tulos y Anuncios de Puerto Rico de 1999\u201d; a los fines de realizar enmiendas t\u00e9cnicas a la ley actual, que se inserten nuevas disposiciones que brinden certeza en el proceso de otorgaci\u00f3n de permisos de r\u00f3tulos y anuncios de Puerto Rico; establecer una Amnist\u00eda; disponer el deber ministerial de la Oficina de Gerencia de Permisos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -230,19 +230,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

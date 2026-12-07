@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0351",
-  "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, en coordinaci\u00f3n con el Municipio Aut\u00f3nomo de Cabo Rojo y la Polic\u00eda de Puerto Rico, realizar los estudios t\u00e9cnicos de ingenier\u00eda de tr\u00e1nsito y llevar a cabo los tr\u00e1mites administrativos correspondientes para el establecimiento de un sistema de tr\u00e1nsito vehicular en una sola direcci\u00f3n en el tramo comprendido entre los kil\u00f3metros 3.8 y 4.3 de la Carretera PR-308, en la Comunidad de Puerto Real del Municipio Aut\u00f3nomo de Cabo Rojo; ordenar la instalaci\u00f3n de la rotulaci\u00f3n y se\u00f1alizaci\u00f3n necesaria; requerir la rendici\u00f3n de un informe a la Asamblea Legislativa de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, realizar los estudios t\u00e9cnicos de ingenier\u00eda de tr\u00e1nsito y llevar a cabo los tr\u00e1mites administrativos correspondientes para el establecimiento de un sistema de tr\u00e1nsito vehicular en una sola direcci\u00f3n en el tramo comprendido entre los kil\u00f3metros 3.8 y 4.3 de la Carretera Estatal PR-308, en la Comunidad de Puerto Real del Municipio Aut\u00f3nomo de Cabo Rojo; ordenar la instalaci\u00f3n de la rotulaci\u00f3n y se\u00f1alizaci\u00f3n necesaria; ordenar la rendici\u00f3n de un informe a la Asamblea Legislativa de Puerto Rico; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -206,15 +206,109 @@
       "_processing": {
         "log_file_created": "2026-09-26T10:28:50Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobado por el Senado en Votaci\u00f3n Final",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Cuerpo de Origen concurre con enmiendas",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Se dispone que sea enrolado",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Firmado por el Presidente de la C\u00e1mara",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Firmado por el Presidente del Senado",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Res. Conj.  86-2026",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],
@@ -296,6 +390,50 @@
       ],
       "date": "2026-09-24",
       "classification": ""
+    },
+    {
+      "note": "Aprobado por el Senado en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161190/RCC351vot.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-01",
+      "classification": ""
+    },
+    {
+      "note": "Cuerpo de Origen concurre con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161190/RCC0351 Conc..pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    },
+    {
+      "note": "Se dispone que sea enrolado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161190/RCC0351 enrolado.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    },
+    {
+      "note": "Res. Conj.  86-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161190/Res. Conj. 86-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-12",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -314,7 +452,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-26T10:28:50Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-08-19T05:50:22.066387Z"

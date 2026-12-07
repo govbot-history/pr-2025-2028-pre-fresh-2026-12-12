@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0039",
   "title": "Para enmendar el Art\u00edculo 2.09 de la Ley N\u00fam. 26-2017, seg\u00fan enmendada, mejor conocida como la \u201cLey de Cumplimiento con el Plan Fiscal\u201d; enmienda el Art\u00edculo 7 de la Ley N\u00fam. 135 - 2020, seg\u00fan enmendada, mejor conocida como la \u201cLey del Instituto de Ciencias Forenses de Puerto Rico\u201d, a los fines de disponer que los empleados del Instituto de Ciencias Forenses de Puerto Rico tendr\u00e1n derecho a una remuneraci\u00f3n del trabajo en exceso a la jornada regular; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

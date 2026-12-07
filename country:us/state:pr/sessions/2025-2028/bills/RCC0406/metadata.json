@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0406",
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales de Puerto Rico, la Compa\u00f1\u00eda Turismo, el Departamento de Recreaci\u00f3n y Deportes y al Departamento de la Vivienda de Puerto Rico, rendir un informe exhaustivo sobre la disponibilidad, asignaci\u00f3n y estatus de los fondos federales y estatales bajo la custodia del Departamento de la Vivienda y del Departamento de Recursos Naturales y Ambientales (DRNA) que puedan ser destinados a la rehabilitaci\u00f3n de los balnearios p\u00fablicos de la isla; ordenar a que suministren a este Cuerpo un informe detallado de dichos balances y el procedimiento oficial de solicitud para la utilizaci\u00f3n de estos fondos; y para otros fines relacionados. Para ordenar, adem\u00e1s, a la Junta de Planificaci\u00f3n de Puerto Rico someta un listado de los proyectos de reparaci\u00f3n, rehabilitaci\u00f3n y/o mejoras pendientes de los cuales tenga conocimiento",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

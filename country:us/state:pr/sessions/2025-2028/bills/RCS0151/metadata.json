@@ -4,7 +4,7 @@
   "title": "Para designar con el nombre de \u201cMiguel A. Rodr\u00edguez Villafa\u00f1e\u201d, el Centro Educativo\nTecnol\u00f3gico del residencial Ponce Housing ubicado en el Municipio de Ponce,\nPuerto Rico, para reconocer su compromiso inquebrantable con la educaci\u00f3n y su\ngran dedicaci\u00f3n a la comunidad.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jamie  Barlucea  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

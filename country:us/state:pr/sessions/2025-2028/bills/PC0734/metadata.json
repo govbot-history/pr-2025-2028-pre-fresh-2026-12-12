@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0734",
   "title": "Para enmendar los Art\u00edculos 1, 2, 3, 4, 5 6 y 9 de la Ley 51-2022, seg\u00fan enmendada conocida como \u201cLey para prohibir el expendio y utilizaci\u00f3n de pl\u00e1sticos de un solo uso en todo local comercial, de venta y distribuci\u00f3n autorizada a realizar negocios conforme a las leyes del Estado Libre Asociado de Puerto Rico\u201d a los fines de a\u00f1adir definiciones, realizar aclaraciones t\u00e9cnicas, disponer sobre las multas y penalidades; establecer procesos de certificaciones; establecer que la vigencia de este estatuto ser\u00e1 el 1 de enero de 2027; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -84,19 +84,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

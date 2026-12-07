@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0651",
   "title": "Para ordenar a las Comisiones de Educaci\u00f3n; y de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar un estudio abarcador sobre los estatutos que establecen distintas distancias para distintos establecimientos comerciales y/o actividades econ\u00f3micas y sociales que puedan desarrollarse en las zonas escolares, a fin de establecer pol\u00edtica p\u00fablica uniforme dirigida a proveer la m\u00e1s eficaz protecci\u00f3n y seguridad de los estudiantes y profesores, y propiciar un ambiente sano y de estudio en los planteles escolares y sus alrededores.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

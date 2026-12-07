@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0785",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico realizar una realizar una investigaci\u00f3n exhaustiva en torno a la implementaci\u00f3n, ejecuci\u00f3n, fiscalizaci\u00f3n y cumplimiento de la Ley 63-2025, conocida como \u201cLey para la protecci\u00f3n de la salud y el bienestar de los menores de edad en Puerto Rico\u201d, a un a\u00f1o de su aprobaci\u00f3n; as\u00ed como evaluar las acciones realizadas por el Departamento de Salud y dem\u00e1s agencias, instrumentalidades y entidades concernidas para garantizar su cumplimiento; determinar si se han realizado pr\u00e1cticas, tratamientos, intervenciones o procedimientos prohibidos por dicha Ley; evaluar la implementaci\u00f3n de programas de educaci\u00f3n y sensibilizaci\u00f3n conforme establece la Ley y cualquier otro asunto relevante a protocolos, reglamentos, \u00f3rdenes administrativas, mecanismos de supervisi\u00f3n, auditor\u00edas y procedimientos de fiscalizaci\u00f3n, si alguno, que se hayan adoptado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

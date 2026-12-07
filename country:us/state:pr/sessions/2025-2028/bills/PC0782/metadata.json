@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0782",
   "title": "Para enmendar el Art\u00edculo 7, de la Ley N\u00fam. 347 de 16 de septiembre de 2004, seg\u00fan enmendada, conocida como \u201cLey del Monumento del Soldado Desconocido\u201d, a los fines de establecer una aportaci\u00f3n anual de diez mil d\u00f3lares ($10,000) fondos no comprometidos del Tesoro Estatal, para la conservaci\u00f3n y mantenimiento del monumento y sus alrededores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para asignar al Departamento de Hacienda la cantidad de doscientos cincuenta millones de d\u00f3lares ($250,000,000), con cargo al Fondo General del Tesoro Estatal, a los fines de financiar los costos relacionados con brindar un alivio contributivo a ciertos individuos para el a\u00f1o contributivo 2024, para aprobar los par\u00e1metros a ser utilizados por el Departamento de Hacienda como mecanismo de distribuci\u00f3n del referido incentivo econ\u00f3mico, y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -94,11 +94,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

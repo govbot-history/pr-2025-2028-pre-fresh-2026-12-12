@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0722",
   "title": "Para enmendar el Art\u00edculo 21 de la Ley 42-2017, seg\u00fan enmendada, conocida como la \u201cLey para Manejar el Estudio, Desarrollo e Investigaci\u00f3n del Cannabis para la Innovaci\u00f3n, Normas Aplicables y L\u00edmites (LEY MEDICINAL)\u201d, a los fines de proveer, a los pacientes autorizados, la opci\u00f3n de obtener o renovar la Identificaci\u00f3n de Paciente de Cannabis Medicinal por un t\u00e9rmino extendido de dos (2) o tres (3) a\u00f1os; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

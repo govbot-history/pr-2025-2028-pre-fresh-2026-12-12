@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0040",
   "title": "Para crear la \u201cLey para la Contrataci\u00f3n Sumaria de Proveedores Servicios de Salud\u201d, a los fines de establecer un proceso sumario en la contrataci\u00f3n de profesionales e instituciones de servicios de salud por parte de las aseguradoras de planes m\u00e9dicos.; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,15 +282,55 @@
       "_processing": {
         "log_file_created": "2026-09-10T09:49:39Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Solicitar consentimiento para devoluci\u00f3n de medida al Gobernador",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Se da consentimiento para devoluci\u00f3n de la medida al Gobernador",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Devuelto por Fortaleza",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],
@@ -423,7 +463,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-10T09:49:39Z",
+    "logs_latest_update": "2026-12-07T16:35:17Z",
     "text_extraction_latest_update": "2026-09-10T09:52:39.064133Z"
   }
 }

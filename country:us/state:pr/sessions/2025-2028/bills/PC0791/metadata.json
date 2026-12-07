@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0791",
   "title": "Para enmendar el Art\u00edculo 14.0 de la Ley N\u00fam. 239-2004, seg\u00fan enmendada, conocida como \u201cLey General de Sociedades Cooperativas de 2004\u201d, a los fines de disponer que en caso de que haya transcurrido m\u00e1s de un a\u00f1o desde que se asumi\u00f3 el cargo sin que alg\u00fan integrante de junta o comit\u00e9 de supervisi\u00f3n haya cumplido con tomar y aprobar los cursos de capacitaci\u00f3n cooperativa, la Junta de Directores de la Cooperativa le requerir\u00e1 al director o integrante de comit\u00e9 que cumpla con dicho requerimiento dentro de un plazo que no podr\u00e1 exceder de seis meses luego de notificado dicho requerimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

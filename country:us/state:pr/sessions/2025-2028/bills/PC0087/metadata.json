@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0087",
   "title": "Para enmendar el sub inciso (1) del inciso (B) del Art\u00edculo 6 de la Ley N\u00fam. 45 de 18 de abril de 1935, seg\u00fan enmendada, conocida como \u201cLey del Sistema de Compensaciones por Accidentes del Trabajo\u201d, a fin de reestructurar y reorganizar el cuerpo de comisionados y el nombramiento del presidente de la Comisi\u00f3n Industrial.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0327",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos de la Juventud realizar una investigaci\u00f3n exhaustiva sobre los mecanismos de transici\u00f3n post-institucional dirigidos a j\u00f3venes egresados de programas institucionales o residenciales, con el prop\u00f3sito de evaluar necesidades, capacidades institucionales, y estrategias de integraci\u00f3n interagencial y comunitaria orientadas al fortalecimiento de la pol\u00edtica p\u00fablica juvenil.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1123",
   "title": "Para establecer la \u201cLey para la Revitalizaci\u00f3n de Viviendas Abandonadas a trav\u00e9s de Cr\u00e9ditos y Exenciones Contributivas en Puerto Rico\u201d, a fin de proveer incentivos contributivos a las personas naturales, jur\u00eddicas, entidades u organizaciones sin fines lucrativos, cooperativas y corporaciones, que rehabiliten propiedades inmuebles abandonadas, as\u00ed certificadas por el Departamento de la Vivienda y los municipios correspondientes, una vez realizado el debido proceso de ley, en \u00e1reas deterioradas para promover las viviendas asequibles; disponer objetivos; definiciones; criterios; designaciones; facultades y deberes; requisitos de elegibilidad de la propiedad inmueble y del propietario; administraci\u00f3n y certificaci\u00f3n; criterios de solicitud; incentivos; condiciones para el incentivo y exenci\u00f3n; controles, fiscalizaci\u00f3n, penalidades y reversi\u00f3n; reglamentaci\u00f3n; e informe de impacto fiscal.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

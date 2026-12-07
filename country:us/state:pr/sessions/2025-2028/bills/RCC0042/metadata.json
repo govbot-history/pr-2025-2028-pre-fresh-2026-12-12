@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0042",
   "title": "Para ordenar al Departamento de la Vivienda del Gobierno de Puerto Rico, a transferir a la Asociaci\u00f3n Cultural y Deportiva La Dolores Inc., Registro N\u00famero 61587, a t\u00edtulo gratuito, la titularidad del terreno donde ubica el Centro Comunal de la Comunidad La Dolores, del Municipio de Rio Grande, ubicado en la Calle Jeric\u00f3, esquina Calle Chile, descrito como Solar 43; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

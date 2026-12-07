@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1299",
   "title": "Para enmendar el Art\u00edculo 7.080 de la Ley 107-2020, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de incorporar, contenido dispositivo que atienda la eventual transferencia a los municipios de propiedades inmuebles rematadas por deudas contributivas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -242,11 +242,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

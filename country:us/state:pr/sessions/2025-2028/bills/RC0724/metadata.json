@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RC0724",
-  "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva y detallada sobre la crisis estructural y de personal en las Salas de Emergencia de la Isla, los tiempos de espera prolongados, el cumplimiento de la ley federal EMTALA, los protocolos de \u2018triage\u2019 ESI, el manejo inicial del dolor de los pacientes, la escasez cr\u00edtica de personal m\u00e9dico, el impacto de la poblaci\u00f3n de la tercera edad en las salas de emergencia, el financiamiento insuficiente del sistema de salud mediante el block grant de Medicaid, los cierres y desv\u00edos hospitalarios, y todas las medidas necesarias para garantizar una atenci\u00f3n oportuna, digna y efectiva en las emergencias m\u00e9dicas de la poblaci\u00f3n puertorrique\u00f1a y de aquellos que nos visitan.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la crisis estructural y de personal en las Salas de Emergencia de la Isla, los tiempos de espera prolongados, el cumplimiento de la ley federal EMTALA, los protocolos de \u2018triage\u2019 Emergency Severity Index, el manejo inicial del dolor de los pacientes, la escasez cr\u00edtica de personal m\u00e9dico, el impacto de la poblaci\u00f3n de la tercera edad en las salas de emergencia, el financiamiento insuficiente del sistema de salud mediante el block grant de Medicaid, los cierres y desv\u00edos hospitalarios, y todas las medidas necesarias para garantizar una atenci\u00f3n oportuna, digna y efectiva en las emergencias m\u00e9dicas de la poblaci\u00f3n puertorrique\u00f1a y de aquellos que nos visitan.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -84,15 +84,81 @@
       "_processing": {
         "log_file_created": "2026-09-16T11:40:39Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Aprobada por C\u00e1mara por unanimidad",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-11-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],
@@ -130,6 +196,17 @@
       ],
       "date": "2026-09-15",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161480/RC0724-ta.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-17",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -148,7 +225,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T11:40:39Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-15T15:26:16.526157Z"

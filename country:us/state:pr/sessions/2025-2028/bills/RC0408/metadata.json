@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0408",
   "title": "Para ordenar a la Comisi\u00f3n de  Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico llevar a cabo una investigaci\u00f3n exhaustiva sobre el cumplimiento de la Ley N\u00fam. 132 de 25 de junio de 1968, seg\u00fan enmendada, conocida como \u201cLey para Reglamentar la Extracci\u00f3n de Arena, Grava y Piedra\u201d; los procedimientos de manejo de querellas realizados por ciudadanos o vecinos de las canteras en Puerto Rico; los procedimientos administrativos tramitados por el Departamento de Recursos Naturales y Ambientales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -160,15 +160,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:23Z"
       }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],
@@ -217,6 +227,17 @@
       ],
       "date": "2025-10-20",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158088/RC0408 Enmendada por RC778.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-10-05",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -235,7 +256,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:28Z",
+    "logs_latest_update": "2026-12-07T16:35:17Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.276969Z"

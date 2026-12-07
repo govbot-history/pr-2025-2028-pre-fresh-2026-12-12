@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0196",
   "title": "Para ordenar al Gobierno del Estado Libre Asociado de Puerto Rico que siguiendo los par\u00e1metros del HR 5168, conocido como \u2018\u2018Puerto Rico Nutrition Assistance Fairness Act\u2019\u2019, presentada en el Congreso de los Estados Unidos para consideraci\u00f3n, proceda de inmediato a trav\u00e9s del Departamento de la Familia y en coordinaci\u00f3n con la Administraci\u00f3n de Desarrollo Socioecon\u00f3mico de la Familia (ADSEF), el Departamento de Agricultura de Puerto Rico y cualquier otra agencia pertinente a iniciar las gestiones necesarias para presentar al Secretario de Agricultura de Estados Unidos su plan de operaci\u00f3n, incluyendo un plan de transici\u00f3n al Programa de Asistencia Nutricional Suplementaria conforme a la secci\u00f3n 4(a) de la \u201cFood and Nutrition Act of 2008\u201d, conocida en espa\u00f1ol como la \u201cLey de Alimentos y Nutrici\u00f3n de 2008\u201d.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

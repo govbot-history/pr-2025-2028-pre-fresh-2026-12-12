@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0045",
   "title": "Para ordenar a la Comisi\u00f3n de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre los reglamentos internos municipales creados mediante ordenanza sobre el manejo de estorbos p\u00fablicos, requeridos por la Ley 107-2020, seg\u00fan enmendada, mejor conocida como el C\u00f3digo Municipal de Puerto Rico en el Distrito Representativo 21, que comprende los municipios de Gu\u00e1nica, Lajas, Las Mar\u00edas, Maricao, Sabana Grande y Yauco,  con el fin de auscultar cu\u00e1les municipios ya tienen sus reglamentos establecidos y su puesta en vigor, analizar \u00e1reas de fortalezas y debilidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

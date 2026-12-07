@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0658",
   "title": "Para a\u00f1adir un nuevo inciso C. al Art\u00edculo 4 de la Ley N\u00fam. 26-2009, seg\u00fan enmendada, mejor conocida como la Ley de \u201cProyecto de Servicio Comunitario Estudiantil\u201d, a los fines de incluir entre aquellos autorizados los diversos programas y servicios comunitarios que lleva a cabo la Polic\u00eda de Puerto Rico, incluyendo, pero sin limitarse a, ofrecer servicio en apoyo de la Liga Atl\u00e9tica Policiaca y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -318,11 +318,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

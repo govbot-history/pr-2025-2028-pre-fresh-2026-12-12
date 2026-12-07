@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0634",
   "title": "Para enmendar el Art\u00edculo 9.08 de la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, con el prop\u00f3sito de disponer que, toda Carta Circular que establezca la pol\u00edtica p\u00fablica del Departamento de Educaci\u00f3n relacionada a los estudiantes con asma, diabetes u otras condiciones de salud que los afecten, tome en cuenta el contenido de la Ley 199-2015, seg\u00fan enmendada, conocida como \u201cLey para la Atenci\u00f3n de los Estudiantes con Diabetes Tipo 1 y Tipo 2 en las Instituciones Escolares P\u00fablicas y Privadas de Puerto Rico\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -172,11 +172,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

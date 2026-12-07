@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0396",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n en torno a las recurrentes inundaciones que afectan la comunidad Villa Marisol del Municipio Aut\u00f3nomo de Toa Baja, incluyendo aquellas ocurridas en el \u00e1rea de la quebrada adyacente a la Calle Dolores; con el prop\u00f3sito de identificar las causas, factores contribuyentes y deficiencias en la infraestructura pluvial o de control de inundaciones; y evaluar el rol, la capacidad de respuesta y los proyectos programados o pendientes del Departamento de Recursos Naturales y Ambientales, el Departamento de Transportaci\u00f3n y Obras P\u00fablicas, el Negociado para el Manejo de Emergencias y Administraci\u00f3n de Desastres, la Junta de Planificaci\u00f3n y las agencias federales pertinentes, a fin de determinar de qu\u00e9 manera estas pueden contribuir a remediar el problema de inundaciones en el sector; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

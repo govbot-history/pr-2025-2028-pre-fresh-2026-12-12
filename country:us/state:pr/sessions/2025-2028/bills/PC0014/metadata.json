@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0014",
   "title": "Para enmendar los Art\u00edculos 1, 2, 3, 4, 5 y 9; y a\u00f1adir el Art\u00edculo 2A a la Ley 248-2018, conocida como la \u201cCarta de Derechos de las Personas Viviendo con VIH en cualquiera de sus etapas en Puerto Rico\u201d, a los fines de sustituir conceptos que pueden ser estigmatizantes; incluir en la Ley definiciones de conceptos relevantes; clarificar el lenguaje de algunas disposiciones sobre los derechos de las personas con diagn\u00f3stico positivo a VIH; aclarar responsabilidades del Departamento de Salud; y para otros fines relacionados..",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -178,19 +178,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     },
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

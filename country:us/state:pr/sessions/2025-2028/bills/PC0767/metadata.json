@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0767",
   "title": "Para enmendar el inciso (b) de la Secci\u00f3n 3 y el inciso (a) de la Secci\u00f3n 4 de la Ley N\u00fam. 95 de 29 \nde junio de 1963, seg\u00fan enmendada, conocida como \"Ley de Beneficios de Salud para Empleados \nP\u00fablicos\", para realizar emniendas t\u00e9cnicas, y a\u00f1adir a los funcionarios y empleados del \nDepartamento de Seguridad P\u00fablica y del Departamento  de Educaci\u00f3n en la definici\u00f3n de  \"empleado\" \ncon el fin de conformarla al estado de derecho vigente.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -260,19 +260,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

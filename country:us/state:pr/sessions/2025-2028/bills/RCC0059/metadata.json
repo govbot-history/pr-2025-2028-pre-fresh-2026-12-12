@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0059",
   "title": "Para ordenar a la Autoridad de los Puertos de Puerto Rico a transferir gratuitamente a la Universidad de Puerto Rico, Recinto de Aguadilla, el t\u00edtulo sobre el dominio, los terrenos y estructuras de la Finca 17045 A, localizada en los predios del Aeropuerto Internacional Rafael Hern\u00e1ndez de Aguadilla, Antigua Base Ramey, que contiene las estructuras Edificio A (15,862pc), Edificio B (9,383 pc), Taller (861 pc) y parte del \u00e1rea abierta aleda\u00f1a a estos edificios (112,740 pc) con el prop\u00f3sito de establecer un Centro de Investigaci\u00f3n y Desarrollo Aeron\u00e1utico y Aeroespacial y el establecimiento de programas y servicios relacionados; a establecer una servidumbre de paso a favor de la Universidad de Puerto Rico, Recinto de Aguadilla, sobre las rampas anexas localizados en los predios del Aeropuerto Internacional Rafael Hern\u00e1ndez de Aguadilla, Antigua Base Ramey; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -198,19 +198,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

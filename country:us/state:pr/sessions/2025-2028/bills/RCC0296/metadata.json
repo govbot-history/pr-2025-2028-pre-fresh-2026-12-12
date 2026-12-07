@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0296",
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles del Gobierno de Puerto Rico, creado en virtud de la Ley 26-2017, seg\u00fan enmendada, conocida como \u201cLey de Cumplimiento con el Plan Fiscal\u201d, transferir libre de costo a la Fundaci\u00f3n ID Shaliah, Inc., organizaci\u00f3n sin fines de lucro debidamente incorporada en el Departamento de Estado del Gobierno de Puerto Rico con el n\u00famero 444262, la titularidad del inmueble conocido como la antigua Escuela Elemental Manuel Agosto Lebr\u00f3n, localizada en el Km 4.9 de la Carretera Estatal PR-185 en el Barrio Cubuy del Municipio de Can\u00f3vanas; establecer las condiciones de traspaso y uso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

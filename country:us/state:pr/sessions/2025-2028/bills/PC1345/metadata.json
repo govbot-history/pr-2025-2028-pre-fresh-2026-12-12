@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1345",
   "title": "Para crear la \u201cLey de Planificaci\u00f3n Preventiva y Seguridad del Agua de Puerto Rico\u201d, a los fines de establecer una pol\u00edtica p\u00fablica permanente de seguridad y resiliencia h\u00eddrica; disponer que el racionamiento de agua potable constituya una medida de \u00faltimo recurso; establecer un Sistema de Alertas H\u00eddricas y obligaciones preventivas escalonadas; imponer a la Autoridad de Acueductos y Alcantarillados metas de reducci\u00f3n de p\u00e9rdidas y auditor\u00edas anuales de agua; crear un Programa Permanente de Recuperaci\u00f3n de Capacidad de Embalses; fortalecer la cosecha de agua de lluvia, el re\u00faso de aguas usadas tratadas, la protecci\u00f3n y recarga de acu\u00edferos, la protecci\u00f3n de cuencas hidrogr\u00e1ficas y la infraestructura natural; requerir planes de contingencia para infraestructura cr\u00edtica, estudios de interconexi\u00f3n de sistemas y evaluaci\u00f3n de desalaci\u00f3n estrat\u00e9gica; establecer transparencia mediante datos abiertos, m\u00e9tricas, informes y fiscalizaci\u00f3n legislativa; maximizar fondos federales y otras fuentes de financiamiento; coordinar las funciones del Departamento de Recursos Naturales y Ambientales, la Autoridad de Acueductos y Alcantarillados, la Junta de Planificaci\u00f3n, los municipios y dem\u00e1s organismos p\u00fablicos existentes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -102,15 +102,39 @@
       "_processing": {
         "log_file_created": "2026-09-30T11:38:38Z"
       }
+    },
+    {
+      "description": "Aparece en Primera Lectura del Senado",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],
@@ -166,7 +190,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-30T11:38:38Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-11-27T20:26:54.689223Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",

@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Asuntos del Consumidor a implantar, fiscalizar y\nasegurar el cabal cumplimiento de los estatutos esbozados en la Ley 209-2016, seg\u00fan\nenmendada, conocida como la \u201cLey para la Transparencia en el Recibo de Compra\u201d;\na los fines de erradicar pr\u00e1cticas de facturaci\u00f3n opacas, cargos no autorizados o no\ncorroborables, fortalecer la protecci\u00f3n de los derechos del consumidor y reafirmar\nla pol\u00edtica p\u00fablica de transparencia en las transacciones comerciales en Puerto Rico;\ny para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda  Soto Tolentino - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda  Soto Tolentino",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
       "organization_id": null
     }
   ],

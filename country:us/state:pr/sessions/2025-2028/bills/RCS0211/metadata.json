@@ -4,7 +4,7 @@
   "title": "Para modificar los l\u00edmites territoriales de los barrios Pueblo, Arenas, Bayam\u00f3n, Rabanal\ny Sud del municipio de Cidra; ordenar a la Junta de Planificaci\u00f3n realizar la\ndelimitaci\u00f3n t\u00e9cnica correspondiente y, en conjunto con el municipio de Cidra,\npreparar el mapa oficial de los nuevos l\u00edmites territoriales; disponer la\nnotificaci\u00f3n de dichos l\u00edmites a las agencias estatales y federales pertinentes, al\nCentro de Recaudaci\u00f3n de Ingresos Municipales y a los tribunales de justicia;\nordenar a la Comisi\u00f3n Estatal de Elecciones realizar las modificaciones\ngeoelectorales que correspondan como consecuencia de la nueva delimitaci\u00f3n\nterritorial; disponer sobre los efectos jur\u00eddicos de las modificaciones territoriales\ny la preservaci\u00f3n de los actos administrativos, permisos, licencias y\nautorizaciones previamente emitidos por el municipio de Cidra; y para otros\nfines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -50,15 +50,47 @@
       "_processing": {
         "log_file_created": "2026-09-11T09:54:11Z"
       }
+    },
+    {
+      "description": "1er Informe Conjunto Comisiones rendido con enmiendas",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Entirillado del Informe",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Remitido a la Comisi\u00f3n de Reglas y Calendario del Senado",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     }
   ],
@@ -73,6 +105,28 @@
         }
       ],
       "date": "2026-09-08",
+      "classification": ""
+    },
+    {
+      "note": "1er Informe Conjunto Comisiones rendido con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162092/rcs0211-Inf.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-12",
+      "classification": ""
+    },
+    {
+      "note": "Entirillado del Informe",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162092/rcs0211-ent.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-12",
       "classification": ""
     }
   ],
@@ -92,7 +146,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T09:54:11Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-09-11T09:58:22.630312Z"
   }
 }

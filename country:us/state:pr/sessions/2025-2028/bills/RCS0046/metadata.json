@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Desarrollo Econ\u00f3mico y Comercio priorizar la promoci\u00f3n y el\ndesarrollo de las industrias de reciclaje; identificar terrenos pertenecientes al gobierno donde se\npuedan establecer empresas dedicadas al reciclaje; incentivar empresas cuyos bienes de\nproducci\u00f3n, en m\u00e1s del 50%, provengan de material reciclado; identificar aquellos programas y\nfondos, estatales o federales, necesarios para dar cumplimiento a las disposiciones de esta\nResoluci\u00f3n Conjunta; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -178,19 +178,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
       "organization_id": null
     },
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

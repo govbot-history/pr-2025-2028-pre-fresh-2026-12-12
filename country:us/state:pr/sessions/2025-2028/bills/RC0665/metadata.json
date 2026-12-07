@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0665",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n exhaustiva sobre los se\u00f1alamientos p\u00fablicos relacionados con actividades en fincas aleda\u00f1as al Lago La Plata en el municipio de Toa Alta; evaluar posibles actividades de extracci\u00f3n de materiales de la corteza terrestre, el cumplimiento con la reglamentaci\u00f3n vigente, as\u00ed como el impacto potencial sobre la sedimentaci\u00f3n del embalse; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

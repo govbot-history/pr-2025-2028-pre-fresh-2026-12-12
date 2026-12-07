@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0334",
   "title": "Para a\u00f1adir un subinciso (69), al inciso (b) del Articulo 2.04 de la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a fin de ordenar al secretario de Educaci\u00f3n el desarrollo de un proyecto piloto para establecer catorce (14) escuelas especializadas en Ciencias, Tecnolog\u00eda, Ingenier\u00eda, Artes y Matem\u00e1ticas (STEAM) a nivel elemental, intermedio y superior; disponer de la creaci\u00f3n de un grupo de trabajo interdisciplinario encargado del reforzamiento y estructuraci\u00f3n de su curr\u00edculo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

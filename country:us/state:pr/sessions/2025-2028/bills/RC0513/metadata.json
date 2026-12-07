@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0513",
   "title": "Para ordenar a las comisiones de Reorganizaci\u00f3n, Eficiencia y Diligencia; y de Salud de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre todo lo relacionado a la implementaci\u00f3n de la Ley 266-1998, conocida como \u201cLey de Fluoruraci\u00f3n de las Aguas Potables en Puerto Rico\u201d, incluyendo pero sin limitarse al cumplimiento con las disposiciones de esta ley; el rendimiento o resultado obtenido con su implementaci\u00f3n o ausencia de implementaci\u00f3n; la viabilidad de su implementaci\u00f3n con la realidad actual; la posici\u00f3n de la comunidad cient\u00edfica con relaci\u00f3n a la fluoruraci\u00f3n del agua potable en Puerto Rico y los Estados Unidos de Am\u00e9rica; la posici\u00f3n del Gobierno de los Estados Unidos de Am\u00e9rica, as\u00ed como cualquier otro asunto relacionado, sea directa o indirectamente.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -224,19 +224,19 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     },
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0084",
   "title": "Para ordenar a la Autoridad de los Puertos incluir como parte de los proyectos para la Regi\u00f3n Norte de Puerto Rico el realizar un estudio de viabilidad para la ampliaci\u00f3n de la pista de aterrizaje del Aeropuerto Regional Antonio \"Nery\" Juarbe Pol en el Municipio Aut\u00f3nomo de Arecibo, y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -188,11 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

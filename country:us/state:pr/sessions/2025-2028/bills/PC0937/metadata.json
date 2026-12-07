@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0937",
   "title": "Para enmendar los apartados (1) al (7) del Art\u00edculo 1(B) de la Ley N\u00fam. 168 de 4 de mayo de 1949, seg\u00fan enmendada, a los fines de requerir prospectivamente, que en los ba\u00f1os asistidos o \u201cfamiliares\u201d se instale cambiadores universales (\u201cuniversal changing table\u201d) o accesibles para adultos (\u201cadult changing table\u201d); disponer los lugares en que se requerir\u00e1 la instalaci\u00f3n de dichos cambiadores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -108,11 +108,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

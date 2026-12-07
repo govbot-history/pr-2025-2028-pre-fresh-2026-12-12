@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1361",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 5.020 a la Ley 222-2011, seg\u00fan enmendada, conocida como \u201cLey para la Fiscalizaci\u00f3n del Financiamiento de Campa\u00f1as Pol\u00edticas en Puerto Rico\u201d a los fines de establecer como requisito indispensable a todo potencial contratista divulgar sus donativos y gastos pol\u00edticos al momento de solicitar su contrataci\u00f3n gubernamental, as\u00ed como prohibir cualquier tipo de donativo durante la vigencia del contrato; a\u00f1adir un nuevo Art\u00edculo 5.021 a los fines de extender este requerimiento a los contratos vigentes, prohibir cualquier tipo de donativo durante la vigencia del contrato y exigir que una vez culmine la contrataci\u00f3n se someta otra declaraci\u00f3n jurada que certifique que no se otorgaron donativos en la vigencia de la contrataci\u00f3n; as\u00ed como a\u00f1adir un nuevo Art\u00edculo 5.022 con la finalidad de permitir los par\u00e1metros y procedimientos a seguir al incumplimiento con este mandato; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

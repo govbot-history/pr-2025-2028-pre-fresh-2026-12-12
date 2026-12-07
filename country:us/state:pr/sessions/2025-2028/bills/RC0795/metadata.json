@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0795",
   "title": "Para ordenar a las Comisiones de Recursos Naturales; de Turismo; y de Regi\u00f3n Norte a realizar una investigaci\u00f3n exhaustiva sobre el estatus actual del Parque de las Cavernas del R\u00edo Camuy; evaluar las razones de su cierre prolongado desde 2023; examinar las actuaciones, explicaciones y planes del Departamento de Recursos Naturales y Ambientales (DRNA) y la Compa\u00f1\u00eda de Turismo de Puerto Rico; y auscultar cualquier controversia administrativa, municipal o interagencial que est\u00e9 afectando su reapertura y desarrollo.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

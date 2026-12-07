@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0308",
   "title": "Para ordenar a las comisiones de Asuntos Municipales; y de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n para determinar cu\u00e1ntas hipotecas legales t\u00e1citas sobre bienes inmuebles hay constituidas en el Registro de la Propiedad, a favor del Centro de Recaudaci\u00f3n de Ingresos Municipales (CRIM), de Puerto Rico o de cualquier otra agencia o dependencia del Gobierno, que est\u00e9n en proceso de embargo, ejecuci\u00f3n o cancelaci\u00f3n; y determinar la viabilidad de hacer un inventario de estos bienes inmuebles, que pudiesen ser adquiridos y desarrollados como vivienda de inter\u00e9s social para personas sin hogar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0350",
   "title": "Para enmendar del Articulo 6 y 10 de la Ley N\u00fam. 300-1999, seg\u00fan enmendada, conocida como \u201cLey de Verificaci\u00f3n de Credenciales e Historial Delictivo de Proveedores a Ni\u00f1os, Personas con Impedimentos y Profesionales de la Salud\u201d, con el objetivo de establecer una vigencia de tres (3) a\u00f1os para las certificaciones y hacer correcciones t\u00e9cnicas en la Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -230,11 +230,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

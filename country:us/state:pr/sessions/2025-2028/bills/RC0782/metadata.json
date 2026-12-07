@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0782",
   "title": "Para ordenar a la Comisi\u00f3n de Desarrollo Econ\u00f3mico y la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico, realizar un estudio abarcador, an\u00e1lisis t\u00e9cnico y evaluaci\u00f3n de viabilidad sobre la implementaci\u00f3n y uso de sistemas de almacenamiento de energ\u00eda basados en bater\u00edas de n\u00edquel-hierro (Ni-Fe) como alternativa de resiliencia energ\u00e9tica y respaldo cr\u00edtico para infraestructuras cr\u00edticas, hospitales, plantas e instalaciones de la Autoridad de Acueductos y Alcantarillados (AAA), as\u00ed como en los activos estrat\u00e9gicos operados por la Autoridad de Energ\u00eda El\u00e9ctrica (AEE), Genera PR y LUMA Energy; comunidades aisladas y el sector agr\u00edcola de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

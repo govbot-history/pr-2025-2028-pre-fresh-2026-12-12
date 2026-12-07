@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1193",
   "title": "Para crear la \u201cLey de Acceso Equitativo a Estudios PET Scan para Pacientes de C\u00e1ncer en Puerto Rico\u201d; disponer que todos los planes m\u00e9dicos que operen en Puerto Rico incluyan, como parte de su cubierta m\u00ednima esencial, al menos dos (2) estudios PET Scan anuales para toda persona diagnosticada con c\u00e1ncer; establecer protecciones contra pr\u00e1cticas restrictivas; ordenar la reglamentaci\u00f3n correspondiente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

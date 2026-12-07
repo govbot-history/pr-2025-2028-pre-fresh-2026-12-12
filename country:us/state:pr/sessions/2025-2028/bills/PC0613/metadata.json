@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0613",
   "title": "Para enmendar los Art\u00edculos 1, 2, 3, 4 y 6 de la Ley 3 de 2018, seg\u00fan enmendada, a los fines de aclarar las ocasiones en que un cliente podr\u00e1 reclamar un ajuste a su factura cuando la energ\u00eda el\u00e9ctrica no haya sido generada por la Autoridad de Energ\u00eda El\u00e9ctrica de Puerto Rico, o su sucesora; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0044",
   "title": "Para a\u00f1adir un inciso (ll) al Art\u00edculo 8 de la Ley 139-2008, seg\u00fan enmendada, mejor conocida como \u201cLey de la Junta de Licenciamiento y Disciplina M\u00e9dica\u201d; para facultar a la Junta de Licenciamiento y Disciplina M\u00e9dica a establecer una Certificaci\u00f3n de Especialidad en Acupuntura M\u00e9dica dentro de la jurisdicci\u00f3n de Puerto Rico y la potestad de validar cualquier programa de residencia estatal creado para la pr\u00e1ctica de la especialidad en Acupuntura M\u00e9dica para la cual se establece la Certificaci\u00f3n establecida en este inciso por cualquier Centro, Hospital o Escuela de Medicina en Puerto Rico; establecer el poder de reglamentar a la Junta para el establecimiento de par\u00e1metros y requisitos para la implementaci\u00f3n de esta Ley; establecer una Clausula General de reserva de derechos (\u201cgrandfather clause\u201d); y para otros fines relacionados..",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -156,11 +156,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],

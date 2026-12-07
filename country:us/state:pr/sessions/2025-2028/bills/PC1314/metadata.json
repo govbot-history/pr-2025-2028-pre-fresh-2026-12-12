@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1314",
   "title": "Para enmendar el inciso (40) del Art\u00edculo 1.03 del Cap\u00edtulo I; y enmendar el Art\u00edculo 2.06 del Cap\u00edtulo II de la Ley N\u00fam. 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a fin de reconocer expresamente a los Superintendentes Escolares, Superintendentes Auxiliares y Gerentes de Operaciones como personal docente del Departamento de Educaci\u00f3n de Puerto Rico; disponer su integraci\u00f3n dentro de la estructura organizacional de la Oficina Regional Educativa; y restituir derechos y beneficios laborales previamente reconocidos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

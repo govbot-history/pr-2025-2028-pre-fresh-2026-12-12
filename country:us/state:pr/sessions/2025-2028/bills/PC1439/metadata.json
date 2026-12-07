@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1439",
   "title": "Para enmendar los Art\u00edculos 3.13, 3.13-A y 3.15 de la Ley 22-2000, seg\u00fan enmendada, conocida como la \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de requerir que el certificado f\u00edsico y la licencia de conducir virtual incluyan la Fecha de Primera Licencia Verificada (Driver Since); establecer normas uniformes para su determinaci\u00f3n, conservaci\u00f3n y correcci\u00f3n; reconocer, bajo criterios de verificaci\u00f3n documental, licencias previamente expedidas por otras jurisdicciones conforme a los mecanismos de reciprocidad aplicables; distinguir, cuando la informaci\u00f3n oficial lo permita, la antig\u00fcedad por categor\u00eda o tipo de licencia; disponer un procedimiento administrativo para acreditar o corregir el dato; hacer disponible una certificaci\u00f3n electr\u00f3nica biling\u00fce de antig\u00fcedad del privilegio de conducir; establecer t\u00e9rminos de reglamentaci\u00f3n e implantaci\u00f3n, medidas de transici\u00f3n e informes de cumplimiento; asegurar la compatibilidad de la medida con los requisitos federales y est\u00e1ndares t\u00e9cnicos aplicables; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

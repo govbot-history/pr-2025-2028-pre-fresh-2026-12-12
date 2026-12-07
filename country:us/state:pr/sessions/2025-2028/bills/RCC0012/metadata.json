@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0012",
   "title": "Para ordenar al Departamento de Agricultura y a la Junta de Planificaci\u00f3n de Puerto Rico proceder con la liberaci\u00f3n de las restricciones y las condiciones sobre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas seg\u00fan dispuesto por la Ley N\u00fam. 107 de 3 de julio de 1974, seg\u00fan enmendada, del predio de terreno marcado como Solar \u201cE\u201d, en el plano de inscripci\u00f3n del caso n\u00famero 061U2-CT00-0798 localizado en el Barrio Guzm\u00e1n Arriba del t\u00e9rmino municipal de R\u00edo Grande, Puerto Rico, con una cabida superficial de 3,930.400 metros cuadrados, y adquirida por Don William Rosario Ortiz y Do\u00f1a Mar\u00eda Milagros D\u00edaz Col\u00f3n, a los fines de hacer justicia a los residentes de la parcela que han adquirido mediante escritura.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -260,11 +260,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

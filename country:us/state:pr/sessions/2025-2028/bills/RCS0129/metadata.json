@@ -4,7 +4,7 @@
   "title": "Para ordenar al Negociado del Cuerpo de Bomberos de Puerto Rico y al Departamento\nde Seguridad P\u00fablica del Gobierno de Puerto Rico, adquirir un cami\u00f3n bomba para\nincendios forestales a ser designado como parte de la flota de la estaci\u00f3n de bomberos\ndel Municipio de Sabana Grande.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marially  Gonz\u00e1lez Huertas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

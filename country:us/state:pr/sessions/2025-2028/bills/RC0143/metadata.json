@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RC0143",
-  "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico de Puerto Rico, realizar una investigaci\u00f3n abarcadora sobre las condiciones de la infraestructura, el mantenimiento de la misma y la calidad del servicio que brinda la Autoridad de Acueductos y Alcantarillados en los municipios de Aibonito, Coamo, Juana D\u00edaz y Santa Isabel, los cuales componen el Distrito Representativo N\u00famero 27.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes de Puerto Rico de Puerto Rico, realizar una investigaci\u00f3n abarcadora sobre el estado de la infraestructura, labores de mantenimiento y prestaci\u00f3n de servicio que brinda la Autoridad de Acueductos y Alcantarillados en los municipios de Aibonito, Coamo, Juana D\u00edaz y Santa Isabel, los cuales componen el Distrito Representativo N\u00famero 27.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -94,15 +94,81 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:23Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales de la C\u00e1mara",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Aprobada por C\u00e1mara por unanimidad",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Referido a Comisi\u00f3n(es)",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],
@@ -140,6 +206,17 @@
       ],
       "date": "2026-01-13",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153755/RC0143-ta.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-11-16",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -158,7 +235,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:28Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.455337Z"

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0026",
   "title": "Para crear la Comisi\u00f3n Conjunta de la Asamblea Legislativa para la Revisi\u00f3n del Sistema Electoral de Puerto Rico; disponer sobre su composici\u00f3n y jurisdicci\u00f3n; disponer sus facultades y poderes; establecer su t\u00e9rmino, vigencia y deber de presentar un Informe Final; establecer sobre el deber y responsabilidades de la Comisi\u00f3n Estatal de Elecciones, as\u00ed como toda agencia, instrumentalidad, municipio, corporaciones p\u00fablicas para la Comisi\u00f3n Conjunta; disponer sobre el alcance e interpretaci\u00f3n con otras leyes; y para otros fines pertinentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

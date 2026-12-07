@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0172",
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico llevar a cabo un estudio de viabilidad, a fin de determinar la posibilidad de establecer una escuela vocacional en el Distrito 20 para preparar a los estudiantes para carreras profesionales.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0804",
   "title": "Para enmendar el Art\u00edculo 13 de la Ley 76-2006, seg\u00fan enmendada, conocida como la \"Ley para Reglamentar la Profesi\u00f3n de Tecn\u00f3logos Radiol\u00f3gicos en Im\u00e1genes de Diagn\u00f3stico y Tecn\u00f3logos en Radioterapia en Puerto Rico\" a los fines de autorizar a la Junta Examinadora a expedir licencias provisionales para que los T\u00e9cnicos en Radiolog\u00eda y T\u00e9cnicos en Radioterapia en Puerto Rico puedan practicar, bajo la direcci\u00f3n m\u00e9dica y la supervisi\u00f3n de un M\u00e9dico Radi\u00f3logo o de un Radionc\u00f3logo y/o F\u00edsico, seg\u00fan sea el caso, luego de haber solicitado y ser admitido por primera vez a tomar el examen de rev\u00e1lida.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

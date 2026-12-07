@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0299",
-  "title": "Para ordenar a la Autoridad de Tierras de Puerto Rico y a la Junta de Planificaci\u00f3n a liberar de las restricciones y condiciones sobre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas seg\u00fan dispuesto en la Ley 107 del 3 de julio de 1974, seg\u00fan enmendada, al predio de terreno marcado con el n\u00famero 7 en el plano de Subdivisi\u00f3n de la finca Pasto, sita en el barrio Pasto del t\u00e9rmino Municipal de Morovis, Puerto Rico; compuesto de quince punto nueve mil seiscientos noventa y ocho cuerdas (15.9698), finca n\u00famero 7542 inscripci\u00f3n primera, inscrita al folio 147 del tomo 150 de Orocovis, Registro de la Propiedad de Barranquitas, a favor de Don Florentino Negr\u00f3n Rodr\u00edguez y Do\u00f1a Otilia Jim\u00e9nez.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a la Autoridad de Tierras de Puerto Rico y a la Junta de Planificaci\u00f3n a liberar de las restricciones y condiciones sobre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas seg\u00fan dispuesto en la Ley 107 del 3 de julio de 1974, seg\u00fan enmendada, al predio de terreno marcado con el n\u00famero 7 en el plano de Subdivisi\u00f3n de la finca Pasto, sita en el barrio Pasto del t\u00e9rmino Municipal de Morovis, Puerto Rico; compuesto de quince punto nueve mil seiscientos noventa y ocho cuerdas (15.9698), finca numero 7542 inscripci\u00f3n primera, inscrita al folio 147 del tomo 150 de Orocovis, Registro de la Propiedad de Barranquitas, a favor de Don Florentino Negron Rodriguez y Do\u00f1a Otilia Jim\u00e9nez.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -194,15 +194,121 @@
       "_processing": {
         "log_file_created": "2026-09-29T11:31:21Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas del informe",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Aprobado con enmiendas en sala",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Aprobado por el Senado en Votaci\u00f3n Final",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Cuerpo de Origen concurre con enmiendas",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Se dispone que sea enrolado",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Firmado por el Presidente de la C\u00e1mara",
+      "date": "2026-10-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Firmado por el Presidente del Senado",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
+    },
+    {
+      "description": "Res. Conj.  77-2026",
+      "date": "2026-11-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:19Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],
@@ -273,6 +379,50 @@
       ],
       "date": "2026-06-23",
       "classification": ""
+    },
+    {
+      "note": "Aprobado por el Senado en Votaci\u00f3n Final",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160657/RCC299vot.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-01",
+      "classification": ""
+    },
+    {
+      "note": "Cuerpo de Origen concurre con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160657/RCC0299 Conc..pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    },
+    {
+      "note": "Se dispone que sea enrolado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160657/RCC0299 enrolado.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    },
+    {
+      "note": "Res. Conj.  77-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160657/Res. Conj. 77-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-10",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -291,7 +441,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T11:31:21Z",
+    "logs_latest_update": "2026-12-07T16:35:19Z",
     "text_extraction_latest_update": "2026-09-29T11:36:06.852860Z"
   }
 }

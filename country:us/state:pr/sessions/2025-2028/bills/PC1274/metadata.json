@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1274",
   "title": "Para crear la \u201cLey de Flexibilidad de Herramientas de Pagos al Principal de Deudas y Transparencia Financiera de Puerto Rico\u201d; a los fines de establecer la obligaci\u00f3n de que todas las instituciones financieras, casas de empe\u00f1o, as\u00ed como otras entidades que ofrezcan productos de cr\u00e9dito, pr\u00e9stamos o financiamientos, provean al consumidor opciones accesibles, claros y sin restricciones para realizar pagos directamente al principal de sus deudas, del mismo modo en que realizan sus pagos mensuales en cualquiera de sus plataformas de pago, ya sean presenciales, telef\u00f3nicas o electr\u00f3nicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

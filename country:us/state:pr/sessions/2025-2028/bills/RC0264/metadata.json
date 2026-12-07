@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0264",
   "title": "Para ordenar a la Comisi\u00f3n de lo Jur\u00eddico de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n en torno a la pr\u00e1ctica de algunos acreedores de utilizar el Formulario OAT 171 de la Oficina de Administraci\u00f3n de Tribunales para emplazar sin eliminar la err\u00f3nea advertencia relacionada a la remoci\u00f3n permanente de hijos del hogar como parte de los remedios que puede conceder el Tribunal de Primera Instancia.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

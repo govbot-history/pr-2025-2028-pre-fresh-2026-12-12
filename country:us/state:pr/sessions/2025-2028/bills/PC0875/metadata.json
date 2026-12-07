@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0875",
   "title": "Para enmendar el inciso (A) de la Secci\u00f3n 2 de la Ley Num. 221 de 15 de mayo de 1948, seg\u00fan \nenmendada, a los fines de imponer penalidades mas severas por violaciones a dicha Ley; y para otros \nfines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -316,11 +316,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

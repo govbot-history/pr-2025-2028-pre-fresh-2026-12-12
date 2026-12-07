@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0404",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Metro de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la merma de personal de LUMA Energy, LLC en los municipios que componen la Regi\u00f3n Metro y el impacto directo que esta reducci\u00f3n ha tenido en la tardanza del restablecimiento del servicio el\u00e9ctrico, afectando el bienestar y la seguridad de los ciudadanos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -204,11 +204,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

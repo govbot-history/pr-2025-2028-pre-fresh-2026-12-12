@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0306",
   "title": "Para enmendar el Art\u00edculo 3.010 de la Ley N\u00fam. 107 de 13 de agosto de 2020, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a\u00f1adir un nuevo inciso c, con el fin de estipular las normas y procedimientos a seguir por el Consejo, Junta o Asociaci\u00f3n de Residentes de Urbanizaciones de Control de acceso, para la adquisici\u00f3n de bienes y servicios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

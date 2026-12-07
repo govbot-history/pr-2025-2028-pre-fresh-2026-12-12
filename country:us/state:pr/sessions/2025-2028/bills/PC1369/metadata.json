@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1369",
   "title": "Para enmendar la Secci\u00f3n 9 de la Ley 40 de 1945, seg\u00fan enmendada, conocida como la \u201cLey de Acueductos y Alcantarillados de Puerto Rico\u201d a los fines de facultar a esta corporaci\u00f3n p\u00fablica para expropiar aquellos predios de terrenos donde ubica pozos, tanques, as\u00ed como servidumbres de paso y aquellos predios de terreno por donde discurren tuber\u00edas en un sistema de acueducto NON-PRASA (conocidos como acueductos comunitarios) y ceder la titularidad de \u00e9stos libre de costo a aquellas entidades debidamente registradas que administren, manejen u operen dichos sistemas de acueductos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

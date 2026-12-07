@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0113",
   "title": "Para establecer la \u201cCarta de Derechos para el Acceso a la Justicia y un Trato Justo para Menores V\u00edctimas o Testigos\u201d; disponiendo sobre los derechos que le asisten a los ni\u00f1os y ni\u00f1as v\u00edctimas o testigos de delitos o faltas administrativas; constituir los objetivos de la ley; establecer los medios disponibles para reclamar estos derechos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -188,11 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

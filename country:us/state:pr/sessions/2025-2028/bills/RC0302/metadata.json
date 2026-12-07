@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0302",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este Central de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre el estado actual de la Escuela Superior Teodoro Aguilar Mora en el Municipio de Yabucoa, la Escuela Alfonso Casta Mart\u00ednez ubicada en el Municipio de Maunabo, la Escuela Rafaelina Lebr\u00f3n Flores ubicada en Patillas y la Escuela Superior Jos\u00e9 Campeche ubicada en el Municipio de San Lorenzo; las cuales han sido identificadas como beneficiarias del Programa Innova, una iniciativa gubernamental del Departamento de Educaci\u00f3n destinada a la modernizaci\u00f3n y reconstrucci\u00f3n de la infraestructura escolar p\u00fablica en Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

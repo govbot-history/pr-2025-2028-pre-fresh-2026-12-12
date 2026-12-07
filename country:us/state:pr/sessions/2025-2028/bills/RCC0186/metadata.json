@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0186",
-  "title": "Para ordenar a LUMA Energy LLC, a la Autoridad de Acueductos y Alcantarillados de Puerto Rico y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a iniciar, con car\u00e1cter prioritario, todas las gestiones administrativas necesarias dirigidas a realizar las mejoras permanentes que permitan a los residentes del sector Villas del Sol, en el municipio de Toa Baja, contar con conexi\u00f3n legal a los servicios de energ\u00eda el\u00e9ctrica y acueductos y alcantarillados, y con la infraestructura vial adecuada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a LUMA Energy LLC, a la Autoridad de Acueductos y Alcantarillados de Puerto Rico y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a iniciar, en un t\u00e9rmino no mayor de treinta (30) d\u00edas a partir de la aprobaci\u00f3n de esta Resoluci\u00f3n Conjunta, todas las gestiones administrativas y t\u00e9cnicas necesarias dirigidas a realizar las mejoras permanentes que viabilicen la conexi\u00f3n legal del sector Villas del Sol, en el municipio de Toa Baja, a los servicios de energ\u00eda el\u00e9ctrica y de acueductos y alcantarillados, as\u00ed como a las mejoras necesarias a la infraestructura vial existente; y para otros fines relacionados",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -352,15 +352,35 @@
       "_processing": {
         "log_file_created": "2026-09-03T09:48:23Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Res. Conj.  64-2026",
+      "date": "2026-10-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],
@@ -486,6 +506,17 @@
       ],
       "date": "2026-08-20",
       "classification": ""
+    },
+    {
+      "note": "Res. Conj.  64-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158186/Res. Conj. 64-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-10",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -504,7 +535,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-03T09:48:23Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-09-03T09:53:16.906798Z"
   }
 }

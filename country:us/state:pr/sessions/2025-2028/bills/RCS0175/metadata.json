@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Desarrollo Econ\u00f3mico y Comercio fomentar el\ncrecimiento de la industria de espect\u00e1culos con drones o \u201cdrone ligth shows\u201d en\nPuerto Rico, como industria innovadora, alternativa tecnol\u00f3gica y sostenible a la\npirotecnia tradicional; ordenar una campa\u00f1a de promoci\u00f3n sobre los incentivos\necon\u00f3micos disponibles para dicha industria; promover la transici\u00f3n hacia eventos\nvisuales de alta tecnolog\u00eda que garanticen la inclusi\u00f3n y el respeto a poblaciones\nsensibles; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -106,11 +106,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

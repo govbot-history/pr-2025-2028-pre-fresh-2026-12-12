@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0410",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva en torno al cumplimiento con la Orden Administrativa de Cumplimiento CWA-02-2016-31-3 emitida al amparo de la Ley de Aguas Limpias (Clean Water Act) por parte de la Agencia de Protecci\u00f3n Ambiental de los Estados Unidos de Am\u00e9rica (EPA, por sus siglas en ingl\u00e9s) y la Autoridad de Acueductos y Alcantarillados de Puerto Rico (AAA); e identificar las medidas correctivas y de mitigaci\u00f3n necesarias para el buen funcionamiento del Sistema de Colecci\u00f3n de Aguas Usadas del Desarrollo Quintas de Dorado. ubicado en el Municipio de Dorado, Puerto Rico.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0225",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n y a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre la falta de ejecuci\u00f3n efectiva de los planes de rehabilitaci\u00f3n de la Escuela Superior Bethsaida Vel\u00e1zquez, la Escuela Dr. Alfredo M. Aguayo y otras escuelas en Ponce afectadas por los terremotos de 2020, y exigir transparencia sobre el estatus de estas obras, los fondos asignados; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  A. Fourquet Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
       "organization_id": null
     }
   ],

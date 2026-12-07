@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0751",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la implementaci\u00f3n, administraci\u00f3n y efectividad del Sistema de Puntos para los Conductores establecido por el Departamento de Transportaci\u00f3n y Obras P\u00fablicas mediante el Reglamento N\u00fam. 9459 de 2023, as\u00ed como evaluar los procesos administrativos relacionados con la adjudicaci\u00f3n, acumulaci\u00f3n, reducci\u00f3n, caducidad y eliminaci\u00f3n de puntos de penalidad, los programas de educaci\u00f3n vial y desv\u00edo, el funcionamiento de las plataformas tecnol\u00f3gicas utilizadas para la administraci\u00f3n del sistema y su impacto sobre la seguridad vial en Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

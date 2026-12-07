@@ -36,6 +36,16 @@
       "_processing": {
         "log_file_created": "2026-08-18T05:34:35Z"
       }
+    },
+    {
+      "description": "Nombramiento retirado por el Gobernador",
+      "date": "2026-10-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -50,6 +60,17 @@
         }
       ],
       "date": "2026-08-06",
+      "classification": ""
+    },
+    {
+      "note": "Nombramiento retirado por el Gobernador",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161720/0448 - Retiro.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-16",
       "classification": ""
     }
   ],
@@ -69,7 +90,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-18T05:34:35Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-08-18T05:39:09.234324Z"
   }
 }

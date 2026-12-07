@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0203",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Federales y Veteranos, as\u00ed como a la de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar una exhaustiva investigaci\u00f3n en torno a los procesos y planes proyectados para el establecimiento y funcionamiento \u00f3ptimo de un Centro Tecnol\u00f3gico, seg\u00fan designado por la administraci\u00f3n del ex - Presidente de los Estados Unidos de Am\u00e9rica, Hon. Joseph R. Biden, bajo el \u201cPrograma Regional de Centros de Tecnolog\u00eda e Informaci\u00f3n\u201d, que incluy\u00f3 a nuestra jurisdicci\u00f3n y a 32 estados de los Estados Unidos, seg\u00fan se anunci\u00f3 desde el a\u00f1o 2023. Esto, particularmente, ante el anuncio de la actual Administraci\u00f3n del Presidente de Estados Unidos, Donald J. Trump, que en su mensaje al Congreso Federal inform\u00f3 estaba considerando eliminar pol\u00edticas p\u00fablicas de la anterior Administraci\u00f3n se\u00f1alada, entre estas, el \u201cChips and Science Act\u201d, la cual proporcion\u00f3 los fondos para este Centro Tecnol\u00f3gico en Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

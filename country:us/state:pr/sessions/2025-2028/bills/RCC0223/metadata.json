@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0223",
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales (DRNA), al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP), al Negociado para el Manejo de Emergencias y Administraci\u00f3n de Desastres (NMEAD) y al Instituto de Hidrolog\u00eda y Ciencias Ambientales de Puerto Rico a realizar un estudio exhaustivo sobre el estado de la Quebrada Mendoza en el Municipio de Cabo Rojo y del muro de contenci\u00f3n ubicado detr\u00e1s de la Urbanizaci\u00f3n Ana Mar\u00eda que protege viviendas frente a dicha quebrada; con el fin de desarrollar e implementar medidas correctivas para prevenir inundaciones recurrentes en la comunidad, la Urbanizaci\u00f3n Ana Mar\u00eda y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

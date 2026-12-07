@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1009",
   "title": "Para  designar  el dia dieciseis (16) de  diciembre  de  cada a\u00f1o como el \"Dia de Concientizaci\u00f3n \nPapi y Mami, Los Amo con Toda Mi Vida\", con el prop\u00f3sito de promover la expresi\u00f3n del amor, la \ngratitud y el reconocimiento hacia los padres y figuras parentales en vida; fomentar una cultura de \ncomunicaci\u00f3n afectiva y valoraci\u00f3n familiar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -234,11 +234,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

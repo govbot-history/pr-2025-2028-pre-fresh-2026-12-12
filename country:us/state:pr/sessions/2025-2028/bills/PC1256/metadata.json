@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1256",
   "title": "Para enmendar los Art\u00edculos 3, 4, 5, 6, 7, 8, 9 y 9A de la Ley N\u00fam. 1 de 20 de enero de 1966, seg\u00fan enmendada, conocida como \u201cLey de la Universidad de Puerto Rico\u201d; ampliar transitoriamente, por un t\u00e9rmino improrrogable de cinco (5) a\u00f1os contado a partir de la aprobaci\u00f3n de esta Ley, la composici\u00f3n de la Junta de Gobierno de la Universidad de Puerto Rico mediante la incorporaci\u00f3n como miembros, con voz y voto, de la Presidenta o Presidente de la Universidad de Puerto Rico y de los Rectores y Rectoras de los once (11) recintos y unidades aut\u00f3nomas del sistema universitario; conferirle a la Junta de Gobierno, durante dicho t\u00e9rmino, las facultades extraordinarias y centralizadas necesarias para atender la crisis econ\u00f3mica, fiscal, operacional y de gobernanza por la que atraviesa la Universidad de Puerto Rico, incluyendo todas las determinaciones acad\u00e9micas, fiscales, presupuestarias, de personal, de infraestructura, de admisiones, de oferta acad\u00e9mica, de cierre o consolidaci\u00f3n de programas, de negociaci\u00f3n colectiva, de relaciones interagenciales, de cumplimiento con la Junta de Supervisi\u00f3n Fiscal y de cualquier otra naturaleza institucional o sist\u00e9mica del sistema universitario; suspender, durante el mismo t\u00e9rmino improrrogable, las facultades decisionales de los Senados Acad\u00e9micos, las Juntas Administrativas, la Junta Universitaria, los Claustros y dem\u00e1s cuerpos de gobierno interno de los recintos y unidades del sistema, las cuales se reducir\u00e1n a funciones consultivas y de asesoramiento; ordenar la continuidad del servicio acad\u00e9mico esencial, prohibir la paralizaci\u00f3n del proceso educativo y disponer un Plan de Continuidad Acad\u00e9mica de Emergencia; establecer un Plan de Estabilizaci\u00f3n Institucional, Operacional y Fiscal de la Universidad de Puerto",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

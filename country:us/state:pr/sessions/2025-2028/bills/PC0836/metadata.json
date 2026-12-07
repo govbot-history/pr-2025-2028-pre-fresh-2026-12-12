@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0836",
   "title": "Para enmendar el Art\u00edculo 2.21 de la Ley N\u00fam. 22-2000, seg\u00fan enmendada, conocida como la \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que las mujeres que sean sometidas a una ces\u00e1rea puedan recibir un permiso provisional de estacionamiento en \u00e1reas reservadas para personas con impedimentos, v\u00e1lido por no menos de tres (3) meses ni m\u00e1s de seis (6) meses; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

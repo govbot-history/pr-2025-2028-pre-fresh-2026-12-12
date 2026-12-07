@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0233",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 9 (A) a la Ley N\u00fam. 72 de 26 de abril de 1940, seg\u00fan enmendada, conocida como \u201cLey de Alimentos, Drogas y Cosm\u00e9ticos de Puerto Rico\u201d, a los fines de prohibir la venta de bebidas energizantes a menores de diecis\u00e9is (16) a\u00f1os de edad; requerir que en los establecimientos donde se vendan bebidas energizantes, se coloque un letrero con una advertencia sobre la prohibici\u00f3n de ventas de bebidas energizantes a menores de diecis\u00e9is (16) a\u00f1os de edad, los riesgos y los da\u00f1os que puede ocasionar el uso de las mismas a las mujeres embarazadas, a las personas con condiciones cardiacas y a los menores de edad; establecer penalidades; ordenar al Secretario de Salud a establecer una campa\u00f1a de orientaci\u00f3n, sobre los efectos probados a la salud del consumo de bebidas energizantes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

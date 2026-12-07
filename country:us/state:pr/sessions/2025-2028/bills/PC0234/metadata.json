@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0234",
   "title": "Para establecer la obligatoriedad de los procesos de inspecci\u00f3n y la notificaci\u00f3n de resultados de los procesos de inspecci\u00f3n de las estructuras de las instituciones de ense\u00f1anza; establecer un proceso de notificaci\u00f3n de los resultados del proceso de inspecci\u00f3n; disponer la responsabilidad del Secretario de Educaci\u00f3n y de las instituciones de ense\u00f1anza privadas; establecer penalidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -104,15 +104,25 @@
       "_processing": {
         "log_file_created": "2026-09-25T10:17:44Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],
@@ -168,7 +178,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-25T10:17:44Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:59.005301Z"

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0338",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n en torno a los procesos de contrataci\u00f3n, fiscalizaci\u00f3n, auditoria y de cumplimiento utilizados por la Administraci\u00f3n de Seguros de Salud relacionados con las operaciones fiscales y de administraci\u00f3n del Plan de Salud Gubernamental, de conformidad con los hallazgos encontrados en el Informe OC 25-76 por la Oficina de la Contralor de Puerto Rico; as\u00ed como analizar los planes correctivos a implementarse por la Administraci\u00f3n de Seguros de Salud para atender las recomendaciones hechas en dicho Informe. En espec\u00edfico, sobre las acciones correspondientes de recobro por el Gobierno de m\u00e1s de $37 millones de d\u00f3lares que fueron pagados mediante incumplimiento con leyes y reglamentos estatales y federales vigentes, seg\u00fan se determin\u00f3 en dicho informe e identificar las enmiendas a leyes, reglamentaciones u \u00f3rdenes vigentes, recursos humanos y fiscales adicionales, si algunos, que sean necesarios a los fines de evitar que situaciones similares contin\u00faen ocurriendo en perjuicio de los beneficiarios del Plan de Salud Gubernamental y de los proveedores de servicios que prestan los mismos, y el fijar, si alguna, las responsabilidades correspondientes a los funcionarios se\u00f1alados, entre otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

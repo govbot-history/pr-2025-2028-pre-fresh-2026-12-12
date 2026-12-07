@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0124",
   "title": "Para ordenar a la Autoridad de Energ\u00eda El\u00e9ctrica, as\u00ed como cualquier entidad que administre, opere o mantenga activos del sistema el\u00e9ctrico, incluyendo a Genera PR, LUMA Energy, LLC y LUMA Energy Servco, LLC, conceder un cr\u00e9dito autom\u00e1tico a ser aplicado en los ciclos de facturaci\u00f3n subsiguientes a todo abonado, ya sea residencial o comercial, que demuestre ser propietario de un enser, equipo o electrodom\u00e9stico que haya sufrido da\u00f1os como resultado de apagones o fluctuaciones de voltaje en el sistema el\u00e9ctrico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

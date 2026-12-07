@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0686",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre el incidente ocurrido en la Escuela Elemental Mart\u00edn Garc\u00eda Giusti del Municipio de Toa Baja, en el cual varios estudiantes resultaron afectados tras ingerir una bebida que presuntamente conten\u00eda fragmentos de vidrio; evaluar las circunstancias que rodearon los hechos, los protocolos de seguridad escolar, la supervisi\u00f3n durante el horario de recreo y la respuesta institucional; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -78,11 +78,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

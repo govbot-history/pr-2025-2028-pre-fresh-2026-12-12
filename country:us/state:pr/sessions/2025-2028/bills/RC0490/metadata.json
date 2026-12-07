@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0490",
   "title": "Para ordenar a las comisiones de Educaci\u00f3n, de Salud y de Seguridad de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, a realizar una investigaci\u00f3n exhaustiva en torno al proceso de entrega de alimentos preparados en los planteles escolares del Departamento de Educaci\u00f3n durante el periodo lectivo. Evaluar c\u00f3mo la entrega de alimentos preparados puede afectar la instrucci\u00f3n escolar y la nutrici\u00f3n de los estudiantes. Verificar el proceso de entrega de los mismos y evaluar el protocolo del Departamento de Educaci\u00f3n para regular las entregas y garantizar la seguridad y bienestar de los alumnos y personal de la escuela. La investigaci\u00f3n debe recopilar informaci\u00f3n de c\u00f3mo esta tendencia ha afectado la preparaci\u00f3n de alimento de Comedores Escolares y/o los fondos que se reciben para alimentar al estudiantado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

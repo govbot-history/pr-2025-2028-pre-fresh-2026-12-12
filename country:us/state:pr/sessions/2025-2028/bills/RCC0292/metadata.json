@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0292",
   "title": "Para requerir a la Oficina de Turismo del Departamento de Desarrollo Econ\u00f3mico y Comercio del Gobierno de Puerto Rico a desarrollar planes de mercadeo, promoci\u00f3n y apoyo a los municipios que comprenden el Distrito Representativo n\u00famero 34, que comprenden los Municipios de Yabucoa, Maunabo, Patillas y San Lorenzo con sus respectivas oficinas de turismo municipales, y en aquellos municipios donde no exista una Oficina de Turismo, proporcionar asistencia t\u00e9cnica y estrat\u00e9gica para su creaci\u00f3n, desarrollo y planificaci\u00f3n de proyectos tur\u00edsticos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

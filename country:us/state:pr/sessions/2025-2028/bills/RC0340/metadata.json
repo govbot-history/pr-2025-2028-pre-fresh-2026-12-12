@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0340",
   "title": "Para felicitar y reconocer al Centro Unido de Detallistas por su hist\u00f3rica trayectoria como instituci\u00f3n centenaria dedicada a la defensa y promoci\u00f3n de las peque\u00f1as y medianas empresas en Puerto Rico, en ocasi\u00f3n de la conmemoraci\u00f3n de la Semana PyMES 2025.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

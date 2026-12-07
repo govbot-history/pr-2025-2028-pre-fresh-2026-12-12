@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0211",
   "title": "Para enmendar el inciso d del Art\u00edculo 2 de la Ley 234 -2018, conocida como \u201cLey para el Bienestar y Apoyo a la Mujer Veterana en Puerto Rico\u201d, a los fines de incluir en la definici\u00f3n de mujer veterana, la nueva rama de las Fuerzas Armadas, el \u201cSpace Force\u201d o \u201cFuerza Espacial\u201d; de manera que las mujeres veteranas de dicha rama puedan acceder a los servicios y recursos necesarios, tal como se contempla en la ley vigente para las mujeres veteranas de las Fuerzas Armadas de los Estados Unidos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,19 +282,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

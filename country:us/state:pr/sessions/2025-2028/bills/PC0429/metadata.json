@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0429",
   "title": "Para enmendar el Art\u00edculo 5 y a\u00f1adir un inciso (c) al Art\u00edculo 6 de la Ley N\u00fam. 182-1996, seg\u00fan enmendada, conocida como \u201cLey del Promotor de Espect\u00e1culos P\u00fablicos\u201d, a los fines de disponer la devoluci\u00f3n al consumidor de la totalidad de los cargos, incluyendo los cargos por servicios en la venta de boletos, Impuesto Sobre Ventas y Uso (IVU) y dem\u00e1s cargos sufragados por el consumidor como parte de la compra de boletos cuando los espect\u00e1culos hayan sido suspendidos o cancelados; imponer la obligaci\u00f3n al promotor de reembolsar dichos cargos al consumidor; y establecer una multa administrativa por incumplimiento del promotor con sus obligaci\u00f3n de reembolso en casos de suspensi\u00f3n o cancelaci\u00f3n de espect\u00e1culos p\u00fablicos y los t\u00e9rminos y condiciones establecidos para ello, entre otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -232,11 +232,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],

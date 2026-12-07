@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0531",
   "title": "Para denominar el \u00e1rea comprendida en el Capitolio como Oficina de Grabaciones de la C\u00e1mara de Representantes, en jurisdicci\u00f3n de la C\u00e1mara de Representantes del Puerto Rico, con el nombre \u201cOficina de Grabaciones Manuel Antonio V\u00e1zquez Urdaneta\u201d; y realizar la ceremonia de denominaci\u00f3n correspondiente.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -130,11 +130,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

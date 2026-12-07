@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0984",
   "title": "Para enmendar la Secci\u00f3n 6080 de la Ley N\u00fam. 1-2011, seg\u00fan enmendada, conocida como C\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d o \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d y a\u00f1adir una Secci\u00f3n 6080.17 que le ordene al Secretario de Hacienda de Puerto Rico a que certifique al (la) Gobernador(a) cuando los recaudos sean superiores y se autorice una enmienda a la resoluci\u00f3n de presupuesto vigente para la reasignaci\u00f3n de las partidas del presupuesto aprobado; para que asigne el cincuenta porciento (50%) de dichos recaudos a que se distribuya proporcionalmente entre los contribuyentes que tengan un ingreso reportado en el Departamento de Hacienda de m\u00e1s de veinticinco mil d\u00f3lares ($25,000.00) hasta doscientos cincuenta mil d\u00f3lares ($250,000.00); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

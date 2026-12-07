@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0151",
   "title": "Para crear la denominada \u201cLey para el manejo y evacuaci\u00f3n de p\u00fablico de propiedades inmuebles donde se lleven a cabo eventos multitudinarios\u201d, con el prop\u00f3sito de disponer que, en toda propiedad inmueble en Puerto Rico con una cabida de quinientas (500) personas en adelante, previo al comienzo de cualquier actividad multitudinaria, sea p\u00fablica o privada, y en la que se lleven a cabo eventos, tales como, conciertos, congresos, convenciones, conferencias, ferias de muestras, exhibiciones, reuniones y otras actividades de negocios, entretenimiento, asambleas p\u00fablicas, sociales, culturales, hist\u00f3ricas y cient\u00edficas, se transmita un audio o se proyecte un video accesible a las personas all\u00ed ubicadas, mediante el cual se brinden consejos de seguridad en caso de emergencia; establecer la pol\u00edtica p\u00fablica que regir\u00e1 las disposiciones de esta Ley; enmendar el Art\u00edculo 5.04 de la Ley 20-2017, seg\u00fan enmendada, conocida como \u201cLey del Departamento de Seguridad P\u00fablica de Puerto Rico\u201d, a los fines de conferirle al Comisionado del Negociado de Manejo de Emergencias y Desastres, el poder para hacer cumplir la Ley aqu\u00ed instituida; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -156,11 +156,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

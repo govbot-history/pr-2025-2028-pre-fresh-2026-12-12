@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0061",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n abarcadora sobre el estado actual de construcci\u00f3n, reparaci\u00f3n, mejoras geom\u00e9tricas, acondicionamiento y mantenimiento de las carreteras y avenidas principales en el \u00e1rea geogr\u00e1fica que comprende el Distrito Representativo N\u00fam. 19 Mayag\u00fcez y San Germ\u00e1n; particularmente, las v\u00edas de rodaje identificadas como Carretera PR-105, Carretera PR-108 y Carretera PR-349; asimismo,  los procesos de subastas, contrataci\u00f3n y provisi\u00f3n de servicios para dicho fin y las proyecciones futuras del Departamento de Transportaci\u00f3n y Obras P\u00fablicas y la Autoridad de Carreteras y Transportaci\u00f3n en dicho asunto de pol\u00edtica p\u00fablica.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,19 +154,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0170",
   "title": "Para crear la Ley para la Santidad de la Vida, declarar el 24 de junio de cada a\u00f1o como el \u201cD\u00eda de Santidad de la Vida\u201d en Puerto Rico, disponer que la vida humana comienza con la fecundaci\u00f3n y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -176,11 +176,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

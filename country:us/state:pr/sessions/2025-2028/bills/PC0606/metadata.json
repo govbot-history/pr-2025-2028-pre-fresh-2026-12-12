@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0606",
   "title": "Para a\u00f1adir el inciso (q) al Art\u00edculo 5 de la Ley 60-2014, seg\u00fan enmendada, conocida como \"Ley Uniforme de Veh\u00edculos Oficiales del Gobierno de Puerto Rico\", a los fines  de  exceptuar  de  sus  disposiciones  a  los  comisionados  auxiliares, comandantes de zona, jefes de distrito y al director de transportaci\u00f3n del Negociado del Cuerpo de Bomberos de Puerto Rico, en consideraci\u00f3n a las facultades, poderes y deberes que ejercen dichos funcionarios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -290,11 +290,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

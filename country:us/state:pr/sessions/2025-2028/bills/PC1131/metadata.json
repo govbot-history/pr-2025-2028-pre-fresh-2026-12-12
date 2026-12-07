@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1131",
   "title": "Para establecer una amnist\u00eda por un t\u00e9rmino de noventa (90) d\u00edas en la obligaci\u00f3n del pago de intereses, penalidades y recargos acumulados por concepto de contribuci\u00f3n sobre la propiedad mueble e inmueble a todo aquel contribuyente que durante esa fecha pague en su totalidad las contribuciones sobre la propiedad mueble e inmueble adeudadas al Gobierno de Puerto Rico y a los municipios; requerir al Centro de Recaudaci\u00f3n de Ingresos Municipales la eliminaci\u00f3n de deudas de sus libros; facultar a la Agencia para adoptar la reglamentaci\u00f3n necesaria para la administraci\u00f3n de esta Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

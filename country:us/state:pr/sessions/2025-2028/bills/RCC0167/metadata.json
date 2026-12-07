@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0167",
   "title": "Para ordenar a LUMA Energy y a la Autoridad de Acueductos y Alcantarillados a conceder a todo abonado con notificaci\u00f3n de suspensi\u00f3n de servicios, una extensi\u00f3n de plazo o pr\u00f3rroga, a partir de la fecha notificada para la suspensi\u00f3n de servicio, de un t\u00e9rmino no menor de treinta (30) d\u00edas adicionales a lo ya establecido por disposici\u00f3n de la Ley N\u00fam. 33 de 27 de junio de 1985, seg\u00fan enmendada, mejor conocida como \u201cLey para Establecer los Requisitos Procesales M\u00ednimos para la Suspensi\u00f3n de Servicios P\u00fablicos Esenciales\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0430",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico, realizar un estudio en torno a la viabilidad de crear el \u201cMuseo Hist\u00f3rico de Aeropuertos de Puerto Rico\u2019\u2019, el cual contar\u00e1 con informaci\u00f3n hist\u00f3rica, fotogr\u00e1fica y documental sobre la infraestructura aeroportuaria en Puerto Rico, a trav\u00e9s de la Isla incluyendo aeropuertos en operaci\u00f3n y aquellos que cesaron operaciones hace d\u00e9cadas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

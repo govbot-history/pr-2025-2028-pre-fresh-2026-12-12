@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0256",
-  "title": "Para ordenar al Departamento de Recreaci\u00f3n y Deportes (DRD) la liberaci\u00f3n de las condiciones restrictivas de uso y la autorizaci\u00f3n para la enajenaci\u00f3n de la Finca N\u00famero 11,305, ubicada en el Barrio Padilla del Municipio de Corozal, la cual fue cedida originalmente al amparo de la Ley N\u00fam. 120-2001; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar al Departamento de Recreaci\u00f3n y Deportes (DRD) la liberaci\u00f3n de las condiciones restrictivas de uso y autorizar la enajenaci\u00f3n de la Finca N\u00famero 11,305, ubicada en el Barrio Padilla del Municipio de Corozal, la cual fue cedida originalmente al amparo de la Ley 120-2001; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -268,15 +268,35 @@
       "_processing": {
         "log_file_created": "2026-09-30T11:38:38Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Res. Conj.  82-2026",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],
@@ -380,6 +400,17 @@
       ],
       "date": "2026-09-17",
       "classification": ""
+    },
+    {
+      "note": "Res. Conj.  82-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159570/Res. Conj. 82-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-11",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -398,7 +429,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-30T11:38:38Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-09-30T11:42:36.761698Z"
   }
 }

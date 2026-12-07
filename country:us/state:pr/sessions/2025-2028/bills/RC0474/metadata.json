@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0474",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes del Gobierno de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre los problemas recurrentes de funcionamiento, mantenimiento y reparaci\u00f3n de los sem\u00e1foros ubicados en el Distrito Representativo 13, compuesto por los municipios de Arecibo, Manat\u00ed, Barceloneta y Florida, la respuesta y gesti\u00f3n del Departamento de Transportaci\u00f3n y Obras P\u00fablicas y la Autoridad de Carreteras y Transportaci\u00f3n ante dichas deficiencias, y los efectos de dicha problem\u00e1tica en la seguridad vial, el flujo vehicular y la calidad de vida de los residentes y transe\u00fantes de dichos municipios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -150,15 +150,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:22Z"
       }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Municipio de Manat\u00ed",
+      "date": "2026-10-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:13Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],
@@ -225,7 +235,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:13Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.564009Z"

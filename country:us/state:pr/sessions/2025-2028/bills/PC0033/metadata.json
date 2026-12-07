@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0033",
   "title": "Para a\u00f1adir un inciso (e) a la Secci\u00f3n 4030.11 al Cap\u00edtulo 3 de la Ley 1-2011, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d a los fines de eximir temporeramente a las personas naturales del pago del Impuesto sobre Ventas en aquellas partidas tributables adquiridas en Puerto Rico que sean consideradas \u201calimentos preparados\u201d, \u201cbebidas carbonatadas\u201d, \u201cproductos de reposter\u00eda\u201d y \u201cdulces\u201d, seg\u00fan definidos en la Secci\u00f3n 4010.01 del C\u00f3digo de Rentas Internas de Puerto Rico de 2011, seg\u00fan enmendado, luego de una declaraci\u00f3n de desastre natural; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

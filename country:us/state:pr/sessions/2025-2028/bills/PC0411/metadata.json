@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0411",
   "title": "Para declarar el d\u00eda 1 de febrero de cada a\u00f1o como, \u201cD\u00eda de Solidaridad con los Pacientes de Ansiedad, Depresi\u00f3n y Estr\u00e9s\u201d; ordenar a la Departamento de Salud de Puerto Rico, desarrollar y coordinar, junto a entidades locales e internacionales, aquellas actividades necesarias a los fines de concienciar a la ciudadan\u00eda sobre esta condici\u00f3n psiqui\u00e1trica que se caracteriza por un bajo estado de \u00e1nimo, sentimientos de tristeza y p\u00e9rdida de inter\u00e9s, adem\u00e1s se asocia con alteraciones del comportamiento, del grado de actividad y del pensamiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

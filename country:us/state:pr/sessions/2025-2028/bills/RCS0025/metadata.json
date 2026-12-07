@@ -4,7 +4,7 @@
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Propiedades Inmuebles, creado por la Ley 26-2017, seg\u00fan enmendada, evaluar conforme a las disposiciones de la Ley y el reglamento, la viabilidad de transferir al Municipio de Aguadilla, a t\u00edtulo gratuito, la administraci\u00f3n, mantenimiento, usufructo y la titularidad de los terrenos y estructuras del Parque Col\u00f3n localizado en la Carr. 442 Ramal Interior 111 Aguada, Puerto Rico; perteneciente al Departamento de Recreaci\u00f3n y Deportes de Puerto Rico; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -86,11 +86,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

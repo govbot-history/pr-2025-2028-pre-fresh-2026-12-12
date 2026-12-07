@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0512",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura a realizar un estudio sobre el estado de cumplimiento por parte de la Autoridad de Carreteras y Transportaci\u00f3n y del Departamento de Transportaci\u00f3n y Obras P\u00fablicas de Puerto Rico con lo dispuesto en la Resoluci\u00f3n Conjunta de la C\u00e1mara 498, finalmente aprobada por ambos cuerpos y firmada por el Gobernador y asign\u00e1ndosele el n\u00famero de Resoluci\u00f3n Conjunta 14-2024, relativa al an\u00e1lisis del tr\u00e1nsito entre la Carretera Estatal PR-19 (Avenida Luis Vigoreaux) en el Municipio de Guaynabo y la intersecci\u00f3n con la Carretera Estatal PR-17 (Avenida Jes\u00fas T. Pi\u00f1ero) en el Municipio de San Juan, incluyendo el an\u00e1lisis sobre los posibles beneficios de la adici\u00f3n de una rotonda en dicha intersecci\u00f3n; y para ordenar a dichas entidades gubernamentales a cumplir cabalmente con lo all\u00ed dispuesto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

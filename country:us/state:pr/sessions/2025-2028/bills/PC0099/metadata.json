@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0099",
   "title": "Para enmendar el Art\u00edculo 2.006 de la Ley 201-2003, seg\u00fan enmendada, conocida como \u201cLey de la Judicatura del Estado Libre Asociado de Puerto Rico de 2003\u201d, a los fines de establecer como parte del sistema de educaci\u00f3n judicial, adiestramientos sobre la violencia, en especial la dom\u00e9stica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

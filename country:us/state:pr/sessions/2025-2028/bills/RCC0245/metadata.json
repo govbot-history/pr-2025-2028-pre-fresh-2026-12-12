@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0245",
   "title": "Para crear la Comisi\u00f3n Conjunta Interagencial en atenci\u00f3n a la Erosi\u00f3n Costera en el Municipio de Lo\u00edza; disponer sobre su composici\u00f3n y jurisdicci\u00f3n; disponer sus facultades y poderes; establecer su t\u00e9rmino, vigencia y deber de presentar un Informe Parcial y Final; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -178,11 +178,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

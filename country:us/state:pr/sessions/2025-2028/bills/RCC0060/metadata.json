@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0060",
-  "title": "Para ordenar a la Autoridad de Tierras traspasar al precio nominal de un d\u00f3lar ($1.00) al Municipio de Can\u00f3vanas, los terrenos donde enclavan las viviendas de los residentes de la calle n\u00famero 10, en el Sector Jardines de Palmarejo, del Barrio San Isidro, y de la comunidad de Santa Catalina en el barrio de Torrecilla Alta calle 16, ambos localizados en el Municipio de Can\u00f3vanas, para que dicho Municipio a su vez realice todas las gestiones necesarias para segregarlos y cederlos a las familias que all\u00ed residen.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar a la Autoridad de Tierras traspasar al Municipio de Can\u00f3vanas, por el precio nominal de un d\u00f3lar ($1.00), los terrenos donde enclavan las viviendas de los residentes de la calle n\u00famero 10, en el Sector Jardines de Palmarejo, del Barrio San Isidro, y en la calle 16 de la comunidad de Santa Catalina en el barrio de Torrecilla Alta, ambos localizados en el Municipio de Can\u00f3vanas, para que dicho Municipio a su vez realice todas las gestiones necesarias para segregarlos y cederlos a las familias que all\u00ed residen; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -256,15 +256,35 @@
       "_processing": {
         "log_file_created": "2026-09-19T09:52:06Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Res. Conj.  85-2026",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],
@@ -368,6 +388,17 @@
       ],
       "date": "2026-09-10",
       "classification": ""
+    },
+    {
+      "note": "Res. Conj.  85-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153875/Res. Conj. 85-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-12",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -386,7 +417,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-19T09:52:06Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_latest_update": "2026-09-19T09:55:11.923214Z"
   }
 }

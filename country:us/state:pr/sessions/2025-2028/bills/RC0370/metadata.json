@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0370",
   "title": "Para que la C\u00e1mara de Representantes de Puerto Rico exprese su apoyo a toda gesti\u00f3n que propenda al desarrollo de mejores v\u00ednculos econ\u00f3micos y culturales en los sectores p\u00fablico y privado entre Puerto Rico y Taiw\u00e1n; promover la participaci\u00f3n de la C\u00e1mara de Representantes en gestiones que impulsan un alto potencial de comercio e inversi\u00f3n que beneficia al pueblo de Puerto Rico, los intereses de pol\u00edtica exterior de los Estados Unidos y la comunidad global, mediante acuerdos con los representantes de Taiw\u00e1n en Estados Unidos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -132,11 +132,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0218",
   "title": "Para designar con el nombre de \u201cDr. Eddie Su\u00e1rez Ortiz\u201d la biblioteca escolar ubicada en la Escuela Primaria Carmen Barroso Morales del Municipio de Toa Baja, en honor a su extraordinaria labor como Director escolar, su liderazgo educativo y sus aportaciones acad\u00e9micas para su comunidad escolar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

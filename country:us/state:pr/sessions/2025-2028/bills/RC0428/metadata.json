@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0428",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes realizar un estudio integral sobre la donaci\u00f3n y transfusi\u00f3n de sangre en Puerto Rico; la capacidad del sistema de salud para garantizar abastos de sangre estables; la existencia de estad\u00edsticas confiables que permitan conocer la magnitud del problema de abastos de sangre; el comportamiento y perfil de los donantes, as\u00ed como identificar barreras que dificulten el reclutamiento y retenci\u00f3n de estos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

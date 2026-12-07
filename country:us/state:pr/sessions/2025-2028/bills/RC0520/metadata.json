@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0520",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre la situaci\u00f3n relacionada con la introducci\u00f3n desde el exterior, el mercadeo, la reproducci\u00f3n, la proliferaci\u00f3n y la distribuci\u00f3n a lo largo y ancho del territorio insular de Puerto Rico, de especies ex\u00f3ticas de animales de diversos g\u00e9neros y especies; las acciones que las agencias municipales, estatales y federales est\u00e1n poniendo en pr\u00e1ctica para proteger los ecosistemas, las especies nativas y la vida humana, en respuesta a la presencia creciente y a los impactos medioambientales adversos causados por dichas especies ex\u00f3ticas; as\u00ed como las recomendaciones y sugerencias puntuales de la comunidad cient\u00edfica para poner en marcha programas y proyectos urgentes de control poblacional y erradicaci\u00f3n de dichas especies ex\u00f3ticas, con el objetivo de reducir a un m\u00ednimo los impactos negativos de su presencia en nuestro pa\u00eds.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],

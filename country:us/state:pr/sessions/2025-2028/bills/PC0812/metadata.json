@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0812",
   "title": "Para crear la \u201cLey del Desarrollo de la Competencia Lectora\u201d con el fin de establecer la pol\u00edtica p\u00fablica del Gobierno de Puerto Rico el priorizar el desarrollo de la competencia lectora en los estudiantes de las escuelas p\u00fablicas; los m\u00e9todos de evaluaci\u00f3n de los estudiantes; proveerle herramientas al Departamento de Educaci\u00f3n para subsanar las deficiencias lectoras de los estudiantes; establecer criterios de promoci\u00f3n de grados, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0204",
   "title": "Para ordenar al secretario de la Gobernaci\u00f3n, licenciado Francisco Domenech, que por conducto de la Secretar\u00eda de la C\u00e1mara de Representante someta a este Augusto Cuerpo en el plazo de diez d\u00edas a partir de la aprobaci\u00f3n de esta resoluci\u00f3n un informe que detalle los gastos en que incurri\u00f3 el Gobierno de Puerto Rico para sufragar la asistencia de funcionarios p\u00fablicos en la Cumbre de igualdad y estadidad que tuvo lugar en Washington los pasados 3 y 4 de marzo del corriente a\u00f1o; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

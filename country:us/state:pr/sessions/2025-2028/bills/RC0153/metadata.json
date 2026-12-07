@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0153",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes del Gobierno de Puerto Rico realizar un estudio y an\u00e1lisis sobre las condiciones actuales, estado de la remodelaci\u00f3n y/o reconstrucci\u00f3n de las Estaciones de Bombeo (Casas de Bombas), localizadas en el Municipio Aut\u00f3nomo de Guaynabo, as\u00ed como en el Municipio Aut\u00f3nomo de Cata\u00f1o, y recomendar acciones necesarias para garantizar su mantenimiento, operaci\u00f3n y funcionamiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -202,11 +202,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

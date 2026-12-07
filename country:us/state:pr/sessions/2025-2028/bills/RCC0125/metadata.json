@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0125",
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a establecer un sistema integrado y eficiente para la expedici\u00f3n y renovaci\u00f3n de licencias de pesca expedidas por virtud del Reglamento N\u00fam. 7949 del Departamento de Recursos Naturales y Ambientales, Reglamento de Pesca de Puerto Rico, mediante la utilizaci\u00f3n del Centro de Servicios al Conductor (CESCO); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

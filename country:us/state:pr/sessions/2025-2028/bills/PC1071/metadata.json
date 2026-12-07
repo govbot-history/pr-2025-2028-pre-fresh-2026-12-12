@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1071",
   "title": "Para enmendar el Art\u00edculo 3.1 de la Ley 58-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Electoral de Puerto Rico\", a los fines de modificar la composici\u00f3n de la Comisi\u00f3n Estatal de Elecciones y eliminar requisitos procesales; enmendar el Art\u00edculo 6.1 de la referida Ley a los fines de a\u00f1adir la definici\u00f3n de Partido Estatal con Franquicia Electoral; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

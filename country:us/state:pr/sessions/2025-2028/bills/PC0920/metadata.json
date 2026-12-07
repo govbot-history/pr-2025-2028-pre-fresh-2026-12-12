@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0920",
   "title": "Para crear la \u201cLey del Programa de Rehabilitaci\u00f3n Educativa Comunitaria Correccional (PRECC)\u201d; establecer como pol\u00edtica p\u00fablica del Gobierno de Puerto Rico la implementaci\u00f3n del modelo de Rehabilitaci\u00f3n Educativa Comunitaria Correccional en aquellas instituciones penales que as\u00ed lo entienda pertinente el Secretario del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

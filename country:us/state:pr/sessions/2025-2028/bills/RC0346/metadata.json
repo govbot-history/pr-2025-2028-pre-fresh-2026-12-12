@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0346",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre las gestiones llevadas a cabo por la Administraci\u00f3n de Terrenos de Puerto Rico respecto a la reconstrucci\u00f3n y redesarrollo del Hotel Ba\u00f1os de Coamo; evaluar el proceso utilizado por la Oficina de Desarrollo y Administraci\u00f3n de Propiedades (ODAP), adscrita a la Administraci\u00f3n, para seleccionar y recomendar el arrendamiento del hotel a Coamo Springs Investments, LLC; y para conocer la etapa en que se encuentra el proceso de reclamaci\u00f3n, desembolso y utilizaci\u00f3n de los fondos asignados por la Federal Emergency Managment Agency (FEMA) para las obras y trabajos de restauraci\u00f3n y reconstrucci\u00f3n en el hotel.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

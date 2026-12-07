@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0318",
   "title": "Para ordenar al Departamento de Justicia del Estado Libre Asociado de Puerto Rico, realice todas las gestiones necesarias y pertinentes para que eval\u00fae una posible acci\u00f3n de recobro o restituci\u00f3n de los fondos p\u00fablicos que se asignaron a los beneficios de seguridad y protecci\u00f3n provistos a la exfuncionaria, Wanda V\u00e1zquez Garced, hoy eliminados en virtud de opini\u00f3n emitida por este mismo departamento a ra\u00edz de la controversia sobre la facultad por parte de la Polic\u00eda de Puerto Rico a tales fines por raz\u00f3n de la admisi\u00f3n de culpabilidad por la exfuncionaria desde el 27 de agosto de 2025 ante el Tribunal Federal de Distrito en cuanto a violaciones de la Ley Federal de Campa\u00f1as Electorales; as\u00ed como se determine la responsabilidad, si alguna, de los funcionarios a cargo de mantenerlos o eliminarlos en este caso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

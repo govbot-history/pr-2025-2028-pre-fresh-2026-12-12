@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0622",
   "title": "Para establecer la \"Ley de Concienciaci\u00f3n sobre la Miastenia Gravis\"; disponer la pol\u00edtica p\u00fablica \ndel Gobierno de Puerto Rico respecto a la importancia de la detecci\u00f3n  temprana  y  el  manejo  \nadecuado  de  los  pacientes;  asignar responsabilidades al Departamento de Salud en cuanto a la \neducaci\u00f3n continuada sobre Miastenia Gravis; establecer reglamentaci\u00f3n que promueva su inclusi\u00f3n en \nlos programas acad\u00e9micos de las correspondientes ramas de medicina y profesiones de la salud; \ndesarrollar o implementar gu\u00edas m\u00e9dicas sobre su diagn\u00f3stico  y  h\u00b7atamiento;  promover  \ninvestigaciones sobre sus  causas  y h\u00b7atamientos; declarar el mes de junio como el \"Mes de la \nConcienciaci\u00f3n sobre la Miastenia Gravis\"; ordenar al Departamento de Salud promover actividades \neducativas dirigidas a estudiantes y profesionales de la salud en conmemoraci\u00f3n de este mes; y para \noh\u00b7os fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -292,11 +292,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

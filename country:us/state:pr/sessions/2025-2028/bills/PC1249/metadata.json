@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1249",
   "title": "Para crear la \u201cLey para la Uniformidad y Modernizaci\u00f3n de la Identificaci\u00f3n Requerida para el Despacho de Combustible en Puerto Rico\u201d; establecer criterios uniformes sobre las identificaciones v\u00e1lidas que podr\u00e1n requerir las estaciones de gasolina al momento de despachar combustible; reconocer la validez de las identificaciones digitales oficiales emitidas por el Gobierno de Puerto Rico; promover el uso de herramientas tecnol\u00f3gicas seguras para la verificaci\u00f3n de identidad; prohibir pr\u00e1cticas discriminatorias o inconsistentes en la aceptaci\u00f3n de identificaciones oficiales; facultar al Departamento de Asuntos del Consumidor (DACO) y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) para reglamentar y fiscalizar el cumplimiento de esta Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

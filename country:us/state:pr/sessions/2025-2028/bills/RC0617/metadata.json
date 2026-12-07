@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0617",
   "title": "Para crear la Comisi\u00f3n Especial para la Integraci\u00f3n de Puerto Rico al SNAP como una comisi\u00f3n especial de la C\u00e1mara de Representantes que tendr\u00e1 el prop\u00f3sito de supervisar y dar seguimiento a los procesos de preparaci\u00f3n administrativa y operacional necesarios para encaminar a Puerto Rico hacia una eventual integraci\u00f3n al Programa de Asistencia Nutricional Suplementaria (SNAP).",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

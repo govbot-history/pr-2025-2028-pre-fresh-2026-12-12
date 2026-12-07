@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1417",
   "title": "Para a\u00f1adir un nuevo p\u00e1rrafo (39) al apartado (a) de la Secci\u00f3n 1031.02 y enmendar la cl\u00e1usula (i) del inciso (B) del p\u00e1rrafo (2) del apartado (a) de la Secci\u00f3n 1021.02 de la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d, a los fines de eximir de la contribuci\u00f3n sobre ingresos, hasta los primeros ciento cincuenta mil d\u00f3lares ($150,000) de ingreso bruto de cada uno, el ingreso devengado por todo individuo residente de Puerto Rico durante cualquier a\u00f1o contributivo en el que reciba tratamiento activo contra el c\u00e1ncer y el de su c\u00f3nyuge cuando rindan planilla conjunta; definir el t\u00e9rmino \u201ctratamiento activo contra el c\u00e1ncer\u201d; establecer los requisitos de certificaci\u00f3n m\u00e9dica y de reclamaci\u00f3n de la exenci\u00f3n; disponer que el ingreso exento no se incluir\u00e1 en el c\u00f3mputo de la contribuci\u00f3n b\u00e1sica alterna, que no se tomar\u00e1 en consideraci\u00f3n para fines de la contribuci\u00f3n estimada y que se considerar\u00e1 ingreso bruto ganado para fines del cr\u00e9dito por trabajo; facultar al Secretario de Hacienda a establecer un procedimiento de exenci\u00f3n de la retenci\u00f3n en el origen y a reglamentar; ordenar un informe anual a la Asamblea Legislativa; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     },
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

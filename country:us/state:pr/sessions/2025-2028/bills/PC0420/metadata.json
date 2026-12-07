@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0420",
   "title": "Para enmendar los Art\u00edculos 7.138, 7.148 y 7.162 de la Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de fijar para los a\u00f1os fiscales 2024 al 2028, la imposici\u00f3n contributiva sobre el valor del inventario a base de un promedio de valoraci\u00f3n de inventarios y de la tasa de contribuci\u00f3n vigente para el a\u00f1o 2024-2025, seg\u00fan publicada por el Centro de Recaudaci\u00f3n de Ingresos Municipales; para otorgar al Centro de Recaudaci\u00f3n de Ingresos Municipales la facultad de requerir al Departamento de Hacienda aquella informaci\u00f3n o datos pertenecientes a los contribuyentes del Centro de Recaudaci\u00f3n de Ingresos Municipales, sin que esta se entienda como una renuncia a las obligaciones del Departamento o del Gobierno de Puerto Rico para con el Servicio de Rentas Internas de Estados Unidos, todo lo cual permitir\u00e1 tener un mecanismo que resuelva finalmente la sustituci\u00f3n del impuesto al inventario; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -346,19 +346,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

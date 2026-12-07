@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0036",
   "title": "Para expresar la m\u00e1s en\u00e9rgica censura por parte de la C\u00e1mara de Representantes de Puerto Rico al r\u00e9gimen dictatorial de Nicol\u00e1s Maduro ante las serias violaciones de derechos humanos y civiles suscitadas en Venezuela; manifestar el m\u00e1s solidario apoyo al Pueblo Venezolano al exigir la protecci\u00f3n de la voluntad democr\u00e1tica expresada durante las elecciones celebradas el 28 de julio de 2024; y solicitar el inicio de una transici\u00f3n ordenada y pac\u00edfica para que Edmundo Gonz\u00e1lez Urrutia inicie su mandato como el nuevo l\u00edder de la Rep\u00fablica Bolivariana de Venezuela; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -78,11 +78,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

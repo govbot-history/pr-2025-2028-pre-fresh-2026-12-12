@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0496",
   "title": "Para crear la \u201cComisi\u00f3n Especial de la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico sobre la Ley de Cabotaje de 1920\"; a los fines de establecer un instrumento permanente encargado de realizar todas las acciones necesarias para que se excluya de la aplicaci\u00f3n de la \"Ley de Cabotaje Federal\" a Puerto Rico, en particular como mecanismo para reducir los precios de la importaci\u00f3n de productos alimenticios que promueva e incentive la producci\u00f3n y el consumo local dentro de un contexto que exige compromiso por parte de este Poder Legislativo que garantice nuestra seguridad alimentaria; crear grupos de trabajo de ciudadanos, del sector acad\u00e9mico y otros sectores comunitarios y profesionales de la sociedad, con el prop\u00f3sito de servir de fuente de conocimiento y asesor\u00eda para los asuntos en los cuales se estar\u00e1n trabajando y los mecanismos a implementar; as\u00ed como las medidas relacionadas a la importaci\u00f3n de productos y servicios bajo el nuevo marco legal; establecer la composici\u00f3n, deberes, facultades y responsabilidades de dicha comisi\u00f3n; y para otros fines relacionados.\u201d",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

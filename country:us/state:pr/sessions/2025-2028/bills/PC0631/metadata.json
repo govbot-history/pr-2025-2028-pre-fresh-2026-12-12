@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0631",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 1.21 a la Ley 20-2017, seg\u00fan enmendada, conocida como \u201cLey del Departamento de Seguridad P\u00fablica de Puerto Rico\u201d y reenumerar el Art\u00edculo 1.21 como el Art\u00edculo 1.22, con el prop\u00f3sito de establecer el Programa Experience del Departamento de Seguridad P\u00fablica, un programa educativo, preventivo y de reclutamiento dise\u00f1ado para j\u00f3venes de  15 a 18 a\u00f1os; facultar al Secretario a establecer sus prop\u00f3sitos, organizaci\u00f3n y requisitos; establecer la obligaci\u00f3n de los Comisionados de colaborar y promover el programa; autorizar la aprobaci\u00f3n de reglamentos u \u00f3rdenes administrativas para cumplir con los prop\u00f3sitos de la Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

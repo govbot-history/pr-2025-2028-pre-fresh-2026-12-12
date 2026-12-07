@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0279",
   "title": "Para ordenar al Departamento de la Vivienda a adquirir al precio nominal de un (1.00) d\u00f3lar por parte de la Autoridad de Tierras, los terrenos donde enclavan las viviendas de los residentes del barrio Paso Seco en el sector Paso Seco Abajo carretera 153 Km. 4.5 del Municipio de Santa Isabel, y una vez adquirida la titularidad, segregarlos y cederlos; otorg\u00e1ndole t\u00edtulos de propiedad a los vecinos de la antes mencionada comunidad; disponi\u00e9ndose que estas personas estar\u00e1n exentos del cumplimiento del requisito de ingresos establecido en la Ley N\u00fam. 132 de 1 de julio de 1975, seg\u00fan enmendada.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

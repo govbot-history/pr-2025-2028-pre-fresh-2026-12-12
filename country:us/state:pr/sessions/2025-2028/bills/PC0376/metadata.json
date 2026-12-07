@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0376",
   "title": "Para implementar el Plan para Cuantificar el Trabajo No Remunerado en Puerto Rico; crear el Comit\u00e9 Especial para Cuantificar el Uso de Tiempo en Puerto Rico; ordenar que dicho Comit\u00e9 lleve a cabo una Encuesta de Uso de Tiempo; establecer las funciones, prop\u00f3sito y composici\u00f3n del Comit\u00e9; y ordenar al Comit\u00e9 a cuantificar la magnitud del trabajo no remunerado, analizar la disparidad entre g\u00e9neros sobre la participaci\u00f3n en el trabajo no remunerado, estudiar variables demogr\u00e1ficas y sociales que inciden en la disparidad de la participaci\u00f3n en trabajo no remunerado, y cuantificar el valor del trabajo no remunerado dentro del Producto Nacional Bruto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,27 +74,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

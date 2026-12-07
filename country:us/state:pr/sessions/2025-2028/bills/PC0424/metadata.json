@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0424",
   "title": "Para a\u00f1adir un subinciso (69) al inciso (b) del Art\u00edculo 2.04 de la Ley N\u00fam. 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d; reenumerar el actual inciso (aa) como inciso (bb) y a\u00f1adir un nuevo inciso (aa) al Art\u00edculo 18 de la Ley N\u00fam. 205-2004, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Justicia\u201d; a\u00f1adir un nuevo inciso (bb) y reenumerar el actual inciso (bb) como (cc) en el Art\u00edculo 5 de la Ley N\u00fam. 83-2025, mejor conocida como \u201cLey de la Polic\u00eda de Puerto Rico\u201d; y a\u00f1adir un inciso (gg) al Art\u00edculo 6 de la Ley N\u00fam. 75-2019, seg\u00fan enmendada, mejor conocida como \u201cLey de la Puerto Rico Innovation and Technology Service (PRITS)\u201d; a los fines de disponer entre las funciones del Departamento de Educaci\u00f3n, el desarrollar e implantar, en colaboraci\u00f3n con el Departamento de Justicia, la Polic\u00eda de Puerto Rico y la Puerto Rico Innovation and Techonology Service, campa\u00f1as educativas anuales en escuelas sobre el uso seguro de la Internet y los medios electr\u00f3nicos y los delitos cibern\u00e9ticos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

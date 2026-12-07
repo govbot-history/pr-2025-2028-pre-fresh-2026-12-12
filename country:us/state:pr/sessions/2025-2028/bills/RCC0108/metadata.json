@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0108",
   "title": "Para ordenar a la Junta de Directores de la Corporaci\u00f3n de Puerto Rico para la Difusi\u00f3n P\u00fablica (WIPR), as\u00ed como al Presidente de la Corporaci\u00f3n, realizar una campa\u00f1a educativa sobre los diversos tipos de discapacidades, concientizar sobre estas y fomentar un trato digno a este importante sector de la poblaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

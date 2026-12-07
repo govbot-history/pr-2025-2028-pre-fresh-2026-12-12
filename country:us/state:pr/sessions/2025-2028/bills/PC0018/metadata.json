@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0018",
   "title": "Para establecer la \"Ley de Asistencia, Protecci\u00f3n y Albergue a V\u00edctimas y Testigos\", a fin de proveer protecci\u00f3n y asistencia a v\u00edctimas y testigos de delitos, as\u00ed coma a su n\u00facleo familiar, cuando sea necesario para asegurar su participaci\u00f3n en las procedimientos investigativos y judiciales que se lleven a cabo para enjuiciar un delito; autorizar al Secretario de Justicia de Puerto Rico a tomar las medidas y acciones necesarias para proveer la protecci\u00f3n y asistencia a las v\u00edctimas y familiares; establecer el \"Programa del Albergue de Asistencia y Protecci\u00f3n a V\u00edctimas y Testigos\" coma dos (2) secciones: el Centro de Protecci\u00f3n a Testigos Cooperadores y el Hagar de Victimas de Delito, ambos adscritos a la Oficina del Jefe de las Fiscales del Departamento de Justicia; autorizar al Secretario de Justicia de Puerto Rico a coordinar esfuerzos y recabar las fondos federales destinados a las prop\u00f3sitos consignados en la ley con el Departamento de Justicia de las Estados Unidos y con las agendas federales pertinentes; derogar la Ley N\u00fam. 77 de 9 de julio de 1986, seg\u00fan enmendada, conocida coma \"Ley para la Protecci\u00f3n de V\u00edctimas  y  Testigos\";  y  ordenar  al  Secretario  de  Justicia  que  apruebe reglamentaci\u00f3n para implementar la ley.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -316,11 +316,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

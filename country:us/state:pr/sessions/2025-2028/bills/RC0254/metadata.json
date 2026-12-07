@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0254",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre los procedimientos establecidos en la Ley 258-2012, conocida como \u201cLey de Servicios Funerarios de Puerto Rico\u201d, el Reglamento General de Salud Ambiental y el Reglamento de Servicios Funerarios en cuanto al tr\u00e1mite que deben cumplir los ciudadanos ante el Departamento de Salud para obtener un permiso de exhumaci\u00f3n de cad\u00e1veres, los derechos que tienen que pagar, la utilizaci\u00f3n de los fondos recaudados, los mecanismos de rendici\u00f3n de cuentas; y los sistemas que se utilizan para realizar dicho tr\u00e1mite; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de la Familia a presentar ante el Servicio de Alimentos y Nutrici\u00f3n (FNS) del Departamento de Agricultura de los Estados Unidos (USDA) una solicitud de exenci\u00f3n para restringir la compra de refrescos azucarados y golosinas mediante los beneficios del Programa de Asistencia Nutricional (PAN); establecer un plan piloto estatal conforme a las m\u00e9tricas federales; fomentar medidas complementarias de nutrici\u00f3n, prevenci\u00f3n y actividad f\u00edsica; e integrar incentivos para la compra de alimentos frescos; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     },
     {
-      "name": "Juan O. Morales Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Juan O. Morales Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

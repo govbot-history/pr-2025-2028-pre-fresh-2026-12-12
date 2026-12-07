@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0311",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n sobre el inventario de  facilidades recreativas, deportivas y de cualquier otro uso que sean de la titularidad o que est\u00e9n adscritas al Departamento de Recreaci\u00f3n y Deportes, espec\u00edficamente las que se encuentran localizadas en los municipios de Dorado, Vega Alta y Vega Baja; para que se informe detalladamente el estado o condici\u00f3n actual de dichas facilidades, los proyectos de mejoras en progreso y  los pr\u00f3ximos a iniciar y/o proyectados; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0289",
   "title": "Para adoptar la \u201cLey de Telesalud Mental de Puerto Rico\u201d a los fines de reglamentar, atemperar y garantizar cumplimiento con la pol\u00edtica p\u00fablica sobre los servicios de salud mental en Puerto Rico haci\u00e9ndola extensiva al ofrecimiento de servicios de prevenci\u00f3n, promoci\u00f3n de la salud, evaluaci\u00f3n, diagn\u00f3stico, intervenciones terap\u00e9uticas, consultor\u00eda, educaci\u00f3n y supervisi\u00f3n mediante el uso de la Tecnolog\u00eda Digital o Telecomunicaciones; establecer paridad en la remuneraci\u00f3n por servicios provistos mediante telesalud mental; crear el Registro de Proveedores de Servicios de Telesalud mental para profesionales no residentes en Puerto Rico; derogar la Ley 48-2020, conocida como \u201cLey para Regular la Ciberterapia en Puerto Rico\u201d y establecer la inclusi\u00f3n de profesiones afectadas por la derogaci\u00f3n de la Ley 48-2020, supra, en la Ley 168-2018, seg\u00fan enmendada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,35 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:29Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-11-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],
@@ -73,6 +93,17 @@
         }
       ],
       "date": "2025-01-31",
+      "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153454/PC0289-n.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-12",
       "classification": ""
     }
   ],
@@ -92,7 +123,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:14Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.385698Z"

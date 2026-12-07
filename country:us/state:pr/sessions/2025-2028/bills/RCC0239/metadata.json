@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0239",
   "title": "Para ordenar a LUMA Energy y a la Autoridad de Acueductos y Alcantarillados a conceder a todo abonado beneficiario de ayudas federales, as\u00ed como a empleados del Gobierno Federal, una extensi\u00f3n de plazo o pr\u00f3rroga para el pago de los servicios de un t\u00e9rmino no menor de noventa (90) d\u00edas; para que dicho t\u00e9rmino sea igualmente aplicable en los casos de suspensi\u00f3n de servicio como tiempo adicional a lo ya establecido por disposici\u00f3n de la Ley N\u00fam. 33 de 27 de junio de 1985, seg\u00fan enmendada, mejor conocida como \u201cLey para Establecer los Requisitos Procesales M\u00ednimos para la Suspensi\u00f3n de Servicios P\u00fablicos Esenciales\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     },
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     },
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

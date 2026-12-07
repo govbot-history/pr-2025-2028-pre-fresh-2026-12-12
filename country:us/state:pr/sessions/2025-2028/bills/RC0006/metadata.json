@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0006",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre las gestiones realizadas por la Oficina Central de Recuperaci\u00f3n, Reconstrucci\u00f3n y Resiliencia (COR3) respecto a los proyectos de mitigaci\u00f3n para reducir los riesgos potenciales de inundaciones en los municipios de Can\u00f3vanas, Lo\u00edza y R\u00edo Grande; evaluar el nivel de ejecuci\u00f3n y cumplimiento del Departamento de Recursos Naturales y Ambientales en cuanto a los planes de limpieza y mantenimiento de los cuerpos de agua, ca\u00f1os y quebradas en los referidos municipios para reducir el riesgo de inundaciones en las comunidades; evaluar los protocolos que implementa la Autoridad de Acueductos y Alcantarillados previo a la apertura de las compuertas de la represa Carra\u00edzo y su efectividad al momento de advertir a las comunidades sobre posibles riesgos de inundaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -368,11 +368,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

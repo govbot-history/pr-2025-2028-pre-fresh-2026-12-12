@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0030",
   "title": "Para ordenar a la Comisi\u00f3n de ___________________ de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una investigaci\u00f3n exhaustiva para constatar el estado f\u00edsico de los cuarteles del Negociado de la Polic\u00eda, as\u00ed como los materiales y equipos necesarios en estos para el pleno descargue de las responsabilidades de este negociado. Adem\u00e1s, identificar las medidas legislativas, recursos, fondos y acciones necesarias para atender esta situaci\u00f3n de car\u00e1cter urgente en toda nuestra jurisdicci\u00f3n territorial, en particular luego del paso de los huracanes Irma y Mar\u00eda y de los terremotos que nos afectaron en diciembre de 2019 y que se repiten en alg\u00fan grado de intensidad al presente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

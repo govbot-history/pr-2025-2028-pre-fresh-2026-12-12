@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0677",
   "title": "Para establecer la \u201cLey de la Red de Puntos Violetas de Puerto Rico\u201d, a fin de establecer una red de espacio f\u00edsicos seguros y accesibles en entidades p\u00fablicas y privadas, destinados a ofrecer informaci\u00f3n, orientaci\u00f3n inicial y canalizaci\u00f3n confidencial hacia servicios especializados para v\u00edctimas de violencia de genero; designar a la Oficina de la Procuradora de las Mujeres como la entidad coordinadora de la Red; establecer sus funciones y responsabilidades; definir los requisitos para la certificaci\u00f3n de los Puntos Violetas; disponer sobre la capacitaci\u00f3n del personal y los protocolos de activaci\u00f3n; fomentar la colaboraci\u00f3n Inter agencial y multisectorial; autorizar la asignaci\u00f3n de fondos; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

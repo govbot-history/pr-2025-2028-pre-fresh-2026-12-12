@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0145",
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Propiedades Inmuebles, creado mediante la Ley 26-2017, seg\u00fan enmendada, conocida como Ley de Cumplimiento con el Plan Fiscal, evaluar conforme a las disposiciones de la Ley y su Reglamento, la transferencia, usufructo o cualquier otro negocio jur\u00eddico contemplado en dicha Ley, por parte del Departamento de Recursos Naturales y Ambientales al Municipio de Camuy de la finca conocida como Finca Nolla, incluyendo todas sus instalaciones y terrenos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -224,11 +224,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

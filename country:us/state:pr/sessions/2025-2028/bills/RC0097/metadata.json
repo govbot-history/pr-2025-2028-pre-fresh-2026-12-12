@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0097",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre todo asunto relacionado con el dise\u00f1o, investigaci\u00f3n, programaci\u00f3n, construcci\u00f3n y uso de los sistemas viales y de transportaci\u00f3n colectiva ya sea por aire, tierra o mar; la funcionabilidad y el desempe\u00f1o del Departamento de Transportaci\u00f3n y Obras P\u00fablicas, la Autoridad de Transporte Integrado, la Autoridad de Carreteras y Transportaci\u00f3n, la Autoridad Metropolitana de Autobuses, la Autoridad de Transporte Mar\u00edtimo, la Autoridad de los Puertos y la Comisi\u00f3n para la Seguridad en el Tr\u00e1nsito;  las facilidades de estacionamiento y el tr\u00e1nsito por las v\u00edas p\u00fablicas; la seguridad de esos sistemas y las servidumbres legales relacionadas a estas; los estudios de nuevos m\u00e9todos de transporte; las obras p\u00fablicas estatales y las servidumbres legales relacionadas a estas; las v\u00edas p\u00fablicas en general; el fortalecimiento de la infraestructura mediante proyectos estrat\u00e9gicos de transportaci\u00f3n terrestre en masa, ferroviaria, mar\u00edtima y a\u00e9rea; los aeropuertos, muelles, autopistas y carreteras.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -334,23 +334,83 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:21Z"
       }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Calle James Bond, Urb. Country Club San Juan, PR",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Vista P\u00fablica:  Audiencias 6",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Carr. PR -3, Yabucoa PR",
+      "date": "2026-12-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:  Carretera PR-146, Ciales",
+      "date": "2026-12-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],
@@ -439,7 +499,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:54:02.270867Z"

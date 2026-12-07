@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1262",
   "title": "Para crear el Fondo de Proyectos de Capital P\u00fablico del Gobierno de Puerto Rico; a\u00f1adir la sub-cla\u00fasula (i) a la Cl\u00e1usula (A), del Subinciso (1) del Inciso (b) del Art\u00edculo 3 de la Ley N\u00fam. 147 de 18 de junio de 1980, seg\u00fan enmendada y conocida como \u201cLey Org\u00e1nica de la Oficina de Gerencia y Presupuesto\u201d, para delegar el establecimiento y la administraci\u00f3n del Fondo de Proyectos de Capital P\u00fablico del Gobierno de Puerto Rico, delimitar su alcance, deberes, obligaciones y facultades, en la Oficina de Gerencia y Presupuesto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,19 +282,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

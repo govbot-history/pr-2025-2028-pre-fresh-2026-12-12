@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0064",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Este y de Seguridad P\u00fablica de la C\u00e1mara de Representantes realizar un estudio y evaluaci\u00f3n abarcadora sobre la existencia y estado de situaci\u00f3n de los planes de contingencia y refugios a utilizarse en caso de una situaci\u00f3n de emergencia nacional en las comunidades del Distrito Representativo N\u00famero 35, que comprende los municipios de Las Piedras, Humacao, Naguabo.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

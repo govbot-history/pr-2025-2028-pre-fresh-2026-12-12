@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0312",
   "title": "Para eximir del pago de toda clase de cargos por parte del Negociado del Cuerpo de Bomberos, seg\u00fan los derechos a cobrarse por concepto de inspecci\u00f3n para eventos especiales, cuando se trate de actividades relacionadas a graduaciones o cuadros de honor de niveles escolares desde educaci\u00f3n elemental hasta educaci\u00f3n superior o secundaria y se utilicen facilidades p\u00fablicas; ordenar al Negociado del Cuerpo de Bomberos a enmendar los reglamentos pertinentes y a que adopte las medidas necesarias para su cumplimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

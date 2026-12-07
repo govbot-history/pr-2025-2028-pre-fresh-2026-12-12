@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0936",
   "title": "Para establecer la obligaci\u00f3n de que toda persona natural o jur\u00eddica que contrate, subcontrate o reciba servicios de profesionales independientes, freelancers, emprendedores o peque\u00f1as y medianas empresas (PyMEs) formalice dichos acuerdos mediante contrato escrito; disponer las condiciones m\u00ednimas de pago y cumplimiento; crear la Oficina de Apoyo a Freelancers y Emprendedores (OAFE) adscrita al Departamento del Trabajo y Recursos Humanos; establecer penalidades por incumplimiento contractual y actos de represalia; crear el Fondo de Beneficios y Reconocimiento a Freelancers y Emprendedores de Puerto Rico bajo la administraci\u00f3n del Departamento de Desarrollo Econ\u00f3mico y Comercio; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -182,15 +182,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:23Z"
       }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-10-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],
@@ -250,6 +260,17 @@
       ],
       "date": "2026-06-11",
       "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159068/pc0936-Inf (negativo).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-06",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -268,7 +289,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-07-22T01:17:21.376265Z"
   }
 }

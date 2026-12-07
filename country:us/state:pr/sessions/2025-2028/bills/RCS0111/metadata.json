@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Educaci\u00f3n dejar sin efecto la Carta Circular N\u00fam. 006-\n2025-2026, titulada \u201cPol\u00edtica p\u00fablica y marco pr\u00e1ctico para distinguir entre servicios\nrelacionados educativos y terapias o tratamientos cl\u00ednicos\u201d; detener y revertir\ncualquier procedimiento iniciado al amparo de \u00e9sta; y garantizar la continuidad de\nlos servicios relacionados provistos al estudiantado del Programa de Educaci\u00f3n\nEspecial al amparo de la Individuals with Disabilities Education Act, la Constituci\u00f3n de\nPuerto Rico, la Ley de Servicios Educativos Integrales para Personas con\nImpedimentos, la Sentencia por Estipulaci\u00f3n del caso Rosa Lydia V\u00e9lez y otros v. Awilda\nAponte Roque y otros y la jurisprudencia interpretativa que acompa\u00f1a estas (y otras)\nfuentes jur\u00eddicas; y para establecer otras disposiciones complementarias.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     }
   ],

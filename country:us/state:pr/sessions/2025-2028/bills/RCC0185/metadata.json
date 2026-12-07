@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0185",
   "title": "Para ordenar a todas las agencias, instrumentalidades y corporaciones p\u00fablicas del Gobierno de Puerto Rico a utilizar \u00fanicamente el sexo biol\u00f3gico en todos sus documentos y comunicaciones oficiales, y a prohibir cualquier referencia a la identidad de g\u00e9nero, con el fin de estandarizar la recopilaci\u00f3n de datos y evitar controversias administrativas y fiscales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

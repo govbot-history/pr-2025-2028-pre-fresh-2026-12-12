@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0029",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n sobre la operaci\u00f3n, manejo y procesos que se llevan a cabo tanto en la Planta de Alcantarillado Sanitario y Tratamiento de Aguas Usadas de la Autoridad de Acueductos y Alcantarillados, as\u00ed como en la Planta de Composta del Departamento de Recursos Naturales y Ambientales, ubicadas en el Barrio Islote del municipio de Arecibo y su respectivo cumplimiento con las regulaciones ambientales estatales y federales; establecer el t\u00e9rmino de la investigaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -198,11 +198,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

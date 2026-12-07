@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0457",
   "title": "Para enmendar el Art\u00edculo 4.01 de la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d; a los fines de otorgar la condici\u00f3n de empleado regular en el servicio de carrera a aquellos que, al 30 de junio de 2025, hayan ejercido como enfermeros escolares por un per\u00edodo no menor de seis (6) meses; establecer que cada unidad escolar del Departamento de Educaci\u00f3n de Puerto Rico deber\u00e1 contar como m\u00ednimo con un (1) profesional de la enfermer\u00eda escolar asignado de manera permanente en la plantilla del personal del plantel; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

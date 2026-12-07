@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0283",
   "title": "Para enmendar el inciso (a) del Art\u00edculo 8, a\u00f1adir un nuevo subinciso (xi) y renumerar el actual subinciso (xi) como subinciso (xii) del inciso (b) del Art\u00edculo 10, as\u00ed como enmendar el Art\u00edculo 23 de la Ley 29-2009, seg\u00fan enmendada, conocida como \u201cLey de Alianzas P\u00fablico Privadas\u201d, a los fines de uniformar la prohibici\u00f3n por un per\u00edodo de cinco (5) a\u00f1os dispuesta a la entidad contratante bajo el modelo de Alianza P\u00fablico Privada para la contrataci\u00f3n o designaci\u00f3n como oficiales ejecutivos o directores corporativos de oficiales gubernamentales o empleados que hayan tenido participaci\u00f3n en la evaluaci\u00f3n, aprobaci\u00f3n o supervisi\u00f3n del Contrato de Alianza P\u00fablico Privada que se le haya adjudicado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

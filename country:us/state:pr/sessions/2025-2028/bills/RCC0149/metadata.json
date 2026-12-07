@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0149",
   "title": "Para designar con el nombre de \"Monse\u00f1or Eusebio Ramos Morales\" la Carretera Estatal PR-759, desde \nel kil\u00f3metro 0.0 hasta el kil\u00f3metro 12.65, localizada en el Municipio de Maunabo; autorizar la \ninstalaci\u00f3n de r\u00f3tulos; autorizar el pareo de fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -366,11 +366,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

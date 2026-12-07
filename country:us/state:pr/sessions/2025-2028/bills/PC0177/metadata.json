@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0177",
   "title": "Para enmendar el Art\u00edculo 16 de la Ley 42-2017, conocida como \"Ley para Manejar el Estudio, Desarrollo e Investigaci\u00f3n del Cannabis para la Innovaci\u00f3n, Normas Aplicables y L\u00edmites (\"Ley MEDICINAL\")\", con el fin de crear en la Universidad de Puerto Rico en Utuado un programa acad\u00e9mico para fomentar la investigaci\u00f3n agr\u00edcola, desarrollo de t\u00e9cnicas para la siembra de semillas, manejo de semillas y plantas importadas y preparaci\u00f3n de cultivadores de cannabis; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,19 +66,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

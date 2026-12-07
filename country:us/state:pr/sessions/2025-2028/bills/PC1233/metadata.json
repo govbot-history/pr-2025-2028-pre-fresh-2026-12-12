@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1233",
   "title": "Para enmendar el Art\u00edculo 158 de la Ley 146-2012, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Penal de Puerto Rico\u201d, a los fines de incluir a los Alcaldes de los municipios aut\u00f3nomos de Puerto Rico dentro de la lista de funcionarios cuyo secuestro constituye la modalidad agravada del delito; atemperar la protecci\u00f3n penal a la realidad institucional de los ejecutivos municipales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

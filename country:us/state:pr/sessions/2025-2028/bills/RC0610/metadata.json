@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0610",
   "title": "Para ordenar a las Comisiones de Recursos Naturales; y de transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva dirigida a evaluar los niveles de sedimentaci\u00f3n de los embalses de Puerto Rico, as\u00ed como la condici\u00f3n estructural en que se encuentran las represas; e indagar respecto a las acciones que est\u00e1n tomando la Autoridad de Acueductos y Alcantarillados y la Autoridad de Energ\u00eda El\u00e9ctrica para restaurar la capacidad de almacenaje de agua de estos importantes embalses.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

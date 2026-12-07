@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Desarrollo Econ\u00f3mico y Comercio (DDEC) en\ncoordinaci\u00f3n con el Departamento de la Vivienda, el Departamento de Justicia, la\nCompa\u00f1\u00eda de Turismo de Puerto Rico y los municipios, la realizaci\u00f3n de un estudio\nintegral sobre el impacto de los alquileres a corto plazo (incluyendo plataformas\ncomo Airbnb, VRBO y similares) en las comunidades residenciales de Puerto Rico;\nevaluar aspectos socioecon\u00f3micos, de vivienda asequible, calidad de vida,\ngentrificaci\u00f3n, desplazamiento poblacional y sobrecarga en servicios municipales; y\npresentar recomendaciones para pol\u00edticas p\u00fablicas equilibradas que protejan tanto\nel desarrollo tur\u00edstico como los derechos de los residentes, sin incurrir en gastos\nadicionales significativos al erario; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0746",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre las alegaciones, testimonios y situaciones denunciadas por padres, atletas y exatletas relativas al ambiente de entrenamiento, pr\u00e1cticas de manejo y trato hacia los atletas dentro del Programa Nacional de Alto Rendimiento de la Federaci\u00f3n Puertorrique\u00f1a de Canotaje; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],

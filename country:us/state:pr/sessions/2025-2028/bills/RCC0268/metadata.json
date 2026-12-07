@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0268",
   "title": "Para ordenar al Secretario del Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP), a realizar todas las gestiones administrativas, t\u00e9cnicas y presupuestarias dirigidas a la construcci\u00f3n de un puente peatonal en la Carretera Estatal PR-167 en Toa Baja, colindante con la marginal ramal de dicha carretera estatal, a la altura de la zona escolar, centro de di\u00e1lisis y otros comercios que generan un alto volumen peatonal, con el fin de propiciar el cruce de forma segura y prevenir accidentes en la zona; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

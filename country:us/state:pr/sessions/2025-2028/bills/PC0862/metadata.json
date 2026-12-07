@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0862",
   "title": "Para adoptar la \u201cLey del Consejo de Desarrollo Econ\u00f3mico de la Regi\u00f3n Este\u201d; autorizar la creaci\u00f3n y desarrollo de la entidad denominada Consejo de Desarrollo Econ\u00f3mico de la Regi\u00f3n Este, Inc. (\u201cCDERE\u201d), como organizaci\u00f3n sin fines de lucro encargada de coordinar, desarrollar y operacionalizar estrategias de desarrollo econ\u00f3mico sostenible en la Regi\u00f3n Este de Puerto Rico; establecer su Junta de Directores; conferirle poderes y deberes; establecer sus fuentes de financiamiento; disponer sobre su relaci\u00f3n con el Gobierno y otras entidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -78,19 +78,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

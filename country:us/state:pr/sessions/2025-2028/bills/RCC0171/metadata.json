@@ -1,10 +1,10 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0171",
-  "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por virtud de la Ley 26-2017, seg\u00fan enmendada, conocida como \u201cLey de Cumplimiento con el Plan Fiscal\u201d, evaluar conforme a las disposiciones de la ley y el reglamento, la transferencia, usufructo o cualquier otro negocio jur\u00eddico contemplado en dicha Ley, al Municipio de Juana D\u00edaz, de las instalaciones de la antigua Escuela Luz Correa localizada en dicho municipio, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado en virtud de la Ley 26-2017, seg\u00fan enmendada, conocida como \"Ley de Cumplimiento con el Plan Fiscal\", a evaluar conforme a las disposiciones de la ley y el reglamento, la transferencia, usufructo o cualquier otro negocio jur\u00eddico contemplado en dicha Ley, de las instalaciones de la antigua Escuela Luz E. Correa, ubicada en la Comunidad Manzanilla del Barrio Cintrona, al Municipio de Juana D\u00edaz, con el prop\u00f3sito de establecer proyectos de desarrollo econ\u00f3mico, educativos, comunitarios y deportivos que sean de beneficio para la ciudadan\u00eda en general,y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -258,23 +258,43 @@
       "_processing": {
         "log_file_created": "2026-09-30T11:38:38Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Res. Conj.  71-2026",
+      "date": "2026-10-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Domingo  J. Torres Garc\u00eda - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Domingo  J. Torres Garc\u00eda",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
       "organization_id": null
     }
   ],
@@ -389,6 +409,17 @@
       ],
       "date": "2026-09-24",
       "classification": ""
+    },
+    {
+      "note": "Res. Conj.  71-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/157928/Res. Conj. 71-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-26",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -407,7 +438,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-30T11:38:38Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_latest_update": "2026-09-30T11:42:53.582973Z"
   }
 }

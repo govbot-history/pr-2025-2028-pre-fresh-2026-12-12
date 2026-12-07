@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0092",
   "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el manejo y distribuci\u00f3n de los recaudos generados por concepto de licencias y multas relacionadas con el Negociado de la Polic\u00eda de Puerto Rico conforme a lo dispuesto en la Ley 168-2019, seg\u00fan enmendada, conocida como \u201cLey de Armas de Puerto Rico de 2020\u201d; examinar posibles medidas para optimizar su utilizaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0364",
   "title": "Para crear la \u201cLey para la Integraci\u00f3n e Implementaci\u00f3n de la Tecnolog\u00eda Blockchain en la Administraci\u00f3n P\u00fablica de Puerto Rico\u201d, a fin de establecer proyectos piloto para la implementaci\u00f3n de la tecnolog\u00eda blockchain en varias instrumentalidades del Gobierno de Puerto Rico, con el objetivo de mejorar la transparencia, eficiencia y seguridad en la gesti\u00f3n de la informaci\u00f3n y los servicios p\u00fablicos; disponer las instrumentalidades iniciales para el comienzo de los proyectos piloto; establecer el Comit\u00e9 Asesor de la Asamblea Legislativa con la encomienda estudiar, analizar y presentar un plan espec\u00edfico para implementar los primeros proyectos piloto utilizando la tecnolog\u00eda blockchain; disponer la composici\u00f3n, poderes y funciones del comit\u00e9; y para otros fines relacionados con la implementaci\u00f3n de esta ley.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

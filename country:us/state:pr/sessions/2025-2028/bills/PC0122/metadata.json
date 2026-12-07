@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0122",
   "title": "Para enmendar el Art\u00edculo 1.02 d (10) y e (12); a\u00f1adir nuevos incisos 6, 7, 8, 11, 19, 24, 35, 44, 66 y 67 al Art\u00edculo 1.03, y renumerar los subsiguientes; a\u00f1adir un nuevo subinciso 69 al Art\u00edculo 2.04 (b); a\u00f1adir un nuevo Art\u00edculo 6.10 y 6.11; y enmendar el Art\u00edculo 9.05 (j) de la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de ordenar el establecimiento de un curr\u00edculo de ense\u00f1anza de car\u00e1cter y valores en las escuelas del sistema p\u00fablico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

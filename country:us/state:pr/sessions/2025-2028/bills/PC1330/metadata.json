@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1330",
   "title": "Para enmendar los Art\u00edculos 2 y 7 de la Ley N\u00fam. 27 de 8 de diciembre de 1990, conocida como \u201cLey de procedimiento y concesi\u00f3n de inmunidad a testigos\u201d, a los fines de agregar definiciones, y disponer que la Asamblea Legislativa podr\u00e1 otorgar inmunidad de uso y de uso derivativo penal, civil o administrativa, no as\u00ed transaccional, a los testigos compelidos a testificar o entregar prueba en los procesos legislativos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

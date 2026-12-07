@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Hacienda la realizaci\u00f3n de un estudio integral sobre\nmodelos de loter\u00edas digitales voluntarias con premios no monetarios, tales como\nexperiencias culturales, vacaciones y estancias; evaluar el uso de infraestructura\ntecnol\u00f3gica existente para captar fondos v\u00eda juegos en l\u00ednea; presentar\nrecomendaciones para su implementaci\u00f3n sin impacto presupuestario adicional al\nerario; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0727",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre los problemas recurrentes de funcionamiento, mantenimiento y reparaci\u00f3n del alumbrado p\u00fablico de la carretera estatal PR-2 en el tramo comprendido entre los municipios de Manat\u00ed y Barceloneta; la respuesta y gesti\u00f3n del Departamento de Transportaci\u00f3n y Obras P\u00fablicas, la Autoridad de Carreteras y Transportaci\u00f3n y la entidad a cargo del servicio de energ\u00eda el\u00e9ctrica ante estas deficiencias, y los efectos de dicha problem\u00e1tica en la seguridad vial y la calidad de vida de los residentes y transe\u00fantes de dichos municipios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar a todas las agencias, departamentos, oficinas, dependencias, corporaciones\np\u00fablicas e instrumentalidades del Gobierno de Puerto Rico a que, en coordinaci\u00f3n\ncon la Oficina de Gerencia y Presupuesto (OGP) y la Coordinadora de Eficiencia,\ncreada en virtud del Bolet\u00edn Administrativo N\u00fam. OE-2025-023, identifiquen un\nahorro de cinco por ciento (5%) en el presupuesto del A\u00f1o Fiscal 2026-2027, a los\nfines de identificar quinientos (500) millones de d\u00f3lares para financiar una reforma\ncontributiva que beneficie a los contribuyentes de Puerto Rico; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1257",
   "title": "Para enmendar el inciso (j) del Art\u00edculo 33 del Plan de Reorganizaci\u00f3n del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n de 2011, Plan de Reorganizaci\u00f3n N\u00famero 2 de 21 de noviembre de 2011, seg\u00fan enmendado, a los fines de crear un Registro de Acuerdos Colaborativos bajo el Programa de Empresas, Adiestramientos, Trabajo y Cooperativas (PEATC); establecer mecanismos de documentaci\u00f3n, evaluaci\u00f3n, transparencia y divulgaci\u00f3n p\u00fablica de dichos acuerdos; disponer la rendici\u00f3n de informes anuales comprensivos al Gobernador(a) de Puerto Rico y a la Asamblea Legislativa; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

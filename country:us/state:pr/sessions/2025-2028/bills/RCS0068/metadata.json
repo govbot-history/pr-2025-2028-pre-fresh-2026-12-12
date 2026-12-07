@@ -4,7 +4,7 @@
   "title": "Para ordenar el Departamento de Recursos Naturales y Ambientales la actualizaci\u00f3n de reglamentos, establecer y promulgar protocolos y normativas de similar naturaleza, relacionados con la erosi\u00f3n costera y riberas de otros cuerpos de agua en consideraci\u00f3n con los cambios en la zona costera de Puerto Rico por motivos de los recientes huracanes, terremotos y otros eventos naturales; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -210,11 +210,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marissa   Jim\u00e9nez Santoni - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marissa   Jim\u00e9nez Santoni",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marissa   Jim\\u00e9nez Santoni - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marissa   Jim\\u00e9nez Santoni\"}",
       "organization_id": null
     }
   ],

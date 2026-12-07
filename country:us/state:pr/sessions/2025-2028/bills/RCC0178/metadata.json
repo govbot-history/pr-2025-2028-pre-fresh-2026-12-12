@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0178",
   "title": "Para ordenar a la Autoridad de Carreteras y Transportaci\u00f3n de Puerto Rico y al Municipio de San Juan establecer e implantar los mecanismos necesarios para la instalaci\u00f3n de sistemas de alumbrado el\u00e9ctrico en las carreteras y aceras del Viejo San Juan que posibilitan y viabilizan el tr\u00e1nsito de veh\u00edculos y de peatones, de manera particular el paso de corredores y personas que utilizan la isleta para hacer ejercicios; igualmente, desarrollar el mantenimiento de servicios para garantizar la existencia y ejecuci\u00f3n efectiva de la infraestructura que genere energ\u00eda para la iluminaci\u00f3n precisa y adecuada en la isleta del Viejo San Juan; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -108,11 +108,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0603",
   "title": "Para enmendar el inciso 10 y a\u00f1adir los incisos 11 y 12 del Art\u00edculo 2; a\u00f1adir el inciso 11 del Art\u00edculo 7 de la \u201cLey 163-2024\u201d, conocida como \u201cLey para la Protecci\u00f3n, Seguridad, Integraci\u00f3n, Bienestar y Desarrollo Integral de las Personas con los Trastornos del Espectro Autista\u201d, con el prop\u00f3sito de establecer obligaciones profesionales que aseguren los servicios a las personas con TEA, promocionar activamente el uso voluntario de identificaci\u00f3n para personas con el Trastorno del Espectro Autista; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -262,19 +262,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0528",
   "title": "Para establecer la \u201cLey para Establecer los Requisitos para la Validez de Renuncias y Relevos de Derechos Laborales en Puerto Rico\u201d, a fin de establecer la pol\u00edtica p\u00fablica aplicable a los procedimientos a las renuncias y relevos de derechos laborales en Puerto Rico, establecer prohibiciones, fijar penalidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Vimarie  Pe\u00f1a D\u00e1vila - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0517",
   "title": "Para establecer la \u201cLey para Certificar la Realizaci\u00f3n de Toda Obra en la Planta F\u00edsica de Nuestras Escuelas\u201d; enmendar la Ley N\u00fam. 85-2018, seg\u00fan enmendada, mejor conocida como la \u201cLey de Reforma Educativa de Puerto Rico\u201d, con el prop\u00f3sito de a\u00f1adir un nuevo inciso (r) y renumerar el actual inciso (r) como (s) al Art\u00edculo 2.12 y enmendar el inciso (c) del Art\u00edculo 8.01; a los fines de asegurar que toda obra que se realiza en la planta f\u00edsica de nuestras escuelas cumpla con las necesidades existentes y con los par\u00e1metros para los que se requiri\u00f3 se realizara la misma y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -178,11 +178,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

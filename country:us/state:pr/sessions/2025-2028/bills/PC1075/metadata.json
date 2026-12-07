@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1075",
   "title": "Para a\u00f1adir un inciso (g) al Art\u00edculo 7.04 de la Ley 22-2000, seg\u00fan enmendada, conocida como la \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que se proh\u00edba la venta de bebidas alcoh\u00f3licas a toda persona que resulte convicta por manejar bajo los efectos de bebidas embriagantes, drogas o sustancias controladas, establecer que dicha prohibici\u00f3n se refleje de forma visible en la licencia de conducir o identificaci\u00f3n oficial por t\u00e9rminos de seis (6) meses, tres (3) a\u00f1os o cinco (5) a\u00f1os, seg\u00fan la convicci\u00f3n, y establecer penalidades a la persona que adquiera, reciba o posea bebidas alcoh\u00f3licas durante el t\u00e9rmino de dicha prohibici\u00f3n; enmendar las Secciones 5050.15 y 6042.14 de la Ley 1-2011, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d, para requerir la verificaci\u00f3n de identificaci\u00f3n en toda venta de bebidas alcoh\u00f3licas y establecer penalidades al comercio que venda bebidas alcoh\u00f3licas sin verificar la licencia o identificaci\u00f3n oficial o a personas cuya identificaci\u00f3n refleje una prohibici\u00f3n de venta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

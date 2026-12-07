@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0605",
   "title": "Para requerirle a los operadores o administradores de propiedades que se destinen para arrendamientos a corto plazo incluir un aviso de seguridad sobre condiciones de peligrosidad existentes en playas cercanas, informaci\u00f3n de contacto de las agencias de gobierno pertinentes en caso de emergencia y planes de desalojo ante eventos atmosf\u00e9ricos; entre otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -184,15 +184,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:22Z"
       }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-10-28T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],
@@ -252,6 +262,17 @@
       ],
       "date": "2026-04-07",
       "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/155574/pc0605-Inf (Negativo).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-28",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -270,7 +291,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-07-22T04:55:51.319547Z"
   }
 }

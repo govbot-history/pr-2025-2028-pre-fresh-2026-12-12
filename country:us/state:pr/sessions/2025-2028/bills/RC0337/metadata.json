@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0337",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos del Consumidor llevar a cabo una investigaci\u00f3n sobre el desglose de costos y cargos que realizan las aplicaciones de envi\u00f3 como Uber Eats y Door Dash; evaluar pr\u00e1cticas que podr\u00edan resultar enga\u00f1osas para los consumidores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

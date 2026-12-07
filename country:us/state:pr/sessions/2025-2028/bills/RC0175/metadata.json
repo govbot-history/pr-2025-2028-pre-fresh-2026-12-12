@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0175",
   "title": "Para ordenar a la Comisi\u00f3n de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, que realice una exhaustiva investigaci\u00f3n sobre la implantaci\u00f3n, procesos y otorgaci\u00f3n de vales para alquiler bajo las disposiciones de la Secci\u00f3n 8 de la Ley P\u00fablica 93-383, conocida como la \u201cLey Nacional de Hogares de 1974\u201d, en particular sobre la alta demanda sobre los mismos, la distribuci\u00f3n y listas de espera de participantes y la falta de distribuci\u00f3n de estos en los \u00faltimos a\u00f1os; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,19 +88,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     },
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

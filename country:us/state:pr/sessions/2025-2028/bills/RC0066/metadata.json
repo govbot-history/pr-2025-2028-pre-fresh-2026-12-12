@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0066",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Este; y de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una abarcadora investigaci\u00f3n sobre las condiciones de infraestructura, el mantenimiento de la misma y la calidad del servicio que reciben los residentes de los municipios de Las Piedras, Humacao, Naguabo por parte de Luma energy.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

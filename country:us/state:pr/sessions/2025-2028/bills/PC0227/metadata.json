@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0227",
-  "title": "Para enmendar los Art\u00edculos 2, 3 y 7 de la Ley 297-2018, seg\u00fan enmendada, conocida como \u201cLey Uniforme Sobre Filas de Servicio Expreso y Cesi\u00f3n de Turnos de Prioridad\u201d, a los fines de eliminar el requisito de presencia f\u00edsica de la persona menor con diversidad funcional para que la persona padre, madre, tutor o encargada pueda utilizar el sistema de filas expreso; realizar enmiendas t\u00e9cnicas y de estilo para aclarar la redacci\u00f3n; a\u00f1adir a la Oficina de la Procuradora de la Mujer y la Oficina del Procurador del Ciudadano como entidades responsables del cumplimiento de esta Ley; y para otros fines relacionado.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para enmendar los Art\u00edculos 2, 3 y 7 de la Ley 297-2018, seg\u00fan enmendada, conocida como \"Ley Uniforme Sobre Filas de Servicio Expreso y Cesi\u00f3n de Turnos de Prioridad\", a los fines de eliminar el requisito de presencia f\u00edsica de la persona menor con impedimentos para que la persona padre, madre, tutor o encargada pueda utilizar el sistema de filas expreso; realizar enmiendas t\u00e9cnicas y de estilo para aclarar la redacci\u00f3n; a\u00f1adir a la Oficina de la Procuradora de la Mujer y la Oficina del Procurador del Ciudadano como entidades responsables del cumplimiento de esta Ley; para disponer obligaciones de cumplimiento; y para otros fines relacionados",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -300,15 +300,35 @@
       "_processing": {
         "log_file_created": "2026-09-19T09:52:06Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Ley 218-2026",
+      "date": "2026-10-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],
@@ -423,6 +443,17 @@
       ],
       "date": "2026-09-10",
       "classification": ""
+    },
+    {
+      "note": "Ley 218-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153022/Ley 218-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-30",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -441,7 +472,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-19T09:52:06Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-09-19T09:55:11.687433Z"
   }
 }

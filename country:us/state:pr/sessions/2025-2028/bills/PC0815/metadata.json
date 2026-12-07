@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0815",
   "title": "Para enmendar los Art\u00edculos 4, 6 y 7 de la Ley 133-2024, conocida como \u201cLey para la Prevenci\u00f3n y Protecci\u00f3n Contra el Acoso y Hostigamiento Sexual en el Deporte en Puerto Rico\u201d, para incluir la definici\u00f3n de entidad deportiva; aclarar la definici\u00f3n de Acoso y Hostigamiento; establecer que toda persona responsable de acoso y hostigamiento incurrir\u00e1 en responsabilidad civil; y que toda entidad deportiva ser\u00e1 responsable de los actos de hostigamiento y acoso hacia sus atletas en el entorno deportivo, si sab\u00edan o deb\u00edan de estar enterados de dicha conducta y no tomaron una acci\u00f3n inmediata y apropiada para corregir la situaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -384,19 +384,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     },
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

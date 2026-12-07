@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0633",
   "title": "Para establecer la \u201cLey de Justicia Salarial para los Agentes del Orden P\u00fablico de Puerto Rico\u201d, a los fines de disponer que la escala salarial de los agentes de la Polic\u00eda de Puerto Rico, el Cuerpo de Oficiales Correccionales y el Cuerpo de Vigilantes del Departamento de Recursos Naturales, comenzar\u00e1 a partir de los tres mil ($3,000.00) d\u00f3lares mensuales, con el prop\u00f3sito de mejorar sus condiciones de empleo y sueldo, eliminar la brecha salarial entre los agentes del orden p\u00fablico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     },
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

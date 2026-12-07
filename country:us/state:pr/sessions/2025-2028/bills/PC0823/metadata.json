@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0823",
   "title": "Para enmendar el inciso (c) de la Secci\u00f3n 3030.07 de la Ley 1-2011, seg\u00fan enmendada, conocida como \"C\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\", a los fines de aumentar el tope en la exenci\u00f3n en el pago de arbitrios sobre veh\u00edculo de motor provistos a veteranos con impedimento; reducir el t\u00e9rmino por el cual se obliga a retener dicho veh\u00edculo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

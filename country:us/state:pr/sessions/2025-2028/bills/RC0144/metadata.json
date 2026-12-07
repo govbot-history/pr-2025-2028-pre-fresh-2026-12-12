@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0144",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva en relaci\u00f3n con las irregularidades, malos manejos y retrasos ocurridos en las Elecciones Generales del 5 de noviembre del 2024 y el proceso de escrutinio posterior a dicho evento electoral,  as\u00ed como el conocer las verdaderas razones que provocaron tales irregularidades; determinar las implicaciones que tuvo la Ley 58\u20132020,  conocida como \u201cC\u00f3digo Electoral de Puerto Rico de 2020\u201d, con lo acontecido, determinar las responsabilidades y recomendaciones para evitar que vuelva a ocurrir en procesos electorales futuros y; para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

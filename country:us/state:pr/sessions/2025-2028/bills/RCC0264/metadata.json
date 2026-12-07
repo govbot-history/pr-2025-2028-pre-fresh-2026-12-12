@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0264",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) a realizar, en un t\u00e9rmino no mayor de treinta (30) d\u00edas contados a partir de la vigencia de esta Resoluci\u00f3n Conjunta, una inspecci\u00f3n de las luminarias ubicadas en la Carretera Estatal PR-165 en la intersecci\u00f3n con la PR-865 en el municipio de Toa Baja; evaluar el estado de las luminarias en el Km. 1.6 de la Carretera Estatal PR-865 en el Barrio Campanilla del municipio de Toa Baja; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -168,11 +168,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0264",
   "title": "Para enmendar el inciso (j) del Art\u00edculo 4(A) de la Ley N\u00fam. 108 de 29 de junio de 1965, seg\u00fan enmendada, conocida como la \u201cLey para Regular las Profesiones de Detectives Privados y Guardias de Seguridad en Puerto Rico\u201d, a los fines de eximir a los empleados municipales de la prohibici\u00f3n de obtener o renovar una licencia como detective privado, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -272,11 +272,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

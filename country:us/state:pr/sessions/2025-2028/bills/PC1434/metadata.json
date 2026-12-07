@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1434",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley N\u00fam. 91-2024, conocida como \u201cLey para la Recolecci\u00f3n y Cosecha de lluvia en Puerto Rico\u201d, a fin de disponer la obligaci\u00f3n de las agencias gubernamentales concernidas de informar a la ciudadan\u00eda sobre la concientizaci\u00f3n y valor colectivo de la instalaci\u00f3n de sistemas residenciales sustentables para la de captaci\u00f3n y tratamiento del agua de lluvia, conforme al establecimiento de planes de dise\u00f1o y procesos regulatorios de salubridad; y la identificaci\u00f3n de fondos estatales y federales disponibles para el otorgamiento de incentivos o financiamiento de dichos sistemas en edificaciones p\u00fablicas y privadas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

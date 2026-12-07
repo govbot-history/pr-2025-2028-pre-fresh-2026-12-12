@@ -4,7 +4,7 @@
   "title": "Para designar la Carretera Estatal PR-421, dentro de la jurisdicci\u00f3n del Municipio de Moca, con el nombre de Luis Gonz\u00e1lez P\u00e9rez, en reconocimiento a su legado empresarial, comunitario y aportaci\u00f3n al desarrollo del pueblo de Moca; autorizar la instalaci\u00f3n de r\u00f3tulos; ordenar el pareo de fondos; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

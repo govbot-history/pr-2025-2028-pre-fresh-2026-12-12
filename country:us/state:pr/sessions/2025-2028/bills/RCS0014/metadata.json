@@ -4,7 +4,7 @@
   "title": "Para modificar los l\u00edmites territoriales de los municipios de Naranjito y Toa Alta, a los fines de extender la jurisdicci\u00f3n del Municipio de Naranjito a trav\u00e9s de la transferencia de la totalidad del \u00e1rea que comprende el Parque Enrique Medina ubicado en el barrio Lomas de Naranjito en colindancia con el barrio Quebrada Arenas de Toa Alta, con N\u00fam. de Catastro: 140-037-131-10; que se relocalice la l\u00ednea divisoria entre los municipios de Naranjito y Toa Alta, para que el Puente Atirantado Jes\u00fas Izcoa Moure se ubique totalmente en la demarcaci\u00f3n geogr\u00e1fica del Municipio de Naranjito; eximir la modificaci\u00f3n de los l\u00edmites territoriales de las disposiciones del inciso (a) del Art\u00edculo 1.006 de la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico\"; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -294,19 +294,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     }
   ],

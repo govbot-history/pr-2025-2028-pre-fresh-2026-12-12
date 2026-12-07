@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0824",
   "title": "Para enmendar los Art\u00edculos 1, 4 y 9 de la Ley 40-2024, conocida como \"Ley de Ciberseguridad del Estado Libre Asociado de Puerto Rico\"; a los fines de establecer que el programa virtual y el curso de educaci\u00f3n continua sobre Ciberseguridad dispuesto en la referida ley, incluir\u00e1 el tema del uso de la inteligencia artificial; realizar enmiendas t\u00e9cnicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -260,11 +260,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

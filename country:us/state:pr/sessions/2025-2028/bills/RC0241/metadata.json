@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0241",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre la implementaci\u00f3n por parte del Departamento de Recreaci\u00f3n y Deportes (DRD) del \u201cReglamento para la Protecci\u00f3n de los Menores en el Deporte: Principios para la Participaci\u00f3n Deportiva en las Categor\u00edas Menores\u201d (en adelante \u201cReglamento\u201d), incluyendo el nivel de cumplimiento de las organizaciones deportivas durante eventos deportivos y torneos en que participan menores; el n\u00famero de querellas radicadas ante el DRD por incumplimiento con el Reglamento, los fundamentos que dieron origen a dichas querellas el n\u00famero de querellas resueltas desde el a\u00f1o 2020 al presente y las multas emitidas por violaciones al Reglamento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

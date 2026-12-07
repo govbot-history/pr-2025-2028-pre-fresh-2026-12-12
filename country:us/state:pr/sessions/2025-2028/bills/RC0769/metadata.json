@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0769",
   "title": "Para ordenar a la Comisi\u00f3n de Desarrollo Econ\u00f3mico, Planificaci\u00f3n, Telecomunicaciones, Alianzas P\u00fablico Privadas y Energ\u00eda de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva y abarcadora sobre el proceso de solicitud de propuestas, evaluaci\u00f3n, adjudicaci\u00f3n, contrataci\u00f3n, ejecuci\u00f3n y fiscalizaci\u00f3n del contrato para el proyecto de generaci\u00f3n temporera de cuatrocientos (400) megavatios (MW) en la Central Aguirre de Salinas, suscrito entre la Autoridad de Energ\u00eda El\u00e9ctrica y el consorcio liderado por la empresa Power Expectations, con un valor m\u00e1ximo estimado de aproximadamente cinco mil ochocientos millones de d\u00f3lares ($5,800,000,000); incluyendo, sin que se entienda como una limitaci\u00f3n, las alegaciones de la empresa Enchanted Rock (ERock) sobre el uso no autorizado de su nombre y de la firma de uno de sus ejecutivos en los documentos del proceso de contrataci\u00f3n; las irregularidades y la falta de transparencia se\u00f1aladas en el proceso conducido por la Oficina de Compras por Terceros (3PPO) de la Autoridad para las Alianzas P\u00fablico-Privadas; el incumplimiento de los hitos y t\u00e9rminos contractuales, la falta de presentaci\u00f3n de la fianza de cumplimiento y las demoras en la movilizaci\u00f3n e implementaci\u00f3n del proyecto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

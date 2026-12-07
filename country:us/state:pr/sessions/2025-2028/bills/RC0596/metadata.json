@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0596",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n y Obras P\u00fablicas de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno al inventario, la condici\u00f3n estructural y la necesidad de mantenimiento de los distintos pasos peatonales ubicados en el Municipio de Bayam\u00f3n; identificar \u00e1reas donde sea necesario mejorar o establecer facilidades adecuadas para el tr\u00e1nsito seguro de peatones; evaluar posibles riesgos a la seguridad p\u00fablica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1197",
   "title": "Para enmendar el inciso (5) del Art\u00edculo 6 de la Ley N\u00fam. 9 2013, seg\u00fan enmendada, conocida como Ley de la Asociaci\u00f3n de Empleados del ELA; a los fines de eliminar la limitaci\u00f3n de t\u00e9rminos para ser electo como delegado o delegada de la Asamblea de delegados; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0165",
   "title": "Para ordenar al Secretario del Departamento de Recursos Naturales y Ambientales (DRNA), Waldemar Quiles P\u00e9rez, ceder un pedazo de terreno al Municipio de Cabo Rojo para la construcci\u00f3n de ba\u00f1os p\u00fablicos en la playa El Combate, en beneficio de los visitantes, la comunidad y otros fines de inter\u00e9s p\u00fablico.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

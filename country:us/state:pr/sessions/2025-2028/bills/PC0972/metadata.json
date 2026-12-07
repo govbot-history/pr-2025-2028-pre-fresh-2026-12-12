@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0972",
   "title": "Para enmendar los Art\u00edculos 11 y 280 de la Ley 210-2015, seg\u00fan enmendada, conocida como la \"Ley de Registro de la Propiedad lmnobiliaria del Estado Libre Asociado de Puerto Rico\", y enmendar la Regla 55 de las Reglas de Procedimiento Civil de Puerto Rico, seg\u00fan enmendadas, a los fines de facilitar el tr\u00e1fico jur\u00eddico y minimizar los costos de las transacciones jur\u00eddicas a la ciudadan\u00eda; actualizar los requisitos de un abogado(a) para ser nombrado(a) Registrador de la Propiedad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -368,19 +368,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

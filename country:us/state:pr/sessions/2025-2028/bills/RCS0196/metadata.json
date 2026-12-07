@@ -4,7 +4,7 @@
   "title": "Para reasignar al Programa de Infraestructura Rural y Mejoras Permanentes de la\nAutoridad de Tierras de Puerto Rico la cantidad de un mill\u00f3n trescientos cincuenta\ny dos mil ochocientos sesenta y un d\u00f3lares ($1,352,861.00), provenientes de los\nbalances correspondientes a las Resoluciones Conjuntas de los a\u00f1os fiscales 2017,\n2018, 2019 y 2020, certificados por la Autoridad de Tierras el 1ro de mayo de 2026,\npara ser distribuidos entre los gobiernos municipales para sufragar obras y\nmejoras permanentes; mejoras de capital; proyectos de desarrollo econ\u00f3mico;\nmantenimiento de infraestructura cr\u00edtica; la salud y la seguridad p\u00fablica de los\nmunicipios del Gobierno de Puerto Rico; autorizar el pareo de fondos a ser\nreasignados; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -254,11 +254,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

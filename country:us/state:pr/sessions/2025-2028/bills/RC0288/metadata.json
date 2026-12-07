@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0288",
   "title": "Para ordenar a la Comisi\u00f3n de lo Jur\u00eddico de la C\u00e1mara de Representantes del Gobierno de Puerto Rico realizar una investigaci\u00f3n en torno a la eficacia de los programas de mediaci\u00f3n como m\u00e9todo alterno de resoluci\u00f3n de conflictos, que identifique los retos que presenta el Negociado de M\u00e9todos Alternos para la Soluci\u00f3n de Conflictos para fomentar la mediaci\u00f3n como alternativa para disponer de los casos; que indague sobre los adiestramientos o cursos, si alguno, que ofrece la Oficina de Administraci\u00f3n de Tribunales a los jueces sobre la mediaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

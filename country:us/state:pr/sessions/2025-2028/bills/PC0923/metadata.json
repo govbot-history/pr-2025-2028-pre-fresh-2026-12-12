@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0923",
   "title": "Para crear la \u201cLey Contra Represalias Contractuales de Aseguradoras a Proveedores de Servicios de Salud\u201d, a los fines de prohibir la cancelaci\u00f3n, no renovaci\u00f3n o modificaciones unilaterales en los contratos de profesionales e instituciones de servicios de salud por parte de las aseguradoras de planes m\u00e9dicos en represalia por haber presentado una solicitud de revisi\u00f3n de tarifa, reclamaci\u00f3n por pago oportuno de las reclamaciones, queja, demanda, querella o denuncia u ofrezca o intente ofrecer testimonio, expresi\u00f3n o informaci\u00f3n ante un foro legislativo, administrativo o judicial en Puerto Rico, as\u00ed como el testimonio, expresi\u00f3n o informaci\u00f3n que ofrezca o intente ofrecer, en los procedimientos internos establecidos en la aseguradora o foro administrativo, o ante cualquier entidad en posici\u00f3n de autoridad para adjudicar pr\u00e1cticas ilegales de las aseguradoras, reclamaci\u00f3n de cobro de deuda y cualquier otro derecho reconocido por leyes especiales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0321",
   "title": "Para ordenar a la Comisi\u00f3n de Adultos Mayores y Bienestar Social a realizar una investigaci\u00f3n exhaustiva sobre las agencias e instrumentalidades del Gobierno de Puerto Rico, relacionada al cabal cumplimiento con la pol\u00edtica p\u00fablica de facilitar y promover el acceso a la justicia de los adultos mayores, conforme a lo establecido en la Ley 121-2019, seg\u00fan enmendada, conocida como \u201cCarta de Derechos y la Pol\u00edtica P\u00fablica del Gobierno a favor de los Adultos Mayores\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -108,11 +108,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

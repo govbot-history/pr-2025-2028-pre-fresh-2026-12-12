@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0025",
   "title": "Para ordenar a la Comisi\u00f3n para la Seguridad en el Tr\u00e1nsito, as\u00ed como a la Administraci\u00f3n de Compensaciones por Accidentes de Autom\u00f3viles, a cumplir con el Art\u00edculo 2 de la Ley 226-2015, y ejecutar de manera inmediata una campa\u00f1a masiva de orientaci\u00f3n y educaci\u00f3n a la ciudadan\u00eda para dar fiel cumplimiento a lo establecido en el Art\u00edculo 4.12(B) de la Ley 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d; permitir acuerdos de colaboraci\u00f3n entre las agencias concernidas para el cumplimiento de esta Resoluci\u00f3n Conjunta; ordenar la presentaci\u00f3n de informes de cumplimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -306,11 +306,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

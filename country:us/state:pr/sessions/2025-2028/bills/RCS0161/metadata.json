@@ -4,7 +4,7 @@
   "title": "Para ordenar a la Administraci\u00f3n de Seguros de Salud de Puerto Rico (ASES), en\ncoordinaci\u00f3n con el Departamento de Salud, la elaboraci\u00f3n de un estudio sobre la\ncobertura de tratamientos alternativos en los planes de salud p\u00fablicos y privados,\nconsiderando las vertientes emergentes en la atenci\u00f3n m\u00e9dica; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1230",
   "title": "Para enmendar el Art\u00edculo 5.005 de la Ley 201-2003, seg\u00fan enmendada, conocida como la \u201cLey de la Judicatura del Estado Libre Asociado de Puerto Rico de 2001\u201d, a los fines de promover la creaci\u00f3n de al menos una sala especializada para la atenci\u00f3n de casos de expropiaciones y estorbos p\u00fablicos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

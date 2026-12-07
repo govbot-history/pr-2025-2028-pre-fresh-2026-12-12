@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0850",
   "title": "Para crear la \u201cLey para asegurar los servicios m\u00e9dicos en Puerto Rico\u201d a los fines de establecer el \u201cn\u00famero provisional de proveedor\u201d, disponiendo que las aseguradoras de planes m\u00e9dicos estar\u00e1n obligadas a utilizar de manera transitoria dicho n\u00famero, asignado por Medicare a los nuevos m\u00e9dicos que soliciten ejercer la profesi\u00f3n en Puerto Rico, mientras culmina el proceso de otorgamiento de su n\u00famero de proveedor permanente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -178,11 +178,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

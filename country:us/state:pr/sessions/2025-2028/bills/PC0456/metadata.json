@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0456",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley N\u00fam. 8-2004, seg\u00fan enmendada, mejor conocida como \u201cLey Org\u00e1nica del Departamento de Recreaci\u00f3n y Deportes\u201d; a los fines de establecer que el Departamento de Justicia, a trav\u00e9s de su Secretario, es el representante legal del Departamento de Recreaci\u00f3n y Deportes en las demandas y procesos civiles, criminales, administrativos y especiales en que sea parte y que sean instados en los tribunales y otros foros en o fuera de la jurisdicci\u00f3n de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],

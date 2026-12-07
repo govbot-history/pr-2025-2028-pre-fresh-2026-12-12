@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0772",
   "title": "Para ordenar a la Comisi\u00f3n de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes realizar una investigaci\u00f3n abarcadora sobre la incidencia de invasiones, ocupaciones ilegales y usurpaciones de propiedades inmuebles en Puerto Rico; evaluar la creaci\u00f3n de un Registro de Personas Convictas por Invasi\u00f3n o Usurpaci\u00f3n de Propiedad Inmueble; recomendar mecanismos para agilizar la recuperaci\u00f3n de las propiedades afectadas; y evaluar la necesidad de establecer penalidades adicionales para las personas que, de manera intencional y sin derecho alguno, invadan, ocupen o permanezcan en propiedades inmuebles ajenas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

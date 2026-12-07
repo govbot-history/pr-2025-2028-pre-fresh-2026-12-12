@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0388",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 15, y renumerar los subsiguientes art\u00edculos, de la Ley N\u00fam. 168-2018, seg\u00fan enmendada, conocida como la \u201cLey para el Uso de la Telemedicina y la Telesalud en Puerto Rico\u201d, a los fines de requerir que se incluya de forma mandatoria como parte de la cubierta b\u00e1sica de los planes m\u00e9dicos los servicios de telemedicina o telesalud y establecer paridad en el pago de servicios por medio del uso de la telemedicina o telesalud en igualad que si fuese el servicio en persona; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

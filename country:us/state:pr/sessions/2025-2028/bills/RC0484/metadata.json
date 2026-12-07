@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0484",
   "title": "Para ordenar a la Comisi\u00f3n de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la viabilidad t\u00e9cnica, econ\u00f3mica y ambiental de integrar proyectos de generaci\u00f3n de energ\u00eda mediante parques de espejos o sistemas de energ\u00eda solar t\u00e9rmica concentrada (CSP, por sus siglas en ingl\u00e9s) a la red el\u00e9ctrica de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0382",
   "title": "Para ordenar a la Comisi\u00f3n de Seguridad de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una exhaustiva investigaci\u00f3n sobre las medidas de seguridad, vigilancia y la debida coordinaci\u00f3n con los municipios y agencias dirigidas a prevenir y atender diferentes situaciones que afectan el orden y seguridad p\u00fablica que pudieran realizarse en las estaciones de venta de gasolina en Puerto Rico; entre estos, sobre vigilancia preventiva, l\u00edneas de comunicaci\u00f3n confidenciales para atender llamadas sobre estos incidentes y la evidencia correspondiente de respuesta inmediata, protocolos de intervenci\u00f3n y prevenci\u00f3n, orientaci\u00f3n a la comunidad y la debida fiscalizaci\u00f3n, as\u00ed como identificar aquellas enmiendas al marco legal vigente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

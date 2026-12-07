@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0407",
   "title": "Para ordenar al Departamento de la Familia que, por conducto de la Administraci\u00f3n de Desarrollo Socioecon\u00f3mico de la Familia (ADSEF), solicite a la agencia federal correspondiente la autorizaci\u00f3n de una modalidad de pago al recibir en el Programa de Asistencia Nutricional (PAN), mediante la cual la persona participante ordena alimentos por tel\u00e9fono o por internet y los paga con su Tarjeta de la Familia, en un terminal port\u00e1til, al momento de la entrega; establecer sus controles m\u00ednimos y su implantaci\u00f3n una vez aprobada; aclarar que, hasta entonces, la modalidad no est\u00e1 autorizada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

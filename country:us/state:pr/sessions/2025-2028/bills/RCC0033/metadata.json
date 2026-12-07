@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0033",
   "title": "Para ordenar a la Autoridad Metropolitana de Autobuses a realizar un estudio abarcador sobre la \nviabilidad de establecer un programa adicional de paradas de autobuses en \u00e1reas donde se localizan \ncentros de cuidado y complejos de vivienda para adultos mayores en la jurisdicci\u00f3n del Municipio de \nSan Juan; requerir del Municipio de San Juan que identifique las zonas donde se ubican los centros \nde cuidado, al igual que los complejos de vivienda para adultos mayores y que le provea dicha \ninformaci\u00f3n a la Autoridad Meh\u00b7opolitana de Autobuses, para que esta pueda hacer el estudio \nordenado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,19 +282,19 @@
   ],
   "sponsorships": [
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     },
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

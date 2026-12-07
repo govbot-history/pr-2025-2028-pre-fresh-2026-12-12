@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0798",
   "title": "Para ordenar a las Comisiones de Vivienda y de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre las razones por las cuales las escrituras de t\u00edtulo de propiedad correspondientes a las unidades de vivienda del Proyecto Villa Alegr\u00eda, ubicado en el Municipio de Vega Alta, otorgadas a favor de sus titulares, no han sido entregadas por las agencias y entidades responsables; evaluar el estado actual del proceso de inscripci\u00f3n y entrega de dichas escrituras; determinar las causas de cualquier retraso o incumplimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

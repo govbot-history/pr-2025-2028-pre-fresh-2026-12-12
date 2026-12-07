@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0142",
   "title": "Para ordenar a la Comisi\u00f3n de Adultos Mayores y Bienestar Social de la C\u00e1mara de Representantes realizar una abarcadora investigaci\u00f3n del estado actual y la cantidad de Centros de Cuidado Diurno, de Establecimientos de Cuidado Prolongado, Instituciones y Hogares Sustitutos para personas de edad avanzada existentes en el Distrito Representativo N\u00fam. 27 que comprende los municipios de Aibonito, Coamo, Juana D\u00edaz y Santa Isabel y las necesidades de servicios prestados que necesiten ser mejorados para una mejor calidad de vida de nuestros ciudadanos de la edad de oro.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

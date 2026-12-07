@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1019",
   "title": "Para enmendar el Art\u00edculo 66 de la Ley N\u00fam. 205-2004, seg\u00fan enmendada, conocida como \u2018Ley Org\u00e1nica del Departamento de Justicia\u2019, y los Art\u00edculos 279 y 284 de la Ley N\u00fam. 210-2015, seg\u00fan enmendada, conocida como la \u2018Ley del Registro de la Propiedad Inmobiliaria de Puerto Rico\u2019, a los fines de extender a diecis\u00e9is (16) a\u00f1os el t\u00e9rmino de nombramiento de los Fiscales, Procuradores de Asuntos de Menores y de Familia, y Registradores de la Propiedad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -280,19 +280,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

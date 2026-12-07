@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0137",
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por virtud de la Ley N\u00fam. 26-2017, seg\u00fan enmendada, conocida como \u201cLey de Cumplimiento con el Plan Fiscal\u201d, evaluar conforme a las disposiciones de la ley y reglamento, la transferencia mediante compraventa por el valor nominal de un d\u00f3lar ($1.00) al Municipio de San Germ\u00e1n de la titularidad del inmueble ubicado en la Carretera 348 Km. Hm. 9.1, Barrio Rosario, Municipio de San Germ\u00e1n, identificado y marcado por el Centro de Recaudaciones de Ingresos Municipales (CRIM) con los d\u00edgitos 260-068-001-21 como registro catastral; con el prop\u00f3sito de llevar a efecto un proyecto de desarrollo de agencias municipales que prestan primeros auxilios y servicios sociales esenciales; igualmente, la implantaci\u00f3n de un plan estrat\u00e9gico, conjunto el cuerpo policiaco municipal, para proteger a las personas y a la propiedad, mantener y conservar el orden p\u00fablico y, dentro de la esfera de sus atribuciones, compeler obediencia a las leyes y ordenanzas municipales, y reglamentos que conforme a estas se promulguen.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -270,15 +270,65 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:45:13Z"
       }
+    },
+    {
+      "description": "Firmado por el Presidente del Senado",
+      "date": "2026-10-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Solicitar consentimiento para devoluci\u00f3n de medida al Gobernador",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Se da consentimiento para devoluci\u00f3n de la medida al Gobernador",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
+    },
+    {
+      "description": "Devuelto por Fortaleza",
+      "date": "2026-11-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],
@@ -411,7 +461,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:45:13Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-10-01T11:48:38.666210Z"
   }
 }

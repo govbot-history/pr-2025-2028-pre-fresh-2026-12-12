@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1055",
   "title": "Para a\u00f1adir el inciso (gg) al Art\u00edculo 6 de la Ley N\u00fam. 5 de 23 de abril de 1973, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Asuntos del Consumidor\u201d, a los fines de ordenar al secretario del DACO crear la Unidad para la Detecci\u00f3n de Esquemas Fraudulentos contra los Consumidores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -190,11 +190,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

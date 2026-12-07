@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0659",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 24 y reenumerar los Art\u00edculos del 24 al 36 como 25 al 37 de la Ley N\u00fam. 163-2024, conocida como la \u201cLey para la Proteccio\u0301n, Seguridad, Integracio\u0301n, Bienestar y Desarrollo Integral de las Personas con los Trastornos del Espectro Autista\u201d, a los fines de garantizar que cuando un menor de edad con Trastorno del Espectro Autista (TEA) sea admitido como paciente en un hospital, se permita a ambos padres o tutores pernoctar para acompa\u00f1ar simult\u00e1neamente al menor; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

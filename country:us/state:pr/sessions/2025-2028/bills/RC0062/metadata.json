@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0062",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una abarcadora investigaci\u00f3n sobre la deserci\u00f3n escolar, sus causas, impacto y estrategias de prevenci\u00f3n en las Escuelas P\u00fablicas del Distrito Representativo N\u00famero 35 que comprende los municipios de Las Piedras, Humacao y Naguabo, tomando en consideraci\u00f3n los factores socioecon\u00f3micos, la falta de acceso a servicios especializados y las barreras educativas que enfrentan los estudiantes, particularmente aquellos de educaci\u00f3n especial.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

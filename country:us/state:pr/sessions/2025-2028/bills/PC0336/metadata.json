@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0336",
   "title": "Para enmendar el Art\u00edculo 4, inciso G subinciso (c) de la Ley 203 del 14 de diciembre de 2007, seg\u00fan enmendada, conocida como \u201cNueva Carta de Derechos del Veterano Puertorrique\u00f1o del Siglo XXI\u201d, para que no se considere como ingreso para fines de determinaci\u00f3n de elegibilidad de beneficios de asistencia p\u00fablica, la pensi\u00f3n, ni ning\u00fan beneficio de asistencia a familiares cuidadores del Departamento de Asuntos de Veteranos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

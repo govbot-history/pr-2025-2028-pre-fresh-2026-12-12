@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0383",
   "title": "Para enmendar el inciso (i) del Art\u00edculo 5 de la Ley N\u00fam. 206-2004, seg\u00fan enmendada, conocida como \u201cLey para crear el Instituto de Capacitaci\u00f3n y Desarrollo del Pensamiento Jur\u00eddico del Departamento de Justicia\u201d, con el fin de implementar la coordinaci\u00f3n entre la Academia de Fiscales, el Negociado de la Polic\u00eda de Puerto Rico y el Instituto de Ciencias Forenses enfocada en el adiestramiento y manejo de escenas del crimen, cr\u00edmenes violentos, masacres, asesinatos por acecho, intrafamiliares, contra adultos mayores, que involucren menores de edad, as\u00ed como aquellos productos de la incesante espiral de violencia dom\u00e9stica; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -306,11 +306,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

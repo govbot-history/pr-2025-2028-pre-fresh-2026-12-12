@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0132",
   "title": "Para enmendar el Art\u00edculo 48.030 de la Ley 194-2011, conocida como \"C\u00f3digo de Seguros de Salud de Puerto Rico\u201d, para establecer los l\u00edmites que un proveedor podr\u00e1 cobrar en tarifas comerciales razonables cuando la tarifa de la aseguradora con cobertura individual o familiar (pago directo) no incluya todos los costos del servicio; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -76,11 +76,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0286",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a confeccionar y expedir una tablilla conmemorativa alusiva a los cien (100) a\u00f1os de la fundaci\u00f3n de la Sociedad Pro Hospital del Ni\u00f1o, Inc., (Hospital del Ni\u00f1o) para el a\u00f1o 2026 en adelante; requerirle al Secretario de Hacienda que, en coordinaci\u00f3n con el Secretario de Transportaci\u00f3n y Obras P\u00fablicas establezca un procedimiento sobre los requisitos para el pago de la tablilla y donativos; requerirle al Departamento de Transportaci\u00f3n y Obras P\u00fablicas que el dise\u00f1o del arte sea en coordinaci\u00f3n con la Sociedad del Hospital del Ni\u00f1o y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     },
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

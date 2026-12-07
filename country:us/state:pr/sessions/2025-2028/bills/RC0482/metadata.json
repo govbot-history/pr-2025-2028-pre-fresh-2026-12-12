@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0482",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este de la C\u00e1mara de Representantes de Puerto Rico realizar una exhaustiva investigaci\u00f3n sobre la alegada intenci\u00f3n del Municipio de San Lorenzo de vender las instalaciones del Estadio Manuel G\u00f3mez \u201cLa Norsa\u201d, ubicado en dicha municipalidad; los posibles impactos de dicha transacci\u00f3n en la zonificaci\u00f3n; su impacto en las arcas municipales; as\u00ed como auscultar el sentir ciudadano sobre dicha transacci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

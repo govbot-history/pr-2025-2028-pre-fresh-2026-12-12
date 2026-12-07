@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0117",
   "title": "Para ordenar al Departamento de la Vivienda, a presentar en el Tribunal General de Justicia de Puerto Rico un recurso de expropiaci\u00f3n forzosa de los terrenos donde enclavan las viviendas de los residentes de la Comunidad Lajes, localizadas en el Callej\u00f3n Lajes, en el Municipio Aut\u00f3nomo de Ponce, o a gestionar su adquisici\u00f3n por medio del Programa de Autorizaci\u00f3n de Titulos o por el valor justo de mercado o por el procedimiento legal correspondiente, seg\u00fan sea el caso, y una vez adquirida la titularidad, segregarlos y cederlos; otorg\u00e1ndole t\u00edtulos de propiedad a los vecinos de la antes mencionada comunidad; disponi\u00e9ndose que estas personas estar\u00e1n exentos del cumplimiento del requisito de ingresos establecido en la Ley N\u00fam. 132 de 1 de julio de 1975, seg\u00fan enmendada.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  A. Fourquet Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
       "organization_id": null
     }
   ],

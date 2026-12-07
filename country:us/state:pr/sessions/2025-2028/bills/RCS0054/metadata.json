@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar a la Puerto Rico Innovation and Technology Service (PRITS), establecer un registro\np\u00fablico de organizaciones sin fines de lucro incorporadas en Puerto Rico; delegar el establecimiento\nde herramientas para la organizaci\u00f3n y b\u00fasqueda de datos, incluyendo el uso de la inteligencia\nartificial, a los fines de facilitar la identificaci\u00f3n de iniciativas a favor de distintas causas sociales,\nas\u00ed como para el conocimiento y beneficio general de la ciudadan\u00eda; y para otros fines\nrelacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

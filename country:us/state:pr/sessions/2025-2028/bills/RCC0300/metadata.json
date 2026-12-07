@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0300",
   "title": "Para ordenar al Departamento de Agricultura y a la Autoridad de Tierras identificar y transferir al Departamento de la Vivienda, por el precio nominal de un d\u00f3lar ($1.00), los remanentes de los terrenos que componen el Proyecto \"Finca Banco A\" en el Barrio Tosas del municipio de Florida; ordenar la liberaci\u00f3n de las restricciones y condiciones de uso agr\u00edcola impuestas bajo el T\u00edtulo VI de la Ley de Tierras sobre las parcelas ya otorgadas; y facultar al Departamento de la Vivienda para segregar, regularizar y otorgar t\u00edtulos de propiedad definitivos a los residentes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -262,11 +262,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

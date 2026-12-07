@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0433",
   "title": "Para a\u00f1adir un inciso (g) al Art\u00edculo 3 de la Ley 454-2000, seg\u00fan enmendada, conocida como \u201cLey de Flexibilidad Administrativa y Reglamentaria para el Peque\u00f1o Negocio\u201d, a los fines de disponer que los reglamentos de suministro de servicios esenciales que contengan una fianza de pago o dep\u00f3sito permitir\u00e1n el pago prorrateado del monto requerido; disponi\u00e9ndose, sin embargo, que la entidad gubernamental correspondiente podr\u00e1 imponer un cargo equivalente al cinco (5%) por ciento del total requerido de fianza, cuando se otorgue el pago diferido de la misma.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0301",
   "title": "Para establecer la \"Ley de Alivio en el Pago del Dep\u00f3sito para las Acometidas de la Autoridad de \nAcueductos y Alcantarillados\"; emnendar la Secci\u00f3n 4 de la Ley Num. 40 de 1 de mayo de 1945, segun \nenmendada, mejor conocida como la \"Ley de Acueductos y Alcantarillados de Puerto Rico\"; a los \nfines de que todo nuevo cliente residencial de la Autoridad de Acueductos y Alcantarillados pueda \ntener la opci\u00f3n de prorratear el pago de las solicitudes de acometida, requerido para comenzar a \nrecibir los servicios de acueductos y alcantarillado sanitario ode ambos, sea por un termino que \nno excedera los seis (6) meses y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,19 +282,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     },
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

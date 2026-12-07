@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0091",
   "title": "Para enmendar el Plan de Reorganizaci\u00f3n 2-2011, de 21 de noviembre de 2011, conocido como \"Plan de Reorganizaci\u00f3n del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n de 2011\", a los fines de integrar un nuevo Cap\u00edtulo VI sobre \u201cServicios a Menores Bajo Custodia\u201d de manera tal que se distinga y detalle la prestaci\u00f3n de servicios particulares que debe recibir todo menor bajo custodia; para expresar la pol\u00edtica p\u00fablica del Estado en torno a esta poblaci\u00f3n; para reconocer la figura del  Director del Negociado de Instituciones Juveniles; para reenumerar el actual Cap\u00edtulo VI y subsiguientes; enmendar el Art\u00edculo 31 de la Ley N\u00fam. 88 de 9 de julio de 1986, seg\u00fan enmendada, mejor conocida como \u201cLey de Menores de Puerto Rico\u201d; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

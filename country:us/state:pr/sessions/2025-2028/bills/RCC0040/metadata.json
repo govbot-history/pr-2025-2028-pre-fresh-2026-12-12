@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0040",
   "title": "Para ordenar a la Autoridad de Carreteras y Transportaci\u00f3n (ACT), al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) y el Municipio de Morovis poner en vigor lo establecido en la Ley N\u00fam. 128-2019; a los fines de rotular el tramo de la Carretera PR-155 que discurre desde el kil\u00f3metro 46.6 hasta el kil\u00f3metro 47.1 con el nombre de Miguel \u00c1ngel Rios V\u00e9lez, mejor conocido como \u201cEl Singer\u201d.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -156,11 +156,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

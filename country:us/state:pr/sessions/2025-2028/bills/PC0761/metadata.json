@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0761",
   "title": "Para enmendar los Art\u00edculos 3, 4, 5; adicionar un nuevo Art\u00edculo 9 y redesignar los restantes Art\u00edculos 9 al 20, respectivamente, como Art\u00edculos 10 al 21; y enmendar los Art\u00edculos 10 y 16 de la Ley N\u00fam. 158 de 20 de diciembre de 2005, seg\u00fan enmendada, conocida como \u201cLey del Destino Tur\u00edstico Porta del Sol-Puerto Rico\u201d, a fin de reconocer y ampliar beneficios e incentivos contributivos a la industria del turismo en la regi\u00f3n o zona que comprende el Destino Tur\u00edstico Porta del Sol-Puerto Rico.\u201d",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

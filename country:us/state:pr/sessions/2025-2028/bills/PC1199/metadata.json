@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1199",
   "title": "Para enmendar el Art\u00edculo 3.2 de la Ley 54 de 15 de agosto de 1989, seg\u00fan enmendada, conocida como \u201cLey de Prevenci\u00f3n e Intervenci\u00f3n con la Violencia Dom\u00e9stica\u201d, a los fines de reconocer como una modalidad del maltrato agravado los da\u00f1os o lesiones provocadas a prop\u00f3sito, con conocimiento o temerariamente contra el nasciturus; imponer una pena de reclusi\u00f3n de quince (15) a\u00f1os por incurrir en esta modalidad delictiva; sancionar como delito grave conforme al delito de asesinato en primer grado de la Ley N\u00fam. 146 de 30 de julio de 2012, seg\u00fan enmendada y conocida como \u201cC\u00f3digo Penal de Puerto Rico\u201d de 2012, cuando los da\u00f1os o lesiones causadas a prop\u00f3sito, con conocimiento o temerariamente contra el nasciturus le cause la muerte; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

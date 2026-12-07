@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0833",
   "title": "Para crear la \u201cLey de Rotulaci\u00f3n Uniforme con la Fecha de Expiraci\u00f3n en Productos de Consumo\u201d, a los fines de garantizar la salud y seguridad del consumidor; establecer un formato claro para la fecha de expiraci\u00f3n de productos; definir conceptos; imponer penalidades por incumplimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

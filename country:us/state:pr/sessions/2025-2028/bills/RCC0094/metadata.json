@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0094",
   "title": "Para ordenar a la Autoridad de Carreteras y Transportaci\u00f3n de Puerto Rico, conforme a los estatutos de la Ley N\u00fam. 74 de 23 de junio de 1965, seg\u00fan enmendada, establecer e implantar los mecanismos necesarios para el funcionamiento eficiente de los sistemas de alumbrado el\u00e9ctrico en las calles y carreteras que posibilitan y viabilizan el tr\u00e1nsito de veh\u00edculos y peatones en el Municipio de San Sebasti\u00e1n; igualmente, desarrollar planes de mantenimiento y provisi\u00f3n de servicios para garantizar la existencia y ejecuci\u00f3n efectiva de la infraestructura que genere energ\u00eda para iluminaci\u00f3n precisa y adecuada en las v\u00edas de rodaje y caminos antes referidos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0557",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre los proyectos, evaluaciones y acciones ejecutadas, en curso o planificadas por la Autoridad de Acueductos y Alcantarillados, dirigidas a atender la problem\u00e1tica relacionada con el servicio de agua potable en diversas comunidades del Municipio de Dorado, incluyendo el Sector Santa Rosa del Barrio Maguayo, \u00e1reas del Barrio Espinosa y sectores de la comunidad Los Puertos; examinar las causas de la persistencia de interrupciones, baja presi\u00f3n e intermitencia que contin\u00faan afectando a los residentes; requerir informaci\u00f3n sobre el n\u00famero aproximado de salideros reportados y atendidos en dichas \u00e1reas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

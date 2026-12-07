@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0045",
   "title": "Para solicitarle al Congreso de los Estados Unidos la aprobaci\u00f3n de legislaci\u00f3n federal que establezca salvaguardas vinculantes sobre el desarrollo y uso de sistemas de inteligencia artificial, incluyendo evaluaciones independientes previas al lanzamiento de nuevos modelos, deberes de transparencia y notificaci\u00f3n de incidentes, 6 capacidad comprobada de suspensi\u00f3n o apagado, protecci\u00f3n efectiva a denunciantes de la industria, un r\u00e9gimen claro de responsabilidad civil y supervisi\u00f3n particular sobre agentes aut\u00f3nomos; as\u00ed como para exigir que Puerto Rico y los dem\u00e1s territorios sean incluidos expresamente en toda iniciativa congresional sobre la materia; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

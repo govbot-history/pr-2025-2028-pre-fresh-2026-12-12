@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0317",
   "title": "Para enmendar los incisos 9 y 10 del Art\u00edculo 7 de la Ley N\u00fam. 430-2000, seg\u00fan enmendada conocida como \"Ley de Navegaci\u00f3n y Seguridad Acu\u00e1tica de Puerto Rico\"; para establecer que las personas de dieciocho (18) a veinte (20) a\u00f1os de edad no podr\u00e1n operar una embarcaci\u00f3n o veh\u00edculo de navegaci\u00f3n cuando el contenido del alcohol en la sangre sea de dos cent\u00e9simas del uno por ciento (0.02%); aclarar que el ocho cent\u00e9simas del uno por ciento (0.08 % ) es aplicable a personas mayores de veinti\u00fan (21) a\u00f1os; prohibir que un empleado o funcionario p\u00fablico opere o haga funcionar una embarcaci6n o veh\u00edculo de navegaci\u00f3n, propiedad del Gobierno de Puerto Rico, con cualquier cantidad de alcohol en su sangre; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -336,11 +336,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0132",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, a realizar una investigaci\u00f3n exhaustiva sobre las condiciones, el funcionamiento actual, su capacidad de continuar en funcionamiento ante un evento atmosf\u00e9rico y la estimada vida \u00fatil del Embalse Lucchetti y el Embalse Loco, con el fin de auscultar alternativas a sus necesidades de reparaci\u00f3n si alguna e inversi\u00f3n para aumentar su funcionalidad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -192,11 +192,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

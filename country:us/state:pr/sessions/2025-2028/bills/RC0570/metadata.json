@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0570",
   "title": "Para ordenar a las comisiones de Desarrollo Econ\u00f3mico; y de Turismo de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la viabilidad econ\u00f3mica y t\u00e9cnica de un proyecto en el cual se desarrolle un estadio multiuso de gran escala con capacidad para al menos 40,000 personas, evaluar posibles impactos como: atractividad en turismo, viabilidad para eventos mundiales, posibles fuentes de financiamiento, retos t\u00e9cnico-econ\u00f3micos, identificaci\u00f3n de posible ubicaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

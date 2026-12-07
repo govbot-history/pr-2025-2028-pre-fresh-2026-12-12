@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar a la Comisi\u00f3n Conjunta sobre Mitigaci\u00f3n, Adaptaci\u00f3n y Resiliencia al Cambio\nClim\u00e1tico de la Asamblea Legislativa evaluar el Plan de Mitigaci\u00f3n, Adaptaci\u00f3n y Resiliencia al\nCambio Clim\u00e1tico sometido por el Comit\u00e9 de Expertos y Asesores sobre Cambio Clim\u00e1tico,\nconforme a la Ley 33-2019, seg\u00fan enmendada; ordenar la rendici\u00f3n de un informe a ambos\nCuerpos Legislativos, aprobando total o parcialmente dicho plan, en o antes del 30 de junio de\n2025; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

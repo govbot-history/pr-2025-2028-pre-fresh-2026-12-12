@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0220",
   "title": "Para enmendar el Art\u00edculo 5.19 de la Ley 255-2002, seg\u00fan enmendada, conocida como la \u201cLey de Sociedades Cooperativas de Ahorro y Cr\u00e9dito de 2002\u201d, con el prop\u00f3sito de aumentar el l\u00edmite de la edad requerida, para ser parte de los miembros del Comit\u00e9 de la Juventud, con el prop\u00f3sito de procurar y promover una mayor inclusi\u00f3n del sector juvenil en los Cuerpos Directivos de las Cooperativas de Ahorro y Cr\u00e9dito; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -280,11 +280,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

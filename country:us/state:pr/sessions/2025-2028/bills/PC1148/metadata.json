@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1148",
   "title": "Para establecer la \u201cLey para la Resiliencia de la Infraestructura El\u00e9ctrica y la Seguridad P\u00fablica mediante el Manejo Integrado de Vegetaci\u00f3n\u201d, a los fines de crear un marco normativo uniforme y t\u00e9cnicamente s\u00f3lido para la gesti\u00f3n de vegetaci\u00f3n en las servidumbres el\u00e9ctricas de Puerto Rico; establecer la m\u00e9trica de distancia de despeje como el est\u00e1ndar primario para la poda utilitaria; simplificar los procedimientos de permisos y notificaci\u00f3n; fortalecer las salvaguardas ambientales mediante un programa de reforestaci\u00f3n compensatoria; clarificar la jurisdicci\u00f3n y preempci\u00f3n del Estado en esta materia; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

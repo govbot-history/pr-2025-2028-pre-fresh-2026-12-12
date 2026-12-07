@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0090",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes realizar una investigaci\u00f3n sobre cualquier situaci\u00f3n, acci\u00f3n o propuesta que  incida adversamente en el desarrollo del deporte como eje fundamental de nuestra sociedad y su integraci\u00f3n en la educaci\u00f3n p\u00fablica, incluyendo el fortalecimiento de los programas de educaci\u00f3n f\u00edsica en las escuelas; as\u00ed como las condiciones materiales de las instalaciones para el ejercicio activo, pasivo incluyendo aquellas destinadas a la educaci\u00f3n f\u00edsica y la recreaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

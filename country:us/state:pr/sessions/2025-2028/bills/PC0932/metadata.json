@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0932",
   "title": "Para enmendar los Art\u00edculos 5(a) y 6(c) de la Ley Num. 106 de 28 de junio de 1965, seg\u00fan emendada, conocida como \"Ley de Pr\u00e9stamos Personales Peque\u00f1os\", a los fines de revisar el requisito de activos m\u00ednimos que se le requiere a todo concesionario que otorga prestamos de cuant\u00edas bajas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

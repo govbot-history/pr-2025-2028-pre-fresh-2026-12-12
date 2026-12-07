@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0567",
   "title": "Para enmendar los subincisos (35) y (63) del inciso (b) del Art\u00edculo 2.04 de la Ley N\u00fam. 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de garantizar la inclusi\u00f3n de la violencia entre parejas del mismo sexo y la violencia de g\u00e9nero en los programas de ense\u00f1anza dirigidos a promover la prevenci\u00f3n de la violencia dom\u00e9stica; establecer como requisito de graduaci\u00f3n para estudiantes de cuarto a\u00f1o del Sistema de Educaci\u00f3n P\u00fablica de Puerto Rico la aprobaci\u00f3n de un curso de prevenci\u00f3n de violencia dom\u00e9stica, incluyendo la modalidad de violencia entre parejas del mismo sexo y la violencia de g\u00e9nero; instruir al Secretario de Educaci\u00f3n, en conjunto con el Comisionado del Negociado de la Polic\u00eda de Puerto Rico, a rendir un informe anual sobre lo establecido en esta Ley.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -188,11 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1112",
   "title": "Para crear la \u201cLey para Regular la Profesi\u00f3n de los Emplazadores en Puerto Rico\u201d, a los fines de establecer un marco uniforme de requisitos, deberes, responsabilidades y est\u00e1ndares \u00e9ticos para el ejercicio de la funci\u00f3n emplazadora; disponer un sistema de licenciamiento, educaci\u00f3n y fiscalizaci\u00f3n; crear un Registro de Emplazadores Autorizados; establecer un procedimiento disciplinario y penalidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

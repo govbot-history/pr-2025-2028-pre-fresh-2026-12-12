@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0283",
   "title": "Para ordenar a las comisiones de la Regi\u00f3n Norte; y de la Regi\u00f3n Metro de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre  aquellas medidas adoptadas por las agencias, corporaciones p\u00fablicas, instrumentalidades y municipios dentro de la extensi\u00f3n territorial del Distrito Representativo N\u00famero 10, como parte de los preparativos para enfrentar la temporada de huracanes que comienza el 1 de junio de 2025 y culmina el 30 de noviembre de 2025; identificar la necesidad de llevar a cabo mantenimiento preventivo, reparaciones o mejoras en aquella infraestructura que sirva como refugios de emergencia; evaluar las condiciones de los sistemas de alcantarillado; evaluar las condiciones de los ca\u00f1os, canales, r\u00edos y lagos de retenci\u00f3n que discurren por dicha jurisdicci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -182,11 +182,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

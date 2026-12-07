@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0601",
   "title": "Para ordenar al Departamento de la Familia del Gobierno de Puerto Rico que certifique e informe a la C\u00e1mara de Representantes la existencia, base legal, requisitos, procedimientos, t\u00e9rminos y salvaguardas aplicables a cualquier mecanismo vigente de entrega o colocaci\u00f3n voluntaria de menores en cuidado sustituto, incluida la \u201cAutorizaci\u00f3n Voluntaria para Ubicaci\u00f3n de un Menor en Cuidado Sustituto\u201d reconocida en la Ley N\u00fam. 57-2023; disponer la evaluaci\u00f3n de viabilidad para que la tramitaci\u00f3n administrativa inicial y/o la formalizaci\u00f3n del acuerdo correspondiente se complete en un t\u00e9rmino no mayor de cuarenta y ocho (48) horas, sin menoscabo de la seguridad del menor y del debido proceso; y, de no existir reglamentaci\u00f3n, protocolo formal o procedimiento operativo vigente que permita la implementaci\u00f3n uniforme de dicho mecanismo, ordenar el dise\u00f1o y sometimiento de una propuesta formal de programa administrativo, con salvaguardas y coordinaci\u00f3n interagencial, para consideraci\u00f3n legislativa y fiscalizadora",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

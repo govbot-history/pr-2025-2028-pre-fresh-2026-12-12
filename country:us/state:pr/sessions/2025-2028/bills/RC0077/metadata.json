@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0077",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Sur; y de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre las constantes interrupciones del servicio el\u00e9ctrico, causas,  consecuencias e impacto en la calidad de vida, viviendas y desarrollo de los residentes del Distrito 21, que comprende los municipios de Gu\u00e1nica, Lajas, Las Mar\u00edas, Maricao, Sabana Grande y Yauco, con el fin de auscultar alternativas de mitigaci\u00f3n y soluciones a corto plazo para esta recurrente problem\u00e1tica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -244,11 +244,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

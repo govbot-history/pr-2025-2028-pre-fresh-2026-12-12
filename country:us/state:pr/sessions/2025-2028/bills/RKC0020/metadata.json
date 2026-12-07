@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0020",
   "title": "Para que la Asamblea Legislativa de Puerto Rico exprese su m\u00e1s sincera felicitaci\u00f3n al Ej\u00e9rcito de los Estados Unidos, por motivo de la celebraci\u00f3n del 250 Aniversario de su creaci\u00f3n, a trav\u00e9s de los cuales han luchado con valent\u00eda, honor y gallard\u00eda, para defender la bandera, la libertad y la democracia de nuestra Naci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -252,11 +252,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

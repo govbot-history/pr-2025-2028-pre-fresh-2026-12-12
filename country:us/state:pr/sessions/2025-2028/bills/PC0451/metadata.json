@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0451",
   "title": "Para crear la \u201cLey de Rescate al Empresario Puertorrique\u00f1o\u201d a los fines de establecer un programa de reembolso salarial, beneficios y planes de pago de utilidades para las empresas que ante una merma en el volumen de ventas, ganancias o producci\u00f3n que deseen proteger la cantidad de empleados que tienen a tiempo completo y/o transicional los empleados de medio tiempo a tiempo completo; establecer los requisitos de elegibilidad para que una empresa pueda acogerse a los beneficios dispuestos bajo esta Ley; definir las facultades y responsabilidades de la Compa\u00f1\u00eda de Comercio y Exportaci\u00f3n de Puerto Rico en la administraci\u00f3n de esta Ley; derogar el Art\u00edculo 2.4 de la Ley N\u00fam. 120 de 31 de julio de 2014, seg\u00fan enmendada, conocida como la \u201cLey de Incentivos para la Generaci\u00f3n y Retenci\u00f3n de Empleos en PyMEs\u201d; asignar fondos para su implementaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

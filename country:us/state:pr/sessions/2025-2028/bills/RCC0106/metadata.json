@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0106",
   "title": "Para ordenar al Secretario del Departamento de Transportaci\u00f3n y Obras P\u00fablicas que imparta las \ninstrucciones al Centro de Servicios al Conductor, para que incluyan en la plataforma de CESCO \nDigital el registro o licencia de vel\u00faculo virtual; y ordenar al Superintendente de la Polic\u00eda de \nPuerto Rico que imparta instrucciones al Negociado de Patrullas de Carreteras o su entidad sucesora \ny a las dem\u00e1s divisiones de la Polic\u00eda para que sus agentes del orden p\u00fablico acepten como v\u00e1lida \nla evidencia de vigencia de la registraci\u00f3n o licencia de veh\u00edculo virtual, reflejada mediante el \nmarbete digital o los registros electr\u00f3nicos disponibles en la aplicaci\u00f3n de CESCO Digital.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

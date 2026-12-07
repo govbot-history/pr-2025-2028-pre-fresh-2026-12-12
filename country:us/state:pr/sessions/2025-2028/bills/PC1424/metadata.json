@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1424",
   "title": "Para enmendar el inciso (e) del Art\u00edculo 190 de la Ley 146-2012, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo Penal de Puerto Rico\u201d, a los fines de ampliar las circunstancias constitutivas de robo agravado cuando medie el uso de un arma en la comisi\u00f3n del delito; disponer que constituir\u00e1 igualmente robo agravado la utilizaci\u00f3n de un objeto que, por su apariencia o por la manera en que sea utilizado, razonablemente haga creer a la v\u00edctima que se trata de un arma; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

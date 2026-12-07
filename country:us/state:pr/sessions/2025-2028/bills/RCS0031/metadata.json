@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar a la Administraci\u00f3n de Servicios de Salud (ASES) la creaci\u00f3n de un Comit\u00e9 de\nEstudio sobre las tarifas de pago a m\u00e9dicos bajo Medicaid en Puerto Rico, a los fines de evaluar la\ndisparidad existente en comparaci\u00f3n con las tarifas federales, analizar su impacto en la retenci\u00f3n de\nprofesionales de la salud y la calidad de los servicios m\u00e9dicos, y presentar recomendaciones para\ngarantizar pagos equitativos a los proveedores de salud en la Isla.; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

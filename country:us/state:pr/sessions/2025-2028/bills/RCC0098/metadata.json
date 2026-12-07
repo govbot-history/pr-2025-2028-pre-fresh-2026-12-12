@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0098",
   "title": "Para ordenar a la Autoridad de Edificios P\u00fablicos transferir a la entidad sin fines de lucro Juventud con una Misi\u00f3n, Puerto Rico (JUCUM Urbano Puerto Rico), por el precio nominal de un d\u00f3lar ($1.00) o mediante el negocio jur\u00eddico que recomiende el Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por virtud de la Ley N\u00fam. 26-2017, seg\u00fan enmendada, conocida como \u201cLey de Cumplimiento con el Plan Fiscal\u201d, el terreno y la estructura que comprende la antigua escuela Intermedia Mart\u00edn Gonz\u00e1lez, sita en la Urbanizaci\u00f3n Metr\u00f3polis del Municipio de Carolina, registrada con el Identificador de Propiedad (ID) 2742 en la Autoridad de Edificios P\u00fablicos y con el N\u00famero de Identificador 65357 en el Departamento de Educaci\u00f3n, con el fin de que se utilice para la capacitaci\u00f3n, entrenamiento y movilizaci\u00f3n de personas, especialmente ni\u00f1os, adolescentes, j\u00f3venes y familias, hacia el trabajo social y voluntario, y la pr\u00e1ctica del deporte, el arte, actividades educativas, de misericordia, y de fe.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -218,11 +218,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

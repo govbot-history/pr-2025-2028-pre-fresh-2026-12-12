@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento del Trabajo y Recursos Humanos a establecer y mantener\nen su portal oficial de Internet una secci\u00f3n dirigida a los j\u00f3venes trabajadores de\nPuerto Rico, accesible mediante un enlace visible desde la p\u00e1gina principal; disponer\nque dicha secci\u00f3n centralice informaci\u00f3n relacionada con derechos laborales,\nempleo de menores, oportunidades de empleo, internados, programas de\nadiestramiento y capacitaci\u00f3n, seguridad ocupacional y programas estatales y\nfederales dirigidos a la juventud; autorizar al Departamento a coordinar con otras\nagencias, municipios, instituciones educativas y entidades p\u00fablicas o privadas para\nel cumplimiento de esta Resoluci\u00f3n Conjunta; disponer que su implantaci\u00f3n se\nrealice, en la medida posible, utilizando los recursos, personal e infraestructura\ntecnol\u00f3gica existentes; establecer un t\u00e9rmino para la creaci\u00f3n de dicha secci\u00f3n;\nrequerir la presentaci\u00f3n de un informe de cumplimiento a la Asamblea Legislativa;\ny para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel   Toledo L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0016",
   "title": "Para ordenar a la Administraci\u00f3n de Servicios de Salud Mental y Contra la Adicci\u00f3n, la Comisi\u00f3n para la Prevenci\u00f3n del Suicidio del Departamento de Salud, al Departamento de la Familia, la Oficina del Procurador de las Personas de Edad Avanzada y a la Corporaci\u00f3n de Puerto Rico para la Difusi\u00f3n P\u00fablica, que realicen en conjunto un ciclo de orientaciones sobre las se\u00f1ales de un comportamiento suicida en adultos mayores y los mecanismos de ayuda para prevenirlo.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

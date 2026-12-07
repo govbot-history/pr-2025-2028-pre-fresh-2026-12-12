@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0787",
   "title": "Para ordenar a la Comisi\u00f3n de lo Jur\u00eddico de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la adquisici\u00f3n, instalaci\u00f3n, administraci\u00f3n y utilizaci\u00f3n por parte de las agencias, instrumentalidades, corporaciones p\u00fablicas y municipios del Gobierno de Puerto Rico de c\u00e1maras y sistemas de vigilancia que utilicen tecnolog\u00edas de reconocimiento facial, reconocimiento biom\u00e9trico, lectura o reconocimiento automatizado de tablillas de veh\u00edculos de motor, inteligencia artificial o cualquier otra tecnolog\u00eda capaz de identificar, clasificar, localizar, rastrear o crear perfiles de personas o veh\u00edculos; investigar la recopilaci\u00f3n, almacenamiento, an\u00e1lisis, b\u00fasqueda, acceso, transferencia e intercambio de los datos obtenidos mediante dichos sistemas; determinar las entidades p\u00fablicas y privadas, estatales, municipales o federales que tienen acceso a estos datos; examinar la utilizaci\u00f3n de estas tecnolog\u00edas; evaluar las salvaguardas existentes para proteger los derechos a la intimidad, dignidad y libertades de la ciudadan\u00eda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

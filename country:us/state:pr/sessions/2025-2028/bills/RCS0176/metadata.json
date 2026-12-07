@@ -4,7 +4,7 @@
   "title": "Para reasignar al Municipio de Aguas Buenas, la cantidad de cien mil (100,000) d\u00f3lares, provenientes del Inciso e, Apartado 3 de la Resoluci\u00f3n Conjunta N\u00fam. 59-2014; para ser utilizados seg\u00fan se desglosa en la Secci\u00f3n 1 de esta Resoluci\u00f3n Conjunta; para autorizar el pareo de los fondos reasignados; y para otros fines.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -276,11 +276,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Juan O. Morales Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Juan O. Morales Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

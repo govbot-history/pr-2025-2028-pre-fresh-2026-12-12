@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0183",
   "title": "Para ordenar a LUMA Energy LLC, a la Autoridad de Acueductos y Alcantarillados de Puerto Rico y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a iniciar, con car\u00e1cter prioritario, todas las gestiones administrativas necesarias dirigidas a realizar las mejoras permanentes que permitan a los residentes del sector Villa Calma, en el municipio de Toa Baja, contar con conexi\u00f3n legal a los servicios de energ\u00eda el\u00e9ctrica y acueductos y alcantarillados, y con la infraestructura vial adecuada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

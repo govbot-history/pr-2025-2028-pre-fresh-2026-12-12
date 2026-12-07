@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0831",
   "title": "Para crear la \u201cLey para Establecer una Tasa de IVU de 7% en Toda Compraventa de Veh\u00edculos en Puerto Rico\u201d; enmendar la Secci\u00f3n 3020.08 de la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d, para modificar el cobro de arbitrios sobre veh\u00edculos exportados de afuera o fabricados en Puerto Rico; enmendar el Art\u00edculo 2.41 de la Ley 22-2000, seg\u00fan enmendada, conocida como \u201dLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, para el cobro de 7% de impuesto sobre ventas y uso en el proceso de traspaso tras la compraventa de un veh\u00edculo usado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

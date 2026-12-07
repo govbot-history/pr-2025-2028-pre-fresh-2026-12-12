@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0565",
   "title": "Para ordenar a las comisiones de Turismo; y de la Regi\u00f3n Este de la C\u00e1mara de Representantes de Puerto Rico, realizar un estudio sobre la viabilidad de establecer un acuerdo colaborativo de mercadeo internacional con Espa\u00f1a y la Rep\u00fablica Dominicana para la promoci\u00f3n de la oferta gastron\u00f3mica y cultural de los municipios de Lo\u00edza, Can\u00f3vanas y R\u00edo Grande; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

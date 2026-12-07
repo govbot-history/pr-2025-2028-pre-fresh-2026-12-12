@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0142",
   "title": "Para decretar una amnist\u00eda general de ciento ochenta (180) d\u00edas a partir de la vigencia de esta Resoluci\u00f3n Conjunta, para que cualquier persona que ejerza la profesi\u00f3n de barbero o estilista en barber\u00eda en Puerto Rico, que no haya obtenido una licencia para ejercer como tales y colegiaci\u00f3n compulsoria seg\u00fan lo establecido mediante la Ley N\u00fam. 146 de 27 de junio de 1968, seg\u00fan enmendada, conocida como \u201cLey de la Junta Examinadora de Barberos y Estilistas en Barber\u00eda\u201d, y que cumpla con los requisitos aqu\u00ed dispuestos, pueda colegiarse y obtener su licencia al costo correspondiente ante el Departamento de Estado de Puerto Rico, sin penalidad alguna por el tiempo que ejercieron la profesi\u00f3n sin colegiaci\u00f3n y licencia requerida por ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

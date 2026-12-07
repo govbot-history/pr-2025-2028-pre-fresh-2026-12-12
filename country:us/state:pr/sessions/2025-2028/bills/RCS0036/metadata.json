@@ -4,7 +4,7 @@
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Propiedades Inmuebles, creado por la Ley N\u00fam. 26-2017, seg\u00fan enmendada, evaluar conforme a las disposiciones de Ley y el reglamento la viabilidad de transferir al Gobierno Municipal de Rinc\u00f3n, la titularidad de los terrenos y estructuras del Antiguo plantel escolar Juan Ruiz Pedroza, que ubica en la Calle Sol, Barrio Pueblo del Municipio de Rinc\u00f3n; perteneciente al Departamento de Trasportaci\u00f3n y Obras P\u00fablicas de Puerto Rico; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -284,11 +284,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jeison  Rosa Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0568",
   "title": "Para crear la \u201cLey del Calendario Deportivo \u00danico y Regulaci\u00f3n de Eventos Deportivos de Puerto Rico\u201d; establecer las facultades y deberes del Departamento de Recreaci\u00f3n y Deportes respecto al Calendario Deportivo \u00danico; disponer sobre las obligaciones de las organizaciones deportivas para la celebraci\u00f3n de eventos deportivos en Puerto Rico; establecer requisitos adicionales de cumplimiento para la celebraci\u00f3n de eventos deportivos con fines de recaudaci\u00f3n mediante donativo; entre otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -324,11 +324,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

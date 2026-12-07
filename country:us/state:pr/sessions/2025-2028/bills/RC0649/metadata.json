@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0649",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n dirigida a identificar las condiciones de infraestructura, problemas de plomo, r\u00f3tulos y accesibilidad para personas con impedimentos, necesidades de servicios para personas con diversidad funcional y otros retos que enfrentan los residenciales p\u00fablicos ubicados en el Distrito Representativo N\u00fam. 14 de Arecibo y Hatillo; identificar acciones correctivas y coordinar esfuerzos interagenciales para atender dichas necesidades con agilidad.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

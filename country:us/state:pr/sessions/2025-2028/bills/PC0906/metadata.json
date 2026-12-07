@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0906",
   "title": "Para crear la \u201cLey Especial de Derechos de los Trabajadores de la Econom\u00eda Gig de Puerto Rico\u201d, a fin de establecer un marco legal que garantice los derechos de los trabajadores que desarrollan su actividad laboral con dependencia econ\u00f3mica casi exclusiva del empresario que los contrata para que, a trav\u00e9s de plataformas digitales, presten servicios a clientes que los soliciten; definir t\u00e9rminos; imponer penalidades; y disponer reglamentaci\u00f3n",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -118,11 +118,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0313",
   "title": "Para enmendar los Art\u00edculos 2, 3 y 9 de la Ley 427-2000, seg\u00fan enmendada, conocida como la \u201cLey para Reglamentar el Per\u00edodo de Lactancia o de Extracci\u00f3n de Leche Materna\u201d a los fines de incluir nuevas definiciones, especificar c\u00f3mo debe computarse la penalidad impuesta, para establecer la facultad de toda madre lactante trabajadora para hacer una reclamaci\u00f3n por da\u00f1os; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -84,11 +84,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

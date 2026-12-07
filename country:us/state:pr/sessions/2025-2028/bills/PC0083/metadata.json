@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0083",
   "title": "Para establecer los criterios que todo jefe de departamento, agencia, corporaci\u00f3n p\u00fablica, oficina, rama, instrumentalidad o dependencia del Gobierno del Estado Libre Asociado de Puerto Rico, deber\u00e1 cumplir para pautar anuncios, avisos o edictos en los medios de comunicaci\u00f3n impresos del Pa\u00eds e imponer penalidades por incumplimiento.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

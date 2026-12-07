@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0242",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n abarcadora sobre el procedimiento y la tecnolog\u00eda utilizada por el Gobierno de Puerto Rico para llevar a cabo la inspecci\u00f3n de contenedores o furgones en la Isla; evaluar su efectividad, identificar los mecanismos empleados, su cobertura en las zonas portuarias, y las tecnolog\u00edas disponibles, incluyendo aquellas implementadas en los Estados Unidos e internacionalmente; as\u00ed como, recomendar las medidas administrativas y legislativas necesarias para optimizar este proceso clave en la seguridad y la econom\u00eda de la Isla; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

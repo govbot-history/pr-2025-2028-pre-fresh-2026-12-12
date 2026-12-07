@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0397",
   "title": "Para ordenar a la Comisi\u00f3n Regi\u00f3n Norte de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva dirigida a evaluar la magnitud de los da\u00f1os estructurales que presenta el puente ubicado en la Calle II Principado de la Urbanizaci\u00f3n Covadonga, en el Municipio de Toa Baja, y los efectos del deslizamiento de terreno adyacente a la quebrada sobre cuyo cauce est\u00e1 construido el puente; requerir al Departamento de Recursos Naturales y Ambientales (DRNA) y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) evaluar la condici\u00f3n actual del puente y del terreno afectado, a fin de confirmar el riesgo a la seguridad de los residentes del sector e informar si estas agencias reclamaron los da\u00f1os observados en el \u00e1rea afectada a la Agencia Federal para el Manejo de Emergencias (FEMA) tras el paso de los huracanes Irma y Mar\u00eda, as\u00ed como si tienen programadas medidas correctivas que permitan garantizar la seguridad de los residentes y la estabilidad de la infraestructura; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -150,11 +150,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

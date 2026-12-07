@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1278",
   "title": "Para enmendar el Art\u00edculo 2.3 y el Art\u00edculo 9.3 de la Ley N\u00fam. 58-2020, seg\u00fan enmendada y conocida como \u201cC\u00f3digo Electoral de Puerto Rico de 2020\u201d, a los fines de excluir del privilegio de emitir el derecho al voto adelantado y ausente ha aquellos confinados sentenciados por uno o varios delitos graves contra la persona, la propiedad, delitos sexuales y/o de orden p\u00fablico o econ\u00f3micos cuya sentencia sea de diez (10) a\u00f1os o m\u00e1s; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -84,19 +84,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0359",
   "title": "Para ordenar al Zar de Energ\u00eda de Puerto Rico y al Director Ejecutivo de la Autoridad para las Alianzas P\u00fablico-Privadas identificar, evaluar y ejecutar todas las alternativas viables para evitar el cierre de la oficina de servicio al cliente de LUMA Energy ubicada en el Municipio de Aibonito; garantizar la continuidad y accesibilidad de los servicios presenciales a los residentes del Distrito Representativo 27 y de los municipios de la regi\u00f3n central de Puerto Rico; requerir la presentaci\u00f3n de un informe sobre las gestiones realizadas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

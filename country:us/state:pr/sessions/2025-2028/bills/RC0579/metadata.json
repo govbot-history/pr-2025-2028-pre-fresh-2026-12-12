@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0579",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a la implementaci\u00f3n, educaci\u00f3n de los funcionarios, orientaci\u00f3n a la ciudadan\u00eda y el alcance en Puerto Rico de las nuevas gu\u00edas nutricionales publicadas por el Departamento de Salud y el Departamento de Agricultura de los Estados Unidos y todo lo relacionado con el consumo de alimentos y la nutrici\u00f3n de los puertorrique\u00f1os; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

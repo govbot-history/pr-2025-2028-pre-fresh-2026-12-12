@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0737",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el manejo, desperdicio y disposici\u00f3n de alimentos en los comedores escolares del Departamento de Educaci\u00f3n de Puerto Rico; evaluar la magnitud de los residuos de comida generados, sus causas, el impacto fiscal y ambiental de dicha problem\u00e1tica, y presentar recomendaciones para maximizar el aprovechamiento de los alimentos adquiridos con fondos p\u00fablicos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -148,25 +148,15 @@
       "_processing": {
         "log_file_created": "2026-08-27T16:39:15Z"
       }
-    },
-    {
-      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #1",
-      "date": "2026-10-02T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-30T11:38:38Z"
-      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

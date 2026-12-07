@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0140",
   "title": "Para derogar la Ley N\u00fam. 312 de 13 de mayo de 1949, seg\u00fan enmendada, mediante la cual se autoriz\u00f3 a la otrora figura del Inspector de Cooperativas a que examinara e investigara las cuentas, libros, acuerdos, transacciones, propiedades, contratos, fondos, inversiones y cualesquiera otras materias y actividades relacionadas con la situaci\u00f3n econ\u00f3mica y funcionamiento de las cooperativas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0343",
   "title": "Para a\u00f1adir un nuevo inciso (c) a la Regla 44.3 de las de Procedimiento Civil, a los fines de establecer que, en los casos sobre despido injustificado, al amparo de la Ley N\u00fam. 80 del 30 de mayo de 1976, seg\u00fan enmendada, cuando se dicte sentencia a favor del obrero y que el patrono venga obligado a pagar la mesada, los intereses a ser devengados se impondr\u00e1n desde la fecha en que ocurri\u00f3 el despido; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -168,11 +168,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto   Rivera Ruiz de Porras - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto   Rivera Ruiz de Porras",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
       "organization_id": null
     }
   ],

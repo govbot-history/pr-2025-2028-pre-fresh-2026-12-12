@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0927",
   "title": "Para crear la \u201cLey para la Protecci\u00f3n de Datos e Informaci\u00f3n del Consumidor\u201d con el fin de que el consumidor deba prestar su consentimiento informado sobre la recolecci\u00f3n, uso y acceso de la informaci\u00f3n que \u00e9ste presta, en virtud de una solicitud por parte de cualquier Individuo Residente de Puerto Rico que establezca un negocio, entidad jur\u00eddica incorporada u organizada bajo las leyes de Puerto Rico o de cualquier jurisdicci\u00f3n de los Estados Unidos, o una corporaci\u00f3n extranjera que tenga una oficina u otro local fijo y que opere en Puerto Rico como parte de su extensi\u00f3n comercial, conforme a las leyes que permiten su extensi\u00f3n operacional; a\u00f1adir un nuevo inciso (13) al Art\u00edculo 7A de la Ley N\u00fam. 5 de 23 de abril de 1973, seg\u00fan enmendada, conocida como \"Ley Org\u00e1nica del Departamento de Asuntos del Consumidor\", y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

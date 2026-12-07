@@ -4,7 +4,7 @@
   "title": "\u201cPara expresar el respaldo de la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico al Congreso de Estados Unidos, en un voto a favor de H.R. 4405, la Epstein Files Transparency Act, as\u00ed como cualquier otra medida legislativa para que se hagan p\u00fablicos los \u201cEpstein Files\u201d, en donde se recopila material que documenta una red de tr\u00e1fico sexual de menores y explotaci\u00f3n que involucr\u00f3 a numerosas personas influyentes por Jeffrey Epstein.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

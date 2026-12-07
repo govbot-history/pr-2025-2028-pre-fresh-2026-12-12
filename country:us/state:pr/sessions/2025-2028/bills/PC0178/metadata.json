@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0178",
   "title": "Para crear la causa de acci\u00f3n denominada persecuci\u00f3n maliciosa, a los fines de establecer que una persona que sufra da\u00f1os como consecuencia de la presentaci\u00f3n maliciosa y sin causa de acci\u00f3n probable de un proceso, sea civil, administrativo o criminal, tenga un remedio legal para resarcir los da\u00f1os sufridos; y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

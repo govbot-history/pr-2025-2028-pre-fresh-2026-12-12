@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1222",
   "title": "Para establecer, con car\u00e1cter transitorio y por un t\u00e9rmino improrrogable de cinco (5) a\u00f1os, un procedimiento especial de segregaci\u00f3n de terrenos a favor de aquellos titulares que acrediten poseer evidencia fehaciente de titularidad con fecha anterior al 21 de agosto de 1999, respecto de fincas ubicadas total o parcialmente dentro de la delimitaci\u00f3n de la zona c\u00e1rsica establecida al amparo de la Ley N\u00fam. 292 de 21 de agosto de 1999, seg\u00fan enmendada, conocida como \"Ley para la Protecci\u00f3n y Conservaci\u00f3n de la Fisiograf\u00eda C\u00e1rsica de Puerto Rico\"; fijar los requisitos probatorios, el procedimiento administrativo conjunto ante el Departamento de Recursos Naturales y Ambientales, la Junta de Planificaci\u00f3n y la Oficina de Gerencia de Permisos; ordenar la constituci\u00f3n de servidumbres de conservaci\u00f3n obligatorias; disponer sobre la inscripci\u00f3n registral conforme a la Ley N\u00fam. 210-2015; fijar prohibiciones absolutas, penalidades y salvaguardas constitucionales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0650",
   "title": "Para establecer la \u201cLey de Derechos de las Madres y Padres de Crianza\u201d; disponer los derechos de las personas que se han desempe\u00f1ado como madres o padres de crianza, a fin de brindarles protecci\u00f3n; fijar el procedimiento para conceder y/o revocar el derecho a un padre o madre de crianza; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

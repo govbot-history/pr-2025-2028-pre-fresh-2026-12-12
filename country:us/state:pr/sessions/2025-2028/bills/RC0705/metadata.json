@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0705",
   "title": "Para ordenar a la Secretar\u00eda de la C\u00e1mara de Representantes de Puerto Rico, a tenor con las disposiciones de la Regla 16.2 sobre \u201cPetici\u00f3n de Informaci\u00f3n o Documentos\u201d, del Reglamento de la C\u00e1mara de Representantes de Puerto Rico, realizar una petici\u00f3n a la Universidad de Puerto Rico (UPR), a los fines de requerir informaci\u00f3n y documentos a la Junta de Gobierno de la UPR, a la Presidenta de la UPR, a los Rectores de cada unidad institucional, al Director de la Oficina de Auditor\u00eda Interna de la UPR, y al Director de la Oficina Central de Recursos Humanos de la UPR, sobre la composici\u00f3n, costo y cumplimiento normativo de la estructura de personal de confianza del sistema universitario, con el objetivo de evaluar su presupuesto, as\u00ed como el cumplimiento con las metas de transformaci\u00f3n administrativa y reducci\u00f3n de gastos en puestos de confianza y de apoyo administrativo redundante a tenor a Plan Fiscal Certificado por la JSAF; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

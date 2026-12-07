@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas y a la Autoridad de Carreteras y Transportaci\u00f3n del Gobierno de Puerto Rico a ejecutar, de manera prioritaria, las obras de repavimentaci\u00f3n de la carretera PR \u2013 144, en el tramo que discurre por el barrio Coabey del municipio de Jayuya.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -128,11 +128,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jamie  Barlucea  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

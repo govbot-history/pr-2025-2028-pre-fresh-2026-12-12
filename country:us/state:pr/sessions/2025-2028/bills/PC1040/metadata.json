@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1040",
   "title": "Para crear la \u201cLey de Capacitaci\u00f3n de Servidores P\u00fablicos como guardavidas de Puerto Rico\u201d, con el fin de adiestrar a todo el personal gubernamental dispuesto a certificarse como guardavidas o rescatistas acu\u00e1ticos, establecer incentivos salariales, penalidades por incumplimiento con su responsabilidad adquirida, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -76,11 +76,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

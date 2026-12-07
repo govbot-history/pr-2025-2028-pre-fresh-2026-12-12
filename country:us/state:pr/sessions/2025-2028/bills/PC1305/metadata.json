@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1305",
   "title": "Para enmendar los incisos (a) y (e) del Art\u00edculo 5 de la Ley N\u00fam. 136 de 3 de junio 1976, seg\u00fan enmendada, conocida como \u201cLey para la Conservaci\u00f3n, Desarrollo y Uso de Recursos de Agua\u201d, a fin de establecer la obligaci\u00f3n del Departamento de Recursos Naturales y Ambientales, en coordinaci\u00f3n con la Autoridad de Acueductos y Alcantarillados, de crear un Plan Decenal de Dragado de los cuerpos de agua utilizados como suministro por la Autoridad para agua potable; ordenar la creaci\u00f3n de un programa interagencial que permita la recolecci\u00f3n de agua que cae de las zonas altas aleda\u00f1as al cuerpo, as\u00ed como el cultivo y mantenimiento de vegetaci\u00f3n nativa o adaptada que evite la erosi\u00f3n del suelo y la sedimentaci\u00f3n de los cuerpos de agua; y disponer que todo permiso otorgado para proyectos de construcci\u00f3n, p\u00fablicos o privados, en \u00e1reas cercanas a cuerpos de agua deber\u00e1 ser compatible con el dise\u00f1o de recolecci\u00f3n de agua de las cuencas hidrogr\u00e1ficas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar a la Oficina de Gerencia y Presupuesto del Gobierno de Puerto Rico y al\nDepartamento de Hacienda a asignar la cantidad de un mill\u00f3n ($1,000,000.00) de\nd\u00f3lares a cada uno de los setenta y ocho (78) municipios de Puerto Rico, para el A\u00f1o\nFiscal 2026-2027, provenientes del sobrante del Fondo General correspondiente al A\u00f1o\nFiscal 2025-2026, con el prop\u00f3sito de apoyar la preparaci\u00f3n y mitigaci\u00f3n de da\u00f1os ante\nel inicio de la temporada de huracanes; y para otros fines relacionados",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 A. Santiago Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 A. Santiago Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera\"}",
       "organization_id": null
     }
   ],

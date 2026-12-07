@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0143",
   "title": "Para emnendar los art\u00edculos 2.04, 11.03 y 11.04 de la Ley 85-2018, seg\u00fan enmendada, conocida como \n\"Ley de Reforma Educativa de Puerto Rico\", con el prop\u00f3sito de ampliar la gama de  personas y \ngrupos que podr\u00e1n prestar sus servicios al Departamento  de  Educaci\u00f3n,  para  ofrecer  a  los  \nestudiantes  charlas, adiesh\u00b7amientos o mentor\u00edas sobre la planificaci\u00f3n y el manejo de las \nfinanzas; y para oh\u00b7os fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -316,19 +316,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

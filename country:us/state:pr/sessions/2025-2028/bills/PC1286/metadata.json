@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1286",
   "title": "Para enmendar el inciso (e) del Art\u00edculo 6.007 de la Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, seg\u00fan enmendado a su vez por la Ley 82-2026, a los fines de aclarar que la imposici\u00f3n del monto de la fianza para la paralizaci\u00f3n de obras en suelo r\u00fastico ser\u00e1 discrecional del Tribunal de Primera Instancia hasta un m\u00e1ximo del diez (10) por ciento del valor del proyecto propuesto; establecer los criterios que el Tribunal de Primera Instancia deber\u00e1 tomar en consideraci\u00f3n al fijar el monto de la fianza, a saber: los recursos econ\u00f3micos de la parte peticionaria, la naturaleza de los da\u00f1os que se alegan, si existe un riesgo para la comunidad y los efectos econ\u00f3micos que tendr\u00eda la paralizaci\u00f3n de la obra para la parte que sufrir\u00eda la paralizaci\u00f3n; aclarar que el requisito de fianza dispuesto en dicho inciso aplicar\u00e1 \u00fanicamente a la paralizaci\u00f3n de obras en suelo r\u00fastico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

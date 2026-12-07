@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0249",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre las condiciones del sistema de iluminaci\u00f3n p\u00fablica en el Distrito Representativo N\u00famero 14 correspondiente a los municipios de Arecibo y Hatillo, incluyendo el an\u00e1lisis del plan vigente para la instalaci\u00f3n o sustituci\u00f3n de luminarias, los criterios de priorizaci\u00f3n gubernamental y los mecanismos de supervisi\u00f3n y monitoreo establecidos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -192,11 +192,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

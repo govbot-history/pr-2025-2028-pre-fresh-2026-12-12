@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0708",
   "title": "Para crear la \u201cLey del Sistema de Emergencias 9-1-1\u201d, definir sus funciones y deberes, asignar los recursos necesarios para su constituci\u00f3n y operaci\u00f3n, garantizar que el uso de los fondos recibidos para el Sistema de Emergencias 9-1-1 se utilicen de acuerdo con la regulaci\u00f3n federal vigente, prohibir el uso de dichos fondos para prop\u00f3sitos contrarios a esta legislaci\u00f3n, disponer su independencia fiscal y administrativa, enmendar los Art\u00edculos 1.06 y 1.16, as\u00ed como derogar el Cap\u00edtulo 4 de la Ley 20-2017, seg\u00fan enmendada, conocida como \u201cLey del Departamento de Seguridad P\u00fablica\u201d, a los fines de excluir al Negociado del Sistema de Emergencias 9-1-1 de dicho departamento, eliminando la burocracia operacional en la que se encuentra que afecta el debido descargue de sus deberes y la prestaci\u00f3n de este servicio p\u00fablico, en espec\u00edfico en cuanto a la aprobaci\u00f3n de contratos de servicios esenciales para su debido funcionamiento y el que pueda agilizar el reclutamiento de empleados(as) para mejorar el tiempo de llamadas en espera y el tiempo de respuesta, entre otros asuntos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

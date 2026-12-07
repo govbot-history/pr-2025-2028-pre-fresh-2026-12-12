@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0438",
   "title": "Para ordenar a las comisiones de Adultos Mayores y Bienestar Social; y de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico, llevar a cabo una investigaci\u00f3n sobre el proyecto de canalizaci\u00f3n del r\u00edo Piedras, evaluando su pertinencia, alcance y posibles efectos sociales, ambientales y comunitarios, particularmente en lo relativo al acceso a informaci\u00f3n clara y a la participaci\u00f3n de los adultos mayores residentes en sectores como Villa Nev\u00e1rez, Reparto Metropolitano, Jardines Metropolitanos y University Gardens; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -254,19 +254,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     },
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

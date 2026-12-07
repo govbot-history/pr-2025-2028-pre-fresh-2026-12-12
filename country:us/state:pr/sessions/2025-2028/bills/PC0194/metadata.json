@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0194",
   "title": "Para enmendar el inciso (b) del Art\u00edculo 2, el inciso 9 del Art\u00edculo 5, el inciso (g) del Art\u00edculo 7 y el Art\u00edculo 11 de la Ley 33-2019, seg\u00fan enmendada, conocida como \u201cLey de Mitigaci\u00f3n, Adaptaci\u00f3n y Resiliencia al Cambio Clim\u00e1tico de Puerto Rico\u201d, con el fin de aclarar que sus disposiciones son aplicables a cualquier entidad que tenga un Contrato de Alianza, para la delegaci\u00f3n de las operaciones, Funciones, Servicios o responsabilidades de cualquier Entidad Gubernamental, de conformidad con la Ley 29-2009, seg\u00fan enmendada, conocida como \u201cLey de Alianzas P\u00fablico Privadas\u201d; y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],

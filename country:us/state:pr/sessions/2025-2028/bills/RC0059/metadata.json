@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0059",
   "title": "Para ordenar a las Comisiones de Asuntos Municipales; y de Hacienda realizar una investigaci\u00f3n exhaustiva sobre las disposiciones del Art\u00edculo 7.148 de la Ley N\u00fam. 107-2020, seg\u00fan enmendada, conocida como el \"C\u00f3digo Municipal de Puerto Rico\", con el fin de analizar propuestas viables de enmiendas, evaluar el impacto financiero en los municipios y considerar alternativas para garantizar el equilibrio entre los ingresos municipales y el apoyo a los sectores comerciales; investigar todo asunto relacionado al impuesto al inventario; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

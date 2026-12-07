@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0064",
   "title": "Para ordenar la liberaci\u00f3n de restricciones agr\u00edcolas sobre un predio de aproximadamente 2.6488 cuerdas del Proyecto Guilarte, ubicado en el t\u00e9rmino municipal de Adjuntas, y autorizar a la Autoridad de Tierras de Puerto Rico, la Junta de Planificaci\u00f3n y cualquier otra agencia o instrumentalidad concerniente a continuar con los procesos de segregaci\u00f3n y venta de dicho predio.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -262,11 +262,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

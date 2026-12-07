@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar a la Escuela de Salud P\u00fablica del Recinto de Ciencias M\u00e9dicas de la Universidad de\nPuerto Rico, con el apoyo del Departamento de Salud, que realicen, de manera conjunta, un aval\u00fao,\nestudio y an\u00e1lisis de estudios sobre las condiciones de salud de los residentes del municipio de\nGuayama, con \u00e9nfasis en las comunidades Puente Jobos, Miramar, Santa Ana, San Mart\u00edn, Puerto\nde Jobos, Pozuelo, Chun-Chin, Barranca, Las Mareas, Urb. La Reina y Urb. Guaman\u00ed, considerando\nla relaci\u00f3n que pudieran tener con la exposici\u00f3n a las cenizas t\u00f3xicas producto de la quema de\ncarb\u00f3n para generar energ\u00eda de la planta de la empresa AES Puerto Rico, Inc., las perspectivas de\ntales efectos a mediano y largo plazo, los recursos disponibles actualmente, y las posibles opciones\npara subsanar las deficiencias que se identifiquen, incluyendo una propuesta de calendario de\ncumplimiento y criterios para la evaluaci\u00f3n del mismo.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     }
   ],

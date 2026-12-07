@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0064",
   "title": "Para enmendar el Art\u00edculo 9 de la Ley N\u00fam. 11 de 23 de junio de 1976, seg\u00fan enmendada, conocida como \u201cLey de reforma integral de los servicios de salud de Puerto Rico\u201d, a fin de que los cursos de educaci\u00f3n continuada necesarios para la re-certificaci\u00f3n de la licencia de los profesionales de la salud, sean financiados por su patrono; establecer la cantidad de cincuenta d\u00f3lares ($50.00) como el m\u00ednimo de la aportaci\u00f3n patronal por profesional de la salud a los fines expuestos; disponer que el patrono no compute el tiempo que un profesional de la salud utilice para cumplir con el requisito de educaci\u00f3n continuada y en consecuencia, que no lo cargue a la licencia regular de vacaciones o enfermedad, gravando este derecho obrero.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

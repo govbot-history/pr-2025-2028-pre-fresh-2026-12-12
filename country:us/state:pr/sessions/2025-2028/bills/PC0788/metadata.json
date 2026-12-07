@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0788",
   "title": "Para enmendar el Art\u00edculo 3.1 de la Ley N\u00fam. 54 de 15 de agosto de 1989, seg\u00fan enmendada, conocida como \u201cLey para la Prevenci\u00f3n e Intervenci\u00f3n con la Violencia Dom\u00e9stica\u201d, para eliminar el requerimiento de aprecio sobre los bienes da\u00f1ados en la tipificaci\u00f3n del delito de maltrato en la modalidad de da\u00f1os de bienes de la v\u00edctima; agregar como elemento del delito el hecho de que el bien da\u00f1ado pertenezca a la v\u00edctima o a la sociedad de bienes gananciales de la que forme parte; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

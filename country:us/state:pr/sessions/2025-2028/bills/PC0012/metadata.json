@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0012",
   "title": "Para enmendar el Art\u00edculo 2.02 de la Ley 247-2004, seg\u00fan enmendada, conocida como \u201cLey de Farmacia de Puerto Rico\u201d; el inciso (c) del Art\u00edculo 305 de la Ley N\u00fam. 4 de 23 de junio de 1971, seg\u00fan enmendada, conocida como \u201cLey de Sustancias Controladas de Puerto Rico\u201d, con el prop\u00f3sito de establecer la obligaci\u00f3n de los farmac\u00e9uticos de colocar una pegatina, rotulaci\u00f3n o etiquetas a los medicamentos que contengan sustancias conocidas como opioides u opi\u00e1ceos; establecer el lenguaje de dicha pegatina, rotulaci\u00f3n o etiqueta; facultar al Secretario de Salud para modificar el lenguaje espec\u00edfico de la advertencia al paciente; establecer la facultad de reglamentaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

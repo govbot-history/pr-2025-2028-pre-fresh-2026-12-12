@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1074",
   "title": "Para a\u00f1adir un art\u00edculo 9a y enmendar el Art\u00edculo 13 de la Ley N\u00fam. 108 de 29 de junio de 1965, conocida como la \u201cLey para Regular las Profesiones de Detectives Privados y Guardias de Seguridad en Puerto Rico\u201d a los fines de establecer expresamente la facultad de los municipios para brindar servicios de seguridad en las escuelas p\u00fablicas ubicadas dentro de su jurisdicci\u00f3n municipal, disponer que ello no constituir\u00e1 la operaci\u00f3n de una agencia privada de seguridad bajo la \u201cLey para Regular las Profesiones de Detectives Privados y Guardias de Seguridad\u201d, disponer los requisitos necesarios para brindar el servicio, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0296",
   "title": "Para declarar a octubre como el \u201cMes Oficial de la Capacitaci\u00f3n Financiera y de la Concienciaci\u00f3n sobre la Responsabilidad Financiera en Puerto Rico\u201d, con la finalidad de promover la buena gesti\u00f3n de la econom\u00eda personal, familiar, empresarial y gubernamental; para disponer que, durante el mes de octubre de cada a\u00f1o, el Departamento de Educaci\u00f3n, en coordinaci\u00f3n con la Divisi\u00f3n de Educaci\u00f3n Financiera adscrita a la Oficina del Comisionado de Instituciones Financieras, llevar\u00e1 a cabo, en todas las escuelas p\u00fablicas del pa\u00eds, una campa\u00f1a sobre responsabilidad financiera dirigida a los estudiantes de todos los niveles escolares y a sus padres y/o tutores; para disponer que, durante octubre de cada a\u00f1o, la Corporaci\u00f3n de Puerto Rico para la Difusi\u00f3n P\u00fablica (WIPR), en coordinaci\u00f3n con el Departamento de Educaci\u00f3n y la Divisi\u00f3n de Educaci\u00f3n Financiera adscrita a la Oficina del Comisionado de Instituciones Financieras realizar\u00e1 una campa\u00f1a sobre responsabilidad financiera a trav\u00e9s de todos sus medios de comunicaci\u00f3n; para enmendar los incisos (2) y (15) del Art\u00edculo 10 de la Ley N\u00fam. 4 de 11 de Octubre de 1985, seg\u00fan enmendada y conocida como la \u201cLey de la Oficina del Comisionado de Instituciones Financieras\u201d a los fines de atemperar para el mes de octubre toda gesti\u00f3n de capacitaci\u00f3n financiera; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -316,11 +316,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

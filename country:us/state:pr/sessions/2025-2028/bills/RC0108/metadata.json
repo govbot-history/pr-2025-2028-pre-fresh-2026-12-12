@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0108",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Municipales de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre todo asunto relacionado con los municipios, tanto en lo econ\u00f3mico como en su aspecto operacional; sobre toda propuesta para la creaci\u00f3n de municipios y consolidaci\u00f3n de servicios intermunicipales y regionales; sobre los servicios que presta la Oficina de Gerencia Municipal adscrita a la Oficina de Gerencia y Presupuesto, el Centro de Recaudaciones Municipales (CRIM) y otras instrumentalidades relacionadas que prestan servicios a los municipios; sobre cualquier propuesta de reforma municipal y leyes especiales que administren o afectan a los municipios; sobre los programas gubernamentales que afectan a los municipios y sobre la formulaci\u00f3n de propuestas que propendan al desarrollo integral de los municipios, con el prop\u00f3sito de atender sus necesidades de progreso econ\u00f3mico, desarrollo urbano y rural, empleo, ambiente, recreaci\u00f3n, transportaci\u00f3n y protecci\u00f3n p\u00fablica; cualquier agencia, organismo o instrumentalidad, presentes o futuros, cuyas funciones afecten el desarrollo de nuestros municipios.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -132,19 +132,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

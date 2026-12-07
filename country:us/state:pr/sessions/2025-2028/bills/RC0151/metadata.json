@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0151",
   "title": "Para ordenar a la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una petici\u00f3n de informaci\u00f3n y documentos a la Autoridad de Acueductos y Alcantarillados, a los fines de que provea informaci\u00f3n sobre el estado de los proyectos de infraestructura para el Municipio de Cidra, as\u00ed como el presupuesto asignado y desembolsado, subastas, localizaciones, m\u00e9tricas y an\u00e1lisis periciales, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0792",
   "title": "Para enmendar las reglas 240 y 241 de las Reglas de Procedimiento Criminal de Puerto Rico de 1963, seg\u00fan enmendadas, a los fines de disponer que si el tribunal determinare, en los procesos de evaluaci\u00f3n de procesabilidad, que el acusado est\u00e1 mentalmente incapacitado, ordenar\u00e1 su reclusi\u00f3n en una instituci\u00f3n psiqui\u00e1trica m\u00e9dico-hospitalaria adecuada; asimismo en los casos en que el imputado fuere absuelto o hubiere una determinaci\u00f3n de no causa en vista preliminar por raz\u00f3n de incapacidad mental o funcional, o determinaci\u00f3n de no procesabilidad permanente, o se declare su inimputabilidad en tal sentido, el tribunal conservar\u00e1 jurisdicci\u00f3n sobre la persona y podr\u00e1 decretar internarlo en una instituci\u00f3n de servicios psiqui\u00e1tricos adecuada para su tratamiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0569",
-  "title": "Para crear la \u201cLey de Transici\u00f3n y Reitegraci\u00f3n Laboral de Polic\u00edas Estatales Retirados de Puerto Rico\u201d; establecer el Programa de Transici\u00f3n y Reintegraci\u00f3n Laboral de Polic\u00edas Estatales Retirados de Puerto Rico, adscrito al Departamento del Trabajo y Recursos Humanos, delinear sus objetivos y criterios de elegibilidad; crear el Comit\u00e9 Interagencial y Multidisciplinario a cargo de la implementaci\u00f3n del Programa y establecer su composici\u00f3n, facultades y deberes; entre otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para crear la \u201cLey de Transici\u00f3n y Reintegraci\u00f3n Laboral de Polic\u00edas Estatales Retirados de Puerto Rico\"; establecer el Programa de Transici\u00f3n y Reintegraci\u00f3n Laboral de Polic\u00edas Estatales Retirados de Puerto Rico, adscrito a la Polic\u00eda de Puerto Rico, delinear sus objetivos y criterios de elegibilidad; y crear el Comit\u00e9 Interagencial y Multidisciplinario a cargo de la implementaci\u00f3n del Programa y establecer su composici\u00f3n, facultades y deberes; y para otros fines relacionados",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -260,15 +260,35 @@
       "_processing": {
         "log_file_created": "2026-09-30T11:38:38Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Ley 220-2026",
+      "date": "2026-10-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],
@@ -372,6 +392,17 @@
       ],
       "date": "2026-09-24",
       "classification": ""
+    },
+    {
+      "note": "Ley 220-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/155448/Ley 220-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-30",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -390,7 +421,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-30T11:38:38Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-09-30T11:42:57.410471Z"
   }
 }

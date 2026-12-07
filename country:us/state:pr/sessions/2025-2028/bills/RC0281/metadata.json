@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0281",
   "title": "Para ordenar a las comisiones de Transportaci\u00f3n e Infraestructura; de Seguridad P\u00fablica y de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva, con car\u00e1cter de urgencia, con las agencias pertinentes en la cual se identifiquen los factores que contribuyen a la generaci\u00f3n de inundaciones en un sinn\u00famero de carreteras y zonas de diversas regiones de Puerto Rico cuando se experimentan copiosas lluvias; as\u00ed como conocer las responsabilidades y jurisdicci\u00f3n de cada agencia pertinente ante los momentos de inundaciones; conocer los protocolos a seguir para salvar vidas; auscultar las estrategias gubernamentales y/o municipales para el control y mitigaci\u00f3n de estas inundaciones en aras de propulsar legislaci\u00f3n y/o los referidos u acci\u00f3n pertinente para que se logre atender esta frecuente situaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1113",
   "title": "Para establecer la \u201cLey para el Permiso Especial de Construcci\u00f3n de Hogares Verdes\u201d; disponer pol\u00edtica p\u00fablica, establecer el alcance e interpretaci\u00f3n con otras leyes y reglamentos; para enmendar el Art\u00edculo 3 de la Ley N\u00fam. 75 de 24 de junio de 1975, seg\u00fan enmendada, mejor conocida como la \u201cLey Org\u00e1nica de la Junta de Planificaci\u00f3n de Puerto Rico\u201d; para enmendar el Art\u00edculo 1.5 y a\u00f1adir un nuevo Art\u00edculo 8.17 a la Ley 161-2009, seg\u00fan enmendada, mejor conocida como la \u201cLey para la Reforma del Proceso de Permisos de Puerto Rico\u201d; y para enmendar los Art\u00edculos 6.007, 6.026, 6.028 y 8.001 de la Ley 107-2020, seg\u00fan enmendada, mejor conocida como el \u201cC\u00f3digo Municipal de Puerto Rico\u201d; a fin de establecer una alternativa razonable, luego de cumplir con estrictos requisitos, para permitir la lotificaci\u00f3n y construcci\u00f3n de residencias que no representen impacto a las utilidades del Estado, y que a su vez permitan el desarrollo de viviendas para nuestra gente en lugares asequibles econ\u00f3micamente, siendo ecol\u00f3gicamente responsables y cercanos a sus comunidades y entorno social, entre otras cosas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

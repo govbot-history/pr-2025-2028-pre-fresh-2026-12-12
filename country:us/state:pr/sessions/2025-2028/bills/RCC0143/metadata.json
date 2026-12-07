@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0143",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) y al Departamento de Hacienda, poner en vigor lo establecido en la Ley 96-2022, la cual enmienda la Ley 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, para que cuando un ciudadano haya presentado un recurso de revisi\u00f3n relacionado con las faltas administrativas o multas de tr\u00e1nsito, y no prevalezca, los t\u00e9rminos que tienen las personas para acogerse a los descuentos provistos en el Art\u00edculo 23.05 de la precitada Ley 22-2000, comiencen a decursar cuando la resoluci\u00f3n o sentencia dictada por el Tribunal correspondiente advenga final, firme e inapelable; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -292,11 +292,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto   Rivera Ruiz de Porras - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto   Rivera Ruiz de Porras",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
       "organization_id": null
     }
   ],

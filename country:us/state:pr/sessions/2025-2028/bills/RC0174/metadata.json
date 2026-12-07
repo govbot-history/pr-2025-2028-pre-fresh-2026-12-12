@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0174",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Federales y Veteranos de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una investigaci\u00f3n exhaustiva en torno al estatus, desembolso, utilizaci\u00f3n de fondos y otorgaci\u00f3n de contratos bajo el programa \u201cTu Hogar Renace\u201d por parte del Departamento de la Vivienda y sus agencias adscritas y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

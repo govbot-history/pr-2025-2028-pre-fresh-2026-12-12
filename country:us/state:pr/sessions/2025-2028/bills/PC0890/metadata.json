@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0890",
   "title": "Para enmendar los Art\u00edculos 9.38 y 9.39 de la Ley 58-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Electoral de Puerto Rico\u201d a los fines de ajustar el procedimiento de solicitud y procesamiento del \u201cvoto adelantado\u201d y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0504",
   "title": "Para enmendar las Secciones 1010.01, 1010.05, 1021.02, 1022.04, 1022.07, 1034.04, 1035.08,1040.02,1061.03,1061.04,1061.09,1061.16,1061.17,1061.25,1063.05,1063.15,1063.16,1092.02, 4010.01, 6010.05, 6041.10, 6051.21, 6055.03, y 6055.06 de la Ley 1-2011, seg\u00fan enmendada, conocida como \"C\u00f3digo de Rentas Internas de Puerto Rico de 2011\"; enmendar los Art\u00edculos 15.01, 15.03 y 17.01 de la Ley 164-2009, seg\u00fan enmendada, conocida como la \"Ley General de Corporaciones para el Estado Libre Asociado de Puerto Rico\"; enmendar los Art\u00edculos 7.135 y 7.207 de la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico de 2011\"; enmendar las Secciones 6020.10, y 6070.66 de la Ley 60-2019, seg\u00fan enmendada, conocida como \"C\u00f3digo de Incentivos de Puerto Rico\"; con el fin de simplificar y uniformar fechas de radicaci\u00f3n de las distintas planillas requeridas a los negocios, reducir el cumpli11:1iento contributivo en Puerto Rico estableciendo el marco conceptual para un Acuerdo Colaborativo entre el Departamento de Hacienda y el Departamento del Trabajo y Recursos Humanos con el Prop\u00f3sito de Consolidar la Presentaci\u00f3n de las  Planillas  Presentadas  por los Patronos sobre los Impuestos  de  N\u00f3mina relacionados a los Salarios Pagados a los Empleados; mejorar la fiscalizaci\u00f3n facilitando se transfiera informaci\u00f3n de algunas agencias del Gobierno con el Departamento de Hacienda referente a propiedades de personas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -270,19 +270,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

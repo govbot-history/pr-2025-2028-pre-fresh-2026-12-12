@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1003",
   "title": "Para enmendar los Art\u00edculos 1,2, 7 y 8 de la Ley N\u00fam. 36 de 30 de mayo de 1984, seg\u00fan enmendada, para disponer que la Oficina Estatal de Control Animal, adscrita al Departamento de Salud, ejecutar\u00e1 un Programa de Protecci\u00f3n de Animales que provea para el recogido, vacunaci\u00f3n, esterilizaci\u00f3n, curaci\u00f3n, adopci\u00f3n o liberaci\u00f3n de animales realengos; disponer sobre los casos excepcionales en que la eutanasia es opci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0943",
   "title": "Para a\u00f1adir un inciso (q) Articulo 5 y un nuevo Articulo 10 de la ley 60-2014, seg\u00fan enmendada, conocida como \u201cLey Uniforme de Veh\u00edculos Oficiales del Estado Libre Asociado de Puerto Rico\u201d, a los fines de exceptuar de sus disposiciones a los Los Directores de Zonas del Negociado para el Manejo de Emergencias y Administraci\u00f3n de Desastres.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -168,11 +168,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

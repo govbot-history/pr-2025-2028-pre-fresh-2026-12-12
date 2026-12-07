@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0249",
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico, evaluar conforme a las disposiciones de Ley y Reglamentos vigentes, tanto estatal como federal, la transferencia o el traspaso de t\u00edtulo, usufructo o cualquier otro negocio jur\u00eddico autorizado, de los terrenos de la antigua Escuela Segunda Unidad Luciano R\u00edos localizada en el Barrio Buena Vista del municipio Aut\u00f3nomo de Humacao, Puerto Rico, a la Asociaci\u00f3n Buena Vista Resiliente, Inc., por el valor nominal de $1.00; incluyendo las instalaciones, equipos existentes, si alguno, facilidades y las edificaciones ubicadas en la misma; a los fines de desarrollar un Centro de Resiliencia Comunitaria con Comedor Comunitario combinado con un \u00c1rea para habilitar un refugio para poder ser utilizado por la comunidad y \u00e1reas cercanas en casos de emergencias, con especial atenci\u00f3n hacia personas encamadas, dependientes de ox\u00edgenos o con condiciones especiales de salud; o cualesquiera otros proyectos de impacto social que redunden en el desarrollo y bienestar de las comunidades circundantes; establecer condiciones suspensivas para cualquier transferencia o traspaso de t\u00edtulo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -94,11 +94,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

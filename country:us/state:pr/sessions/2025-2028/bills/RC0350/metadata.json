@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0350",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes del Gobierno de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre el estado de las aceras en los setenta y ocho (78) municipios de Puerto Rico; investigar si las aceras existentes han sido construidas en cumplimiento con los par\u00e1metros adecuados para facilitar el tr\u00e1nsito de ciudadanos que se movilizan en sillas de ruedas o con la asistencia de cualquier otro equipo dise\u00f1ado para facilitar la movilidad; investigar cu\u00e1les aceras requieren reparaci\u00f3n e identificar los fondos existentes para lograr dichas reparaciones; investigar cu\u00e1les aceras no cuentan con rampas para personas que se desplazan en sillas de ruedas o con la asistencia de cualquier otro equipo dise\u00f1ado para facilitar la movilidad, e identificar los fondos para construir dichas rampas; investigar cu\u00e1les son aquellos lugares residenciales, comerciales y recreativos que carecen de aceras e identificar los fondos necesarios para construirlas; investigar el cumplimiento del Gobierno con la Ley 201-2010, conocida como la Ley para Declarar la Pol\u00edtica P\u00fablica sobre la Adopci\u00f3n del Concepto de Calles Completas, y con el Plan y Gu\u00edas de Dise\u00f1o para Calles Completas adoptado por el Puerto Rico Metropolitan Planning Organization en septiembre 2018; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

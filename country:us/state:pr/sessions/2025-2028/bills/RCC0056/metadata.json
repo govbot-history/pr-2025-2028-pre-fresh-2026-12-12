@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0056",
   "title": "Para designar con el nombre de Jos\u00e9 \"N\u00eda\" Rivera D\u00edaz, el puente que ubica en el tramo de la carretera PR-181, entre la intersecci\u00f3n de  la avenida Encantada y la intersecci\u00f3n de las carreteras PR-8860 y la PR-175 en el Municipio de Trujillo Alto, que discurre desde el kil\u00f3metro 61.9 hasta el kil\u00f3metro 62.4, carretera conocida como el expreso de Trujillo Alto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

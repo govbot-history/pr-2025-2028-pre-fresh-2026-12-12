@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0080",
   "title": "Para reasignar al Municipio Aut\u00f3nomo de Cata\u00f1o, la cantidad de treinta y ocho mil cincuenta y \ncuatro d\u00f3lares con once centavos (38,054.11) provenientes de la Resoluciones Conjuntas:  1993-2003 \npor la cantidad de mil (1,000) d\u00f3lares, 1949- 2003 por la cantidad de doce mil trescientos cinco \n(12,305) d\u00f3lares, 84-2004 por la cantidad de cien (100) d\u00f3lares, 89-2004 por la cantidad de tres \nmil (3,000) d\u00f3lares, 513-2004 por la cantidad de seis mil seiscientos veinticinco (6,625) d\u00f3lares, \n975- 2004 por la cantidad de mil (1,000) d\u00f3lares, 1430-2004 por la cantidad de siete mil quinientos \n(7,500) d\u00f3lares,  379-2005 por la cantidad de cinco mil ochocientos cuarenta y siete d\u00f3lares con \ncincuenta y cuatro centavos (5,847.54), 98-2008 por la cantidad de ocho (8) d\u00f3lares y 18-2017 por \nla cantidad de seiscientos sesenta y ocho d\u00f3lares con cincuenta y siete centavos (668.57), a ser \ntransferidos para llevar a cabo los prop\u00f3sitos que se describen en la Secci\u00f3n 1 de esta Resoluci\u00f3n \nConjunta; para autorizar la contrataci\u00f3n de tales obras; autorizar el traspaso de fondos; autorizar \nel pareo de los fondos reasignados; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -324,11 +324,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],
@@ -349,7 +349,7 @@
       "note": "1er Informe Comisi\u00f3n rendido con enmiendas",
       "links": [
         {
-          "url": "https://sutra.oslpr.org/SutraFilesGen/154304/RCC0080 -i.doc",
+          "url": "https://sutra.oslpr.org/SutraFilesGen/154304/RCC0080-informe.doc",
           "media_type": "application/msword"
         }
       ],

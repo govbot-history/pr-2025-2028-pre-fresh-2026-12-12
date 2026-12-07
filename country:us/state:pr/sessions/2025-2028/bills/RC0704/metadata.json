@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0704",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n exhaustiva sobre las condiciones en que los confinados en Puerto Rico ejercen su derecho al sufragio; investigar posibles alegaciones de coacci\u00f3n pol\u00edtica, intimidaci\u00f3n, manipulaci\u00f3n o compra de votos dentro de las instituciones correccionales; evaluar los mecanismos existentes para garantizar el voto secreto, libre y transparente de esta poblaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

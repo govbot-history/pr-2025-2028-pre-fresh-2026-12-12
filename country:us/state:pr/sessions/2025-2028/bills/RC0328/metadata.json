@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0328",
   "title": "Para ordenar una investigaci\u00f3n exhaustiva sobre el estado de la educaci\u00f3n en los Centros de Tratamiento Social adscritos al Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n, incluyendo los servicios provistos por el Departamento de Educaci\u00f3n de Puerto Rico, as\u00ed como la disponibilidad, pertinencia y efectividad de programas de formaci\u00f3n t\u00e9cnica, vocacional y de desarrollo ocupacional.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

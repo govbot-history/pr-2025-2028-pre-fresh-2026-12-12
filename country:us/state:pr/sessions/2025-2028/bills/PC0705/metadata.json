@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0705",
   "title": "Para enmendar los art\u00edculos 1 y 2 de la Ley 154-2006, mediante la cual se declara el mes de mayo de cada a\u00f1o como el \u201cMes de la Radio\u201d y el d\u00eda 30 de mayo de cada a\u00f1o como \u201cD\u00eda del Locutor\u201d, con el prop\u00f3sito de declarar el segundo jueves del mes de mayo de cada a\u00f1o como el \u201cD\u00eda de la Radio del Oeste\u201d.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

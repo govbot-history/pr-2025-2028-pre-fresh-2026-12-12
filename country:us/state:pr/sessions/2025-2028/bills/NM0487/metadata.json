@@ -36,6 +36,16 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:45:13Z"
       }
+    },
+    {
+      "description": "Nombramiento retirado por la Gobernadora",
+      "date": "2026-11-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -50,6 +60,17 @@
         }
       ],
       "date": "2026-09-28",
+      "classification": ""
+    },
+    {
+      "note": "Nombramiento retirado por la Gobernadora",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162413/0487-RETIRO- Lcda. Doryanne Ramos D\u00e1vila\u00a0.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-16",
       "classification": ""
     }
   ],
@@ -69,7 +90,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:45:13Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_latest_update": "2026-10-01T11:48:32.959271Z"
   }
 }

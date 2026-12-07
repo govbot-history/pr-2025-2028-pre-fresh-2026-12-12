@@ -4,7 +4,7 @@
   "title": "Para autorizar la distribuci\u00f3n de los $2,469,658.20 provenientes del balance disponible, para los\nperiodos del 2020 al 2025, de los fondos por concepto de las Patentes de Telecomunicaciones,\nseg\u00fan establecido y certificado por la Oficina de Gerencia y Presupuesto (OGP); y disponer la\ndistribuci\u00f3n de los referidos fondos para que los municipios contin\u00faen ofreciendo los servicios\nesenciales a los residentes; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -310,11 +310,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

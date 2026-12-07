@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0545",
   "title": "Para ordenar a las Comisiones de Gobierno y de Reorganizaci\u00f3n, Eficiencia y Diligencia de la C\u00e1mara de Representantes del Gobierno de Puerto Rico que realice una investigaci\u00f3n exhaustiva sobre la viabilidad de implementar el uso de plataformas digitales, incluyendo videollamadas y servicios de mensajer\u00eda encriptada, para la atenci\u00f3n ciudadana y prestaci\u00f3n de servicios gubernamentales, sin requerir la presencia f\u00edsica del ciudadano en las agencias gubernamentales; establecer par\u00e1metros de seguridad, accesibilidad y cumplimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

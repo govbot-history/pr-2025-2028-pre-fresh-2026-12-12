@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0016",
   "title": "Para que la Asamblea Legislativa de Puerto Rico exprese el m\u00e1s enf\u00e1tico rechazo a la carta y borrador de Orden Ejecutiva presentada al Presidente de los Estados Unidos, Donald J. Trump; solicitando la implementaci\u00f3n de un proceso de autodeterminaci\u00f3n e independencia para Puerto Rico; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

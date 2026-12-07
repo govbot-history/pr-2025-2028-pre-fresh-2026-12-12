@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0325",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva dirigida a identificar las medidas que el Departamento de Transportaci\u00f3n y Obras P\u00fablicas y la empresa Metropistas contemplan implementara a corto, mediano y largo plazo para atender la congesti\u00f3n vehicular que afecta diariamente a los conductores que discurren por la Carretera Estatal PR-30 y que incide indirectamente sobre el flujo vehicular en el Expreso PR- 52 y en la Carretera Estatal PR-1; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Vimarie  Pe\u00f1a D\u00e1vila - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
       "organization_id": null
     }
   ],

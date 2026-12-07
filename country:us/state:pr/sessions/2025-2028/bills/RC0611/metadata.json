@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0611",
   "title": "Para adoptar como postura oficial de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico el respaldo expresado por la Legislatura Municipal de Aguadilla a la iniciativa de una Ciudadan\u00eda Espa\u00f1ola Reparativa para los puertorrique\u00f1os; reconocer los lazos hist\u00f3ricos, culturales y gen\u00e9ticos que unen a Puerto Rico y Espa\u00f1a; exhortar al Gobierno del Reino de Espa\u00f1a a considerar formalmente esta propuesta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

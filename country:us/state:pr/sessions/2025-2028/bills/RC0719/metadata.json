@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0719",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos del Consumidor de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva en torno a la pr\u00e1ctica de ciertas entidades no licenciadas de vender veh\u00edculos de motor en sus facilidades o a trav\u00e9s de ferias de autos; auscultar si dichas entidades cumplen con las regulaciones aplicables a la industria de venta de autos; identificar c\u00f3mo se protegen los derechos de los consumidores en ese contexto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

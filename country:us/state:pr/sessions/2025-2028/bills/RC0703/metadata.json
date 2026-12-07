@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0703",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este Central de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre las condiciones estructurales y de seguridad vial en la Carretera PR-3, espec\u00edficamente en el sector conocido como \u201cLa Pica\u201d en el Municipio de Yabucoa, incluyendo los constantes deslizamientos de terreno, derrumbes, da\u00f1os al pavimento, sistemas de drenaje y el impacto sobre la seguridad de los conductores y residentes; evaluar el estado actual de los trabajos realizados y proyectados por el Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

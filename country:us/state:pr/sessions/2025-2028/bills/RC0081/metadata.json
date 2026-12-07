@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0081",
   "title": "Para ordenar a la Comisi\u00f3n o Comisiones correspondientes a referir de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre todo asunto relacionado a la implementaci\u00f3n y el cumplimiento de la Ley 223-2004, seg\u00fan enmendada, conocida como la Ley de Nuestra M\u00fasica Aut\u00f3ctona Puertorrique\u00f1a, por parte de la Rama Ejecutiva, corporaciones p\u00fablicas y municipios en los festivales, conciertos y eventos musicales que realizan y auspician; el uso de los fondos p\u00fablicos destinados para garantizar la representaci\u00f3n justa y razonable de la m\u00fasica aut\u00f3ctona puertorrique\u00f1a; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

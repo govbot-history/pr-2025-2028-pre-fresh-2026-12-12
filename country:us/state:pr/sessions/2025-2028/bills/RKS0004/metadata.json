@@ -4,7 +4,7 @@
   "title": "\u201cPara expresar el m\u00e1s en\u00e9rgico rechazo de la Asamblea Legislativa de Puerto Rico a las pol\u00edticas establecidas por el Presidente de Estados Unidos, Donald J. Trump, a trav\u00e9s de la aprobaci\u00f3n de un conjunto de \u00d3rdenes Ejecutivas que declaran la entrada de inmigrantes por las fronteras como una invasi\u00f3n, eliminan el car\u00e1cter de santuarios de iglesias, escuelas y hospitales y promueven la deportaci\u00f3n masiva con el auxilio de fuerzas militares; para consignar el repudio a cualquier propuesta para la utilizaci\u00f3n de recursos de Pueblo de Puerto Rico para la ejecuci\u00f3n de dichas iniciativas, y para declarar nuestra solidaridad con las comunidades de inmigrantes en Puerto Rico ante la persecuci\u00f3n que ya han iniciado las autoridades migratorias de los Estados Unidos.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -84,19 +84,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     }
   ],

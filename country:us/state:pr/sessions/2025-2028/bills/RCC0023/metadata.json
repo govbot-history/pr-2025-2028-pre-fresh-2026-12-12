@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0023",
   "title": "Para designar con el nombre de \u201cRam\u00f3n Lu\u00eds Rivera\u201d; a la Biblioteca de la Escuela Intermedia Papa Juan XXIII, localizada en la Urbanizaci\u00f3n Villa Rica del Municipio de Bayam\u00f3n, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

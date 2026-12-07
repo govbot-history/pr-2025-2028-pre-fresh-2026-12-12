@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0058",
   "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una investigaci\u00f3n exhaustiva para constatar el estado f\u00edsico de las facilidades del Negociado de la Polic\u00eda de Puerto Rico, el Negociado del Cuerpo de Bomberos, el Negociado de Manejo Emergencias y Administraci\u00f3n de Desastres, el Negociado del Cuerpo de Emergencias M\u00e9dicas, el Negociado de Sistemas de Emergencias 9-1-1 y el Negociado de Investigaciones Especiales, as\u00ed como la suficiencia y condiciones de trabajo de su personal, los materiales, herramientas tecnol\u00f3gicas en uso y equipos necesarios, entre otros, para el pleno descargue de sus responsabilidades como parte de los componentes del Departamento de Seguridad P\u00fablica, conforme a la Ley 20-2017, seg\u00fan enmendada, conocida como \u201cLey del Departamento de Seguridad P\u00fablica de Puerto Rico\u201d. Adem\u00e1s, identificar las medidas legislativas, recursos, fondos y acciones precisas para atender esta situaci\u00f3n de car\u00e1cter urgente en toda nuestra jurisdicci\u00f3n territorial, en particular luego del paso de los huracanes Irma y Mar\u00eda y de los terremotos que nos afectaron en diciembre de 2019 y que se repiten en alg\u00fan grado de intensidad al presente; y para otros fines relacionados.; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

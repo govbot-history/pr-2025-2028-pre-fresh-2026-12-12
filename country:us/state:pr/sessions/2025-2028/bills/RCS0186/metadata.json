@@ -4,7 +4,7 @@
   "title": "\u201cPara asignar la cantidad de trece mil ciento ochenta millones quinientos treinta y dos mil (13,180,532,000) d\u00f3lares, con cargo al Fondo General del Tesoro Estatal del Gobierno de Puerto Rico, para gastos ordinarios de funcionamiento de los programas y agencias que componen la Rama Ejecutiva y los programas que componen la Rama Judicial y la Rama Legislativa durante el a\u00f1o fiscal que concluye el 30 de junio de 2027, las siguientes cantidades o la porci\u00f3n de estas fuese necesario; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros   PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros   PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros   PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros   PNP\"}",
       "organization_id": null
     }
   ],

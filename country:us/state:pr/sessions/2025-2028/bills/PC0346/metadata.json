@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0346",
   "title": "Para adoptar oficialmente al Coqu\u00ed Com\u00fan (Eleutherodactylus coqui) como un S\u00edmbolo Nacional de la fauna representativa end\u00e9mica del Estado Libre Asociado de Puerto Rico y tambi\u00e9n para adoptar oficialmente al San Pedrito (Todus mexicanus) como el ave nacional del Estado Libre Asociado de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -108,11 +108,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

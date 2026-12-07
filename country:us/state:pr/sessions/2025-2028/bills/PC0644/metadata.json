@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0644",
   "title": "Para crear la \"Ley para Facultar el Establecimiento de Aranceles en los Procedimientos Administrativos del Gobierno de Puerto Rico\", para establecer el cobro de aranceles en los procedimientos adjudicativos ante agencias administrativas del Gobierno de Puerto Rico bajo la Ley 38-2017, conocida como \"Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\"; disponer sobre el reembolso del arancel pagado por la parte querellante cuando la decisi\u00f3n administrativa le sea favorable; incorporar medidas para desalentar querellas o pleitos fr\u00edvolos; sufragar los gastos administrativos asociados a dichos procedimientos; establecer exenciones provisionales del pago de arancel; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

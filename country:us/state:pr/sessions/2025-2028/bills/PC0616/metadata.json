@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0616",
   "title": "Para derogar la Ley N\u00fam. 158-1999, seg\u00fan enmendada, conocida como \u201cLey de la Carrera Magisterial\u201d; establecer la Escala Salarial por Preparaci\u00f3n Acad\u00e9mica a la que tendr\u00e1n derecho los maestros del Departamento de Educaci\u00f3n en sustituci\u00f3n de la Ley de Carrera Magisterial; establecer requisitos y procedimientos para acceder a los aumentos por preparaci\u00f3n acad\u00e9mica y obtenci\u00f3n de certificados de maestros adicionales a los de la categor\u00eda para la que est\u00e1n nombrados; Equiparar los aumentos recibidos por maestros por concepto de carrera magisterial en el pasado; y a otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -138,11 +138,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

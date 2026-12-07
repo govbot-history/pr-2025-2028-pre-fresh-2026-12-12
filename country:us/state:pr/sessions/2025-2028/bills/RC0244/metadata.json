@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0244",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n en torno al cumplimiento de Ley N\u00fam. 96 de 4 de junio de 1983, seg\u00fan enmendada, conocida \u201cLey para Reglamentar el Ejercicio de la Profesi\u00f3n de la Psicolog\u00eda en Puerto Rico\u201d; as\u00ed como sobre la problem\u00e1tica del examen de rev\u00e1lida para psic\u00f3logos; particularmente en lo relativo a los criterios de evaluaci\u00f3n aplicables a profesionales con grados de maestr\u00eda y doctorado; sobre los procesos que lleva a cabo la Junta Examinadora de Psic\u00f3logos de Puerto Rico; evaluar otros aspectos relacionados con el ejercicio de esta profesi\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0135",
   "title": "Para enmendar el Art\u00edculo 1.05 de la Ley 85-2018, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de reforzar los derechos parentales ante cualquier petici\u00f3n por parte del estudiante menor de edad de cambio o modificaci\u00f3n en la informaci\u00f3n original en los expedientes o registros estudiantiles sin la adecuada notificaci\u00f3n y la autorizaci\u00f3n de los padres, tutores legales o persona con patria potestad, salvo cuando medie una orden judicial; enmendar el Art\u00edculo 2.13 a los fines de prohibir la intervenci\u00f3n del psic\u00f3logo de la escuela en asuntos relacionados a la sexualidad y afectividad del estudiante menor de edad sin la previa notificaci\u00f3n y el consentimiento por escrito de los padres, tutores legales o persona con patria potestad; enmendar el Art\u00edculo 6.02 a los fines de solicitar la notificaci\u00f3n y autorizaci\u00f3n de los padres, tutores legales o persona con patria potestad cuando personas u organizaciones, p\u00fablicas o privadas, lleven a cabo actividades y din\u00e1micas dentro o fuera del plantel escolar respecto a cualquier asunto que involucre, directa o indirectamente, la sexualidad y afectividad del estudiante menor de edad u otras actividades o servicios que puedan afectar sus creencias y convicciones. Ante esto, el personal escolar deber\u00e1 siempre notificar todas las actividades o servicios que se llevar\u00e1n a cabo para solicitar la autorizaci\u00f3n de los padres, tutores legales o persona con patria potestad para que los estudiantes puedan participar o en su defecto otorgar un acomodo razonable a los estudiantes que no puedan participar de estas actividades o servicios; enmendar el Art\u00edculo 9.10 a los fines de notificar con cuarenta y ocho horas previo a un evento de vacunaci\u00f3n a los padres, tutores legales o personas con patria potestad para que puedan brindar un consentimiento informado sobre la vacunaci\u00f3n y se proceda con la inoculaci\u00f3n del estudiante menor de edad \u00fanicamente si media una autorizaci\u00f3n por escrito de los padres, tutores legales o persona con patria potestad del menor para inocularse; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -210,11 +210,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

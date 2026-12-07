@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Recreaci\u00f3n y Deportes (DRD), en coordinaci\u00f3n con el\nDepartamento de la Familia y la Administraci\u00f3n de Familias y Ni\u00f1os (ADFAN), la\nelaboraci\u00f3n de un informe evaluativo sobre los programas existentes de recreaci\u00f3n\nadaptada para adultos mayores, sus alcances, beneficios y oportunidades de\nexpansi\u00f3n; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -144,11 +144,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roxanna  I. Soto Aguil\u00fa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

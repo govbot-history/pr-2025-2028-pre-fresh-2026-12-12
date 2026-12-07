@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0324",
   "title": "Para designar el tramo de la marginal de la Carretera Estatal PR-190 que discurre desde la intersecci\u00f3n con la Calle Jos\u00e9 A. \u201cTony\u201d Santana hasta la intersecci\u00f3n con la Avenida Roberto S\u00e1nchez Vilella, en el Municipio de Carolina, con el nombre de \u201cDr. Rafael Torres V\u00e9lez\u201d; autorizar la instalaci\u00f3n de r\u00f3tulos; autorizar el pareo de fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

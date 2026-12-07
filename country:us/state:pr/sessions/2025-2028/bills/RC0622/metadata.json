@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0622",
   "title": "Para enmendar la Secci\u00f3n 4 de la Resoluci\u00f3n de la C\u00e1mara 147 aprobada el 25 de marzo de 2025, a los fines de extender el t\u00e9rmino concedido a la Comisi\u00f3n del Trabajo y Asuntos Laborales de la C\u00e1mara de Representantes para rendir su informe final, ampliando su vigencia hasta antes que culmine la s\u00e9ptima sesi\u00f3n ordinaria de la Vig\u00e9sima Asamblea Legislativa.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -128,11 +128,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

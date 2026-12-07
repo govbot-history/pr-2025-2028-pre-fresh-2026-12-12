@@ -4,7 +4,7 @@
   "title": "\u201cPara requerir a la Oficina de Turismo del Departamento de Desarrollo Econ\u00f3mico y Comercio del\nGobierno de Puerto Rico a desarrollar planes de mercadeo, promoci\u00f3n y apoyo a los municipios que\ncomprenden el Distrito de Guayama, enti\u00e9ndase, Aibonito, Arroyo, Barranquitas, Cayey, Cidra,\nCoamo, Comer\u00edo, Corozal, Guayama, Juana D\u00edaz, Naranjito, Orocovis, Salinas, Santa Isabel y\nVillalba, con sus respectivas oficinas de turismo municipales, y en aquellos municipios donde no\nexista una Oficina de Turismo, proporcionar asistencia t\u00e9cnica y estrat\u00e9gica para su creaci\u00f3n,\ndesarrollo y planificaci\u00f3n de proyectos tur\u00edsticos.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -292,11 +292,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     }
   ],

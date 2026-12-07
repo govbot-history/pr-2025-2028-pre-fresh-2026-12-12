@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0010",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el estado en que se encuentran la carreteras, avenidas, caminos, calles, autopistas, puentes, t\u00faneles y cualquier otra infraestructura vehicular en los municipios de Can\u00f3vanas, Carolina, y Trujillo Alto, que componen el Distrito Representativo N\u00famero 38; proponer acciones para su rehabilitaci\u00f3n y estrategias preventivas de mantenimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -196,11 +196,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

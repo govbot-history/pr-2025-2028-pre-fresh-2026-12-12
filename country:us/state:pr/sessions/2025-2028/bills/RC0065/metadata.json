@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0065",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales, de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una investigaci\u00f3n exhaustiva en torno a las condiciones en las que se encuentran los r\u00edos, quebradas, lagos, charcos y todo cuerpo de agua y terrenos agr\u00edcolas localizados en el Distrito Representativo N\u00famero 35 que comprende los municipios de Las Piedras, Humacao, Naguabo; e identificar las necesidades para mantenerlos, restaurarlos y protegerlos para una mejor calidad de vida de nuestros ciudadanos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

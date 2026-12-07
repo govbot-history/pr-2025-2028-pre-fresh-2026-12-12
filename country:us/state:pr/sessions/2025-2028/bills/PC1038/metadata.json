@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1038",
   "title": "Para enmendar el inciso (c) del Articulo 14 de la Ley N\u00fam. 106 de 28 junio de 1965, seg\u00fan enmendada, conocida como la \u201cLey de Pr\u00e9stamos Personales Peque\u00f1os\u201d a los fines de flexibilizar los requisitos de activos m\u00ednimos que se le requieren a los concesionarios.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

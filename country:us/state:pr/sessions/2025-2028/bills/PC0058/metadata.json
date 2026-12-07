@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0058",
   "title": "Para autorizar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas del Estado Libre Asociado de Puerto Rico a transferir al Departamento de la Vivienda las escuelas en desuso del Pa\u00eds que est\u00e1n bajo su titularidad, para que puedan utilizarse en el desarrollo de vivienda de inter\u00e9s social en beneficio de las comunidades donde ubiquen; ordenar al Departamento de la Vivienda enmendar el Plan Preliminar de Vivienda Estatal y el Programa de Desarrollo Comunitario por Subsidio Determinado para Recuperaci\u00f3n de Desastres o cualquier otro programa administrado por el Departamento para mejoras o reconstrucci\u00f3n de viviendas para que, en los fondos asignados a dichos programas, se incluya la rehabilitaci\u00f3n como vivienda de inter\u00e9s social de escuelas en desuso que est\u00e9n en condiciones para ser rehabilitadas; para autorizar al Departamento de la Vivienda a arrendar a largo plazo, y a un precio o canon de arrendamiento nominal dichas propiedades, siempre y cuando las mismas se destinen a proyectos de viviendas de inter\u00e9s social; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1083",
   "title": "Para establecer la \u201cLey para la Protecci\u00f3n de la Juventud y Control del Consumo de Bebidas Alcoh\u00f3licas en Puerto Rico\u201d, a los fines de prohibir la venta, distribuci\u00f3n y consumo de bebidas alcoh\u00f3licas a personas menores de veinti\u00fan (21) a\u00f1os, imponer sanciones por incumplimiento, crear programas educativos y de prevenci\u00f3n, as\u00ed como otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

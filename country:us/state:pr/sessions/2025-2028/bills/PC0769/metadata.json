@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0769",
   "title": "Para enmendar el Cap\u00edtulo II, Art\u00edculo 2.26, inciso (f); Art\u00edculo 2.27, inciso (b); y Art\u00edculo 2.29 de la Ley N\u00fam. 22 de 7 de enero de 2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, con el prop\u00f3sito de derogar el requisito de que sea un m\u00e9dico especialista quien certifique inicialmente la existencia de un impedimento f\u00edsico o enfermedad limitante, para fines de solicitar r\u00f3tulos removibles autorizando estacionar veh\u00edculos de motor en \u00e1reas y espacios restringidos.\u201d",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -118,19 +118,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     },
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0773",
   "title": "Para a\u00f1adir un nuevo subinciso (9) y renumerar los subincisos (9) y (10) como subincisos\n(10) y (11), respectivamente, del inciso (b) del Art\u00edculo 2.02; y enmendar el subinciso (2) del \ninciso (a) del Art\u00edculo 2.03 de  la Ley N\u00fam. 255-2002, seg\u00fan enmendada, conocida como \"Ley de \nSociedades Cooperativas de Ahorro y Cr\u00e9dito de 2002\" a los fines de permitir que las cooperativas de ahorro y cr\u00e9dito ofrezcan l\u00edneas de cr\u00e9dito y taijetas de cr\u00e9dito comerciales tanto a socios como no socios y entidades con \nfines de lucro, sujetas a garant\u00edas personales debidamente evaluadas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -334,27 +334,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     },
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     },
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

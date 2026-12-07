@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0021",
   "title": "Para crear la \"Ley del Portal Electr\u00f3nico de Rastreo del Equipo de Recolecci\u00f3n de Evidencia Forense de Violencia Sexual\" para proporcionar a las v\u00edctimas informaci\u00f3n relacionada con el estatus del equipo, conocido en la comunidad cient\u00edfica como Kit de Agresi\u00f3n Sexual, \"Sexual Assault Kit\" (SAK, por sus siglas en ingl\u00e9s); disponer pol\u00edtica p\u00fablica; establecer las responsabilidades de las diferentes instituciones, departamentos y agencias; e implementar el sistema de rastreo que permita a las v\u00edctimas acceso a informaci\u00f3n relacionada con el estatus del Equipo de Recolecci\u00f3n de Evidencia Forense de Violencia Sexual.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -270,19 +270,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0562",
   "title": "Para enmendar el Art\u00edculo 2.01 del Cap\u00edtulo 2 de la Ley N\u00fam. 122-2017, conocida como \u201cLey del Nuevo Gobierno de Puerto Rico\u201d, y el primer p\u00e1rrafo del Art\u00edculo 3 de la Ley N\u00fam. 209-2003, seg\u00fan enmendada, conocida como \u201cLey del Instituto de Estad\u00edsticas de Puerto Rico\u201d, con el prop\u00f3sito de incluir al Instituto de Estad\u00edsticas de Puerto Rico entre las entidades exentas de las disposiciones de la referida Ley N\u00fam. 122 y manifestar expresamente en dichas leyes tal exclusi\u00f3n, a fin de preservar la naturaleza del Instituto de Estad\u00edsticas de Puerto Rico como entidad aut\u00f3noma administrativa y fiscalmente de la Rama Ejecutiva del Gobierno de Puerto Rico; y realizar correcciones t\u00e9cnicas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

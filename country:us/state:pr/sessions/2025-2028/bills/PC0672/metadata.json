@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0672",
   "title": "Para ordenar a todos los comercios, persona natural o persona jur\u00eddica, a cesar y desistir de imponerles a los consumidores una cantidad m\u00ednima al momento de realizar los pagos, por conceptos de compras o servicios, con tarjetas de cr\u00e9dito o d\u00e9bito en cualquier comercio; facultar al Secretario del Departamento de Asuntos del Consumidor a adoptar la reglamentaci\u00f3n necesaria sobre el particular; para establecer penalidades por incumplimiento a las disposiciones de esta ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -260,11 +260,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0851",
   "title": "Para a\u00f1adir un inciso (f) a la Secci\u00f3n 3030.17 de la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d, a los fines de conceder una exenci\u00f3n parcial del pago de arbitrios en la introducci\u00f3n de autom\u00f3viles adquiridos por soldados que terminen su servicio activo y regresen a Puerto Rico, as\u00ed como reservistas y guardias nacionales puertorrique\u00f1os activados y movilizados, por un periodo mayor de 180 d\u00edas, a zonas de combate fuera de los Estados Unidos, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

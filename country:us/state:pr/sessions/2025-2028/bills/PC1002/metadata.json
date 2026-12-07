@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1002",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 19-A a la Ley N\u00fam. 5 de 23 de abril de 1973, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Asuntos del Consumidor\u201d, con el fin de disponer la divulgaci\u00f3n que deber\u00e1 realizar una entidad al consumidor cuando utilice precios personalizados algor\u00edtmicos empleando datos personales espec\u00edficos del consumidor; establecer las limitaciones; disponer multa administrativa; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

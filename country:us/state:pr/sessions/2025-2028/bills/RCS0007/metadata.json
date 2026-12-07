@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Agricultura y la Autoridad de Tierras de Puerto Rico a realizar un estudio integral sobre el estado actual y el potencial agr\u00edcola de los terrenos de aproximadamente 8.06 cuerdas que comprenden seis (6) inmuebles ubicados en las fincas Batey Central Roig y Sucesi\u00f3n Antonio Roig, en el barrio Juan Mart\u00edn, del municipio de Yabucoa, Puerto Rico; explorar la posibilidad de venta de dichos terrenos bajo condiciones que aseguren la preservaci\u00f3n de su uso agr\u00edcola conforme a las leyes 49-2009 y 107 de 3 de julio de 1974; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -116,11 +116,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda  Soto Tolentino - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda  Soto Tolentino",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
       "organization_id": null
     }
   ],

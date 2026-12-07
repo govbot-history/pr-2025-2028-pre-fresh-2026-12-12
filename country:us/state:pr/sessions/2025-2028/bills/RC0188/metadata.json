@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0188",
   "title": "Para ordenar a la Comisi\u00f3n con jurisdicci\u00f3n, realizar una investigaci\u00f3n sobre la viabilidad de implementar una ruta de transporte colectivo hacia el Centro Comprensivo de C\u00e1ncer de la Universidad de Puerto Rico desde distintos puntos de transbordo en el sistema de transporte integrado metropolitano; auscultar con la Autoridad de Carreteras y Transportaci\u00f3n de Puerto Rico, as\u00ed como con la Autoridad de Transporte Integrado, y sus funcionarios, si existen estudios, planes o estrategias para facilitar la implementaci\u00f3n de una ruta de transporte colectivo hacia el Centro Comprensivo de C\u00e1ncer de la Universidad de Puerto Rico desde distintos puntos de transbordo en el sistema de transporte integrado metropolitano; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,19 +88,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     },
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

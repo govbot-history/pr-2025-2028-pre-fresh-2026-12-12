@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1293",
   "title": "Para crear la \u201cLey para los Derechos de V\u00edctimas y Testigos de Delito\u201d; derogar la Ley N\u00fam. 22-1988, seg\u00fan enmendada, a los fines de convertir a las v\u00edctimas de delito en participantes activos de su caso; enmendar el inciso (C) y a\u00f1adirle un inciso (D) al Art\u00edculo 9 de la Ley N\u00fam. 175-1998, seg\u00fan enmendada ; enmendar el subinciso (3) del inciso (g) de la Regla 607 de las Reglas de Evidencia de Puerto Rico, seg\u00fan enmendadas; a\u00f1adir un nuevo inciso (2) y reenumerar los incisos (2) al (7) como los incisos (3) al (8) de la Regla 72 de las Reglas de Procedimiento Criminal de 1963, seg\u00fan enmendadas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

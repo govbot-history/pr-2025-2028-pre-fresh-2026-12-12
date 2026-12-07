@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0944",
   "title": "Para enmendar los art\u00edculos 6.5 y 6.6 de la Ley 57-2014, seg\u00fan enmendada, mejor conocida como \u201cLey de Transformaci\u00f3n y ALIVIO Energ\u00e9tico de Puerto Rico\u201c, a los fines de incluir nuevos comisionados al Negociado de Energ\u00eda creado por virtud de dicha Ley, establecer sus criterios de formaci\u00f3n; entre otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0096",
   "title": "Para enmendar el Art\u00edculo 2 de la Ley 99-2009, seg\u00fan enmendada, conocida como \"Ley para Crear el \nPrograma de Vigilancia, Protecci\u00f3n y Prevenci\u00f3n de Violencia Dom\u00e9stica\"; la Regla 6.1 (b) y la \nRegla 218 (a) de las Reglas de Procedimiento Criminal; y el Art\u00edculo 25 (g) del Plan 2-2011, seg\u00fan \nenmendado, conocido como \"Plan de Reorganizaci\u00f3n del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n de \n2011\"; a los fines de asegurar la imposici\u00f3n de vigilancia electr\u00f3nica para la protecci\u00f3n de la \nv\u00edctima; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -370,11 +370,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0411",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Federales y Veteranos de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre la implementaci\u00f3n y ejecuci\u00f3n de las disposiciones de la Ley N\u00fam. 203-2007, conocida como \u201cCarta de Derechos del Veterano Puertorrique\u00f1o del Siglo XXI\u201d, mediante la cual se concede derechos y beneficios a favor de los veteranos; con el fin de formular las recomendaciones legislativas y administrativas necesarias para garantizar su efectivo cumplimiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

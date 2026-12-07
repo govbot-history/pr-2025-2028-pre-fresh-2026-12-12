@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0222",
   "title": "Para enmendar los Art\u00edculos 2, 4, 6, 7 y 8 de la Ley N\u00fam. 25-1992, seg\u00fan enmendada, conocida como \u201cLey para el Egreso de Pacientes de S.I.D.A. y de otras Enfermedades en su Etapa Terminal que Est\u00e1n Confinados en las Instituciones Penales o Internados en las Instituciones Juveniles de Puerto Rico\u201d a los fines de establecer un proceso ante el Tribunal de Primera Instancia, quien tendr\u00e1 la autoridad para ordenar, en el caso de los confinados, el egreso de aquellos que padecen de una enfermedad en su etapa terminal, siempre y cuando se cumplan con los requisitos establecidos en la Ley; establecer un proceso de vistas de seguimiento que puedan garantizar que el Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n brindar\u00e1 seguimiento del cuidado que reciben estos pacientes para su condici\u00f3n, asegur\u00e1ndose que reciban tratamiento m\u00e9dico y otros servicios relacionados; y para otros fines pertinentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -210,11 +210,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

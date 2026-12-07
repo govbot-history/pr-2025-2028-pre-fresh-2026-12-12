@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0221",
   "title": "Para enmendar los Art\u00edculos 10.11 y 10.12 de la Ley N\u00fam. 58-2020, conocida como \u201cC\u00f3digo Electoral de Puerto Rico\u201d, a los fines de permitir la presentaci\u00f3n del Informe Financiero certificado por la Oficina de \u00c9tica Gubernamental en sustituci\u00f3n del Informe de Estado de Situaci\u00f3n Financiera Revisado a los candidatos reelectos; y permitir la Oficina del Contralor de Puerto Rico particularizar el contenido del curso a ofrecer a Candidatos, tomando en consideraci\u00f3n si el receptor de dicho curso es un Candidato electo por primera vez o un Candidato reelecto a representante o senador; establecer la duraci\u00f3n m\u00e1xima y m\u00ednima por curso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -210,11 +210,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

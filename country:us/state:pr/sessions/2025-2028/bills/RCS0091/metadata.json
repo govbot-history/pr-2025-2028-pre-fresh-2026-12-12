@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Salud que identifique, revise y elimine las barreras al acceso a todas las vacunas en diversos entornos de atenci\u00f3n m\u00e9dica en la medida en que lo permita la ley y los fondos disponibles para que las vacunas sigan siendo amplia y f\u00e1cilmente accesibles para los residentes de Puerto Rico; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
       "organization_id": null
     }
   ],

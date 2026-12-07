@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0160",
   "title": "Para designar el puente sobre el R\u00edo Grande de Lo\u00edza que ubica en la PR-894, v\u00eda que discurre entre la PR-181 y la PR-175, en la jurisdicci\u00f3n del Municipio de Trujillo Alto, con el nombre del distinguido servidor p\u00fablico y ex \u2013 representante, Pedro E. \u201cPerucho\u201d D\u00edaz D\u00edaz (QEPD); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0041",
   "title": "Para expresar el m\u00e1s contundente respaldo de la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico a la solicitud presentada por el Comisionado Residente en Washington, D.C., Hon. Pablo Jos\u00e9 Hern\u00e1ndez Rivera, y por nueve miembros de la C\u00e1mara de Representantes de los Estados Unidos, ante la secretaria de Agricultura federal, Hon. Brooke Rollins, para que se emita una designaci\u00f3n de emergencia agr\u00edcola por sequ\u00eda a favor de veintinueve (29) municipios de Puerto Rico; urgir al Departamento de Agricultura de los Estados Unidos a actuar con premura sobre dicha solicitud; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     }
   ],

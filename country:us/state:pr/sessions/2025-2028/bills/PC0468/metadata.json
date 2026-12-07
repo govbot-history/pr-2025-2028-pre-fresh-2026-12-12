@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0468",
   "title": "Para enmendar el Art\u00edculo 2.20 de la Ley 22-2000, seg\u00fan enmendada, conocida como \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que todo veh\u00edculo de motor llevara\u0301 dos (2) tablillas asignadas, una (1) en la parte delantera y una (1) en la parte posterior para tablillas de veh\u00edculos nuevos, con el fin de facilitar su identificaci\u00f3n en caso de la comisi\u00f3n de cualquier delito; y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

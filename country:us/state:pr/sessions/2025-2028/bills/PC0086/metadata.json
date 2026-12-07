@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0086",
   "title": "Para\ta\u00f1adir un nuevo Art\u00edculo 17 a la Ley N\u00fam. 74-2010, conocida como \u201cLey de Desarrollo Tur\u00edstico\u201d, a los fines de conceder turnos de preferencia en toda instrumentalidad p\u00fablica, agencia, municipio o corporaci\u00f3n p\u00fablica que ejecute acciones generadoras de actividad tur\u00edstica o que constituyan iniciativas de la Compa\u00f1\u00eda de Turismo; y para reenumerar los actuales Art\u00edculos 17 y 18.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

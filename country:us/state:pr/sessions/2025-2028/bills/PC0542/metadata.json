@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0542",
   "title": "Para enmendar el Art\u00edculo 2 de la Ley N\u00fam. 140 de 23 de julio de 1974, seg\u00fan enmendada, conocida \ncomo \"Ley sobre Conh\u00b7oversias y Estados Provisionales de Derecho\", con el prop\u00f3sito de aclarar el \nalcance del t\u00e9rmino \"vecinos\", en la resoluci\u00f3n provisional de conh\u00b7oversias que afecten la \nconvivencia y el orden social; y para oh\u00b7os fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0215",
   "title": "Para enmendar el Art\u00edculo 15 de la Ley N\u00fam. 104 del 29 de junio de 1955, seg\u00fan enmendada, conocida como \u201cLey de Reclamaciones y Demandas contra el Estado\u201d, a fin de disponer que el Estado, no vendr\u00e1 obligado a realizar el pago por sentencias que recaigan sobre funcionarios en su car\u00e1cter personal por actos que constituyan violaci\u00f3n de derechos civiles por discrimen pol\u00edtico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

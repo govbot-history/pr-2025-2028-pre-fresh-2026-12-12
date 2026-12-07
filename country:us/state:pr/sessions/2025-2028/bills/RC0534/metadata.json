@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0534",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes realizar un estudio exhaustivo sobre la posibilidad y deseabilidad de establecer pol\u00edticas p\u00fablicas de largo plazo en el Gobierno de Puerto Rico en \u00e1reas estrat\u00e9gicas para el desarrollo del pa\u00eds; los mecanismos institucionales, legales y administrativos necesarios para garantizar su continuidad m\u00e1s all\u00e1 de los ciclos electorales; modelos comparados en otras jurisdicciones que puedan servir de referencia para la creaci\u00f3n de estructuras permanentes de planificaci\u00f3n estrat\u00e9gica; la viabilidad de establecer un marco legal vinculante que obligue a las agencias a adoptar, ejecutar y reportar metas de largo plazo; la creaci\u00f3n de un organismo permanente \u2014legislativo, ejecutivo o h\u00edbrido\u2014 encargado de la planificaci\u00f3n estrat\u00e9gica del pa\u00eds; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

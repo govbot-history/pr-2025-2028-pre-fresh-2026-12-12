@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0068",
   "title": "Para ordenar al Puerto Rico Innovation and Technology Service (PRITS) desarrollar un abarcador y \nminucioso estudio sobre la posibilidad y los beneficios de utilizar la Inteligencia Artificial como \nuna herramienta adicional para optimizar los procesos de investigaci\u00f3n, auditor\u00eda, mitigaci\u00f3n de \nriesgos, supervisi\u00f3n efectiva y control de gastos, entre otros; identificar plataformas dirigidas a \nesos prop\u00f3sitos y hacer recomendaciones a las agencias fiscalizadoras; y para otros fines \nrelacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -248,11 +248,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

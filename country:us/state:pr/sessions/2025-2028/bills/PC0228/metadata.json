@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0228",
   "title": "Para crear la \u201cLey para Incentivar el Servicio P\u00fablico ante Eventos de Emergencia\u201d con el prop\u00f3sito de establecer para los servidores p\u00fablicos el pago en met\u00e1lico, exento de contribuciones, de las horas trabajadas en exceso de la jornada legal durante una emergencia declarada por el Gobernador de Puerto Rico o el Presidente de los Estados Unidos; definir los servidores p\u00fablicos beneficiados por esta Ley; a\u00f1adir un nuevo inciso (36) y renumerar los actuales incisos (36), (37) y (38) como incisos (37), (38) y (39), respectivamente, de la Secci\u00f3n 1031.02 de la Ley N\u00fam. N\u00fam. 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d; establecer responsabilidades y la facultad de reglamentaci\u00f3n al Secretario de Hacienda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

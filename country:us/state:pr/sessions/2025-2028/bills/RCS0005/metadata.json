@@ -4,7 +4,7 @@
   "title": "Para asignar al \u201cFondo de Asistencia de Emergencia Municipal\u201d, creado al amparo de la Ley 96-2018 y administrado por el Departamento de Hacienda, la cantidad de quinientos sesenta y dos millones de d\u00f3lares ($562,000,000), provenientes de la Public Law 117-58, conocida como Infrastructure Investment and Jobs Act, con el fin de llevar a cabo los prop\u00f3sitos que se describen en la Secci\u00f3n 1 de esta Resoluci\u00f3n Conjunta; facultar para la contrataci\u00f3n de tales obras; autorizar el pareo de fondos reasignados; y para otros fines.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
       "organization_id": null
     }
   ],

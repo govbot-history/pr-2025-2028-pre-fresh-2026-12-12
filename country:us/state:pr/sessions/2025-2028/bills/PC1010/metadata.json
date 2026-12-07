@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1010",
   "title": "Para derogar el Art\u00edculo 65, a\u00f1adir un nuevo Art\u00edculo 65 y a\u00f1adir un nuevo Art\u00edculo 66A a la Ley de Condominios de Puerto Rico, Ley N\u00fam. 129 de 16 de agosto de 2020, a los fines de aclarar la jurisdicci\u00f3n del Departamento de Asuntos del Consumidor (DACO), y del Tribunal de Primera Instancias para atender las controversias que se susciten bajo dicha Ley; y establecer un nuevo Proceso Adjudicativo Expedito Alterno ante DACO para atender la impugnaci\u00f3n de acuerdos, determinaciones, omisiones o actuaciones del Consejo de Titulares, de la Junta de Directores, del director, presidente o del secretario de la Junta de Directores o del S\u00edndico en los condominios con al menos un apartamento de uso residencial; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -172,19 +172,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     },
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS0190",
-  "title": "Para enmendar los articulos 2,3, 4,5, 6 y 7 de la Ley 38-2011, conocida como \"Ley de\nManos Pa'l Campo\", con el fin de ampliar su aplicaci\u00f3n a cualesquiera actividades o\nfaenas agricolas que se realicen en Puerto Rico, y no circunscribirla a la cosecha de\ncaf\u00e9, y para reiterar y reforzar la politica p\u00fablica existente sobre la utilizaci\u00f3n de\nconfinados, para la realizaci\u00f3n de diversas tareas, tales como actividades agricolas,\nentre otras, como parte del proceso de rehabilitaci\u00f3n y reinserci\u00f3n a la libre\ncomunidad de esta poblaci\u00f3n, de acuerdo a lo contemplado en la Ley 166-2009, seg\u00fan\nenmendada; y para otros fines relacionados.",
+  "title": "Para enmendar los Art\u00edculos 2, 3, 4, 5, 6 y 7 de la Ley 38-2011, conocida como \"Ley de Manos Pa'l Campo\", con el fin de ampliar su aplicaci\u00f3n a cualesquiera actividades o faenas agr\u00edcolas que se realicen en Puerto Rico, y no circunscribirla a la cosecha de caf\u00e9; y para reiterar y reforzar la pol\u00edtica p\u00fablica existente sobre la utilizaci\u00f3n de confinados, para la realizaci\u00f3n de diversas tareas, tales como actividades agr\u00edcolas, entre otras, como parte del proceso de rehabilitaci\u00f3n y reinserci\u00f3n a la libre comunidad de esta poblaci6n, de acuerdo a lo contemplado en la Ley 166-2009, seg\u00fan enmendada; excluir al Departamento de Estado de los procedimientos y requerimientos contemplados en la Ley 38-2011, por esta Agenda no tener ninguna injerencia en el proceso de visados de trabajos, ya sea para empleos agr\u00edcolas o no agr\u00edcolas; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -280,47 +280,57 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:45:13Z"
       }
+    },
+    {
+      "description": "Ley 203-2026",
+      "date": "2026-10-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:11Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jeison  Rosa Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel   Toledo L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel   Toledo L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
       "organization_id": null
     },
     {
-      "name": "Jamie  Barlucea  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     },
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     }
   ],
@@ -413,6 +423,28 @@
       ],
       "date": "2026-09-21",
       "classification": ""
+    },
+    {
+      "note": "Se dispone que sea enrolado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152828/ps0190e-25.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-21",
+      "classification": ""
+    },
+    {
+      "note": "Ley 203-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152828/Ley 203-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-09",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -431,7 +463,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:45:13Z",
+    "logs_latest_update": "2026-12-07T16:35:11Z",
     "text_extraction_latest_update": "2026-10-01T11:48:21.877370Z"
   }
 }

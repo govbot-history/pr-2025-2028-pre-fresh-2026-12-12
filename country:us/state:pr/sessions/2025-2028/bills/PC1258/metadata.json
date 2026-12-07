@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1258",
   "title": "Para enmendar el Art\u00edculo 1.02 y crear un nuevo Art\u00edculo 6.27 de la Ley 168-2019, seg\u00fan enmendada, conocida como la \u201cLey de Armas de Puerto Rico de 2020\u201d, a los fines de prohibir la manufactura, importaci\u00f3n, venta, transferencia, posesi\u00f3n o uso de dispositivos de aumento de cadencia de disparo (\u201crate-of-fire enhancement devices\u201d), incluyendo gatillos binarios, \u201cforced reset triggers\u201d y otros mecanismos de \u201crapid fire\u201d; disponer excepciones limitadas para agentes del orden p\u00fablico en funciones oficiales; definir conceptos; establecer penalidades; crear un periodo de entrega voluntaria sin penalidad; facultar reglamentaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,27 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:18Z"
       }
+    },
+    {
+      "description": "Retirada por su Autor",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "withdrawal"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],
@@ -92,7 +104,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.191990Z"

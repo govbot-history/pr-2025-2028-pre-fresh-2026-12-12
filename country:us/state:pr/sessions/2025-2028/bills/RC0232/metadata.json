@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0232",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos de la Mujer de la C\u00e1mara de Representantes realizar una investigaci\u00f3n abarcadora sobre la situaci\u00f3n socio-econ\u00f3mica que experimentan las madres solteras jefas de familia que residen en los sectores y comunidades que comprenden el Distrito Representativo N\u00fam. 19, sitas en los Municipios de Mayag\u00fcez y San Germ\u00e1n, con los prop\u00f3sitos de identificar nuevos cursos de acci\u00f3n gubernamental para ayudar a mejorar la condici\u00f3n econ\u00f3mica y calidad de vida de esta poblaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

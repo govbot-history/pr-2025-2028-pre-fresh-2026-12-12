@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0784",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realice una investigaci\u00f3n exhaustiva sobre los procedimientos relacionados a la alegada expedici\u00f3n y uso de tarjetas de identificaci\u00f3n electoral (TIE) no oficiales, con real posibilidad de ser \u201cclonadas\u201d o reproducidas por medios electr\u00f3nicos, para distintos eventos electorales, se determine la responsabilidad, si alguna, por estas acciones, as\u00ed como se eval\u00faen posibles cambios e inclusi\u00f3n de mecanismos adicionales en el C\u00f3digo Electoral de Puerto Rico, Ley 58-2020, seg\u00fan enmendada, que garanticen la autenticidad de este documento emitido y publicado por la Comisi\u00f3n Estatal de Elecciones (CEE); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

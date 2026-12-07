@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0615",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la crisis en el suministro de servicios esenciales de agua potable y energ\u00eda el\u00e9ctrica que afecta al Municipio de Barceloneta; evaluar la respuesta de la Autoridad de Acueductos y Alcantarillados (AAA) y de LUMA Energy ante las aver\u00edas recurrentes; indagar sobre la efectividad de los protocolos de comunicaci\u00f3n y atenci\u00f3n de querellas; y los efectos de dicha crisis sobre la salud, la seguridad y la calidad de vida de los residentes del Municipio de Barceloneta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

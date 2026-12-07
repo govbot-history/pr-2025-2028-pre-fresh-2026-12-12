@@ -4,7 +4,7 @@
   "title": "Para designar el 7 de noviembre de cada a\u00f1o como el \u201cD\u00eda de Orlando Manuel \u201cPeruch\u00edn\u201d\nCepeda Pennes\u201d; en reconocimiento a su destacada trayectoria deportiva, su legado\nhumanitario y su aportaci\u00f3n al deporte puertorrique\u00f1o; ordenar al Departamento\nde Educaci\u00f3n y al Departamento de Recreaci\u00f3n y Deportes a conmemorar dicho d\u00eda;\ny para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

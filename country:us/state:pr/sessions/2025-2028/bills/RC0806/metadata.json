@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0806",
   "title": "Para ordenar a la Comisi\u00f3n de Turismo de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la propuesta cultural, el proceso de comisi\u00f3n, el uso de fondos p\u00fablicos, la titularidad, la custodia y la ubicaci\u00f3n de la escultura en bronce \u201cBorinquen\u201d, del escultor barranquite\u00f1o Rafael L\u00f3pez del Campo, concebida como parte del Programa de Arte Comisionado del Museo de Arte de Puerto Rico para ocupar el zagu\u00e1n de entrada de dicha instituci\u00f3n; as\u00ed como las razones por las cuales, a m\u00e1s de veinticinco (25) a\u00f1os de la inauguraci\u00f3n del Museo, la obra no ha sido instalada en el lugar para el cual fue concebida; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

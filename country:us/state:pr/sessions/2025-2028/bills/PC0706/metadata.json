@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0706",
   "title": "Para declarar la semana del 22 al 29 de junio de cada a\u00f1o como la \"Semana del Inspector e \nInspectora de Servicio P\u00fablico\"; disponer que el Gobierno de Puerto Rico participe en las \nactividades de reconocimiento que honran la labor de estos servidores p\u00fablicos; con el prop\u00f3sito de \npromover, concienciar, educar y resaltar la importancia de su funci\u00f3n fiscalizadora y preventiva en \nel sistema de transportaci\u00f3n p\u00fablica y comercial de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -272,11 +272,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

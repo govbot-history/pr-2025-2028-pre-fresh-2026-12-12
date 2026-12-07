@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0475",
   "title": "Para enmendar el Art\u00edculo 9.11 de la Ley N\u00fam. 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de establecer que dentro de los talleres y campa\u00f1as educativas sobre estilos de vida saludables y buenas pr\u00e1cticas nutricionales dispuestos en dicho Art\u00edculo, se incluya orientaci\u00f3n y educaci\u00f3n con respecto a la prevenci\u00f3n de trastornos de la conducta alimentaria, tales como la anorexia nerviosa, la bulimia nerviosa y el trastorno por atrac\u00f3n, entre otros; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -292,11 +292,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0638",
   "title": "Para enmendar los Art\u00edculos 1 y 2 de la Ley 20-2023 para declarar el s\u00e1bado siguiente al D\u00eda de Acci\u00f3n de Gracias de cada a\u00f1o como el \u201cD\u00eda Nacional del Mundillo Puertorrique\u00f1o\u201d, en lugar del primer domingo de mayo de cada a\u00f1o; para a\u00f1adir un nuevo Art\u00edculo 2 que reconozca al Municipio de Moca como \u201cLa Capital del Mundillo Puertorrique\u00f1o\u201d, reenumerar los Art\u00edculos 2 al 4 como Art\u00edculos 3 al 5 respectivamente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -240,19 +240,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     },
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

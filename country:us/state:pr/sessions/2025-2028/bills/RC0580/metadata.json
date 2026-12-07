@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0580",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a la ejecuci\u00f3n y resultados del Plan de Acci\u00f3n para la Prevenci\u00f3n de la Obesidad en Puerto Rico 2023-2025 por parte de la Comisi\u00f3n de Alimentaci\u00f3n y Nutrici\u00f3n de Puerto Rico; as\u00ed como las estrategias de la Comisi\u00f3n de Alimentaci\u00f3n y Nutrici\u00f3n tras la salida de los Estados Unidos de la Organizaci\u00f3n Mundial de la Salud y las nuevas gu\u00edas alimentarias del Departamento de Salud y el Departamento de Agricultura federal; y todo lo relacionado a la prevenci\u00f3n de la obesidad en Puerto Rico, de manera particular la prevenci\u00f3n de la obesidad infantil; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

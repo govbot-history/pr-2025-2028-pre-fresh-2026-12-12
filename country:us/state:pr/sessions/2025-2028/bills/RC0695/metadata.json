@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0695",
   "title": "Para felicitar y reconocer al atleta puertorrique\u00f1o Jos\u00e9 Figueroa, de la Universidad Ana G. M\u00e9ndez, por culminar su etapa en la Liga Atl\u00e9tica Interuniversitaria (LAI) con cuatro medallas de oro y tres r\u00e9cords nacionales, y por poner en alto el nombre de Puerto Rico en el atletismo universitario.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

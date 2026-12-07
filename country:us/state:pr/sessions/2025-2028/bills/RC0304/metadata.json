@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0304",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico a llevar a cabo una investigaci\u00f3n exhaustiva sobre la viabilidad de incluir la Miastenia Gravis (MG) en la cubierta de la Administraci\u00f3n de Seguros de Salud de Puerto Rico (ASES); y para ordenar al Departamento de Salud, a ASES y al Comit\u00e9 Asesor sobre Enfermedades Raras a realizar un an\u00e1lisis t\u00e9cnico, m\u00e9dico y financiero que permita sustentar dicha inclusi\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

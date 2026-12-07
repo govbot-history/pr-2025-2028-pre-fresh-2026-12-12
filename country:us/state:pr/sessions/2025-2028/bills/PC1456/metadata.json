@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1456",
   "title": "Para crear la \u2018\u2019Ley de Optimizaci\u00f3n del tr\u00e1nsito y Ejecuci\u00f3n Nocturna de Obras en Carreteras de alto flujo Vehicular; establecer como pol\u00edtica p\u00fablica del Gobierno de Puerto Rico la evaluaci\u00f3n prioritaria de trabajos nocturnos en proyectos de construcci\u00f3n, rehabilitaci\u00f3n o mantenimientos de carreteras estatales de alto volumen vehicular; requerir que los licitadores presenten un plan operacional alterno de ejecuci\u00f3n nocturna o justifiquen su inviabilidad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

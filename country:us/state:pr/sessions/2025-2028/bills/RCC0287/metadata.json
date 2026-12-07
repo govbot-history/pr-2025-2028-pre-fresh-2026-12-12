@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0287",
   "title": "Para solicitar a la Compa\u00f1\u00eda de Turismo de Puerto Rico, promover y desarrollar planes de mercadeo, promoci\u00f3n y apoyo a los municipios de Can\u00f3vanas, Lo\u00edza, R\u00edo Grande, Luquillo, Fajardo, Ceiba, Naguabo y las islas municipio de Vieques y Culebra, en conjunto con las oficinas de turismo de cada uno de estos municipios, y en los casos que algunos de los municipios no cuente con una oficina de turismo municipal, proporcionar la asistencia t\u00e9cnica necesaria y las estrategias para su creaci\u00f3n, desarrollo y la planificaci\u00f3n de proyectos tur\u00edsticos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

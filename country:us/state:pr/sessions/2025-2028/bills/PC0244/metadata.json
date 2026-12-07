@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0244",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley Nu\u0301m. 18-2022, seg\u00fan enmendada conocida como la \u201cLey de Uniformidad en la Venta, Distribuci\u00f3n y Despacho del Gas Licuado en Puerto Rico\u201d a los fines de establecer que toda venta al detal debe incluir al menos un detector de gas propano o butano, dise\u00f1ado para identificar concentraciones de estos gases en el ambiente y emitir alertas en caso de fugas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Desarrollo Econ\u00f3mico y Comercio priorizar la promoci\u00f3n y el desarrollo de las industrias de reciclaje de neum\u00e1ticos usados; identificar terrenos pertenecientes al gobierno donde se puedan establecer plantas para la creaci\u00f3n de asfalto a base de neum\u00e1ticos reciclados; identificar aquellos programas y fondos, estatales o federales, necesarios para dar cumplimiento a las disposiciones de esta Resoluci\u00f3n Conjunta; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

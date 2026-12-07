@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0401",
   "title": "Para enmendar el inciso (d) de la Secci\u00f3n 1033.18 de la Ley 1-2011, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d a fin de admitir una deducci\u00f3n contributiva, a los padres o madres no custodios quienes cumplen con su deber de pagar la pensi\u00f3n alimentaria de sus hijos, que no exceder\u00e1 de la mitad de la deducci\u00f3n a la que tiene derecho el padre o madre custodio, permitir que el padre o madre no custodio reclame la deducci\u00f3n de un menor dependiente en el caso que el custodio no tenga la obligaci\u00f3n de rendir la Planilla de Contribuci\u00f3n sobre Ingresos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     },
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0102",
   "title": "Para designar el tramo de la Carretera Estatal PR-866 que discurre entre la intersecci\u00f3n con la Carretera Estatal PR-872 y la intersecci\u00f3n con la Calle Jos\u00e9 E. Pedreira que ubica en el Municipio de Toa Baja, con el nombre de \"Wanda Maldonado Medina\", en reconocimiento a las gestas deportivas de esta distinguida atleta que hizo historia al convertirse en la primera mujer en pisar oficialmente un diamante de beisbol superior en Puerto Rico; autorizar la instalaci\u00f3n de r\u00f3tulos, autorizar el pareo de fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

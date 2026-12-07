@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0341",
   "title": "Para enmendar el Art\u00edculo 12.020 de la Ley N\u00fam. 77 de 19 de junio de 1957, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Puerto Rico\u201d, a\u00f1adir un inciso (6) al Art\u00edculo 1 de la Ley N\u00fam. 66 de 27 de Mayo de 1976, seg\u00fan enmendada, conocida como Ley del \u201cFondo para la Fiscalizaci\u00f3n y Reglamentaci\u00f3n de la Industria de Seguros y enmendar los Art\u00edculos 1.010, 2.096 y 7.008 de Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de establecer que cuando se utilicen los servicios profesionales de proveedores de seguros p\u00fablicos, objeto de un proceso de selecci\u00f3n abierta, se har\u00e1 una retenci\u00f3n por concepto de aportaci\u00f3n adicional equivalente al cinco por ciento (5%) de la compensaci\u00f3n que reciba el Productor de Seguros P\u00fablicos de acuerdo al volumen total de primas asignadas mediante contrato al productor, excepto cuando la adquisici\u00f3n de seguros se lleve a cabo exclusivamente mediante el proceso de subasta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

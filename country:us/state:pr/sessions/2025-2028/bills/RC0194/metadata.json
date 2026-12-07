@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0194",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el cumplimiento, por parte del Comit\u00e9 Ol\u00edmpico de Puerto Rico y las federaciones y organizaciones deportivas, con lo establecido en el Art\u00edculo 14 de la Ley 5-2022, conocida como \u201cLey para el Fortalecimiento y Desarrollo del Deporte Puertorrique\u00f1o\u201d, y el Art\u00edculo 10 de la Ley 8-2004, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Recreaci\u00f3n y Deportes\u201d, las cuales requieren la preparaci\u00f3n y presentaci\u00f3n anualmente de estados financieros auditados y sus planillas contributivas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

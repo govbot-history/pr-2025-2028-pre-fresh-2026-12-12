@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0117",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar un amplio y continuo an\u00e1lisis sobre todo asunto relacionado con el desarrollo socioecon\u00f3mico del Distrito Representativo N\u00fam. 31 que comprende Gurabo y Caguas; sobre todo asunto relacionado con los programas gubernamentales que inciden sobre los municipios bajo su jurisdicci\u00f3n; sobre los servicios municipales dirigidos a la ciudadan\u00eda, cuentas de todas las asignaciones de fondos estatales y federales asignados a las agencias y corporaciones p\u00fablicas destinados a impactar directamente o que afectan a los municipios de Gurabo y Caguas; cualquier otra entidad que reciba fondos p\u00fablicos o incentivos, provenientes de fondos de asignaciones federales, mejoras municipales, transferencias intergubernamentales y asignaciones presupuestarias puntuales en su jurisdicci\u00f3n, ya sean para infraestructura, programas de bienestar social, iniciativas comunitarias, entre otras que impacten directamente a la poblaci\u00f3n de los municipios bajo jurisdicci\u00f3n de la Comisi\u00f3n; evaluaci\u00f3n de la implementaci\u00f3n de los programas para lo que fueron asignados los fondos p\u00fablicos; y auditor\u00edas de desempe\u00f1o realizadas a programas gubernamentales y municipales que impacten directamente a la poblaci\u00f3n bajo su jurisdicci\u00f3n, que operan programas con fondos federales enfatizando en la investigaci\u00f3n de campo y en la citaci\u00f3n de los directivos regionales de las entidades que implementen dichos fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -206,11 +206,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Vimarie  Pe\u00f1a D\u00e1vila - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
       "organization_id": null
     }
   ],

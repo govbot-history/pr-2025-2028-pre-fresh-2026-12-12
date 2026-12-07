@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0333",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre las condiciones geol\u00f3gicas y los riesgos asociados a deslizamientos de terreno ocurridos o con potencial de ocurrir en el Distrito Representativo N\u00fam. 18, que comprende los municipios de Aguada, A\u00f1asco, Rinc\u00f3n y Moca; con el prop\u00f3sito de  identificar \u00e1reas vulnerables, evaluar la respuesta gubernamental disponible y recomendar medidas concretas  para la mitigaci\u00f3n, manejo de riesgos y prevenci\u00f3n de futuras emergencias.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

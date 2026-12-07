@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0756",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre las condiciones operacionales, ambientales, regulatorias y de salud p\u00fablica relacionadas con el Vertedero Municipal de Toa Baja, operado por Landfill Technologies of Toa Baja, LLC; evaluar el cumplimiento de las leyes y reglamentos ambientales estatales y federales, incluyendo las condiciones impuestas por la Agencia Federal de Protecci\u00f3n Ambiental (EPA), el Departamento de Recursos Naturales y Ambientales, la Oficina de Gerencia de Permisos y dem\u00e1s agencias con jurisdicci\u00f3n; investigar las alegadas emisiones de polvo fugitivo, material particulado, olores, lixiviados y otros contaminantes ambientales que puedan afectar a las comunidades aleda\u00f1as, particularmente el sector Candelaria Arenas; determinar si las medidas de mitigaci\u00f3n implementadas por el operador son suficientes para proteger la salud, la seguridad y el bienestar de los residentes; evaluar las actuaciones fiscalizadoras de las agencias concernidas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

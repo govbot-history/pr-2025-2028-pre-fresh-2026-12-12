@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0712",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Municipales de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a las acciones administrativas, decisiones operacionales, criterios t\u00e9cnicos y directrices impartidas por la Regi\u00f3n Metro de la Autoridad de Acueductos y Alcantarillados (A.A.A.) relacionadas con la operaci\u00f3n del sistema de distribuci\u00f3n de agua potable, incluyendo el cierre de v\u00e1lvulas y el desv\u00edo de agua, el manejo de tanques del almacenamiento, los patrones de bombeo y el uso de datos operacionales asociados al tanque de abastecimiento localizado en las inmediaciones de la carretera PR-865, cercano a las instalaciones de Pepsi Cola en el municipio de Toa Baja; determinar el impacto que tales determinaciones han tenido sobre los residentes, comercios e instituciones del Municipio de Toa Baja; identificar las comunidades, sectores y municipios beneficiados o afectados por dichas operaciones; evaluar la razonabilidad, necesidad, legalidad, transparencia y documentaci\u00f3n de tales determinaciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -148,23 +148,43 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:26Z"
       }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #2",
+      "date": "2026-10-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:11Z"
+      }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-12-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:11Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],
@@ -231,7 +251,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:35:11Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.410629Z"

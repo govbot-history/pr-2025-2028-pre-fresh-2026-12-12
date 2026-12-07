@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0251",
   "title": "Para ordenar a la Autoridad de Carreteras y Transportaci\u00f3n (ACT) abstenerse de ejecutar el aumento autom\u00e1tico de peajes programado para el mes de enero de 2026; establecer una moratoria por doce (12) meses con el prop\u00f3sito de realizar un an\u00e1lisis t\u00e9cnico exhaustivo de la f\u00f3rmula de ajuste autom\u00e1tico actualmente vinculada al costo de vida; evaluar si dicho aumento cumple con las protecciones y l\u00edmites aplicables para la protecci\u00f3n de los usuarios; examinar su impacto econ\u00f3mico sobre la poblaci\u00f3n; y ordenar a la Autoridad de Carreteras y Transportaci\u00f3n iniciar procesos de negociaci\u00f3n dirigidos a la revisi\u00f3n de dicha f\u00f3rmula, a fin de identificar alternativas que sean equitativas, transparentes y sostenibles; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

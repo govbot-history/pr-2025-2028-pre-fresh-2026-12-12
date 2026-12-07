@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0883",
   "title": "Para enmendar el subinciso (a) del inciso (1) del Articulo 2.04 de la Ley 26-2017, seg\u00fan enmendada, conocida como la \u201cLey de Cumplimiento con el Plan Fiscal\u201d declarar exentos a los empleados que ofrecen servicios de salud de las disposiciones de la Ley 26-2017, reconocidos como un servicio esencial, sujeto a la protecci\u00f3n presupuestaria contra recortes y ajustes que afecten la prestaci\u00f3n de servicios y que deben tener la m\u00e1s alta prioridad dentro de la confecci\u00f3n del Presupuesto Operacional Gubernamental de las agencias, corporaciones e instrumentalidades p\u00fablicas y en la evaluaci\u00f3n presupuestaria de planes fiscales sometidos por parte del Gobierno, seg\u00fan dispone la Ley N\u00fam. 101 de 8 de noviembre de 2022.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -168,11 +168,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

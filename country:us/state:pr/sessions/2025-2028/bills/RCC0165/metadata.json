@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0165",
   "title": "Para designar el tramo de la Carretera Estatal PR-866, ubicada en el Barrio Sabana Seca del Municipio de Toa Baja, que discurre desde la intersecci\u00f3n de la Panader\u00eda Mi Pan hasta la intersecci\u00f3n de la Carretera Estatal PR-872, con el nombre de \"Francisco 'Paco' Ortiz Santos\", en reconocimiento a su destacada trayectoria y labor coma jefe de familia, l\u00edder c\u00edvico y comunitario, as\u00ed como por su impacto perdurable en dicha comunidad; autorizar la instalaci\u00f3n de r\u00f3tulos, autorizar el pareo de fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -542,11 +542,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

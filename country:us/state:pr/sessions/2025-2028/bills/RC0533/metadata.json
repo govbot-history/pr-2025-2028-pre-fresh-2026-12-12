@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0533",
   "title": "Para ordenar a la Comisi\u00f3n de Turismo de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre los servicios de transporte existentes para turistas en Puerto Rico, con el fin de presentar soluciones innovadoras en materia legislativa y de pol\u00edtica p\u00fablica que atiendan el problema de la falta de transporte estructurado en la isla, mejorar la oferta de servicios de transportaci\u00f3n, as\u00ed como facilitar el acceso y movilidad del visitante hacia su destino en regiones tur\u00edsticas fuera del \u00e1rea metropolitana; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0124",
   "title": "Para enmendar la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, en su Art\u00edculo 1.02(e)(2); enmendar su Art\u00edculo 1.03,      para a\u00f1adir un nuevo inciso 17, y para renumerar los subsiguientes; enmendar su Art\u00edculo 2.04(b)(36); enmendar su Art\u00edculo 2.08, incisos (m) y (n), y a\u00f1adir un nuevo inciso (x); enmendar el Art\u00edculo 2.12(e) y (q)(5); enmendar sus art\u00edculos 2.14(l), 3.01(a), 3.04, y 6.02; enmendar su Art\u00edculo 6.05 para a\u00f1adir un inciso (o); y, enmendar los art\u00edculos 9.02(g) y 11.01(a); a los fines de establecer como parte de la pol\u00edtica p\u00fablica del sistema educativo la concientizaci\u00f3n sobre el edadismo, incentivar la erradicaci\u00f3n del discrimen por edad, y establecer tanto los deberes como las responsabilidades de la comunidad escolar en torno al edadismo; definir el edadismo; establecer dentro del curr\u00edculo general, actividades para concientizar sobre el edadismo y la necesidad de erradicar cualquier tipo de discrimen, incluyendo el que surge por raz\u00f3n de edad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -262,11 +262,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

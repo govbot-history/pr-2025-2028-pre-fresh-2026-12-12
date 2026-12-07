@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0088",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos del Consumidor de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre las interrupciones y fluctuaciones de voltaje en el servicio el\u00e9ctrico, su impacto en los consumidores; examinar el proceso de reclamaci\u00f3n de da\u00f1os a enseres el\u00e9ctricos, su accesibilidad, transparencia y efectividad; evaluar el rol de la Oficina Independiente de Protecci\u00f3n al Consumidor (OIPC) en la supervisi\u00f3n y fiscalizaci\u00f3n de estas reclamaciones; analizar las deficiencias operacionales, administrativas y de transparencia en la gesti\u00f3n de LUMA Energy, Inc. relacionadas con las reclamaciones de los consumidores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -190,11 +190,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

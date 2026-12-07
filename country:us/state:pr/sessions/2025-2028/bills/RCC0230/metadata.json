@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0230",
   "title": "Para ordenar a la Compa\u00f1\u00eda de Turismo de Puerto Rico, realizar los tr\u00e1mites administrativos necesarios y pertinentes para cumplir con las disposiciones de la Ley 25-2018, que declar\u00f3 un tramo de la Carretera Estatal N\u00fam. PR-187, del Municipio de Lo\u00edza, como la Ruta de Turismo Gastron\u00f3mico que ser\u00e1 conocida como: \u201cRuta de la Tradici\u00f3n Loice\u00f1a\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -178,11 +178,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

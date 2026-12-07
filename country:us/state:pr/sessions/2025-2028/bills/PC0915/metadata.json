@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0915",
   "title": "Para enmendar los Art\u00edculos 2.04, 2.08, 2.23 ; a\u00f1adir los nuevos Art\u00edculos, 2.02-A, 2.04-A, 2.26 y 2.27 a la Ley 85-2018, seg\u00fan enmendada, conocida como la \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de establecer una nueva estructura organizacional para el Departamento de Educaci\u00f3n; crear las posiciones de Subsecretario, Principal Oficial Financiero y Principal Oficial de Inform\u00e1tica; disponer sus cualificaciones, funciones y deberes; transformar al Subsecretario para Asuntos Acad\u00e9micos y Program\u00e1ticos en el Principal Oficial Acad\u00e9mico; establecer la coordinaci\u00f3n entre \u00e9stos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -138,19 +138,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     }
   ],

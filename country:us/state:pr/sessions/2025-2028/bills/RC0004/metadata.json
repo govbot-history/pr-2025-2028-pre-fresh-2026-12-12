@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0004",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre la implementaci\u00f3n de las disposiciones de la Ley 25-2018, que declar\u00f3 el tramo de la Carretera Estatal N\u00fam. PR-187, que discurre entre los Barrios Pi\u00f1ones y Torrecilla Baja del Municipio de Lo\u00edza, como Ruta de Turismo Gastron\u00f3mico que ser\u00e1 conocida como: \u201cRuta de la Tradici\u00f3n Loice\u00f1a\u201d; investigar en qu\u00e9 etapa se encuentra la Compa\u00f1\u00eda de Turismo de Puerto Rico y otras agencias gubernamentales para cumplir con los Art\u00edculos 2, 3, 4, 5, 6 y 7 de dicha Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -212,15 +212,25 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:28Z"
       }
+    },
+    {
+      "description": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],
@@ -280,6 +290,17 @@
       ],
       "date": "2025-11-17",
       "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152558/RC0004 Enmendada por la RC0760.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-10-19",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -298,7 +319,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_latest_update": "2026-07-22T04:40:38.202547Z"
   }
 }

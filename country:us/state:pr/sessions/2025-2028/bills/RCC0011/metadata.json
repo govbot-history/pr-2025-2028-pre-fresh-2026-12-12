@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0011",
   "title": "Para ordenar a la Junta de Planificaci\u00f3n, al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, al Departamento de Recursos Naturales y Ambientales y al Municipio de Lo\u00edza, llevar a cabo todas las gestiones administrativas requeridas, ya sea por virtud de las leyes o reglamentos aplicables, a los efectos de lograr la obtenci\u00f3n de los endosos, la realizaci\u00f3n de estudios y la identificaci\u00f3n de los recursos econ\u00f3micos necesarios para la construcci\u00f3n de un sistema de alcantarillado pluvial para los Sectores Los Vizcarrondo, Los P\u00e9rez, Los Fuentes y otras \u00e1reas aleda\u00f1as, incluyendo la Carretera PR-187, v\u00eda de comunicaci\u00f3n que conecta a dichos sectores, los cuales conforman el Barrio Median\u00eda Alta, en el Municipio de Lo\u00edza; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -296,11 +296,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

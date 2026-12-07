@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0251",
   "title": "Para enmendar el Art\u00edculo 2 de la Ley N\u00fam. 84 de 2 de julio de 1987, seg\u00fan enmendada, que crea el Programa para la Detecci\u00f3n, Diagn\u00f3stico y Tratamiento de Enfermedades Hereditarias y el Consejo de Enfermedades Hereditarias de Puerto Rico, con el prop\u00f3sito de expandir las condiciones que se realizan de manera compulsoria en el cernimiento neonatal; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -198,11 +198,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

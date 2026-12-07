@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1220",
   "title": "Para enmendar el inciso (b) del Art\u00edculo 19 de la Ley N\u00fam. 5 de 30 de diciembre de 1986, seg\u00fan enmendada, conocida como Ley Org\u00e1nica de la Administraci\u00f3n para el Sustento de Menores, a los fines de limitar la retroactividad de los pagos de pensi\u00f3n alimentaria y de aumentos en las mismas a un m\u00e1ximo de seis (6) meses contados desde la fecha de la radicaci\u00f3n de la petici\u00f3n; establecer una excepci\u00f3n que permita al tribunal o al Juez Administrativo, seg\u00fan sea el caso, extender el periodo de retroactividad hasta un m\u00e1ximo de doce (12) meses cuando la parte peticionaria demuestre, por preponderancia de la prueba, la existencia de una necesidad extraordinaria; ordenar a la Administraci\u00f3n para el Sustento de Menores la adopci\u00f3n de la reglamentaci\u00f3n y los formularios necesarios para dar cumplimiento a esta Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

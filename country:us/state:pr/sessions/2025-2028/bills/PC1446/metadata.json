@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1446",
   "title": "Para crear la \"Ley del Programa de Apoyo Econ\u00f3mico al Cuidador Familiar de Personas con Trastornos del Espectro Autista\"; establecer un programa adscrito al Departamento de la Familia, a trav\u00e9s de la Administraci\u00f3n de Familias y Ni\u00f1os, que provea una compensaci\u00f3n econ\u00f3mica mensual a la madre, padre, tutor o encargado que, por raz\u00f3n del cuidado continuo que requiere una persona con Trastornos del Espectro Autista bajo su custodia, se ve impedido de ejercer un empleo remunerado fuera del hogar; disponer los criterios de elegibilidad, el procedimiento de solicitud y la administraci\u00f3n del Programa; enmendar el Art\u00edculo 3 de la Ley N\u00fam. 82-2023, seg\u00fan enmendada, conocida como \"Ley sobre la Pol\u00edtica P\u00fablica del Cuidado Informal de Puerto Rico\", a los fines de aclarar que la madre, padre, tutor o encargado de un menor con Trastornos del Espectro Autista cuyas necesidades de cuidado excedan las propias de su etapa de desarrollo es un cuidador informal a todos los fines de dicha Ley; ordenar a la Administraci\u00f3n de Desarrollo Socioecon\u00f3mico de la Familia establecer por reglamento una exenci\u00f3n al requisito de participaci\u00f3n laboral del Programa de Ayuda Temporal para Familias Necesitadas en favor de dichos cuidadores; ordenar a la Administraci\u00f3n de Seguros de Salud de Puerto Rico evaluar y gestionar ante el Gobierno federal mecanismos para financiar con fondos de Medicaid servicios de cuidado en el hogar provistos por familiares; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,25 @@
       "_processing": {
         "log_file_created": "2026-09-22T10:04:37Z"
       }
+    },
+    {
+      "description": "Vista P\u00fablica:  Sal\u00f3n de Audiencias #5",
+      "date": "2026-10-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],
@@ -92,7 +102,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-22T10:04:37Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.392679Z"

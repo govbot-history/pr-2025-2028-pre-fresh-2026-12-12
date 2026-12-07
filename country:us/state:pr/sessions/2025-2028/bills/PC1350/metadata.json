@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1350",
   "title": "Para crear la \u201cLey del Fondo Dotal para el Desarrollo Sostenible y Tecnol\u00f3gico de Puerto Rico\u201d, adscribir dicho fondo al Departamento de Desarrollo Econ\u00f3mico y Comercio; disponer que se nutrir\u00e1 mediante la asignaci\u00f3n anual del veinte por ciento (20%) de los ingresos devueltos derivados del impuesto federal sobre el ron producido en la Isla; establecer un periodo inicial de capitalizaci\u00f3n durante el cual el principal permanecer\u00e1 inalterado; y disponer el uso de los intereses y rendimientos generados una vez transcurrido tal periodo.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

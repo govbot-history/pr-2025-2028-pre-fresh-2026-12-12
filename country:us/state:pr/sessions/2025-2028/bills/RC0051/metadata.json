@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0051",
   "title": "Para ordenar la Comisi\u00f3n de Educaci\u00f3n, investigar la operaci\u00f3n, implementaci\u00f3n y retos del programa de Educaci\u00f3n Especial, presentados por Departamento de Educaci\u00f3n del Gobierno de Puerto Rico espec\u00edficamente los Servicios Compensatorios a estudiantes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

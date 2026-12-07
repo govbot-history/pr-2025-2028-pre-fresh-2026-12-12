@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0179",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre las condiciones del Balneario de Dorado, Manuel \"Nolo\" Morales, tambi\u00e9n conocido como Playa Sardinera; analizar las condiciones de su flora y fauna; condiciones mar\u00edtima y posibles aspectos que afectan su contaminaci\u00f3n; analizar las propuestas e iniciativas gubernamentales, para el desarrollo y mantenimiento de sus facilidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -120,11 +120,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

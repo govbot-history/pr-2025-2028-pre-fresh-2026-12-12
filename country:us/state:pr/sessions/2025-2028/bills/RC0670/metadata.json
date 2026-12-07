@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0670",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes del Gobierno de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a las pr\u00e1cticas de las aseguradoras relacionadas con cambios en medicamentos, sustituciones terap\u00e9uticas, modificaciones en formularios, exclusiones de cubierta, requisitos de preautorizaci\u00f3n y otros procesos vinculados al beneficio farmac\u00e9utico, tanto en la cubierta de salud p\u00fablica como privada, para evaluar su impacto sobre la continuidad del tratamiento, la notificaci\u00f3n efectiva al paciente, la deferencia al criterio m\u00e9dico y la protecci\u00f3n de las personas de edad avanzada y dem\u00e1s pacientes vulnerables; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

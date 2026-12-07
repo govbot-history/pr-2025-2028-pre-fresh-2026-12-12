@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0501",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la situaci\u00f3n actual de los accesos al Municipio de Santa Isabel desde la Autopista Luis A. Ferr\u00e9 Aguayo (PR-52), en direcci\u00f3n al Municipio de Coamo y hacia el casco urbano de Santa Isabel; as\u00ed como para identificar y evaluar alternativas viables que permitan atender y reducir la congesti\u00f3n vehicular en ambas direcciones.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

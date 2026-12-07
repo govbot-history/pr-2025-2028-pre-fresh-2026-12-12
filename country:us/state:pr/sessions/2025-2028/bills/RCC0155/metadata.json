@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0155",
   "title": "Para ordenar al consorcio LUMA Energy a que, en un t\u00e9rmino de treinta (30) d\u00edas, muestre causa por la cual no deba cancelarse su contrato con el Gobierno de Puerto Rico. De establecerse causa suficiente para la cancelaci\u00f3n, y mediante el voto afirmativo de la Asamblea Legislativa, se proceder\u00e1 a solicitar formalmente al Gobierno de Puerto Rico la cancelaci\u00f3n del contrato.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

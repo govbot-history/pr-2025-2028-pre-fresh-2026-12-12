@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1182",
   "title": "Para crear la \u201cLey del Sistema de Alerta de Riesgo Acu\u00e1tico\u201d (Alerta SARA), a los fines de establecer un sistema de alerta emitido a nivel estatal que al activarse, identifique de forma espec\u00edfica el cuerpo de agua afectado y el municipio correspondiente; disponer un sistema autom\u00e1tico por fases basado en par\u00e1metros cient\u00edficos para advertir oportunamente sobre condiciones peligrosas causadas por fen\u00f3menos naturales o por intervenci\u00f3n humana; establecer que la alerta se emitir\u00e1 mediante el sistema Wireless Emergency Alerts y otros mecanismos oficiales de comunicaci\u00f3n; estar\u00e1 adscrito al Cuerpo de Vigilantes de Recursos Naturales y Ambientales del Gobierno de Puerto Rico con la coordinaci\u00f3n del Negociado de Manejo de Emergencias, la Polic\u00eda de Puerto Rico, el Negociado de Bomberos, la Compa\u00f1\u00eda de Turismo de Puerto Rico y las Administraciones Municipales; establecer criterios t\u00e9cnicos, formato uniforme de notificaci\u00f3n y deberes de difusi\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

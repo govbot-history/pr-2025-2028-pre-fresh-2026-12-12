@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales que en\ncoordinaci\u00f3n con el Municipio de Lo\u00edza lleven a cabo todas las acciones urgentes y\nnecesarias para atender la emergencia ambiental en la comunidad Parcelas Su\u00e1rez\nante la crisis de erosi\u00f3n costera en la zona; y para otros fines.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0999",
   "title": "Para enmendar los incisos (e), (f), (n)(2), (p) y (q) del Art\u00edculo 4; enmendar la primera l\u00ednea, los incisos (d) y (j), y el \u00faltimo p\u00e1rrafo del Art\u00edculo 6; enmendar el Art\u00edculo 9; enmendar el t\u00edtulo e inciso (9), derogar el inciso (11) y reenumerar el inciso (12) como inciso (11) del Art\u00edculo 12; enmendar el t\u00edtulo e incisos (5) y (9), derogar el inciso (11) y reenumerar los actuales incisos (12) y (13), respectivamente, como incisos (11) y (12) del Art\u00edculo 13; enmendar el inciso (e), derogar el inciso (f), y enmendar y redesignar los actuales incisos (g), (h), (i), (j), (k), (l), (m), respectivamente, como incisos (f), (g), (h), (i), (j), (k) y (l), y el \u00faltimo p\u00e1rrafo del Art\u00edculo 17; y a\u00f1adir un Art\u00edculo 19A a la Ley N\u00fam. 310-2002, seg\u00fan enmendada, a los fines de armonizar los requisitos de licenciamiento y aprobaci\u00f3n de rev\u00e1lida para los T\u00e9cnicos de Emergencias M\u00e9dicas (TEM-B\u00e1sico y TEM-Param\u00e9dico) con los est\u00e1ndares nacionales, eliminar requisitos innecesarios que limitan el acceso a la profesi\u00f3n, crear parches distintivos oficiales para los T\u00e9cnicos de Emergencias M\u00e9dicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -226,15 +226,47 @@
       "_processing": {
         "log_file_created": "2026-08-21T07:10:10Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Entirillado del Informe",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Remitido a la Comisi\u00f3n de Reglas y Calendario del Senado",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],
@@ -316,6 +348,28 @@
       ],
       "date": "2026-08-17",
       "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159552/pc0999-Inf.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-11",
+      "classification": ""
+    },
+    {
+      "note": "Entirillado del Informe",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159552/pc0999-ent.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-11",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -334,7 +388,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-21T07:10:10Z",
+    "logs_latest_update": "2026-12-07T16:35:14Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-08-18T05:38:30.324895Z"

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0418",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes de Puerto Rico, hacer una investigaci\u00f3n exhaustiva del alcance e implementaci\u00f3n del \u201cPrograma de Desarrollo Artesanal\u201d conforme a los fines y prop\u00f3sitos establecidos en la Ley 166-1995, seg\u00fan enmendada, conocida como \u201cLey del Programa de Desarrollo Artesanal\u201d; identificar en cu\u00e1les municipios existe una oficina o programa relacionado a la promoci\u00f3n de las artesan\u00edas o con fines culturales; los procesos y todo lo relacionado a la otorgaci\u00f3n de pr\u00e9stamos y/o ayudas econ\u00f3micas para fines artesanales en Puerto Rico; evaluar la otorgaci\u00f3n de la certificaci\u00f3n de artesanos, la otorgaci\u00f3n de una identificaci\u00f3n y su registro; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

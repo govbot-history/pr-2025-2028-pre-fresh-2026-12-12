@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Educaci\u00f3n permitir el uso alternativo de uniformes en las\nescuelas p\u00fablicas durante el inicio del a\u00f1o escolar, periodos lectivos del verano, y durante cualquier\notro periodo de intenso calor, a los fines de garantizar la seguridad del estudiantado y dem\u00e1s\npersonal escolar; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

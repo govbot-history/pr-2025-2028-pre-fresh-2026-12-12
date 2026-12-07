@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0054",
   "title": "Para crear el portal cibern\u00e9tico \u201cImpulso a la Primera Infancia\u201d, adscrito al Departamento de Salud con el objetivo de acompa\u00f1ar y educar a padres, madres y dem\u00e1s cuidadores sobre el desarrollo y bienestar del ni\u00f1o o ni\u00f1a durante la ni\u00f1ez temprana; ordenar al Departamento de Salud, en coordinaci\u00f3n con la Oficina de Gerencia y Presupuesto, llevar a cabo su desarrollo, implementaci\u00f3n y operaci\u00f3n; establecer la pol\u00edtica p\u00fablica a favor del acceso a la informaci\u00f3n necesaria para el bienestar de la ni\u00f1ez temprana; establecer su contenido tem\u00e1tico y elementos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -144,11 +144,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

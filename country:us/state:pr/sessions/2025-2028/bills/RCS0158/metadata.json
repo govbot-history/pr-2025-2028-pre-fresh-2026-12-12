@@ -4,7 +4,7 @@
   "title": "Para modificar los l\u00edmites territoriales de los municipios de Caguas y Cidra, a los fines \nde incluir dentro de la jurisdicci\u00f3n del Municipio de Cidra los sectores Palmeras \n(parte norte), Nogales y Robles de la Urbanizaci\u00f3n Estancias del Bosque, parte \ndel sector los Cotto, la totalidad del sector Certenejas II y el sector Los Sierra del \nbarrio Ca\u00f1aboncito del Municipio de Caguas; y para incluir la parte extrema \noccidental del sector Mu\u00f1oz Grillo y del sector Pablo Barreto dentro de la \njurisdicci\u00f3n del Municipio de Caguas; ordenar a la Junta de Planificaci\u00f3n \npreparar los mapas territoriales correspondientes utilizando el registro catastral \ndel Centro de Recaudaci\u00f3n de Ingresos Municipales (CRIM); establecer \ndisposiciones de transici\u00f3n administrativa y coordinaci\u00f3n interagencial; y para \notros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -186,19 +186,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     },
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

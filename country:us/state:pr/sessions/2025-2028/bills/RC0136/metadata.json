@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0136",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n exhaustiva sobre el estado, manejo y uso de los fondos p\u00fablicos estatales y federales asignados al Centro de Diagn\u00f3stico y Tratamiento del Municipio de Santa Isabel y su respectiva Sala de Emergencias, las condiciones del mismo, las gestiones realizadas por el Municipio de Santa Isabel para lograr su operaci\u00f3n, el estado fiscal, estructural y operacional del mismo y con el fin de identificar alternativas para que se pueda proveer un mejor servicio en dicho Centro de Diagn\u00f3stico y Tratamiento y su Sala de Emergencia y as\u00ed mejorar la calidad de vida de los residentes de Santa Isabel; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -254,11 +254,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

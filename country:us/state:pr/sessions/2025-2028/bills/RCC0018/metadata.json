@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0018",
   "title": "Para ordenar al Negociado de la Polic\u00eda, el Departamento de Educaci\u00f3n y a la Corporaci\u00f3n de Puerto Rico para la Difusi\u00f3n P\u00fablica, que realicen en conjunto un ciclo de orientaciones a los padres, madres o encargados de los estudiantes del sistema p\u00fablico de ense\u00f1anza y al p\u00fablico en general, sobre los riesgos de subir fotos de los menores en las redes sociales.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -284,11 +284,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

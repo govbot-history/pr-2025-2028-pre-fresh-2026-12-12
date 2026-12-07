@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0044",
   "title": "Para designar la calle Laguna en la jurisdicci\u00f3n del Municipio Aut\u00f3nomo de San Juan, con el nombre \nde \"Padre Lorenzo Ruiz\", en homenaje a su indeleble legado social y educativo en las comunidades de \nEl Checo y Playita en Villa Palmeras; disponer las medidas necesarias para la correspondiente \nrotulaci\u00f3n; y solicitar fondos para su financiamiento.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

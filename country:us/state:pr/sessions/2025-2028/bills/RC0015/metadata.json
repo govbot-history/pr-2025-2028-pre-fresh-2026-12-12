@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0015",
   "title": "Para ordenar a la Comisi\u00f3n de lo Jur\u00eddico de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la implantaci\u00f3n en la Administraci\u00f3n de los Tribunales del Programa para Acceso a la Justicia de Personas con Condiciones de Salud Mental; el cumplimiento con el horario de los \u201cjueces de turno\u201d para la atenci\u00f3n de casos de salud mental; los acuerdos con el Negociado de la Polic\u00eda para la radicaci\u00f3n de estos casos fuera del horario regular de trabajo y el cumplimiento con dichos acuerdos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

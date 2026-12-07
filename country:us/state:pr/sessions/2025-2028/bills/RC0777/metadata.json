@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0777",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Municipales de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre los hechos y circunstancias relacionados con el colapso de una tuber\u00eda y la formaci\u00f3n de un socav\u00f3n en el sector Rexville del Municipio de Bayam\u00f3n; evaluar la respuesta de la Autoridad de Acueductos y Alcantarillados y de las dem\u00e1s dependencias gubernamentales concernidas; determinar las causas, los da\u00f1os ocasionados y las medidas correctivas y preventivas adoptadas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

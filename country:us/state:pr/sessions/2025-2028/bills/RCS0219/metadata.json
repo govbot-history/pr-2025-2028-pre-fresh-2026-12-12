@@ -4,7 +4,7 @@
   "title": "Para designar el edificio que alberga la Estaci\u00f3n de Bomberos de Puerto Rico, localizado\nen la carretera PR 923, barrio Buena Vista del Municipio de Humacao, con el nombre\nde \u201cEstaci\u00f3n de Bomberos Herminio \u2018Fotito\u2019 D\u00edaz Curbello\u201d, en reconocimiento a su\ndestacada trayectoria como servidor p\u00fablico, bombero, jefe del Cuerpo de Bomberos\nen Humacao, fot\u00f3grafo y l\u00edder comunitario, ordenar al Departamento de Seguridad\nP\u00fablica y al Negociado del Cuerpo de Bomberos de Puerto Rico la rotulaci\u00f3n\ncorrespondiente; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

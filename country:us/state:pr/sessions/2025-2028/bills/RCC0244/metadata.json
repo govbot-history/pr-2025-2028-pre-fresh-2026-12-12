@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0244",
   "title": "Para enmendar la Secci\u00f3n 1 y la Secci\u00f3n 2 de la Res. Conj. 5-2025 a los fines de reasignar al Municipio de Luquillo la cantidad de treinta mil d\u00f3lares ($30,000.00), provenientes del balance disponible en la Secci\u00f3n 1 apartado 34 inciso (b) de la Resoluci\u00f3n Conjunta N\u00fam. 92-2012, correspondientes al Distrito Representativo N\u00fam. 36, para llevar a cabo los prop\u00f3sitos que se detallan en dicha Resoluci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -244,11 +244,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

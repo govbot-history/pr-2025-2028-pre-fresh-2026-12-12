@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0265",
   "title": "Para enmendar los Art\u00edculos 3,4,10,11,12,13,14 y 15; derogar los Art\u00edculos 5 a 9 y renumerar los Art\u00edculos subsiguientes de la Ley N\u00fam. 300-1999, seg\u00fan enmendada, conocida como \u201cLey de Verificaci\u00f3n de Credenciales e Historial Delictivo de Proveedores a Ni\u00f1os, Personas con Impedimentos y Profesionales de la Salud\u201d, a fin de atemperarla a la intenci\u00f3n original de la ley con el objetivo de simplificar los procesos, reducir los costos y mejorar el acceso de la ciudadan\u00eda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

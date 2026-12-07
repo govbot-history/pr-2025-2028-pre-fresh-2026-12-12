@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0454",
   "title": "Para enmendar el inciso (v) del Art\u00edculo 5 de la Ley 122-2019, conocida como \u201cLey de Datos Abiertos del Gobierno de Puerto Rico\u201d a los fines de disponer que cada instrumentalidad gubernamental publicar\u00e1 en su portal cibern\u00e9tico un desglose de los nombres de los empleados de confianza, o contratistas de servicios profesionales, con su correspondiente remuneraci\u00f3n econ\u00f3mica de forma que sea f\u00e1cilmente localizado al consultarse cada portal; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

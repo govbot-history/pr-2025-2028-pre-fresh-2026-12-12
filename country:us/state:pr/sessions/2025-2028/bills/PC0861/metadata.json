@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0861",
   "title": "Para enmendar el Art\u00edculo 13.03 de la Ley N\u00fam. 22 de 7 de enero de 2000, seg\u00fan enmendada, conocida como la \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que el Negociado del Cuerpo de Bomberos de Puerto Rico, la Polic\u00eda de Puerto Rico, la Oficina Municipal para el Manejo de Emergencias y Administraci\u00f3n de Desastres, la Comisi\u00f3n para la Seguridad en el Tr\u00e1nsito y las instituciones hospitalarias incluyan, en sus orientaciones sobre el uso e instalaci\u00f3n de asientos protectores, informaci\u00f3n sobre los mecanismos electr\u00f3nicos y no electr\u00f3nicos disponibles para prevenir que infantes sean olvidados en dichos asientos por inadvertencia; establecer que las instituciones hospitalarias, adem\u00e1s de verificar la certificaci\u00f3n de instalaci\u00f3n de los asientos protectores, deber\u00e1n orientar a los padres o encargados de reci\u00e9n nacidos sobre estos mecanismos preventivos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -188,27 +188,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     },
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

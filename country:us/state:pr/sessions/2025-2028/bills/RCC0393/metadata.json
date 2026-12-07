@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0393",
   "title": "Para autorizar el establecimiento de una sucursal de materia y disciplina cient\u00edfica para investigaciones forenses, incluyendo la indagaci\u00f3n m\u00e9dico legal y laboratorio sat\u00e9lite de criminal\u00edstica, en la regi\u00f3n oeste del pa\u00eds, adscrita al Instituto de Ciencias Forenses de Puerto Rico; crear la junta provisional de la sucursal para que efect\u00fae los estudios y la planificaci\u00f3n de dicha instituci\u00f3n; y asignar los fondos necesarios para la labor relacionada con dichos estudios y planificaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

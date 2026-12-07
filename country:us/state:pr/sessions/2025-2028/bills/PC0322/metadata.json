@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0322",
   "title": "Para enmendar el Art\u00edculo 3 de la Ley N\u00fam. 160-2001, seg\u00fan enmendada, conocida como la \u201cLey de Declaraci\u00f3n Previa de Voluntad sobre Tratamiento M\u00e9dico\u201d con el prop\u00f3sito de incluir que, en ausencia de un mandatario designado, el hijo mayor de entre 18 y 21 a\u00f1os que resida con el declarante pueda asumir la funci\u00f3n de mandatario, asimismo poder nombrarlo previamente como mandatario, garantizando as\u00ed el respeto a la voluntad del declarante y brindando mayor claridad en el proceso de toma de decisiones m\u00e9dicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -214,11 +214,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

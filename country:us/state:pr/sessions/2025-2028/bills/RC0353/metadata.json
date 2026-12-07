@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0353",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Norte; y de la Regi\u00f3n Central de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre las medidas de preparaci\u00f3n, resiliencia y redundancia implementadas por las compa\u00f1\u00edas de telecomunicaciones que operan dentro de la jurisdicci\u00f3n de Barceloneta, Manat\u00ed, Vega Baja, Vega Alta, Dorado, Toa Baja, Toa Alta, Naranjito, Comer\u00edo, Corozal, Morovis, Orocovis, Ciales y Florida, como parte de los preparativos para la temporada de huracanes del a\u00f1o 2025 y subsiguientes; evaluar la capacidad de estas compa\u00f1\u00edas para mantener la continuidad de los servicios de telefon\u00eda, internet y datos m\u00f3viles durante y despu\u00e9s de eventos atmosf\u00e9ricos severos; identificar las inversiones realizadas en infraestructura cr\u00edtica, incluyendo sistemas de respaldo energ\u00e9tico, soterramiento de cables y despliegue de tecnolog\u00eda redundante; examinar los protocolos de respuesta ante emergencias y la coordinaci\u00f3n con agencias gubernamentales y municipales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -184,11 +184,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

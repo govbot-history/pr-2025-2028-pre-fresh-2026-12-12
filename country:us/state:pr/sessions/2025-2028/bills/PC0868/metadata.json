@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0868",
   "title": "Para enmendar el inciso (j) del Art\u00edculo 3 de la Ley 230 de 23 de julio de 1974, seg\u00fan enmendada, conocida como \u201cLey de Contabilidad del Gobierno de Puerto Rico\u201d; y establecer la responsabilidad del Departamento de Hacienda de adoptar reglamentaci\u00f3n administrativa con el fin de requerir que las asignaciones, los gastos y las ganancias generadas por servicios de tecnolog\u00eda e inform\u00e1tica provistos o contratados por el Gobierno de Puerto Rico se divulguen de forma espec\u00edfica en un informe anual; con el fin de garantizar la transparencia cuando una empresa privada es contratada o subcontratada para ejercer funciones adjudicadas al Estado por virtud de la Constituci\u00f3n de Puerto Rico, las leyes o la reglamentaci\u00f3n administrativa; y para decretar otras disposiciones complementarias.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],

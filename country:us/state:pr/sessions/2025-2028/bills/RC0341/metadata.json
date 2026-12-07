@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0341",
   "title": "Para ordenar a las Comisiones de Recursos Naturales; y de Seguridad P\u00fablica de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el tr\u00e1fico de animales peligrosos o especies ex\u00f3ticas en Puerto Rico, a fin de buscar alternativas para controlar la proliferaci\u00f3n de estas; iniciar un proceso detallado de revisi\u00f3n de los protocolos existentes, no solo en el Departamento de Recursos Naturales y Ambientales, sino otras agencias como la Polic\u00eda de Puerto Rico y los municipios, para atender situaciones de encuentros con animales ex\u00f3ticos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

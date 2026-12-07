@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0610",
   "title": "Para crear la \u201cLey para la Exenci\u00f3n Temporera del Impuesto sobre Ventas y Uso en la Reposici\u00f3n de Inventario Afectado por Desastres Naturales\u201d a los fines de establecer una exenci\u00f3n temporera para los comerciantes para la reposici\u00f3n de inventario destruido o perdido a causa de desastres naturales; establecer el procedimiento de solicitud de exenci\u00f3n ante en Departamento de Hacienda de Puerto Rico; establecer penalidades en caso de declaraciones falsas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

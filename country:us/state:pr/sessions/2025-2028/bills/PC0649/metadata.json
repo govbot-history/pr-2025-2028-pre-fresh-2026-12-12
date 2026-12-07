@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0649",
   "title": "Para enmendar las secciones 300, 302, 303, 304, 305, 306, 307, 308, 310, 311, 312 y 313 de la Ley N\u00fam. 62 de 23 de junio de 1969, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Militar de Puerto Rico\u201d, a los fines de establecer, adscrito a la Guardia Estatal de Puerto Rico, una denominada \u201cGuardia M\u00e9dica Estatal\u201d, la cual ser\u00e1 la fuerza militar organizada para atender o responder ante emergencias como desastres naturales, epidemias u otras situaciones relacionadas a la salud p\u00fablica del territorio; hacer correcciones t\u00e9cnicas en la Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0214",
   "title": "Para enmendar los Art\u00edculos 10, 11 y 15 de la Ley N\u00fam. 120 de 7 de junio de 1973, seg\u00fan enmendada, conocida como \u201cLey para Regular el Negocio de \u00c1reas para el Estacionamiento P\u00fablico de Veh\u00edculos de Motor a los fines de atemperar las disposiciones de Petici\u00f3n de Reconsideraci\u00f3n y Solicitud de Revisi\u00f3n Judicial, a las disposiciones de la \u201cLey de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico de 2017\u201d; reconocer que los operadores de este tipo de negocio aceptaran la licencia del conductor y licencia del veh\u00edculo en su formato digital a trav\u00e9s de la aplicaci\u00f3n de tel\u00e9fono del CESCO ; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

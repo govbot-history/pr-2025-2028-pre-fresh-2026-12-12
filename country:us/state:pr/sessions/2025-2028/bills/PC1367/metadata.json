@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1367",
   "title": "Para enmendar el inciso (u) del Art\u00edculo 14 de la Ley 146-2012, seg\u00fan enmendada,\nconocida como el \"C\u00f3digo Penal de Puerto Rico\", a los fines de aclarar que el t\u00e9rmino \"fondos p\u00fablicos\" comprende toda clase de fondos, subvenciones, asignaciones, donativos, aportaciones, reembolsos y cualquier otra fuente de recursos provenientes del Gobierno de los Estados Unidos, sus departamentos, agencias, corporaciones, instrumentalidades y programas federales, cuando sean recibidos, administrados, custodiados, desembolsados o utilizados por el Gobierno de Puerto Rico, sus municipios, corporaciones p\u00fablicas, instrumentalidades o cualquier entidad p\u00fablica o privada que los administre; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

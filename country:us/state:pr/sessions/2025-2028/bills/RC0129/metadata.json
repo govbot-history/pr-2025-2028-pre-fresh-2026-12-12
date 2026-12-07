@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0129",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n continua y minuciosa sobre las condiciones en que se encuentran las facilidades deportivas tanto municipales como estatales en todo Puerto Rico; evaluar la utilizaci\u00f3n de dichas facilidades por parte de los ciudadanos e identificar aquellas mejoras, reparaciones o compra de equipo necesario para poner las mismas en condiciones \u00f3ptimas para el disfrute del pueblo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -120,11 +120,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

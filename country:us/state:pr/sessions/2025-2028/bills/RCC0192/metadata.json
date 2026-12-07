@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0192",
   "title": "Para ordenar al Departamento de Justicia de Puerto Rico iniciar una investigaci\u00f3n exhaustiva sobre las operaciones de LUMA Energy, LLC (LUMA), en el municipio de Orocovis, ante posibles actos de sabotaje, negligencia crasa o represalias que pudieran constituir una violaci\u00f3n del C\u00f3digo Penal de Puerto Rico, la Ley 57-2014, y diversas leyes federales que protegen la infraestructura cr\u00edtica y los derechos civiles.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

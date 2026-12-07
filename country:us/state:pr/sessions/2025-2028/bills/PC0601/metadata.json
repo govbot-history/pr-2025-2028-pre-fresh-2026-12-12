@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0601",
   "title": "Para enmendar los Art\u00edculos 2 y 5 de la Ley N\u00fam. 132 - 2009, seg\u00fan enmendada, conocida como la \"Ley Habilitadora para implantar el Plan de Alerta Silver\"; a los fines de aclarar el periodo de tiempo en el que se emitir\u00e1 la alerta; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -302,11 +302,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

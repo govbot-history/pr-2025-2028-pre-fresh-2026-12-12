@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0291",
   "title": "Para ordenar a la Autoridad de Tierras y a la Junta de Planificaci\u00f3n de Puerto Rico, conforme lo dispuesto por la Ley N\u00fam. 107 de 3 de julio de 1974, seg\u00fan enmendada, com\u00fanmente llamada \"Ley de Preservaci\u00f3n de Tierras para Uso Agricola\", a proceder con la liberaci\u00f3n de las condiciones y restricciones sabre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas, en el predio de terreno marcado con el numero treinta y cuatro (34), en el plano de subdivisi\u00f3n de la finca Martineau, sita en el barrio Florida del t\u00e9rmino municipal de Vieques, Puerto Rico; inscrita al Folio Doscientos cuarenta (240) del Torno cuarenta y cuatro (44) de Vieques, Finca n\u00famero mil seiscientos sesenta y dos (1662); y para otros fines pertinentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

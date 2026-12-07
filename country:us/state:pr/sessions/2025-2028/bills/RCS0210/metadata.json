@@ -4,7 +4,7 @@
   "title": "Para ordenar a la Oficina de Turismo del Departamento de Desarrollo Econ\u00f3mico y\nComercio del Gobierno de Puerto Rico desarrollar, implementar y administrar el\nPrograma \u201cPRPass\u201d como una plataforma digital dirigida a facilitar a residentes y\nvisitantes el descubrimiento de atracciones, experiencias, productos y servicios\ntur\u00edsticos en Puerto Rico y conectarlos con los canales oficiales de los proveedores\nparticipantes; disponer para la colaboraci\u00f3n de la Organizaci\u00f3n de Mercadeo de\nDestino de Puerto Rico en la promoci\u00f3n del Programa en mercados externos;\ndisponer para la integraci\u00f3n voluntaria de instalaciones p\u00fablicas, municipios y\nentidades privadas; promover el desarrollo econ\u00f3mico regional y la participaci\u00f3n\nde peque\u00f1as y medianas empresas; disponer para la accesibilidad, privacidad,\nciberseguridad y recopilaci\u00f3n de informaci\u00f3n estad\u00edstica; ordenar la preparaci\u00f3n\nde un Plan de Implementaci\u00f3n y el desarrollo de un proyecto piloto; y para otros\nfines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     }
   ],

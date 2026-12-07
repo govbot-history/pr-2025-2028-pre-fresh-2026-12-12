@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0585",
   "title": "Para ordenar a las Comisiones de Salud; y de Asuntos Municipales de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n exhaustiva sobre el cumplimiento de la Oficina Estatal de Control de Animales, adscrita al Departamento de Salud de Puerto Rico, y a los gobiernos municipales, con su deber para con el recogido y tratamiento de animales realengos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

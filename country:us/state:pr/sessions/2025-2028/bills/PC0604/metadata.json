@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0604",
   "title": "Para enmendar el Art\u00edculo 23.02 del Cap\u00edtulo XXIII de la Ley 164-2009, seg\u00fan enmendada, conocida como la \u201cLey General de Corporaciones\u201d a los fines de establecer una presunci\u00f3n sobre toda organizaci\u00f3n sin fines de lucro que utilice m\u00e1s del cuarenta (40) porciento de sus ingresos en asuntos no relacionados para el fin social que se cre\u00f3.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

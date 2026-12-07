@@ -4,7 +4,7 @@
   "title": "Para designar con el nombre de \u201cAvenida Pedro Rafael Pierluisi Urrutia\u201d, la totalidad de\nla Carretera Estatal PR-37 que discurre entre los municipios de San Juan y Carolina,\nen un merecido reconocimiento a este destacado servidor p\u00fablico que sirvi\u00f3 como\nsecretario de los departamentos de Estado; y Justicia, Comisionado Residente y\nGobernador de Puerto Rico; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor  J. S\u00e1nchez \u00c1lvarez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor  J. S\u00e1nchez \u00c1lvarez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  J. S\\u00e1nchez \\u00c1lvarez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor  J. S\\u00e1nchez \\u00c1lvarez\"}",
       "organization_id": null
     }
   ],

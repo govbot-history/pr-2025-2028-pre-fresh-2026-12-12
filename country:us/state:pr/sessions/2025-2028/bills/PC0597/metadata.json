@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0597",
   "title": "Para crear la \u201cLey de Reembolso del Pago de Prima Anual en Seguros a la Propiedad\u201d a los fines de establecer que toda p\u00f3liza de seguro de hazard de propiedad residencial y comercial tiene que incluir un endoso para conceder a sus asegurados un cr\u00e9dito o reembolso por buena experiencia de reclamaciones, igual a un veinte por ciento (20%) de la prima o costo anual del seguro de hazard; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

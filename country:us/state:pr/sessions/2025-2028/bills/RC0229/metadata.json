@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0229",
   "title": "Para expresar el m\u00e1s en\u00e9rgico rechazo de la C\u00e1mara de Representantes de Puerto Rico a todo el conjunto de \u00f3rdenes ejecutivas del Presidente de los Estados Unidos de Am\u00e9rica, Donald J. Trump, las cuales ya est\u00e1n provocando una evidente inestabilidad, el recrudecimiento de las relaciones internacionales, as\u00ed como un estado de incertidumbre contra la poblaci\u00f3n de Puerto Rico; solicitarle poner en detente este conjunto de Ordenes Ejecutivas, reconsiderar las mismas y proponer cursos de acci\u00f3n alternos conforme las normas, leyes y reglamentos aplicables y aplicando los mejores principios de sana administraci\u00f3n p\u00fablica, en apego a la Constituci\u00f3n de los Estados Unidos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0661",
   "title": "Para enmendar el inciso 40 del Art\u00edculo 1-104 de la Ley N\u00fam. 447 de 15 de mayo de 1951, seg\u00fan enmendada, mediante la cual se crea el denominado \u201cSistema de Retiro de los Empleados del Gobierno del Estado Libre Asociado de Puerto Rico\u201d, a los fines de incluir en la definici\u00f3n de \u201cServidores P\u00fablicos de Alto Riesgo\u201d a los Agentes del Negociado de Investigaciones Especiales, para disponer que los antes mencionados funcionarios puedan acogerse voluntariamente al retiro luego de haber alcanzado los cincuenta y cinco (55) a\u00f1os de edad y treinta (30) a\u00f1os de servicio; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

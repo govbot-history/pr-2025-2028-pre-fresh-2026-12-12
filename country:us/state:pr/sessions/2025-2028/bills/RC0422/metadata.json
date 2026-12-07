@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0422",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre las condiciones en que se encuentran los talleres de la escuela Rafaelina E. Lebr\u00f3n Flores en el Municipio de Patillas, a los fines de identificar necesidades de infraestructura, disponibilidad de equipo, materiales did\u00e1cticos y medidas de seguridad, y recomendar las acciones pertinentes para garantizar un ambiente adecuado de aprendizaje.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

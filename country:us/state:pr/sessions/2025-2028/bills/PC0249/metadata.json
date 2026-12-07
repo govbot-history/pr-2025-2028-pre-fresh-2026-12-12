@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0249",
   "title": "Para crear un nuevo Art\u00edculo 3.02 A en la Ley 20-2017, seg\u00fan enmendada, conocida como \u201cLey del Departamento de Seguridad P\u00fablica\u201d, a los fines de establecer que todo candidato de nuevo reclutamiento al puesto de bombero en el Negociado del Cuerpo de Bomberos deber\u00e1 estar certificado como Emergency Medical Technician (EMT) o param\u00e9dico.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -296,11 +296,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

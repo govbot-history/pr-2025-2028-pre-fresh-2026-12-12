@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0912",
   "title": "Para crear la \u201cLey para la Prohibici\u00f3n del Uso del Lenguaje Ideol\u00f3gico en el Gobierno de Puerto Rico\u201d, a los fines de disponer que ninguna agencia, corporaci\u00f3n p\u00fablica, incluyendo la Universidad de Puerto Rico y sus once (11) recintos, municipio, instrumentalidad y/o dependencia, rama judicial y rama legislativa del Gobierno de Puerto Rico implementar\u00e1 o continuar\u00e1 con el uso verbal y escrito de lenguaje ideol\u00f3gico, enti\u00e9ndase el uso de la arroba \u201c@\u201d, as\u00ed como de las letras \u201ce\u201d o \u201cx\u201d para sustituir vocales como \u201co\u201d y \u201ca\u201d, en sus conferencias, actividades, entrevistas, ni en la documentaci\u00f3n oficial, comunicados, reglamentos, \u00f3rdenes administrativas, textos, entre otros; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

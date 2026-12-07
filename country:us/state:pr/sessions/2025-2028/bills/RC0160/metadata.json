@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0160",
   "title": "Para ordenar a la Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre las carreras de competencia o regateo, concursos de velocidad y concursos de aceleraci\u00f3n no autorizados conocidas popularmente como \u201ccarreras clandestinas\u201d de veh\u00edculos de motor en las carreteras p\u00fablicas de Puerto Rico, con el fin de evaluar los peligros asociados, las estad\u00edsticas de accidentes, la efectividad de las sanciones actuales y la viabilidad de nuevas medidas legislativas para fortalecer la seguridad vial y la fiscalizaci\u00f3n de estas conductas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

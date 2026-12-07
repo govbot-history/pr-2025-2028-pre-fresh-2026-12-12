@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0395",
   "title": "Para ordenar a la Autoridad de Acueductos y Alcantarillados de Puerto Rico a realizar, con car\u00e1cter urgente, una elecci\u00f3n especial para la selecci\u00f3n del miembro de la Junta de Gobierno que representa el inter\u00e9s de los abonados de la Autoridad; disponer que la Autoridad coordine con la Oficina del Procurador del Ciudadano (Ombudsman) y con la Puerto Rico Innovation and Technology Service (PRITS) el desarrollo, habilitaci\u00f3n y puesta en funcionamiento de un mecanismo y enlace digital oficial que permita a los abonados elegibles participar de la elecci\u00f3n de manera electr\u00f3nica, sujeto a las disposiciones de ley, reglamentos y salvaguardas de seguridad aplicables; establecer requisitos de transparencia, seguridad, accesibilidad y fiscalizaci\u00f3n para el proceso electoral; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

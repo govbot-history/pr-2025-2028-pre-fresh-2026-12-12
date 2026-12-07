@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1237",
   "title": "Para crear la \u201cLey para la Creaci\u00f3n del Sistema Integrado de Cuencas Hidrogr\u00e1ficas y Zonas Agr\u00edcolas Protegidas de la Regi\u00f3n Norte\u201d, con el prop\u00f3sito de instituir un r\u00e9gimen legal de protecci\u00f3n ampliada sobre las cuencas de los R\u00edos Grande de Arecibo, Manat\u00ed y Cibuco; designar la zona agr\u00edcola del municipio de Florida como Zona de Amortiguamiento Agr\u00edcola (buffer) de la Reserva Agr\u00edcola de la Costa Norte; prohibir usos incompatibles dentro del Sistema; fortalecer la toma de decisiones t\u00e9cnicas mediante el Consejo Interagencial de Cuencas del Norte; establecer incentivos para propietarios que adopten pr\u00e1cticas agroecol\u00f3gicas y de conservaci\u00f3n; facultar al Departamento de Recursos Naturales y Ambientales (DRNA), al Departamento de Agricultura, a la Autoridad de Acueductos y Alcantarillados (AAA) y a la Junta de Planificaci\u00f3n; asignar fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

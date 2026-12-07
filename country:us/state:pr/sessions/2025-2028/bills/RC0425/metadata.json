@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0425",
   "title": "Para ordenar a las Comisiones de Vivienda y Desarrollo Urbano y de Asuntos al Consumidor de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre las nuevas especificaciones y exigencias requeridas por LUMA Energy en estructuras residenciales, para la construcci\u00f3n de la infraestructura necesaria para la instalaci\u00f3n del servicio de energ\u00eda el\u00e9ctrica, incluyendo punto de acometida el\u00e9ctrica, columnas el\u00e9ctricas, as\u00ed como cualquier otra construcci\u00f3n permitida para la colocaci\u00f3n de contadores de energ\u00eda el\u00e9ctrica o medidores de consumo el\u00e9ctrico; los costos relacionados a esto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

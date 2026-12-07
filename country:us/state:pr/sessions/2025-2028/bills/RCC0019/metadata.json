@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0019",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas y a la Autoridad de Carreteras y Transportaci\u00f3n llevar a cabo todas las gestiones necesarias con LUMA Energy, la Autoridad de Energ\u00eda El\u00e9ctrica, o cualquier otra entidad correspondiente, para la instalaci\u00f3n de alumbrado en la Carretera PR-2 en la jurisdicci\u00f3n de los Municipios de San Juan, Guaynabo, Bayam\u00f3n, Toa Baja, Dorado, Vega Alta, Vega Baja, Manat\u00ed, Barceloneta, Arecibo, Hatillo, Camuy, Quebradillas, Isabela, Moca, Aguadilla, Aguada, A\u00f1asco, Mayag\u00fcez, Hormigueros, San Germ\u00e1n, Sabana Grande, Gu\u00e1nica, Yauco, Guayanilla, Pe\u00f1uelas, Ponce; disponer la procedencia de fondos para las obras ordenadas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -208,11 +208,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0207",
   "title": "Para ordenar al Secretario del Departamento de Hacienda del Gobierno de Puerto Rico, seg\u00fan facultado por la Ley N\u00fam. 230, de 23 de julio de 1974, seg\u00fan enmendada, conocida como \u201cLey de Contabilidad del Gobierno de Puerto Rico\u201d y la Ley N\u00fam. 38-2017, seg\u00fan enmendada conocida como \u201cLey de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\u201d, revisar y aumentar en un diez por ciento (10%) las tarifas de dieta y millaje, que se pagan a los funcionarios p\u00fablicos que utilizan sus veh\u00edculos para cumplir con gestiones oficiales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0555",
   "title": "Para ordenar a la Comisi\u00f3n de Trabajos y Asuntos Laborales de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre las pr\u00e1cticas patronales y relaciones laborales de la compa\u00f1\u00eda Xpert\u2019s Solutions LLC, quien sostiene contratos p\u00fablicos para el mantenimiento de planteles escolares, investigar las condiciones laborales del personal que trabaja en esta compa\u00f1\u00eda, el cumplimiento de la compa\u00f1\u00eda con la legislaci\u00f3n federal y estatal aplicable, sus protocolos laborales y operacionales, as\u00ed como los efectos de sus pr\u00e1cticas patronales en la calidad y efectividad de los servicios que ofrecen; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

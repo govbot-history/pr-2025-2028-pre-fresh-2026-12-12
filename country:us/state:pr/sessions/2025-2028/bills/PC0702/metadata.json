@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0702",
   "title": "Para enmendar los Art\u00edculos 2 y 3; a\u00f1adir unos nuevos Art\u00edculos 4 y 7; renumerar y enmendar los \nArt\u00edculos 4 y 5 como Art\u00edculos 5 y 6, respectivamente; y renumerar el Art\u00edculo 6 como Art\u00edculo 8, \nde la Ley N\u00fam. 180-2024, conocida como la \"Ley del Mes y D\u00eda de la Manufactura en Puerto Rico\" a \nlos fines de atemperar la designaci\u00f3n del D\u00eda de la Manufactura al primer viernes del mes de \noctubre de cada a\u00f1o, seg\u00fan se ha establecido en los Estados Unidos de Am\u00e9rica; establecer la \nobligaci\u00f3n de la Gobernadora de emitir una proclama a estos efectos; facultar al Secretario del \nDepartamento de Desarrollo Econ\u00f3mico y Comercio a promocionar el D\u00eda y Mes de la Manufactura; y \npara oh'os fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -348,11 +348,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

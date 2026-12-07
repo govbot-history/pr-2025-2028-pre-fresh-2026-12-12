@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0683",
   "title": "Para establecer que las juntas de subastas de las distintas agencias y las entidades municipales sean las que eval\u00faen y aprueben cada orden de cambio de todo contrato de obra de construcci\u00f3n, cuyo monto exceda de un quince (15) por ciento del costo original del contrato; enmendar la Secci\u00f3n 3.19 de la Ley N\u00fam. 170 de 12 de agosto de 1988, seg\u00fan enmendada; enmendar el inciso (g) del Art\u00edculo 10.002 de la Ley 81-1991, seg\u00fan enmendada, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

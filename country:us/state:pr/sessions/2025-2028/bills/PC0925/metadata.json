@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0925",
   "title": "Para enmendar el inciso (c) y a\u00f1adir los incisos (d) y (e) al Art\u00edculo 16 de la Ley 83-2025, conocida como \u201cLey de la Polic\u00eda de Puerto Rico\u201d, a los fines de aclarar el car\u00e1cter discrecional para la protecci\u00f3n a Exfuncionarios; establecer los criterios para que los Exgobernadores puedan recibir el beneficio de escolta; disponer que la protecci\u00f3n a Exfuncionarios no ser\u00e1 extensiva a aquellos encontrados culpables de delito grave o menos grave; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     },
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0049",
   "title": "Para ordenar a las comisiones de Salud; y del Trabajo y Asuntos Laborales, a realizar una investigaci\u00f3n sobre el cumplimiento de la Ley N\u00fam. 82 de 31 de mayo de 1972, seg\u00fan enmendada, conocida como Ley de la Junta Examinadora y del Colegio de Nutricionistas y Dietistas de Puerto Rico; la necesidad de revisar y actualizar las escalas salariales y retribuciones de los nutricionistas-dietistas que laboran en el gobierno; investigar otros asuntos relevantes de este grupo de profesionales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

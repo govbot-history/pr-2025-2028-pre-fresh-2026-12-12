@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1353",
   "title": "Para enmendar el Art\u00edculos 13 de la Ley N\u00fam. 94 de 22 de junio de 1977, seg\u00fan enmendada, conocida como \u201cLey de Establecimientos para Personas de Edad Avanzada\u201d, a los fines de reclasificar como delito grave la operaci\u00f3n o sostenimiento de un establecimiento para el cuidado de personas de edad avanzada sin poseer la licencia requerida por el Departamento de la Familia, o la continuaci\u00f3n de sus operaciones despu\u00e9s de que la licencia haya sido cancelada, o denegada; establecer una pena fija de reclusi\u00f3n de cinco (5) a\u00f1os y la imposici\u00f3n obligatoria de una multa; disponer penalidades aplicables a las personas jur\u00eddicas; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     }
   ],

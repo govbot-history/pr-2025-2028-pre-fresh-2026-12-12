@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0527",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre el futuro incierto de Radio Universidad de Puerto Rico, a partir del a\u00f1o 2026, ante la reducci\u00f3n presupuestaria que enfrentar\u00e1 por la eliminaci\u00f3n de la financiaci\u00f3n proveniente de la Corporaci\u00f3n para la Radiodifusi\u00f3n P\u00fablica, dispuesta por la administraci\u00f3n del presidente Donald Trump; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0079",
   "title": "Para enmendar la Secci\u00f3n 2 de la Ley N\u00fam. 103 de 29 de junio de 1955, seg\u00fan enmendada, a los fines de excluir de los beneficios de sentencia suspendida a todo menor de veinti\u00fan (21) a\u00f1os de edad que resulte convicto por los Art\u00edculos 401 y 411 de la Ley N\u00fam. 4 de 23 de junio de 1971, seg\u00fan enmendada, los Art\u00edculos 6.04, 6.09, 6.11, 6.14 y los incisos (b) y (c) del Art\u00edculo 6.16 de la Ley 168-2019, seg\u00fan enmendada; o en la tentativa de cualquiera de los delitos excluidos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

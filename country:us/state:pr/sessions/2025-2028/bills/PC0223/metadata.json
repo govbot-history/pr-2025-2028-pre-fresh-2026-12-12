@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0223",
   "title": "Para enmendar el Art\u00edculo 6(j) de la Ley N\u00fam. 5 de 23 de abril de 1973, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Asuntos del Consumidor\u201d a los fines de conceder expresamente al Departamento de Asuntos del Consumidor la facultad de reglamentar y fiscalizar los anuncios, ofertas y ventas de productos con cannabidiol (CBD) o relacionados al cannabis medicinal, en comercios que no son dispensarios autorizados bajo la Ley N\u00fam. 42-2017, seg\u00fan enmendada, conocida como \u201cLey para Manejar el Estudio, Desarrollo e Investigaci\u00f3n del Cannabis para la Innovaci\u00f3n, Normas Aplicables y L\u00edmites\u201d; autorizar la aprobaci\u00f3n de reglamentos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -324,19 +324,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     },
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

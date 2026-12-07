@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0255",
   "title": "Para enmendar los Art\u00edculos 3 y 5 de la Ley 82-2023 conocida como la \"Ley sobre la Pol\u00edtica P\u00fablica \ndel Cuidado Informal de Puerto Rico\" con el prop\u00f3sito de reconocer como un derecho de todo cuidador \n\u00fc\u00faormal o cuidador a ser considerado como la primera alternativa para ser conh\u00b7atado como cuidador \nincidental cuando alguna entidad gubernamental asigne fondos para el cuidado de alg\u00fan adulto mayor; \ny para oh'os fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -284,11 +284,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

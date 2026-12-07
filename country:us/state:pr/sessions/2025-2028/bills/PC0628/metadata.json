@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0628",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley 28-2019, seg\u00fan enmendada, conocida como \u201cCarta de Derechos de los Ni\u00f1os, Ni\u00f1as y J\u00f3venes Deportistas\u201d; a los fines de regular el horario en el cual podr\u00e1n llevarse a cabo competencias, torneos y entrenamientos deportivos en facilidades p\u00fablicas, de manera que no se afecte el horario escolar y el per\u00edodo de tutor\u00edas; adicionar un nuevo Art\u00edculo 5 y Art\u00edculo 6 para prohibir el cobro de inscripci\u00f3n de equipos o participantes en eventos deportivos de car\u00e1cter privado que reciban fondos o donaciones de alguna dependencia gubernamental e imponer sanciones por incumplimiento; reenumerar los Art\u00edculos 5 al 9 como los Art\u00edculos 7 al 11, respectivamente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

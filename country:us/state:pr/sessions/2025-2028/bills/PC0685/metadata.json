@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0685",
   "title": "Para establecer la \u201cLey de Acceso Justo a los Estados Bancarios bajo Custodia de Instituciones Financieras\u201d; a los fines de disponer un procedimiento expedito y econ\u00f3micamente accesible para todo consumidor que pida una copia de sus estados de cuenta o bancarios a una instituci\u00f3n bancaria sita en Puerto Rico; y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

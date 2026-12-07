@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0718",
   "title": "Para ordenar a las comisiones de Asuntos Municipales; y de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la viabilidad de construir tres nuevos muelles en los municipios de Toa Baja y Cata\u00f1o; la gesti\u00f3n realizada por la Autoridad de los Puertos para atender la insuficiencia de espacios de atraque en la Bah\u00eda de San Juan; evaluar alternativas para el desarrollo econ\u00f3mico regional mediante el establecimiento de industrias de apoyo a las operaciones de carga mar\u00edtima; y los efectos de dicha insuficiencia portuaria sobre la seguridad mar\u00edtima y la calidad de vida de los residentes de los municipios afectados; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,19 +154,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

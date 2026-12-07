@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0054",
   "title": "Para ordenar al Departamento de Hacienda de Puerto Rico que en la gesti\u00f3n y contrataci\u00f3n de seguros p\u00fablicos para los municipios tome en consideraci\u00f3n la eliminaci\u00f3n del riesgo asociado a accidentes en carreteras y aceras estatales que se encuentren dentro de los l\u00edmites territoriales municipales, en virtud de la inmunidad concedida a los municipios por el C\u00f3digo Municipal.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales a identificar,\nadquirir, asignar y mantener de forma permanente en las regiones sur y suroeste de\nPuerto Rico equipo especializado para el manejo y remoci\u00f3n de sargazo, incluyendo\nsargaceras marinas, excavadoras de brazo largo equipadas con cubos especializados\npara remover sargazo, permitiendo el drenaje del agua de mar antes de levantar el\nmaterial, barreras flotantes de contenci\u00f3n, embarcaciones de apoyo, equipos de\ntransporte y cualquier otra maquinaria necesaria para atender con mayor rapidez y\neficiencia los eventos de acumulaci\u00f3n masiva de sargazo que afectan los municipios\nde la regi\u00f3n sur; disponer para la elaboraci\u00f3n de un plan operacional regional; y para\notros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jamie  Barlucea  Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

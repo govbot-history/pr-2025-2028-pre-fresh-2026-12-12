@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0238",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes, realizar un estudio sobre la Ley 218-2008, seg\u00fan enmendada, conocida como \u201cLey para el Control y la Prevenci\u00f3n de la Contaminaci\u00f3n Lum\u00ednica\u201d, con el fin de evaluar su implementaci\u00f3n, aplicabilidad, alcance y efectividad; tomar las acciones legislativas y administrativas necesarias que deban adoptarse para mejorar la misma; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -130,11 +130,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

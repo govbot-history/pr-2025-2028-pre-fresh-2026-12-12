@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0231",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n continua y minuciosa sobre el costo de las competencias y eventos deportivos, considerando los gastos asociados a inscripciones, transporte, uniformes, ventas al detal, renta de facilidades deportivas p\u00fablicas y/o privadas; examinar c\u00f3mo estos gastos afectan a familias y comunidades, particularmente en sectores menos favorecidos; as\u00ed como casos de maltrato f\u00edsico y psicol\u00f3gico en el \u00e1mbito deportivo, identificando patrones y factores contribuyentes a estas situaciones, as\u00ed como la efectividad de los mecanismos de denuncia existentes en los eventos deportivos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0208",
   "title": "Para ordenar a la Superintendencia del Capitolio de Puerto Rico, realizar las gestiones necesarias para la adquisici\u00f3n e instalaci\u00f3n, dentro del Distrito Capitolino, de un monumento o tarja, que incluya el nombre de los cuarenta y tres puertorrique\u00f1os nacidos en la Isla y las dem\u00e1s personas de origen puertorrique\u00f1o, que fallecieron en el peor ataque terrorista sufrido en territorio americano, ocurrido el 11 de septiembre de 2001; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

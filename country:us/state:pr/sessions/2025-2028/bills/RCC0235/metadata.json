@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0235",
   "title": "Para ordenar al Departamento de Hacienda a establecer una exenci\u00f3n contributiva sobre el pago del Impuesto sobre Ventas y Uso (IVU) aplicable a los materiales de construcci\u00f3n y sobre los Impuestos sobre Servicios rendidos a otros comerciantes (B2B) cuando el servicio est\u00e9 relacionado a la construcci\u00f3n de Vivienda de Alto Impacto Social, Econ\u00f3mico y para Re-Poblaci\u00f3n de Puerto Rico; ordenar a la Oficina de Gerencia de Permisos (OGPe) a establecer una exenci\u00f3n del pago de cargos y derechos relacionados a permisos de construcci\u00f3n expedidos para el desarrollo de vivienda asequible en Puerto Rico por un periodo de cinco (5) a\u00f1os, a los fines de fomentar la construcci\u00f3n de Vivienda de Alto Impacto Social, Econ\u00f3mico y para Re-Poblaci\u00f3n de Puerto Rico para mitigar la crisis prevaleciente de escasez de unidades de vivienda en la isla; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

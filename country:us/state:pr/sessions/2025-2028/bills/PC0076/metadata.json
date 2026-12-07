@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0076",
   "title": "Para enmendar el Art\u00edculo 8.6.a de la Ley 58-2020, conocida como \u201cC\u00f3digo Electoral de Puerto Rico\u201d a los fines de que, como medida de austeridad, y en caso de que al menos treinta (30) d\u00edas antes de la fecha de una primaria presidencial, un candidato presidencial de un partido pol\u00edtico nacional ha obtenido los delegados suficientes para asegurar la nominaci\u00f3n a la presidencia de los Estados Unidos de Am\u00e9rica, la Comisi\u00f3n Estatal de Elecciones (CEE) pueda ordenar la cancelaci\u00f3n de la primaria presidencial de dicho partido nacional, y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

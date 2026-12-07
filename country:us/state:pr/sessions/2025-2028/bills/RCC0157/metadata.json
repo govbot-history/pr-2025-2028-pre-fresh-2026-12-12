@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0157",
   "title": "Para asignar la cantidad de veinte millones ($20,000,000) de d\u00f3lares, los cuales proceder\u00e1n de la \nResoluci\u00f3n Conjunta de Presupuesto para el A\u00f1o Fiscal 2025- 2026 y reasignar a la Comisi\u00f3n Especial \nConjunta de Fondos Legislativos para Impacto Comunitario la cantidad de un mill\u00f3n doscientos \nsetenta mil setecientos cuarenta y cuatro d\u00f3lares ($1,270,744.00) provenientes de la Resoluci\u00f3n \nConjunta 52-2024, para proveer asignaciones a entidades e instituciones semip\u00fablicas, p\u00fablicas y \nprivadas cuyas actividades o servicios propendan al desarrollo de programas y bienestar social, de \nla salud, educaci\u00f3n, cultura, y a mejorar la calidad de vida de los puertorrique\u00f1os; los \nbeneficiarios de los fondos aqu\u00ed asignados deber\u00e1n cumplir con los requisitos establecidos en la \nLey 20-2015, de la Comisi\u00f3n Especial Conjunta de Fondos Legislativos para Impacto Comunitario; \nautorizar el pareo de los fondos asignados; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -342,19 +342,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

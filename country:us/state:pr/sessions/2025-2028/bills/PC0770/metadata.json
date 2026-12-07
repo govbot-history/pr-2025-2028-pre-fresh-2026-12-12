@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0770",
   "title": "Para establecer la \u201cCarta de Derechos de la Persona Inmigrante en el Estado Libre Asociado de Puerto Rico\u201d, con el fin de declarar la pol\u00edtica p\u00fablica del Gobierno del Estado Libre Asociado de Puerto Rico, as\u00ed como establecer sus obligaciones y responsabilidades con respecto a las personas extranjeras residentes en Puerto Rico y que conforman la comunidad inmigrante; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

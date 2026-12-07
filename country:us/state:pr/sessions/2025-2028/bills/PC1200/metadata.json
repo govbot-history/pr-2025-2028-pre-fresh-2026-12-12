@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1200",
   "title": "Para enmendar el inciso (a) del Art\u00edculo 7 de la Ley N\u00fam. 2 de 18 de enero de 2017, seg\u00fan enmendada, mejor conocida como \u201cLey de la Autoridad de Asesor\u00eda Financiera y Agencia Fiscal de Puerto Rico\u201d, a los fines de establecer que el Director Ejecutivo de la Autoridad de Asesor\u00eda Financiera y Agencia Fiscal no podr\u00e1, en ninguna circunstancia, ocupar ning\u00fan otro cargo como funcionario del Gobierno de Puerto Rico, aunque no reciba remuneraci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

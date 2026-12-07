@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0956",
   "title": "Para enmendar los Art\u00edculos 21, 22 y 27 de la Ley 42-2017, seg\u00fan enmendada, conocida como la \u201cLey para la Implantaci\u00f3n del Plan para la Reorganizaci\u00f3n de la Industria del Cannabis Medicinal de Puerto Rico\u201d; a los fines de disponer que una fracci\u00f3n de los fondos recaudados bajo dicha Ley se destinar\u00e1 al Fideicomiso para el Retiro de la Polic\u00eda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

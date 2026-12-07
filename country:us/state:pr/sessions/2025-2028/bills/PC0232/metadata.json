@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0232",
   "title": "Para crear la \u201cLey del Retorno del Trabajador Puertorrique\u00f1o\u201d; a\u00f1adir una nueva Secci\u00f3n 2025.03 a la Ley 60-2019, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Incentivos de Puerto Rico\u201d a los fines de establecer el Programa de Retorno del Trabajador Puertorrique\u00f1o; establecer una tasa preferencial de contribuci\u00f3n sobre el ingreso generado por trabajo; establecer responsabilidades y la facultad de reglamentaci\u00f3n al Secretario de Hacienda y al Secretario del Departamento de Desarrollo Econ\u00f3mico y Comercio para incluir incentivo adicionales a este grupo trabajador para fomentar su incorporaci\u00f3n a la fuerza laboral; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1443",
   "title": "Para enmendar las secciones 6.3 y 6.4 de la Ley 8-2017, seg\u00fan enmendada conocida como \u201cLey para la Administraci\u00f3n y Transformaci\u00f3n de los Recursos Humanos en el Gobierno de Puerto Rico\u201d, a los fines de disponer que el tiempo requerido como experiencia y/o a\u00f1os de servicio para ocupar alg\u00fan puesto o ascenso ser\u00e1 contado a partir de la fecha en que la persona haya ejercido las labores, independientemente de que haya adquirido el grado acad\u00e9mico posteriormente; excepto en aquellas clases colegiadas o licenciadas en las que se requiera licencia para ejercer la profesi\u00f3n u oficio, en cuyos casos la experiencia ser\u00e1 contada a partir de la obtenci\u00f3n de la referida licencia; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Domingo  J. Torres Garc\u00eda - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Domingo  J. Torres Garc\u00eda",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
       "organization_id": null
     }
   ],

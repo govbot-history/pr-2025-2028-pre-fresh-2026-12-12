@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1358",
   "title": "Para establecer que ninguna de las tres (3) Ramas del Gobierno de Puerto Rico, enti\u00e9ndase instrumentalidad, agencia, municipio, o dependencia y las corporaciones p\u00fablicas, podr\u00e1n otorgar contratos de servicios, compras, servicios profesionales, servicios de consultor\u00eda ni de cualquier otro tipo de contrataci\u00f3n a aquellas entidades jur\u00eddicas creadas dentro del t\u00e9rmino de cuatro (4) a\u00f1os previo a la otorgaci\u00f3n del contrato y que no cuenten con al menos tres (3) a\u00f1os de experiencia; as\u00ed como establecer excepciones en casos de emergencia; enmendar a tales fines el Art\u00edculo 3.4 de la Ley 2-2018, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Anticorrupci\u00f3n para el Nuevo Puerto Rico\u201d; enmendar el Art\u00edculo 5 de la Ley 237-2004, seg\u00fan enmendada, conocida como \u201cLey para Establecer Par\u00e1metros Uniformes en los Procesos de Contrataci\u00f3n de Servicios Profesionales y Consultivos para las Agencias y Entidades Gubernamentales del Estado Libre Asociado de Puerto Rico\u201d; a\u00f1adir a esos efectos dos (2) nuevos sub-incisos (k) y (l) al Art\u00edculo 33 de la Ley 73-2019, seg\u00fan enmendada, conocida como la \u201cLey de la Administraci\u00f3n de Servicios Generales para la Centralizaci\u00f3n de la Compras del Gobierno de Puerto Rico de 2019\u201d; establecer disposiciones transitorias; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

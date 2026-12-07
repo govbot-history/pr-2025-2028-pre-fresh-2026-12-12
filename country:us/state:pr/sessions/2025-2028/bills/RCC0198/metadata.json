@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0198",
   "title": "Para designar con el nombre de Juan Benabe Guzm\u00e1n, el tramo de la Carretera Estatal PR-991, que \ntranscurre por el Municipio de Luquillo, con el prop\u00f3sito de honrar y reconocer su h\u00b7ayectoria de \nservicio p\u00fablico, su compromiso con el desarrollo de su comunidad, y su invaluable aportaci\u00f3n al \nbienestar de los ciudadanos luquillenses; autorizar la instalaci\u00f3n de r\u00f3tulos; autorizar el pareo \nde fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -268,11 +268,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

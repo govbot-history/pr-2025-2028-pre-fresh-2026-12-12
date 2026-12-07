@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, a la Autoridad de\nCarreteras y Transportaci\u00f3n, y cualquier otra agencia concerniente; incluir en sus\nPlanes de Mejoras, como proyecto prioritario, la reconstrucci\u00f3n, repavimentaci\u00f3n y\noptimizaci\u00f3n de la carretera PR-368 jurisdicci\u00f3n del Municipio de Sabana Grande; as\u00ed\ncomo ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, a la Autoridad\nde Carreteras y Transportaci\u00f3n, y cualquier otra agencia concerniente; realizar las\ngestiones necesarias y pertinentes para lograr la asignaci\u00f3n de fondos bajo los\nprogramas federales aplicables.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marially  Gonz\u00e1lez Huertas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

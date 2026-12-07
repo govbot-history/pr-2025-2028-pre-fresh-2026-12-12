@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0941",
   "title": "Para establecer la \u201cLey de Bienestar Integral para la Ni\u00f1ez y Juventud de Puerto Rico\u201d, a los fines de implementar la campa\u00f1a educativa \u201c5-2-1-0 PR: Vamos por Salud\u201d; designar el primer s\u00e1bado de marzo de cada a\u00f1o como el \u201cD\u00eda de Desconexi\u00f3n Digital: Descon\u00e9ctate PR\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

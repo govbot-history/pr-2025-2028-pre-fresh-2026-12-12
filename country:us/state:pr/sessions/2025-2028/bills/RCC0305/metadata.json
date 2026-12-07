@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0305",
   "title": "Para designar la Carretera Estatal PR-1 Km 89.8, desde la entrada del pueblo del Municipio de Salinas hasta su intersecci\u00f3n con la Carretera PR-3, con el nombre de \u201cFamilia Alomar Vel\u00e1zquez\u201d, en reconocimiento a la extraordinaria trayectoria deportiva, legado hist\u00f3rico y aportaciones al orgullo e identidad del Pueblo de Salinas y de Puerto Rico; disponer para la rotulaci\u00f3n correspondiente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

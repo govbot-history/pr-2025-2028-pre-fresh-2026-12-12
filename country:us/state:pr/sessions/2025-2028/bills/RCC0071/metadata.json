@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0071",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP) y la Autoridad de Carreteras y Transportaci\u00f3n de Puerto Rico (ACPR) a identificar los fondos necesarios y realizar el proyecto de mejoras geom\u00e9tricas y reducci\u00f3n de congesti\u00f3n en la PR-153, entre la PR-542 y la entrada a Plaza Santa Isabel; garantizar la seguridad y el bienestar de todos los conductores que transitan por dicha v\u00eda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -176,11 +176,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

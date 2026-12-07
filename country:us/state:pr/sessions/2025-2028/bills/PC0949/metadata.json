@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0949",
   "title": "Para enmendar los Art\u00edculos 10, 23, 148, 149, 235 y 240 de la Ley N\u00fam. 210-2015, seg\u00fan enmendada, conocida como la \u201cLey del Registro de la Propiedad Inmobiliaria del Estado Libre Asociado de Puerto Rico\u201d, con el prop\u00f3sito de mejorar la precisi\u00f3n y confiabilidad de las descripciones inmobiliarias; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -130,11 +130,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

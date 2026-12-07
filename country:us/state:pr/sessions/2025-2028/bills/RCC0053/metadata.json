@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0053",
   "title": "Para ordenar al Departamento de Agricultura proceder con la liberaci\u00f3n de las condiciones y restricciones contenidas en la Certificaci\u00f3n de T\u00edtulo expedida el 15 de junio de 1982, por Ren\u00e9 A. Pic\u00f3 Irizarry, de la finca marcada con el n\u00famero nueve (9), del predio de terreno dedicado a los fines del T\u00edtulo Sexto de la Ley de Tierras de Puerto Rico, radicada en el barrio Sabana del t\u00e9rmino Municipal de Vega Alta, Puerto Rico, compuesto de catorce cuerdas, con seis mil ochenta diezmil\u00e9simas de otra (14.6080); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -188,11 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

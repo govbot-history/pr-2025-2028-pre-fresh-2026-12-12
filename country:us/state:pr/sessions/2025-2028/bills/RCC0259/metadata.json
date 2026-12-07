@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0259",
   "title": "Para ordenar al Negociado de Telecomunicaciones de Puerto Rico (NET) establecer y operar una l\u00ednea telef\u00f3nica de asistencia directa, libre de costos, dedicada exclusivamente a la atenci\u00f3n de emergencias de servicio, aver\u00edas de infraestructura y querellas de los consumidores de telecomunicaciones; disponer sobre su funcionamiento y divulgaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

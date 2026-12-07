@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0091",
   "title": "Para ordenar a la Autoridad para el Redesarrollo de los Terrenos y Facilidades de la Estaci\u00f3n Naval Roosevelt Roads, adscrita al Departamento de Desarrollo Econ\u00f3mico y Comercio, a ceder al Municipio de Ceiba, la parcela de terreno identificada como \u201cClean Parcel Two (2); Los Machos Parcel Two (2)\u201d en la Escritura P\u00fablica N\u00famero 14 del 26 de enero de 2012, titulada \u201cDeed of Ratification and Conversion to Public Instrument of Quitclaim Deed\u201d, suscrita entre Estados Unidos y el Gobierno de Puerto Rico e identificada como \u201cH1 Ceiba Gateway\u201d en el \u201cDevelopment Zones Master Plan\u201d de la Autoridad para el Redesarrollo de los Terrenos y Facilidades de la Estaci\u00f3n Naval Roosevelt Roads; y para otros fines relacionados..",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

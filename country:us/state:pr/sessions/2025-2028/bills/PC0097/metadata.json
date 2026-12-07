@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0097",
   "title": "Para a\u00f1adir un nuevo inciso (q) al Art\u00edculo 1.3 y renombrar los subsiguientes; a\u00f1adir un nuevo \ninciso (p) al Art\u00edculo 2.1; y a\u00f1adir un nuevo Art\u00edculo 2.1-C, a la Ley N\u00fam. 54 de 15 de agosto de \n1989, seg\u00fan enmendada, conocida como \"Ley para la Prevenci\u00f3n e  Intervenci\u00f3n  con  la  Violencia  \nDom\u00e9stica\",  a  los  fines  de  establecer  la obligatoriedad de entregar a la v\u00edctima un plan de \nacci\u00f3n al momento de expedir una orden de protecci\u00f3n, as\u00ed como para establecer los par\u00e1metros de \ndicho plan; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -390,19 +390,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     },
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

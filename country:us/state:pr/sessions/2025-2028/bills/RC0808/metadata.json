@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0808",
   "title": "Para ordenar a la Comisi\u00f3n de Agricultura de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el uso de asperjadores y el uso de herbicida o cualquier otro tipo de qu\u00edmico en el Sistema de Canales de Riego en los Municipios de Sabana Grande, Yauco y Lajas por parte de la Autoridad de Energ\u00eda El\u00e9ctrica por s\u00ed mismos o mediante terceros contratados para ofrecer esos servicios, evaluar su impacto en la conservaci\u00f3n del recurso agua, las operaciones agr\u00edcolas y la infraestructura p\u00fablica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

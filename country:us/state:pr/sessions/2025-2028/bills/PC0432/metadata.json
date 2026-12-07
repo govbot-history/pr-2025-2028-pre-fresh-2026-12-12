@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0432",
   "title": "Para adoptar la \u201cLey de Incentivo Contributivo para la Venta de Bienes Inmuebles Inertes\u201d a los fines de establecer un cr\u00e9dito contributivo hasta un m\u00e1ximo equivalente al setenta y cinco por ciento (75%) del valor total de compraventa del bien inmueble, exonerar del pago de aranceles y comprobantes de inscripci\u00f3n del Registro de la Propiedad y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

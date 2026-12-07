@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0229",
   "title": "Para ordenar al Departamento de Agricultura, en conjunto a la Oficina de Gerencia y Presupuesto, realizar los tr\u00e1mites administrativos necesarios y pertinentes para conseguir los fondos estatales y federales disponibles para la remodelaci\u00f3n y el desarrollo del \u00e1rea de la Villa Pesquera Herrera, localizada en el Municipio de Lo\u00edza; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

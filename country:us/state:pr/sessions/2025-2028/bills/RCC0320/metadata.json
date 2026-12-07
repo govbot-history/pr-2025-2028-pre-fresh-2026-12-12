@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0320",
   "title": "Para ordenar al Secretario del Departamento de Salud de Puerto Rico, al Director Ejecutivo del Instituto de Cultura Puertorrique\u00f1a, al alcalde del Municipio Aut\u00f3nomo de San Juan y al alcalde del Municipio de Cabo Rojo coordinar todas las gestiones administrativas, legales, sanitarias y log\u00edsticas necesarias para el levantamiento, traslado y sepultura de los restos mortales de don Salvador Bartolom\u00e9 Brau y Asencio, Historiador Oficial de Puerto Rico, actualmente ubicados en el Cementerio Santa Mar\u00eda Magdalena de Pazzis del Viejo San Juan, para ser trasladados con los honores correspondientes al Monumento que lleva su nombre en el municipio de Cabo Rojo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

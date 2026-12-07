@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0650",
   "title": "Para ordenar a la Comisi\u00f3n del Trabajo y Asuntos Laborales de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre todo asunto relacionado con la pol\u00edtica p\u00fablica del salario m\u00ednimo en Puerto Rico; el funcionamiento y desempe\u00f1o de la Comisi\u00f3n Evaluadora del Salario M\u00ednimo; las implicaciones econ\u00f3micas y laborales de su posible eliminaci\u00f3n o reorganizaci\u00f3n institucional; la interacci\u00f3n entre el sistema salarial estatal y las normas federales aplicables; la estructura salarial de empleados exentos, trabajadores agr\u00edcolas y trabajadores que reciben propinas; as\u00ed como la necesidad de revisar el salario m\u00ednimo requerido para la clasificaci\u00f3n de empleados exentos conforme a la legislaci\u00f3n y reglamentaci\u00f3n vigente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

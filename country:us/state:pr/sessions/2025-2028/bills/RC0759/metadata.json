@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0759",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes, realizar un estudio sobre la situaci\u00f3n de la Paloma Sabanera, especie end\u00e9mica de Puerto Rico, con el fin de evaluar el estatus de la poblaci\u00f3n silvestre en Puerto Rico; los esfuerzos para evitar su extinci\u00f3n; tomar las acciones legislativas, presupuestarias y administrativas necesarias que deban adoptarse con urgencia para mejorar la misma; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

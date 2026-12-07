@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0078",
   "title": "Para disponer la convocatoria al pueblo de Puerto Rico a un refer\u00e9ndum para elegir los setenta y cinco (75) delegados que habr\u00e1n de componer la Asamblea Constitucional de Estatus, seg\u00fan dispuesto en el Art\u00edculo 4 de esta Ley, la cual tendr\u00e1 las facultades plenarias para deliberar, acordar y negociar propuestas de cambio al r\u00e9gimen actual de relaciones pol\u00edticas entre el pueblo de Puerto Rico y Estados Unidos de Am\u00e9rica; asignar fondos; y otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

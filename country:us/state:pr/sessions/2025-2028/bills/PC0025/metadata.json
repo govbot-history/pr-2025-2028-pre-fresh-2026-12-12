@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0025",
   "title": "Para enmendar el inciso (n) del Art\u00edculo 1.03 de la Ley N\u00fam. 151 de 28 de junio de 1968, seg\u00fan enmendada, conocida como \"Ley de Muelles y Puertos de Puerto Rico de 1968\" y el inciso (i) del Art\u00edculo 3 de la Ley N\u00fam. 1 de 29 de junio de 1977, seg\u00fan enmendada, conocida como \u201cLey de Vigilantes de Recursos Naturales y Ambientales del Departamento de Recursos Naturales y Ambientales\u201d, a los fines de atemperar la definici\u00f3n de Zona Mar\u00edtimo Terrestre.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -238,11 +238,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0717",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 519 a la Ley N\u00fam. 4 de 23 de junio de 1971, seg\u00fan enmendada, conocida como \u201cLey de Sustancias Controladas de Puerto Rico\u201d, con el fin de establecer un Registro sobre las intervenciones y procesamiento por la posesi\u00f3n y/o distribuci\u00f3n de sustancias controladas en Puerto Rico que incluya entre sus indicadores la edad, vecindad, profesi\u00f3n, escolaridad y estado civil de las personas arrestadas y/o imputadas de cometer el delito de distribuci\u00f3n y/o posesi\u00f3n de sustancias controladas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

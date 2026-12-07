@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0261",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el estado de las facilidades del Puerto de Gu\u00e1nica, su capacidad de recepci\u00f3n de mercanc\u00eda, la viabilidad de ampliar sus ofrecimientos a nav\u00edos comerciales para importar mercanc\u00eda, su rentabilidad, permisolog\u00eda vigente, auscultar su desarrollo en infraestructura con el prop\u00f3sito de establecerlo como propulsor econ\u00f3mico de la regi\u00f3n y Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

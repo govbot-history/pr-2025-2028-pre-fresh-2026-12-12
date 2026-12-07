@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, a la Autoridad de Carreteras y Transportaci\u00f3n, y cualquier otra agencia concerniente; incluir en sus Planes de Mejoras, como proyecto prioritario, la reconstrucci\u00f3n y optimizaci\u00f3n de la carretera PR-143 jurisdicci\u00f3n de los municipios de Ponce y Jayuya, conocida como la \u201cRuta Panor\u00e1mica\u201d; as\u00ed como ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas, a la Autoridad de Carreteras y Transportaci\u00f3n, y cualquier otra agencia concerniente; realizar las gestiones necesarias y pertinentes para lograr la asignaci\u00f3n de fondos bajo los programas federales aplicables.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -208,11 +208,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marially  Gonz\u00e1lez Huertas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0575",
   "title": "Para enmendar el Art\u00edculo 3.14 de la Ley 22-2000, seg\u00fan enmendada, conocida como \"Ley de Veh\u00edculos \ny Tr\u00e1nsito de Puerto Rico\", a los fines de extender la vigencia de las licencias de conducir de \naquellos miembros de las Fuerzas Armadas de los Estados Unidos de Am\u00e9rica o de la Reserva de las \nFuerzas Armadas o de la Guardia Nacional de Puerto Rico domiciliados en Puerto Rico, a quienes se \nles venzan las mismas, mientras se encontrasen activados y movilizados a prestar servicios; \notorgarles un t\u00e9rmino de tiempo de ciento veinte (120) d\u00edas, una vez culminen su periodo de \nactivaci\u00f3n y movilizaci\u00f3n y regresen a Puerto Rico, para realizar los tr\u00e1mites de rigor para \nrenovar sus licencias de conducir; ordenar al Secretario del Departamento de Transportaci\u00f3n y Obras \nP\u00fablicas a establecer los mecanismos que sean necesarios para que en estos casos, la licencia pueda \nser renovada en l\u00ednea; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,19 +294,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

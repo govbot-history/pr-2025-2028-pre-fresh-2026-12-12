@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0148",
   "title": "Para expresar las m\u00e1s sinceras felicitaci\u00f3n y reconocimiento de la C\u00e1mara de Representantes de Puerto Rico a toda la comunidad dominicana residente en Puerto Rico por la celebraci\u00f3n de la independencia de la Rep\u00fablica Dominicana el 27 de febrero de 1844, destacando su contribuci\u00f3n a nuestra sociedad y cultura.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

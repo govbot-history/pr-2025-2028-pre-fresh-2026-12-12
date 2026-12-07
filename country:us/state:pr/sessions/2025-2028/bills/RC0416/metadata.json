@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0416",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n inmediata y exhaustiva sobre el persistente problema de desbordamiento de aguas residuales (aguas negras) en el barrio Islote, espec\u00edficamente a la altura del kil\u00f3metro 3.2 del municipio de Arecibo y \u00e1reas lim\u00edtrofes, incluyendo la evaluaci\u00f3n de su impacto en la salud p\u00fablica, el medio ambiente y la calidad de vida de los residentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

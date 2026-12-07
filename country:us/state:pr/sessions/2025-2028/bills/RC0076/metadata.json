@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0076",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre el estado actual de la Escuela Superior Dr. Pedro Albizu Campos, ubicada en Levittown, Toa Baja, Puerto Rico. Dicha escuela ha sido identificada como beneficiaria del Programa Innova, una iniciativa gubernamental del Departamento de Educaci\u00f3n destinada a la modernizaci\u00f3n y reconstrucci\u00f3n de la infraestructura escolar p\u00fablica en Puerto Rico. La investigaci\u00f3n deber\u00e1 evaluar los avances, retos y uso de los recursos asignados bajo dicho programa; examinar los plazos establecidos para la terminaci\u00f3n de las obras propuestas y la coordinaci\u00f3n entre las agencias gubernamentales, contratistas y la comunidad escolar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -162,11 +162,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

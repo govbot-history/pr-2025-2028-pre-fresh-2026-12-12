@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0081",
   "title": "Para enmendar el Art\u00edculo 2.058 de la Ley 107-2020, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, para disponer que no se efectuar\u00e1n pagos globales ni parciales a alcaldes, cuyas licencias de vacaciones o enfermedad excedan los sesenta (60) d\u00edas o los noventa (90) d\u00edas, respectivamente, seg\u00fan establecido en dicho estatuto; para establecer que la licencia de enfermedad deber\u00e1 utilizarse en los casos que corresponda, a tenor con la definici\u00f3n y condiciones aplicables contenidas en el cuerpo de la ley; y que la de vacaciones en exceso a lo aqu\u00ed dispuesto, deber\u00e1n utilizarse durante los primeros seis (6) meses del a\u00f1o natural siguiente, por lo que no se liquidar\u00e1n mediante pago.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

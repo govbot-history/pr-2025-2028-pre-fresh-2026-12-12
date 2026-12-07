@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0682",
   "title": "Para crear a la \u201cLey de Publicidad de Edictos de Procedimientos Civiles en el Portal Oficial del Gobierno de Puerto Rico\u201d a los fines de que los edictos y avisos de venta en procedimientos civiles sean publicados en el Portal Oficial del Gobierno de Puerto Rico; para a\u00f1adir el inciso (d) a la Regla 4.6 de las Reglas de Procedimiento Civil de Puerto Rico de 2009, seg\u00fan enmendada a los fines de que sea mandatorio publicar en el Portal Oficial del Gobierno de Puerto Rico todo emplazamiento mediante edicto y para enmendar el inciso (a) de la Regla 51.7 de las Reglas de Procedimiento Civil de Puerto Rico de 2009, seg\u00fan enmendado a los fines de que todo aviso de venta deber\u00e1 ser publicado en el Portal Oficial del Gobierno de Puerto Rico; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -260,15 +260,35 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:20Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
+    },
+    {
+      "description": "Derrotado a viva voz",
+      "date": "2026-11-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],
@@ -390,7 +410,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:29Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-07-22T01:34:12.250675Z"
   }
 }

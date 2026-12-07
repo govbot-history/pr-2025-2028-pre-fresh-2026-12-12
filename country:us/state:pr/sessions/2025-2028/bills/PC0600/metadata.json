@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0600",
   "title": "Para enmendar el Art\u00edculo 2-104(a) de la Ley N\u00fam. 447 de 15 de mayo de 1951, seg\u00fan enmendada, conocida como \u201cSistema de Retiro de los Empleados del Gobierno del Estado Libre Asociado de Puerto Rico\u201d, a los fines de autorizar que los miembros de la Polic\u00eda de Puerto Rico y del Cuerpo de Bomberos que hayan cumplido cincuenta y ocho (58) a\u00f1os de edad y treinta (30) a\u00f1os de servicio, puedan optar de forma voluntaria, por extender su servicio activo hasta un m\u00e1ximo de sesenta y seis (66) a\u00f1os de edad, siempre que presenten un \u201cAviso de Intenci\u00f3n de Fecha de Retiro\u201d no m\u00e1s tarde de noventa (90) d\u00edas antes del vencimiento de la fecha para acogerse al retiro y cumplan con las evaluaciones m\u00e9dicas y de desempe\u00f1o establecidas; y para disponer la adopci\u00f3n de normas reglamentarias necesarias para su implantaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -272,11 +272,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

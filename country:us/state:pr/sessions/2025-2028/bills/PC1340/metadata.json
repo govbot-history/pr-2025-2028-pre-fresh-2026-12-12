@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1340",
   "title": "Para a\u00f1adir un nuevo inciso (6), as\u00ed como reenumerar los actuales incisos (6) al (26) como los nuevos incisos (7) al (27) respectivamente del Art\u00edculo 3.8 la Ley N\u00fam. 58-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Electoral de Puerto Rico del 2020\u201d, a los fines de incluir de manera expresa entre los deberes y facultades del Presidente(a) de la Comisi\u00f3n Estatal de Elecciones (CEE) el implantar programas de certificaci\u00f3n de empleados y funcionarios con evaluaciones semestrales sobre el uso de plataformas de aprendizaje en l\u00ednea y simulaciones de escenarios electorales, sobre el conocimiento del marco legal vigente electoral, jurisprudencia aplicable, transparencia y normas \u00e9ticas en las diferentes etapas del proceso, adiestramientos y talleres sobre los sistemas tecnol\u00f3gicos en uso y aquellos a implantarse, as\u00ed como integrar en estos esfuerzos a la academia, organismos gubernamentales e instituciones privadas especializadas en la innovaci\u00f3n y tecnolog\u00eda, los cuales asimismo, estar\u00e1n disponibles al personal de las oficinas de los distintos comisionados electorales; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

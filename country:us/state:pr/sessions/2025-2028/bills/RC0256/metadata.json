@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0256",
   "title": "Para ordenar a las comisiones de Desarrollo Socioecon\u00f3mico y la de Hacienda de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una exhaustiva investigaci\u00f3n sobre la pol\u00edtica p\u00fablica, los programas, recursos e incentivos que se destinan para las empresas de Manufactura, en particular las que operan bajo los modelos de \u201cToll Manufacturing\u201d y \u201cContract Manufacturing\u201d, la efectividad de las gestiones del Departamento de Desarrollo Econ\u00f3mico y Comercio (DDEC), en espec\u00edfico de la Compa\u00f1\u00eda de Fomento Industrial (PRIDCO) adscrita al mismo, para impulsar y potenciar este sector, as\u00ed como identificar las medidas necesarias, enmiendas y ajustes para atemperar el marco legal vigente a dichos fines; y otros asuntos relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0414",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos del Consumidor de la C\u00e1mara de Representantes realizar una investigaci\u00f3n exhaustiva sobre las revisiones a las configuraciones de inversores inteligentes (Smart Inverter Settings) solicitadas por LUMA Energy, LLC ante el Negociado de Energ\u00eda de Puerto Rico, que incluyen limitaciones autom\u00e1ticas a la exportaci\u00f3n de energ\u00eda solar mediante los par\u00e1metros Volt/Watt, Volt/VAr y Frequency/Watt, y su impacto en el programa de medici\u00f3n neta, en los cr\u00e9ditos de los abonados, en las consecuencias econ\u00f3micas y sociales para los consumidores y en el desarrollo de la energ\u00eda renovable en Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0807",
   "title": "Para derogar el Art\u00edculo 4-A de la Ley N\u00fam. 88-1986, seg\u00fan enmendada, conocida como \u2018Ley de Menores\u2019, a los fines de eliminar el requisito de agotamiento de remedios administrativos en los casos de faltas ocurridas en planteles escolares, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

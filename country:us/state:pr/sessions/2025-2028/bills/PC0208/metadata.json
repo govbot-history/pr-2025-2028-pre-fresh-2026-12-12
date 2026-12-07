@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0208",
-  "title": "Para enmendar los incisos 3 y 6, del Art\u00edculo 4, de la Ley N\u00fam. 109 de 11 de abril de 2003, seg\u00fan enmendada ; conocida como \u201cLey que Regula las Relaciones Contractuales entre los Estudiantes Militares de Educaci\u00f3n Post-secundaria en el Estado Libre Asociado de Puerto Rico y las Instituciones Superiores de Ense\u00f1anza\u201d \u201d a los fines de reconocer en dicho estatuto la existencia de la nueva rama de las Fuerzas Armadas, el \u201cSpace Force\u201d; reconocer que estos beneficios a miembros de dicha nueva rama; aclarar que esta Ley, tambi\u00e9n ser\u00e1 de aplicaci\u00f3n en activaciones de casos de emergencia natural o razones humanitarias; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para enmendar el Articulo 4, de la Ley 109-2003, seg\u00fan enmendada, conocida como \"Ley que Regula las Relaciones Contractuales entre los Estudiantes Militares de Educaci\u00f3n Post-secundaria en el Estado Libre Asociado de Puerto Rico y las Instituciones Superiores de Ensefianza\", a los fines de reconocer la existencia de la nueva rama de las Fuerzas Armadas, la Fuerza Espacial de los Estados Unidos de Am\u00e9rica; reconocer los beneficios de esta Ley a miembros de dicha nueva rama; actualizar definiciones; aclarar que esta Ley, tambi\u00e9n ser\u00e1 de aplicaci\u00f3n en activaciones de casos de emergencia natural o razones humanitarias; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -354,23 +354,43 @@
       "_processing": {
         "log_file_created": "2026-09-10T09:49:39Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
+    },
+    {
+      "description": "Ley 201-2026",
+      "date": "2026-10-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:17Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     },
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],
@@ -507,6 +527,17 @@
       ],
       "date": "2026-09-01",
       "classification": ""
+    },
+    {
+      "note": "Ley 201-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152971/Ley 201-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-09",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -525,7 +556,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-10T09:49:39Z",
+    "logs_latest_update": "2026-12-07T16:35:17Z",
     "text_extraction_latest_update": "2026-09-10T09:52:44.283246Z"
   }
 }

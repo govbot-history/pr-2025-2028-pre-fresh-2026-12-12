@@ -4,7 +4,7 @@
   "title": "Para designar el mes de octubre de cada a\u00f1o como el \u201cMes de la Concientizaci\u00f3n sobre el\nS\u00edndrome de PI3K-delta Activado (APDS)\u201d; en reconocimiento a la necesidad de\neducar sobre esta inmunodeficiencia primaria, promover su diagn\u00f3stico temprano\ny apoyar a los pacientes y sus familias; ordenar al Departamento de Salud a\nconmemorar dicho mes y llevar a cabo una campa\u00f1a educativa; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

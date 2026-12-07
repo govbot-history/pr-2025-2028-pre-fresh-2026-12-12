@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0340",
   "title": "Para enmendar el Art\u00edculo 1 de la Ley N\u00fam. 62 de 18 de julio de 2022, conocida como la \u201cLey para Demarcar la Extensi\u00f3n de la Avenida Boulevard (actualmente Avenida, Trio Los Andinos) de la Urbanizaci\u00f3n Levittown de Toa Baja como Zona de Turismo Gastron\u00f3mico\u201d con el prop\u00f3sito de ampliar dicha zona y designar como parte de la misma las siguientes extensiones adicionales: la Avenida Dos Palmas (actualmente Avenida Agapito Ort\u00edz Rivera) en su totalidad hasta la intersecci\u00f3n con la Avenida Boulevard; la Avenida Boulevard Monroig, (Avenida David C\u00f3rdova Torrench) desde la intersecci\u00f3n con la Calle Rosa de Tejas hasta la intersecci\u00f3n con la Avenida Boulevard; la Calle Rosa de Tejas en su totalidad; la Avenida Los Dominicos, tambi\u00e9n conocida como Carretera 866, desde la intersecci\u00f3n con la Avenida Boulevard hasta la intersecci\u00f3n con la Avenida Amalia Paoli; la Avenida Amalia Paoli, identificada como Carretera 866, desde la intersecci\u00f3n con la Avenida Los Dominicos hasta la intersecci\u00f3n con la Avenida Gregorio Ledesma; y la Avenida Gregorio Ledesma, tambi\u00e9n identificada como Carretera 866, desde la intersecci\u00f3n con la Avenida Amalia Paoli hasta la intersecci\u00f3n con la Calle Jos\u00e9 E. Pedreira y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -354,11 +354,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

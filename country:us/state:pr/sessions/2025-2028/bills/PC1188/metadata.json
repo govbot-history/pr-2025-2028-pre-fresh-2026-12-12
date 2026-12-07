@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1188",
   "title": "Para prohibir la fabricaci\u00f3n, importaci\u00f3n, venta, distribuci\u00f3n, posesi\u00f3n y uso de cannabinoides sint\u00e9ticos de fabricaci\u00f3n total en laboratorio, comercializados bajo nombres como \u201cK2\u201d, \u201cSpice\u201d, \u201cIncienso\u201d, \u201cBlack Mamba\u201d, \u201cCrazy Clown\u201d y designaciones similares; enmendar el Art\u00edculo 4.01 de la Ley N\u00fam. 4 de 23 de junio de 1971, seg\u00fan enmendada, conocida como \u201cLey de Sustancias Controladas de Puerto Rico\u201d, a los fines de reforzar la clasificaci\u00f3n de los cannabinoides sint\u00e9ticos como sustancias de la Clasificaci\u00f3n I y establecer penalidades espec\u00edficas por la comercializaci\u00f3n de dichos productos; facultar al Departamento de Salud, al Departamento de Justicia y a la Polic\u00eda de Puerto Rico para la fiscalizaci\u00f3n y decomiso de estos productos; establecer penalidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

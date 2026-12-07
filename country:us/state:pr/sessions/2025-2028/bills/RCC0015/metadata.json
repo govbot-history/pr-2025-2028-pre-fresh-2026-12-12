@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0015",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas ejecutar las disposiciones de la Secci\u00f3n 4 (b) de la Resoluci\u00f3n Conjunta 95-2016, y revertir de inmediato al Gobierno de Puerto Rico, la titularidad del terreno y la estructura de la antigua Escuela Elemental Salvador Brau, ubicada en el Barrio Cacao del Municipio Aut\u00f3nomo de Carolina; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -272,11 +272,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

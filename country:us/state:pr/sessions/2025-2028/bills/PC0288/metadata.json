@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0288",
   "title": "Para designar la Carretera PR-39 conocida como la calle Cerra en Santurce del Municipio de San Juan como \u201cCentro Gastron\u00f3mico y Cultural Metropolitano\u201d; autorizar a la Compa\u00f1\u00eda de Turismo de Puerto Rico y al Instituto de Cultura Puertorrique\u00f1a al desarrollo conjunto de planes de mercadeo, promoci\u00f3n y apoyo de estos sectores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -308,11 +308,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Eddie  Charbonier Chinea - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Eddie  Charbonier Chinea",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     }
   ],

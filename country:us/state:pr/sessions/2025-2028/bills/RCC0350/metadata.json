@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0350",
   "title": "Para ordenar al Secretario del Departamento de Recursos Naturales y Ambientales (DRNA) extender el Programa de Monitoria de Playas y Notificaci\u00f3n P\u00fablica del Departamento de Recursos Naturales y Ambientales, a los fines de incluir notificaciones relacionadas con corrientes marinas, corrientes de resaca, oleaje peligroso y potencial de ahogamiento; disponer para la instalaci\u00f3n de r\u00f3tulos visibles y permanentes en aquellas playas frecuentadas por ba\u00f1istas y que han sido escenario de incidentes de ahogamiento o rescates acu\u00e1ticos; establecer mecanismos de coordinaci\u00f3n interagencial; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

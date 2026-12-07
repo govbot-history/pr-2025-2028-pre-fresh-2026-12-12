@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0654",
   "title": "Para ordenar a la Comisi\u00f3n de lo Jur\u00eddico de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n en la que identifique si existe en la Rama Ejecutiva un mecanismo uniforme establecido para la modificaci\u00f3n, reducci\u00f3n o condonaci\u00f3n de multas administrativas que no se desprenda de los procedimientos formales de reconsideraci\u00f3n y apelaci\u00f3n; exponga los mecanismos informales que pudieran haberse adoptado en las agencias para la modificaci\u00f3n, reducci\u00f3n o condonaci\u00f3n de multas administrativas de no haberse establecido un procedimiento uniforme, y la fuente jur\u00eddica al amparo de la cual se reclama la autoridad para modificar, reducir o condonar la cuant\u00eda o severidad de multas administrativas; eval\u00fae si las agencias o alg\u00fan funcionario de la Rama Ejecutiva han actuado de forma arbitraria o caprichosa, en exceso de las prerrogativas delegadas por la Asamblea Legislativa, para modificar, reducir o condonar las multas impuestas por jueces administrativos u otros funcionarios autorizados mediante legislaci\u00f3n especial; y examine si el Cap\u00edtulo VII de la Ley 38-2017, seg\u00fan enmendada, denominada \u201cLey de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\u201d, que versa sobre sobre penalidades administrativas, se adhiere al principio constitucional de proporcionalidad.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

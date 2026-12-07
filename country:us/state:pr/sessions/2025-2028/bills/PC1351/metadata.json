@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1351",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 2.25-A a la Ley 22-2000, seg\u00fan enmendada, conocida como la \u201cLey de Veh\u00edculos y Tr\u00e1nsito de Puerto Rico\u201d, a los fines de disponer que el r\u00f3tulo removible expedido a una persona con impedimento f\u00edsico o condici\u00f3n que limite permanentemente su capacidad de movilidad tenga car\u00e1cter vitalicio cuando dicha condici\u00f3n haya sido certificada como permanente; eliminar el requisito de renovaci\u00f3n peri\u00f3dica y de recertificaci\u00f3n m\u00e9dica de dicha condici\u00f3n; facultar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a establecer mecanismos para la sustituci\u00f3n del r\u00f3tulo por p\u00e9rdida, robo, deterioro o razones de seguridad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,33 @@
       "_processing": {
         "log_file_created": "2026-08-18T05:34:35Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:18Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Edgardo   Feliciano S\u00e1nchez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],
@@ -92,7 +110,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-18T05:34:35Z",
+    "logs_latest_update": "2026-12-07T16:35:18Z",
     "text_extraction_latest_update": "2026-08-17T12:20:29.174257Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",

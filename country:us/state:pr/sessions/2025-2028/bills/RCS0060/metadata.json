@@ -4,7 +4,7 @@
   "title": "Para ordenar  a la Autoridad de Tierras y a la Junta de Planificaci\u00f3n de Puerto Rico, conforme lo dispuesto por la Ley N\u00fam. 107 de 3 de julio de 1974, seg\u00fan enmendada, com\u00fanmente llamada \"Ley de Preservaci\u00f3n de Tierras para Uso Agr\u00edcola\",  a  proceder  con la liberaci\u00f3n  de  las  condiciones  y restricciones contenidas en la Certificaci\u00f3n de T\u00edtulo de la Finca 9783, del proyecto Dr. Pedro N. Santiago del t\u00e9rmino municipal de Orocovis, Puerto Rico, otorgada por la Corporaci\u00f3n para el Desarrollo Rural de Puerto Rico, el d\u00eda 4 de septiembre de 1992, a favor del se\u00f1or Jos\u00e9 Alberto Colon Figueroa y la se\u00f1ora Esther Perez Martinez.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -270,11 +270,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

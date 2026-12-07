@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0050",
   "title": "Para eximir al Banco de Desarrollo Econ\u00f3mico para Puerto Rico del pago de las contribuciones sobre las propiedades adquiridas mediante ejecuci\u00f3n, daci\u00f3n en pago o cualquier otra forma de adquisici\u00f3n forzosa; para facultar y ordenar al Centro de Recaudaci\u00f3n de Ingresos Municipales a condonar la deuda que por contribuciones sobre la propiedad grava toda propiedad adquirida o en v\u00eda de adquirirse por el Banco de Desarrollo Econ\u00f3mico para Puerto Rico, mediante los procedimientos de ejecuci\u00f3n de hipoteca, daci\u00f3n en pago o cualquier otro m\u00e9todo de adquisici\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

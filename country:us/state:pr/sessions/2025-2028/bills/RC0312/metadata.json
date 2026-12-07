@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0312",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Central de la C\u00e1mara de Representantes de Puerto Rico realizar una amplia investigaci\u00f3n sobre el impacto tan devastador que han tenido las lluvias torrenciales que han afectado a la mayor\u00eda de los pueblos de la monta\u00f1a por las pasadas dos semanas y las necesidades m\u00e1s apremiantes a ser atendidas por el Gobierno de Puerto Rico de manera inmediata, como tambi\u00e9n a mediano y largo plazo en respuesta a este desastre natural.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

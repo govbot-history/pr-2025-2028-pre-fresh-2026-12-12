@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0409",
   "title": "Para crear la \u201cLey para facilitar el acceso a la informaci\u00f3n de las etiquetas de precio en los establecimientos comerciales para las personas con impedimento visual\u201d a los fines de ordenar que todos los establecimientos comerciales modifiquen sus etiquetas de precio para que sean legibles para las personas con impedimentos visuales; ordenar que los establecimientos comerciales dispongan de equipo parlante para la lectura de las etiquetas de precio; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

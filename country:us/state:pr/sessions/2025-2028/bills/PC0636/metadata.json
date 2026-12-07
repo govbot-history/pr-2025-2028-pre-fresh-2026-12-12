@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0636",
-  "title": "Para a\u00f1adir un nuevo inciso (z) en el Art\u00edculo 1.010 de la Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, con el prop\u00f3sito de, formalmente, facultar a los municipios, previa aprobaci\u00f3n de sus respectivas legislaturas municipales a crear programas de voluntarios, conforme las disposiciones contenidas en la Ley 261-2004, seg\u00fan enmendada, conocida como \u201cLey del Voluntariado de Puerto Rico\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para a\u00f1adir un nuevo inciso (z) al Art\u00edculo 1.010 de la Ley 107-2020, seg\u00fan enmendada, conocida como \"C\u00f3digo Municipal de Puerto Rico\", a los fines de facultar a los municipios a que, previa aprobaci\u00f3n de sus respectivas legislaturas municipales, y cuando su capacidad fiscal y econ\u00f3mica lo permita, puedan crear programas de voluntarios, conforme las disposiciones contenidas en la Ley 261-2004, seg\u00fan enmendada, conocida como \"Ley del Voluntariado de Puerto Rico\"; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -302,15 +302,35 @@
       "_processing": {
         "log_file_created": "2026-09-23T10:27:03Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
+    },
+    {
+      "description": "Ley 205-2026",
+      "date": "2026-10-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],
@@ -425,6 +445,17 @@
       ],
       "date": "2026-09-14",
       "classification": ""
+    },
+    {
+      "note": "Ley 205-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/155725/Ley 205-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-14",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -443,7 +474,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-23T10:27:03Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_latest_update": "2026-09-23T10:35:50.879115Z"
   }
 }

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0383",
   "title": "Para ordenar a la Autoridad de Transporte Integrado de Puerto Rico (ATI) establecer y mantener una Oficina de Ayuda al Ciudadano en el Terminal Mar\u00edtimo de Ceiba, dirigida a brindar orientaci\u00f3n, informaci\u00f3n, coordinaci\u00f3n de servicios y asistencia a los residentes de las Islas Municipio de Vieques y Culebra que utilicen el sistema de transporte mar\u00edtimo; disponer sobre sus funciones; facultar a la ATI para adoptar la reglamentaci\u00f3n necesaria para su implantaci\u00f3n; y, para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0107",
   "title": "Para designar el tramo de la Carretera Estatal PR-185, en la jurisdicci\u00f3n del Municipio de Can\u00f3vanas, con el nombre de \u201cNorman H. D\u00e1vila\u201d, como justo reconocimiento a su insigne trayectoria y aportes a distintas disciplinas deportivas en Puerto Rico, particularmente como el legendario narrador de carreras y voz oficial de la h\u00edpica puertorrique\u00f1a por m\u00e1s de cincuenta (50) a\u00f1os en el antiguo Hip\u00f3dromo \u201cEl Comandante\u201d en Carolina, as\u00ed como el actual Hip\u00f3dromo \u201cCamarero\u201d en Can\u00f3vanas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -378,19 +378,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

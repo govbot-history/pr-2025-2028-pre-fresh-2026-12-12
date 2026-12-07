@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0540",
   "title": "Para enmendar los Art\u00edculos 2, 4, 7 y 8 de la Ley N\u00fam. 6-2025, conocida como \u201cLey del Expediente Digital \u00danico para Personas con Diversidad Funcional\u201d, a los fines de incluir al Departamento de la Familia entre las agencias que deber\u00e1n compartir informaci\u00f3n en el expediente digital de las personas con diversidad funcional; eximir a la \u201cPuerto Rico Innovation and Technology Service\u201d de la aplicaci\u00f3n de la Ley 38-2017, seg\u00fan enmendada, conocida como la \u201cLey de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\u201d, en los procesos de reglamentaci\u00f3n de esta Ley; establecer un t\u00e9rmino de diez (10) d\u00edas para que las agencias concernidas digitalicen y almacenen en el expediente digital los documentos de los participantes; realizar correcciones t\u00e9cnicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -302,11 +302,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

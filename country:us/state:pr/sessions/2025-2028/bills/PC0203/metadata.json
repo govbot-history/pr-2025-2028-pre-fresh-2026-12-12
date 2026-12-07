@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0203",
   "title": "Para enmendar el segundo p\u00e1rrafo del Art\u00edculo 2.1 de la Ley N\u00fam. 54, de 15 de agosto de 1989, seg\u00fan enmendada, conocida como \u201cLey Para la Prevenci\u00f3n e Intervenci\u00f3n con la Violencia Dom\u00e9stica\u201d, a los fines de disponer que en los casos en que se verifique que contra el peticionado han sido expedidas dos o m\u00e1s \u00f3rdenes de protecci\u00f3n por violaci\u00f3n a esta Ley, se anular\u00e1 su licencia de poseer o portar cualquier arma de fuego y se prohibir\u00e1 la posibilidad de una nueva expedici\u00f3n futura; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

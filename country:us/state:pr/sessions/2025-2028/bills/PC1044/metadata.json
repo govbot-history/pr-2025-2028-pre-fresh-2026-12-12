@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1044",
   "title": "Para enmendar los Art\u00edculos 2, 5 y 6; enmendar la frase introductoria y el inciso (e) y a\u00f1adir un nuevo inciso (f) y redesignar los actuales incisos (f) y (g), respectivamente, como incisos (g) y (h) del Art\u00edculo 7; enmendar el inciso (d) del Art\u00edculo 10; y enmendar los incisos (a) y (c) del Art\u00edculo 18 de la Ley N\u00fam. 173-1999, seg\u00fan enmendada, conocida como \u201cLey del Fideicomiso de los Ni\u00f1os\u201d, a los fines de redefinir su misi\u00f3n, objetivo y estructura administrativa; establecer como prioridad el uso de los fondos del Fideicomiso para la atenci\u00f3n de los problemas sociales que afectan a la ni\u00f1ez temprana y el fortalecimiento de los servicios a las familias con menores entre cero (0) a cinco (5) a\u00f1os; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

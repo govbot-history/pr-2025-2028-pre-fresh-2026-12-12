@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0132",
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico en colaboraci\u00f3n con la Universidad de Puerto Rico establecer, dise\u00f1ar e implantar un programa de certificaciones profesionales enfocado en estrategias de manejo conductual, enfoques pedag\u00f3gicos diferenciados y metodolog\u00edas educativas dirigidas a estudiantes con diagn\u00f3stico de trastorno del espectro autista dirigido a todo el personal docente de Educaci\u00f3n Especial del sistema p\u00fablico de ense\u00f1anza; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -118,19 +118,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     }
   ],

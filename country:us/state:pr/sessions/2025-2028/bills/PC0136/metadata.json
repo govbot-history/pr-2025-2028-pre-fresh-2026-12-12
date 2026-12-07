@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0136",
   "title": "Para derogar la Ley N\u00fam. 63 de 3 de julio de 1986, mediante la cual se proh\u00edbe la venta en Puerto Rico de art\u00edculos que sean importados de otros pa\u00edses y que contengan la frase \"Souvenir de Puerto Rico\", \"Recordatorio de Puerto Rico\", Puerto Rico o cualquiera otra frase similar, por esta ser obsoleta e inoficiosa.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -248,11 +248,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

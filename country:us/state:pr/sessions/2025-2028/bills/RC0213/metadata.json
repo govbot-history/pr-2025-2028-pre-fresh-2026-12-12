@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0213",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n, Cultura y Turismo de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a las condiciones estructurales, de salubridad y operacionales de la Escuela Dr. Jos\u00e9 Pad\u00edn en Corozal, con el prop\u00f3sito de identificar necesidades urgentes y garantizar un ambiente escolar saludable, seguro y adecuado para el estudiantado, el personal docente y toda la comunidad escolar.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

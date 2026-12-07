@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de la Familia y a la Administraci\u00f3n para el Cuidado y\nDesarrollo Integral de la Ni\u00f1ez (ACUDEN) revisar, armonizar, adoptar,\npromulgar e implantar, dentro de un t\u00e9rmino cierto, la reglamentaci\u00f3n aplicable a\nla Ley N\u00fam. 173-2016, seg\u00fan enmendada por la Ley N\u00fam. 206-2024; disponer para\nla uniformidad de criterios administrativos entre las dependencias concernidas;\nrequerir la rendici\u00f3n de informes peri\u00f3dicos a la Asamblea Legislativa; y para\notros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -166,19 +166,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joanne  Rodr\u00edguez Veve",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
       "organization_id": null
     },
     {
-      "name": "Joanne  Rodr\u00edguez Veve - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

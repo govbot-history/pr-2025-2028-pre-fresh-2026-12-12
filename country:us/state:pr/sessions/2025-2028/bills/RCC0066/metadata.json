@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0066",
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por la Ley 26-2017, seg\u00fan enmendada, conocida como \"Ley de Cumplimiento con el Plan Fiscal\", evaluar conforme a las disposiciones  de  la Ley y el reglamento, la transferencia o traspaso de t\u00edtulo de la antigua Escuela Superior Carlos Escobar L\u00f3pez, localizada en la Calle A Final de la Urbanizaci\u00f3n Santiago, en Lo\u00edza, Puerto Rico, al Municipio de Lo\u00edza, a los fines de desarrollar proyectos de impacto social y brindar servicios  p\u00fablicos que  redunden en el desarrollo  y bienestar de las comunidades circundantes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

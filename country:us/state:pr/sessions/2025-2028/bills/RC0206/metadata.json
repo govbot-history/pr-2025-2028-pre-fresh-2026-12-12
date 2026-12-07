@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0206",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes de Puerto Rico, a realizar una investigaci\u00f3n exhaustiva sobre el cumplimiento de las agencias, corporaciones e instrumentalidades del Gobierno de Puerto Rico con las disposiciones y beneficios de la ley federal COBRA que le son extensivos a los servidores p\u00fablicos, evaluar estad\u00edsticas existentes sobre empleados que se han beneficiado de la continuidad de cubierta m\u00e9dica, identificar el cumplimiento de las compa\u00f1\u00edas aseguradoras con los requerimientos de notificaci\u00f3n a los asegurados para que conozcan sus derechos bajo las disposiciones de la mencionada ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -196,11 +196,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0152",
   "title": "Para designar con el nombre de Hon. Manuela Santiago Collazo la Carretera Estatal PR-200; designar con el nombre de Hon. D\u00e1maso Serrano L\u00f3pez la Carretera Estatal PR-997; designar con el nombre de Hon. Radam\u00e9s Tirado Guev\u00e1rez la Carretera Estatal PR-201; designar con el nombre de Hon. V\u00edctor M. Emeric Catarineau la Carretera Estatal PR-989, ubicadas todas en el Municipio de Vieques, en honor a distinguidos exalcaldes y l\u00edderes municipales por sus grandes aportaciones para la comunidad viequense; establecer sobre sus rotulaciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -362,11 +362,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

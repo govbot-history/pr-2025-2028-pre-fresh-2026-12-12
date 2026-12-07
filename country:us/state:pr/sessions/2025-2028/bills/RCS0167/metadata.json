@@ -4,7 +4,7 @@
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por \nvirtud de la Ley 26-2017, seg\u00fan enmendada, conocida como \u201cLey de \nCumplimiento con el Plan Fiscal\u201d, a evaluar y disponer, conforme a las \ndisposiciones de la Ley y su Reglamento, la transferencia al Municipio de Vega \nAlta de un predio de terreno con una cabida aproximada de once (11) cuerdas de \nla finca Carmen, ubicada en el barrio Bajura del t\u00e9rmino municipal de Vega Alta, \ndonde enclava la chimenea de la antigua Central Carmen perteneciente a la \nAutoridad de Tierras de Puerto Rico; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

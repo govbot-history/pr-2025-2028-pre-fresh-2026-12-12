@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0186",
   "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el funcionamiento, logros y cumplimiento de los poderes y facultades delegadas; as\u00ed como el uso de recursos y fondos p\u00fablicos por parte del Instituto de Capacitaci\u00f3n y Desarrollo del Pensamiento Jur\u00eddico, adscrito al Departamento de Justicia de Puerto Rico, conforme a la Ley 206-2004, seg\u00fan enmendada, que cre\u00f3 este; y para otros fines relacionados. Todo esto, sin que se entienda como una limitaci\u00f3n, para establecer las medidas, enmiendas al marco legal o referidos pertinentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

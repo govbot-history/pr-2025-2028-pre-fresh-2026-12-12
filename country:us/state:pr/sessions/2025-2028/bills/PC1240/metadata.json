@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1240",
   "title": "Para enmendar los Art\u00edculos 65, 66 y 69 de la Ley 129-2020, seg\u00fan enmendada, conocida como \u201cLey de Condominios de Puerto Rico\u201d, a los fines de establecer que toda controversia al amparo de esta Ley estar\u00e1 sujeta a un proceso de arbitraje obligatorio; limitar la jurisdicci\u00f3n del Departamento de Asuntos del Consumidor (DACO) a la revisi\u00f3n de la validez del proceso y el cumplimiento de derecho de los laudos emitidos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -76,11 +76,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

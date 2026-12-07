@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1006",
   "title": "Para enmendar los Art\u00edculos 1.008, 1.010 y 2.003 de la Ley 107-2020, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de facultar a los municipios para delegar la administraci\u00f3n y operaci\u00f3n de sus unidades administrativas a entidades privadas mediante el modelo de Alianzas P\u00fablico Privadas; autorizar la adopci\u00f3n de sistemas de gesti\u00f3n de la empresa privada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -202,11 +202,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

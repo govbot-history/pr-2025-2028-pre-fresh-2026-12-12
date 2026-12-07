@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0199",
   "title": "Para crear la \u201cLey de Protecci\u00f3n y Reparaci\u00f3n en favor de las Hijas e Hijos de las V\u00edctimas de Feminicidio\u201d; declarar la pol\u00edtica p\u00fablica para la atenci\u00f3n, protecci\u00f3n, y reparaci\u00f3n integral de las v\u00edctimas de feminicidio; establecer un Fondo Especial de Becas para las hijas e hijos de las v\u00edctimas de feminicidio; a\u00f1adir un nuevo inciso (f) al Art\u00edculo 3 y reenumerar los subsiguientes y a\u00f1adir un nuevo Art\u00edculo 10 a la Ley 183 de 29 de Julio de 1998, seg\u00fan enmendada, conocida como \u201cLey de Compensaci\u00f3n y Servicios a las V\u00edctimas y Testigos de Delito\u201d, con el fin de ofrecer una pensi\u00f3n mensual en beneficio de las hijas e hijos de las v\u00edctimas de feminicidio; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,27 +54,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

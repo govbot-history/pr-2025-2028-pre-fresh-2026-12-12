@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Salud de Puerto Rico enmendar el reglamento 9184, a los fines de requerir a los me\u0301dicos que rinden servicios de salud directos en sala de emergencia, en hospitales o nivel primario, tres (3) horas cr\u00e9dito en cada periodo de educaci\u00f3n continua en temas de violencia sexual.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -106,11 +106,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joanne  Rodr\u00edguez Veve - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joanne  Rodr\u00edguez Veve",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
       "organization_id": null
     }
   ],

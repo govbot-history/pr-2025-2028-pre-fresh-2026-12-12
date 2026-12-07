@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1359",
   "title": "Para enmendar el Art\u00edculo 5 de la Ley N\u00fam. 97 de 19 de junio de 1968, seg\u00fan enmendada, y conocida como \u201cLey de los Salarios y Emolumentos para los Miembros de la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico\u201d, a los fines de establecer un tope de cinco mil (5,000) d\u00f3lares por a\u00f1o fiscal por concepto de gastos de viajes oficiales y establecer las exigencias y par\u00e1metros para someter a la Secretar\u00eda de los respectivos Cuerpos un informe de gastos detallado, con recibos anejados, para que el reembolso sea discutido en pleno y aprobado por la mayor\u00eda parlamentaria; eliminar el Art\u00edculo 6 que dispon\u00eda una asignaci\u00f3n de dos mil quinientos (2,500) d\u00f3lares por concepto de llamadas telef\u00f3nicas; enmendar el Art\u00edculo 7, renumerarlo a 6 en aras de establecer un tope de quinientos (500) d\u00f3lares por concepto de correo postal por a\u00f1o fiscal y el destino del remanente; enmendar el Art\u00edculo 8, renumerarlo a 7, para establecer las exigencias y par\u00e1metros para someter a la Secretar\u00eda de los respectivos Cuerpos un informe de millaje con fotograf\u00eda como evidencia anejadas para que el reembolso sea discutido en pleno y aprobado por la mayor\u00eda parlamentaria y permitir ajustes ante las realidad de cambio del precio por combustible; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

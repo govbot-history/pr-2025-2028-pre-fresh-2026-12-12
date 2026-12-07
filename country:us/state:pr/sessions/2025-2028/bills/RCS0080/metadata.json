@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Justicia de Puerto Rico, a trav\u00e9s de su Secretaria, a llevar a cabo\ntodas las acciones que sean necesarias, incluyendo el uso de remedios legales para cancelar el\ncontrato de la Autoridad de los Puertos y NFENERG\u00cdA LLC, mediante el cual se pact\u00f3 el\narrendamiento por veinte (20) a\u00f1os de los muelles A y B de San Juan; disponer de un periodo\nm\u00e1ximo de treinta (30) d\u00edas para que dicha agencia, informe a trav\u00e9s de la Secretar\u00eda de los Cuerpos\nLegislativos sobre las acciones tomadas para dar cumplimiento con lo aqu\u00ed exigido; y para otros\nfines.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -84,19 +84,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     }
   ],

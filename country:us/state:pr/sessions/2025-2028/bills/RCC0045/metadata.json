@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0045",
   "title": "Para enmendar la Secci\u00f3n 1 de la Resoluci\u00f3n Conjunta 43-2024 a los fines de establecer la cantidad fija de un mill\u00f3n (1,000,000) de d\u00f3lares para el Centro de Diagn\u00f3stico y Tratamiento (CDT) del municipio de Santa Isabel; ordenar que dicha cantidad sea fijada en los presupuestos del Gobierno de Puerto Rico para los pr\u00f3ximos a\u00f1os fiscales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

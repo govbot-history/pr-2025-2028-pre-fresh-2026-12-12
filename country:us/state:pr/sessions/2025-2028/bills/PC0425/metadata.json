@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0425",
   "title": "Para adoptar la \u201cLey para el Fomento del Uso de Controles Parentales Digitales en Puerto Rico\u201d con el prop\u00f3sito de asignar deberes y responsabilidades al Departamento de Asuntos del Consumidor (DACO), al Puerto Rico Innovation and Technology Service (PRITS) y a la Junta Reglamentadora del Servicio P\u00fablico de Puerto Rico a los fines de orientar y promover activamente entre la ciudadan\u00eda el uso de controles parentales en dispositivos electr\u00f3nicos y proteger a los menores de edad que navegan en internet y utilizan otras tecnolog\u00edas digitales; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -216,11 +216,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0140",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Sur de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico, realizar una abarcadora investigaci\u00f3n sobre las condiciones de infraestructura, el mantenimiento de la misma y la calidad del servicio que brinda LUMA Energy en los municipios de Aibonito, Coamo, Juana D\u00edaz y Santa Isabel que componen el Distrito Representativo N\u00famero 27.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Estrella   Mart\u00ednez Soto - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     }
   ],

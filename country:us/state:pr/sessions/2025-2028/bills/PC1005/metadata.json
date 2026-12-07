@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1005",
   "title": "Para enmendar los Art\u00edculos 4.012A y 4.014 de la Ley 107-2020, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo Municipal de Puerto Rico\u201d, con el fin de permitir a personas, sean estas naturales o jur\u00eddicas, con o sin fines de lucro, adquirir propiedades declaradas como estorbo p\u00fablico sin que se les catalogue como tercero adquirente, siempre que la propiedad sea dedicada al desarrollo de viviendas para individuos o familias de ingresos bajos, moderados o de clase media.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -188,19 +188,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     },
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     }
   ],

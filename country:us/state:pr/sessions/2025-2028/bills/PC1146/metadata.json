@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1146",
   "title": "Para enmendar los incisos (b) y (k) de la Secci\u00f3n 3 del Art\u00edculo VI de la Ley N\u00fam. 72 de 7 de septiembre de 1993, seg\u00fan enmendada, conocida como la \u201cLey de la Administraci\u00f3n de Seguros de Salud de Puerto Rico\u201d, a los fines de establecer que los Polic\u00edas Estatales y Municipales acogidos a la cubierta de salud del Plan de Salud del Gobierno de Puerto Rico no tendr\u00e1n que solicitar referido m\u00e9dico para acudir directamente a un m\u00e9dico especialista de su preferencia; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

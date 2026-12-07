@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0576",
   "title": "Para enmendar el Art. 2.010 de la Ley N\u00fam. 77 de 19 de junio de 1957, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Seguros de Puerto Rico\u201d, para que disponga que el Comisionado de Seguros de Puerto Rico ocupar\u00e1 dicho cargo por un t\u00e9rmino de cinco a\u00f1os, mientras cuente con la confianza del Gobernador; asimismo, que el Gobernador podr\u00e1 relevar del cargo al Comisionado en caso de que este deje de gozar de su confianza; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

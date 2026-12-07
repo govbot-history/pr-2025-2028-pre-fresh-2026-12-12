@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1431",
   "title": "Para a\u00f1adir la Secci\u00f3n 4030.29 de la Ley 1-2011, conocida como \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d; a los fines de crear una exenci\u00f3n contributiva a la compra de cisternas desde que los niveles en los embalses est\u00e9n en observaci\u00f3n o sequ\u00edas prolongadas proyectadas, y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],

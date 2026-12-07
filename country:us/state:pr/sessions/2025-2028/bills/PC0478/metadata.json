@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0478",
   "title": "Para enmendar la Ley N\u00fam. 8 de 5 de Agosto de 1987, seg\u00fan enmendada, \u201cLey para la Protecci\u00f3n de la Propiedad Vehicular\u201d, en sus Art\u00edculos 15, 18, 19, 20, 25, 26, 27-A, a los fines de corregir la figura de los delitos de tercer y cuarto grado; atemperar dicha Ley 8-1987 a las disposiciones del \u201cC\u00f3digo Penal de 2012; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -230,11 +230,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

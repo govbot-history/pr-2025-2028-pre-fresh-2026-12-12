@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0202",
   "title": "Para reasignar a la Oficina de Obras P\u00fablicas del Municipio de Bayam\u00f3n, la cantidad de ciento siete mil d\u00f3lares ($107,000), provenientes de la Resoluci\u00f3n Conjunta 110-2016, Secci\u00f3n 1; para ser utilizados seg\u00fan se desglosa en la Secci\u00f3n 1 de esta Resoluci\u00f3n Conjunta; y para autorizar el pareo de los fondos reasignados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

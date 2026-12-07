@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0131",
   "title": "Para enmendar el Art\u00edculo 20 de la Ley 61-2018, seg\u00fan enmendada conocida como la Ley de Adopci\u00f3n de Puerto Rico para conceder inmunidad legal contra demandas de discrimen a las agencias de adopci\u00f3n de base de fe cuando declinen por razones religiosas iniciar un proceso de adopci\u00f3n a favor de parejas del mismo sexo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0402",
   "title": "Para ordenar a la Oficina de la Procuradora de las Mujeres actualizar el directorio de recursos y agencias gubernamentales que proveen asistencia a las v\u00edctimas de violencia dom\u00e9stica, as\u00ed como ordenar a las agencias gubernamentales incluir en sus portales el n\u00famero de la l\u00ednea de orientaci\u00f3n a v\u00edctimas de violencia dom\u00e9stica, y el enlace electr\u00f3nico que redirija a los usuarios al directorio de recursos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0312",
   "title": "Para a\u00f1adir la Secci\u00f3n 4030.29 al Cap\u00edtulo 3 de la Ley 1-2011, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d a los fines de eximir del pago del impuesto sobre venta y uso de las unidades de acondicionadores de aire a toda persona con diversidad funcional o con condiciones de salud cr\u00f3nicas, cuyo m\u00e9dico certifique que le es beneficioso para tratar su condici\u00f3n de salud y recuperaci\u00f3n, residente de Puerto Rico y debidamente identificada al respecto; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

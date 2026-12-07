@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0957",
   "title": "Para crear la \u201cLey Especial de Participaci\u00f3n, Inclusi\u00f3n Efectiva y Prioridad de los Municipios en los Procesos de Transformaci\u00f3n del Sistema de Energ\u00eda El\u00e9ctrica de Puerto Rico\u201d; a los fines de establecer como pol\u00edtica p\u00fablica el proveer garant\u00edas espec\u00edficas para que los municipios del pa\u00eds puedan asumir un rol activo en los procesos y estructuras para la implantaci\u00f3n de la transformaci\u00f3n se\u00f1alada; as\u00ed como para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

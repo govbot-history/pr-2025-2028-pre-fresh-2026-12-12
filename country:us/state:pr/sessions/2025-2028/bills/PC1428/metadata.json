@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1428",
   "title": "Para crear la \u201cLey para el Sistema de Evacuaci\u00f3n de Humo Quir\u00fargico\u201d, a los fines de proteger a los pacientes y a los trabajadores p\u00fablicos y privados de la salud, ante los peligros del humo quir\u00fargico; establecer la pol\u00edtica p\u00fablica que regir\u00e1 en Puerto Rico, dirigida a garantizar la eliminaci\u00f3n del humo quir\u00fargico, mediante el uso de un sistema de evacuaci\u00f3n de humo para cada procedimiento o cualquier procedimiento quir\u00fargico que probablemente genere el humo quir\u00fargico; para autorizar la imposici\u00f3n de sanciones y multas; para autorizar y ordenar la creaci\u00f3n de la reglamentaci\u00f3n y gu\u00edas necesarias para la debida implantaci\u00f3n de la Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

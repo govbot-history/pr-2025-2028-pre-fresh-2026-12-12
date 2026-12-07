@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1054",
   "title": "Para enmendar la Secci\u00f3n 3.22 de la Ley N\u00fam. 38-2017, seg\u00fan enmendada, conocida como la \"Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\"; a los fines de fijar la celebraci\u00f3n de las vistas administrativas autom\u00e1ticamente por medio del mecanismo de videoconferencia; disponer excepciones; establecer opci\u00f3n de videoconferencia h\u00edbrida; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

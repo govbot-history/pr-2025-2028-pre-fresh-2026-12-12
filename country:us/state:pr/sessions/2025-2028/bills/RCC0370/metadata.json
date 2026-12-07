@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0370",
   "title": "Para asignar al Centro de Estudios Avanzados para el Personal de Emergencias M\u00e9dicas (CEAEM) la cantidad de un mill\u00f3n de d\u00f3lares ($1,000,000.00) adicionales y recurrentes a su presupuesto actual con cargo a la partida de Asignaciones No Distribuidas (Undistributed Appropriations) bajo la custodia de la OGP, o de cualquier otro fondo disponible en el Tesoro Estatal, para el a\u00f1o fiscal 2026-2027 y a\u00f1os subsiguientes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

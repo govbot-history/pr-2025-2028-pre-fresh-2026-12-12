@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1137",
   "title": "Para designar con el nombre de \u201cVamos Pa\u2019 la Monta\u00f1a\u201d la Ruta Gastron\u00f3mica y Panor\u00e1mica que transcurre por las carreteras estatales y municipales que atraviesan los municipios de Naranjito, Corozal, Comerio y Barranquitas; facultar a la Compa\u00f1\u00eda de Turismo de Puerto Rico, agencias p\u00fablicas o entidades privadas a delinear lo que ser\u00e1n los planes de mercadeo y promoci\u00f3n; al igual que la reglamentaci\u00f3n requerida que fomente la implantaci\u00f3n de estas rutas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

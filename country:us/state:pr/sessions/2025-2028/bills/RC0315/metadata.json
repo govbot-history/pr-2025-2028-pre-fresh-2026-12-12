@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0315",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre las condiciones de infraestructura, mantenimiento, acceso al agua potable, calidad del servicio y todo asunto relacionado a la Autoridad de Acueductos y Alcantarillados en los municipios de Aguada, A\u00f1asco, Rinc\u00f3n y Moca, que componen el Distrito Representativo N\u00famero 18.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -174,11 +174,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

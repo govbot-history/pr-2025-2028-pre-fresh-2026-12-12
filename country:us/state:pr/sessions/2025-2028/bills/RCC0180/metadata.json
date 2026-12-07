@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0180",
   "title": "Para designar la carretera PR-3336 completa, desde el Km 0.0, intersecci\u00f3n con la carretera Luis Mu\u00f1oz Rivera y la carretera Jos\u00e9 de Diego, hasta el Km. 2.6, intersecci\u00f3n con la carretera PR-127 y la carretera PR-336, jurisdicci\u00f3n del municipio de Guayanilla, con el nombre \u201cCarretera Jos\u00e9 Antonio Ma\u00edz Irizarry\u201d; autorizar al municipio de Guayanilla y al Departamento de Transportaci\u00f3n y Obras P\u00fablicas a instalar los r\u00f3tulos correspondientes, el pareo de fondos para completar dicha rotulaci\u00f3n y la realizaci\u00f3n de actividades oficiales para divulgar la nueva designaci\u00f3n; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -302,11 +302,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

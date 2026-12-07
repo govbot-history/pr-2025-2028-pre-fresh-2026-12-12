@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0077",
   "title": "Para ordenar al Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por virtud de la Ley 26-2017, seg\u00fan enmendada, conocida como \"Ley de Cumplimiento con el Plan Fiscal\", evaluar la transferencia al Municipio de Cabo Rojo, mediante los mecanismos contemplados en dicha Ley, del terreno y la estructura que comprende el antiguo cuartel de la polic\u00eda estatal del barrio Boquer\u00f3n de Cabo Rojo, con el fin de utilizarlo para establecer diversos proyectos de desarrollo econ\u00f3mico, educativos, comunitarios, tur\u00edsticos y deportivos, as\u00ed como otros proyectos que sea de beneficio para la ciudadan\u00eda en general.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -260,11 +260,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

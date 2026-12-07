@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0699",
   "title": "Para ordenar a las Comisiones de Regi\u00f3n Oeste; y de Turismo de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico procurar y estudiar las alternativas, recibir recomendaciones y someter un informe respecto a la implementaci\u00f3n de pol\u00edtica p\u00fablica pertinente y eficaz para estructurar un plan integral, viable econ\u00f3micamente para desarrollar tur\u00edsticamente el \u00e1rea costera desde la zona costanera del Guajataca en el Municipio de Isabela hasta la zona costanera en el Municipio de Aguadilla.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

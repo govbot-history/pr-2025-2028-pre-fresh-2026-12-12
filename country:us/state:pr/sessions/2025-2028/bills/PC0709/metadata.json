@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0709",
   "title": "Para enmendar los Art\u00edculos 3 y 5; a\u00f1adir un nuevo Art\u00edculo 7 y renumerar los actuales Art\u00edculos 7; 8; 9 10; 11 y 12 como los nuevos Art\u00edculos 8; 9; 10; 11; 12 y 13 de la Ley N\u00fam. 147-1999, seg\u00fan enmendada, conocida como \u201cLey para la Protecci\u00f3n, Conservaci\u00f3n y Manejo de los Arrecifes de Coral en Puerto Rico\u201d, a los fines de prohibir la venta de cualquier bloqueador solar que contenga los compuestos Oxibenzona y Octinoxato en todo establecimiento comercial autorizado a realizar negocios en Puerto Rico; establecer un t\u00e9rmino de transici\u00f3n para cumplir con lo dispuesto en esta Ley; disponer de un procedimiento de orientaci\u00f3n a tales fines; establecer penalidades y excepciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -140,27 +140,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     },
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0358",
   "title": "Para enmendar los Art\u00edculos 48 y 49, crear un nuevo Art\u00edculo 49A, y enmendar el Art\u00edculo 50 de la Ley N\u00fam. 205-2004, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Justicia\u201d para crear la Oficina de Coordinaci\u00f3n Interagencial de Entidades Fiscalizadoras (OCIEF), a los fines de optimizar los recursos y esfuerzos de las agencias fiscalizadoras y su coordinaci\u00f3n con el Departamento de Justicia en su lucha contra la corrupci\u00f3n; ordenar al Departamento de Justicia y a las distintas entidades fiscalizadoras a crear acuerdos colaborativos con el Puerto Rico Innovation and Technology Service (PRITS); a\u00f1adir un nuevo inciso (e) al Art\u00edculo 7.2 de la Ley N\u00fam. 2-2018, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Anticorrupci\u00f3n para el Nuevo Puerto Rico\u201d, con el fin de que los esfuerzos de la OCIEF se discutan y documenten en el Grupo Interagencial Anticorrupci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

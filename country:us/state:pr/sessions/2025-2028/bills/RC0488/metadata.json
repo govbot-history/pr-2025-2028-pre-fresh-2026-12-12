@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0488",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, a realizar una investigaci\u00f3n sobre capacidad de generaci\u00f3n de cada planta generatriz de energ\u00eda el\u00e9ctrica en la Isla y los estimados o proyecciones de la demanda de energ\u00eda el\u00e9ctrica que se espera en los pr\u00f3ximos 5 a\u00f1os considerando el posible aumento en la demanda de energ\u00eda el\u00e9ctrica por centros de datos, que impulsan las aplicaciones de inteligencia artificial (IA), y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

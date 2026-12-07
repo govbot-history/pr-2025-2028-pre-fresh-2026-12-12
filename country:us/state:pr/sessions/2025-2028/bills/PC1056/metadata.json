@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1056",
   "title": "Para enmendar los Art\u00edculos 1.3, 2.9 y el 3.2 de Ley 54-1989, seg\u00fan enmendada, mejor conocida como, \u201cLey para la Prevenci\u00f3n e Intervenci\u00f3n con la Violencia Dom\u00e9stica\u201d, a los fines de a\u00f1adir al Art\u00edculo 1.3 dos nuevos incisos para incluir la definici\u00f3n de Adulto Mayor y Persona con Impedimento y reorganizar la numeraci\u00f3n de los incisos conforme a dichas inclusiones; enmendar el Art\u00edculo 2.9 sobre los referidos al Departamento de la Familia; enmendar el Art\u00edculo 3.2 y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -178,11 +178,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0468",
   "title": "Para ordenar a la Comisi\u00f3n de Regi\u00f3n Metro de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n en torno a la condici\u00f3n, verificaci\u00f3n, validaci\u00f3n y mantenimiento de los hidrantes de agua localizados en el Distrito Representativo N\u00fam. 2 de San Juan; a tales fines, requerir a la Autoridad de Acueductos y Alcantarillados (AAA), al Cuerpo de Bomberos de Puerto Rico, al Departamento de Seguridad P\u00fablica, toda informaci\u00f3n detallada sobre los protocolos, inspecciones y gestiones realizadas en torno a estos equipos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     }
   ],

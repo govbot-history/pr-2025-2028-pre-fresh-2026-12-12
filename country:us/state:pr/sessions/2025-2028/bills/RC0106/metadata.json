@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0106",
   "title": "Para ordenar a la Comisi\u00f3n de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre todo asunto relacionado con las prioridades econ\u00f3micas af\u00edn con el desarrollo econ\u00f3mico; la planificaci\u00f3n; las telecomunicaciones; el intercambio y competencia comercial local, interestatal o con otras jurisdicciones fuera de los Estados Unidos; el monopolio en sus diversas manifestaciones; la tecnolog\u00eda y biotecnolog\u00eda; la econom\u00eda del conocimiento; los aspectos relacionados a la permisolog\u00eda gubernamental y como afecta a aquellos asuntos de la industria y el comercio en general; los proyectos estrat\u00e9gicos de infraestructura que propendan al desarrollo econ\u00f3mico, est\u00e9n en su fase de planificaci\u00f3n o construcci\u00f3n; aquellos asuntos y situaciones de la industria, el comercio, las telecomunicaciones y la econom\u00eda en general; la interacci\u00f3n de prop\u00f3sitos, recursos y esfuerzos de las agencias gubernamentales o entre el sector p\u00fablico y privado relacionados para impulsar el desarrollo econ\u00f3mico; estudios e investigaciones relacionados con la promoci\u00f3n del desarrollo econ\u00f3mico, el comercio, la industria, las telecomunicaciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -174,19 +174,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     },
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

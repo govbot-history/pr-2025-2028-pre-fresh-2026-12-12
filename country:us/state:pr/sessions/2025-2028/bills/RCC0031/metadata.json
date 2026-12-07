@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0031",
   "title": "Para ordenar al Departamento de Vivienda a transferir por el precio nominal de un d\u00f3lar ($1.00) a Voluntarios Preocupados por la Educaci\u00f3n Inc., el predio de terreno, as\u00ed como la estructura ubicada en la Parcela N\u00fam. 106 de la Comunidad Villa del Mar en el barrio Playa del Municipio de Santa Isabel, conocida como la Biblioteca Comunitaria Villa del Mar;  sin sujeci\u00f3n a las disposiciones de la Ley 26-2017, seg\u00fan enmendada, mejor conocida como \u2018\u2019Ley de Cumplimiento con el Plan Fiscal\u2019\u2019; establecer restricciones a la variaci\u00f3n de uso o enajenaci\u00f3n de la propiedad sin el consentimiento expreso del Secretario del Departamento de Vivienda;  y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

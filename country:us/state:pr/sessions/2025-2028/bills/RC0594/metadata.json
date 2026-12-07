@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0594",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico a investigar las gestiones gubernamentales realizadas para identificar los terrenos aleda\u00f1os al Aeropuerto Internacional Rafael Hern\u00e1ndez, en Aguadilla, y al Aeropuerto Jos\u00e9 Aponte de la Torre, en Ceiba, que anteriormente formaron parte de la Base Ramey y de la Base Naval Roosevelt Roads; determinar cu\u00e1les de dichos terrenos son propiedad del Estado y se encuentran actualmente vacantes; realizar un inventario detallado de los mismos; evaluar su condici\u00f3n jur\u00eddica y uso actual; analizar posibles planes de desarrollo econ\u00f3mico, social o de inter\u00e9s p\u00fablico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

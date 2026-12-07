@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0032",
   "title": "Para ordenar al Departamento de Agricultura y a la Junta de Planificaci\u00f3n de Puerto Rico, a \nproceder con la liberaci\u00f3n de las condiciones y restricciones de la parcela de terreno marcada con \nel n\u00famero tres (3) en el plano de subdivisi\u00f3n del Proyecto Plato Indio, sita en el barrio Rio Ca\u00f1as \ndel t\u00e9rmino municipal de Las Mar\u00edas, Puerto Rico y seg\u00fan consta en la Certificaci\u00f3n de T\u00edtulo \notorgada por la Corporaci\u00f3n para el Desarrollo Rural de Puerto Rico a favor de Do\u00f1a Milagros Avil\u00e9s \nVicenty y Don Pascual P\u00e9rez P\u00e9rez; y para otros fines pertinentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -282,11 +282,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

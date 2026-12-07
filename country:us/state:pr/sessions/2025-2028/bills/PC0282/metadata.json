@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0282",
   "title": "Para eliminar el inciso (I) del Art\u00edculo 1.02; enmendar el inciso (j) Art\u00edculo 2.05 y eliminar el inciso (HH) del Art\u00edculo 2.08 de la Ley 158-2015, seg\u00fan enmendada, conocida como \u201cLey de la Defensor\u00eda de las Personas con Impedimentos del Estado Libre Asociado de Puerto Rico\u201d, as\u00ed como a\u00f1adir un nuevo inciso (j) a la Secci\u00f3n 2 de la Ley N\u00fam. 15 de 14 de abril de 1931, seg\u00fan enmendada, conocida como la \u201cLey Org\u00e1nica del Departamento del Trabajo y Recursos Humanos de Puerto Rico\u201d a los fines de transferir de la defensor\u00eda se\u00f1alada al Departamento del Trabajo y Recursos Humanos (DTRH) el programa de Sistema Integrado de Cumplimiento Laboral; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -144,11 +144,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

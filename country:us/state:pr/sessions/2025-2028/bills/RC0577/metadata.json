@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0577",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a la implementaci\u00f3n de las nuevas gu\u00edas nutricionales publicadas por el Departamento de Salud de los Estados Unidos y el Departamento de Agricultura de los Estados Unidos en la Autoridad Escolar de Alimentos del Departamento de educaci\u00f3n; as\u00ed como la continuidad, si alguna, de la compra prioritaria de productos locales ante los nuevos cambios alimenticios y todo lo relacionado a la elaboraci\u00f3n de alimentos nutritivos por parte de los comedores escolares; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

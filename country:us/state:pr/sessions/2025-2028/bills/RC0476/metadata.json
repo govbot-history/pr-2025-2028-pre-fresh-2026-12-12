@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0476",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Este Central de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre las condiciones actuales y las necesidades de mantenimiento de las carreteras, avenidas, caminos, calles, autopistas, puentes y cualquier otra infraestructura vehicular bajo la jurisdicci\u00f3n estatal en los municipios de Las Piedras, Juncos, San Lorenzo y Gurabo que componen el Distrito Representativo N\u00fam. 33; recomendar intervenciones que garanticen condiciones \u00f3ptimas y dise\u00f1ar estrategias eficaces de mantenimiento preventivo; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

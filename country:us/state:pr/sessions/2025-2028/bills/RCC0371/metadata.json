@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0371",
   "title": "Para ordenar al Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n que de forma inmediata verifique el sistema de supervisi\u00f3n electr\u00f3nica para que mejore el m\u00e9todo de alerta, de forma que refleje el per\u00edmetro correcto en protecci\u00f3n de la v\u00edctima y provea una alerta adecuada cuando se violan las zonas de exclusi\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

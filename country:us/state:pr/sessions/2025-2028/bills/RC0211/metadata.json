@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0211",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Oeste de la C\u00e1mara de Representantes de Puerto \nRico, realizar una investigaci\u00f3n exhaustiva en torno a las gestiones realizadas por \nLUMA Energy, la Autoridad de Carreteras y Transportaci\u00f3n (ACT) y las agencias \nencargadas de la seguridad en nuestras carreteras para tomar acci\u00f3n inmediata y \ncorregir las zonas carentes de alumbrado en las v\u00edas p\u00fablicas del Distrito \nRepresentativo N\u00fam. 20, que comprende los municipios de Cabo Rojo, San \nGerm\u00e1n y Hormigueros; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

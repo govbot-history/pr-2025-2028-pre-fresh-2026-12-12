@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0511",
   "title": "Para enmendar el Art\u00edculo 19 de la Ley N\u00fam. 83 de 2 de julio de 1987, seg\u00fan enmendada, conocida como \u201cLey de la Industria y el Deporte H\u00edpico de Puerto Rico\u201d; enmendar el Art\u00edculo 10 de la Ley N\u00fam. 465 de 15 de mayo de 1947, seg\u00fan enmendada, conocida como \u201cLoter\u00eda de Puerto Rico\u201d; y enmendar el Art\u00edculo 11 de la Ley N\u00fam. 10 de 24 de mayo de 1989, seg\u00fan enmendada, conocida como \u201cLey para Autorizar el Sistema de Loter\u00eda Adicional\u201d, con el prop\u00f3sito de establecer que una porci\u00f3n del importe de los premios y boletos no reclamados ingresen a una cuenta especial y sean distribuidos entre los municipios para el sostenimiento de sus respectivos programas de control de animales, fomentar la adopci\u00f3n de mascotas, realizar vacunaciones masivas e implantar microchip para su identificaci\u00f3n; y otra porci\u00f3n sea destinada a los municipios para el sostenimiento de sus respectivos programas de Amas de Llaves; requerir la presentaci\u00f3n de informes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

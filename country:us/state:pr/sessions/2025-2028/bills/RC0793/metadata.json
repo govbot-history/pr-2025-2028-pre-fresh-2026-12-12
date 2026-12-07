@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0793",
   "title": "Para ordenar a la Comisi\u00f3n de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes de Puerto Rico, investigar la viabilidad de establecer un plan mediante el cual la Autoridad de Carreteras y Transportaci\u00f3n lleve a cabo un estudio sobre el uso de los carriles de emergencia (paseos) en la Carretera N\u00fam. 2 de Hatillo, como v\u00edas de tr\u00e1nsito durante los periodos de mayor congesti\u00f3n vehicular y la reglamentaci\u00f3n aplicable; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

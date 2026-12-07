@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0935",
   "title": "Para establecer la obligaci\u00f3n de que toda l\u00ednea a\u00e9rea, empresa de alquiler de autos, operador de tours o excursiones, agencia de viajes y dem\u00e1s negocios relacionados al sector tur\u00edstico notifiquen por escrito, con al menos treinta (30) d\u00edas de anticipaci\u00f3n, a las agencias competentes y a los empleados afectados cualquier cierre, consolidaci\u00f3n o reducci\u00f3n sustancial de operaciones, a fin de facilitar la adopci\u00f3n de medidas de mitigaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

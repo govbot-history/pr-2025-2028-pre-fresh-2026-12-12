@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1363",
   "title": "Para enmendar el inciso (e) del Art\u00edculo 6.007 de la Ley 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, enmendar el Art\u00edculo 14.1 de la Ley 161-2009, seg\u00fan enmendada, conocida como \u201cLey para la Reforma del Proceso de Permisos de Puerto Rico\u201d, a los fines de eliminar el requisito mandatorio de prestar una fianza del diez por ciento (10%) del valor del proyecto propuesto como condici\u00f3n para solicitar la paralizaci\u00f3n de una obra, proyecto o actividad; establecer que las personas residentes directamente afectadas, las comunidades y organizaciones comunitarias, las organizaciones sin fines de lucro, las entidades dedicadas a la protecci\u00f3n del ambiente, de los recursos naturales o del inter\u00e9s p\u00fablico, y las entidades gubernamentales concernidas estar\u00e1n exentas de dicho requisito; devolver al foro judicial o administrativo con jurisdicci\u00f3n la facultad de determinar, caso a caso y mediando circunstancias excepcionales, si procede imponer una fianza y de fijar su cuant\u00eda en una suma razonable y proporcional; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

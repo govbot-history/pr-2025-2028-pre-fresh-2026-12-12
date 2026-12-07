@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1090",
   "title": "Para crear la \u201cLey para Facultar la Suspensi\u00f3n Cautelar de Contratos Gubernamentales por Acusaciones de Delitos contra la Funci\u00f3n Gubernamental o Fraude\u201d a los fines de establecer un mecanismo de suspensi\u00f3n de contrato con el Gobierno de Puerto Rico cuando la entidad o persona contratada es objeto de acusaci\u00f3n de delito contra la funci\u00f3n gubernamental o fraude hasta que recaiga determinaci\u00f3n final; enmendar el Art\u00edculo 5 de la Ley 237-2004, seg\u00fan enmendada, conocida como \u201cLey para Establecer Par\u00e1metros Uniformes en los Procesos de Contrataci\u00f3n de Servicios Profesionales y Consultivos para las Agencias y Entidades Gubernamentales del ELA\u201d a los fines de incluir un nuevo inciso Q para incluir una cl\u00e1usula mandatoria sobre suspensi\u00f3n cautelar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Seguridad P\u00fablica del Estado Libre Asociado de Puerto Rico,\nal Negociado de Bomberos de Puerto Rico, al Departamento de Transportaci\u00f3n y Obras P\u00fablicas,\ny al Gobierno Municipal de Guayanilla, a realizar todas las gestiones necesarias y pertinentes\npara la construcci\u00f3n de una nueva Estaci\u00f3n de Bomberos en el Municipio de Guayanilla.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Marially  Gonz\u00e1lez Huertas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

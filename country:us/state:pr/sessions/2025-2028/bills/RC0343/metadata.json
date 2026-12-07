@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0343",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva al Departamento de Educaci\u00f3n y a la Oficina de Gerencia y Presupuesto (OGP) sobre el atraso en los pagos a los proveedores de servicios y de los asistentes de servicio directo T1 de Remedio Provisional del Programa de Educaci\u00f3n Especial, incluyendo el estado en que se encuentra la identificacio\u0301n y autorizaci\u00f3n de los fondos necesarios para el pago de los servicios de remedio provisional; el plan del Departamento de Educaci\u00f3n para que los servicios de remedio provisional no sean interrumpidos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

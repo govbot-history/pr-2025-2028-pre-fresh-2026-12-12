@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0878",
   "title": "Para a\u00f1adir un inciso 24 al Art\u00edculo 10 de la Ley 151-2004, seg\u00fan enmendada, conocida como \"Ley de Gobierno Electr\u00f3nico\", a los fines de establecer en el portal electr\u00f3nico principal del Gobierno de Puerto Rico un enlace que permita el acceso al portal del Registro de Personas Convictas por Delitos Sexuales y Abuso Contra Menores, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -284,11 +284,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

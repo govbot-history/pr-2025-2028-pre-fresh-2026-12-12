@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1356",
   "title": "Para enmendar los Art\u00edculos 2, 2B, 3 y 5 de la Ley N\u00fam. 75 de 24 de junio de 1964, seg\u00fan emendada, conocida como la \u201cLey de Contratos de Distribuci\u00f3n\u201d, con la finalidad de armonizar sus disposiciones a lo establecido en el C\u00f3digo Civil de Puerto Rico con el principio de mitigaci\u00f3n de da\u00f1os; regular la responsabilidad precontractual en los tratos preliminares a la contrataci\u00f3n; proscribir las cl\u00e1usulas abusivas en los contratos de adhesi\u00f3n; as\u00ed como establecer una armoniosa prescripci\u00f3n conforme a lo codificado; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0286",
   "title": "Para crear la \"Ley del Registro Digital de Agricultores y Productos Locales\", con el prop\u00f3sito de \nestablecer un registro digital p\u00fablico de Agricultores Bonafide de Puerto Rico y los productos que \ncosechan, adscrito al Departamento de Agricultura, con el objetivo principal de promover el acceso \nde la ciudadania a informaci\u00f3n sobre los agricultores bonafide y los productos que cosechan; \nordenar al Departamento de Agricultura, llevar a cabo su desarrollo, implementaci\u00f3n y operaci\u00f3n; \nestablecer la pol\u00edtica p\u00fablica a favor del acceso a productos locales; y para otros fines \nrelacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -314,19 +314,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0131",
   "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre la asignaci\u00f3n, adiestramiento y capacitaci\u00f3n de agentes del orden p\u00fablico en las principales zonas tur\u00edsticas de la Isla; evaluar la existencia de protocolos especializados para la intervenci\u00f3n con turistas que no hablan ni entienden espa\u00f1ol; analizar la cantidad y naturaleza de intervenciones con visitantes en los \u00faltimos cinco (5) a\u00f1os, y examinar la posibilidad de fortalecer la seguridad en estos sectores en beneficio del desarrollo econ\u00f3mico y el bienestar p\u00fablico.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -194,11 +194,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

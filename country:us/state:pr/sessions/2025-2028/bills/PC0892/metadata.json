@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0892",
   "title": "Para enmendar la Secci\u00f3n 20 de la Ley N\u00fam. 40 de 1 de mayo de 1945, seg\u00fan enmendada, mejor conocida como la \u201cLey de Acueductos y Alcantarillados de Puerto Rico\u201d a los fines de disponer el deber de someter a la Asamblea Legislativa un informe detallado sobre los cambios tarifarios, seg\u00fan autorizado por la Ley N\u00fam. 21 de 31 de mayo de 1985, seg\u00fan enmendada, mejor conocida como \u201cLey Uniforme para la Revisi\u00f3n y Modificaci\u00f3n de Tarifas\u201d, as\u00ed como cualquier otro cargo, costo o cambio de costo por los servicios b\u00e1sicos y esenciales prestados por la Autoridad y/o requeridos por esta que haya sido autorizado por la Junta de Gobierno de la Autoridad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

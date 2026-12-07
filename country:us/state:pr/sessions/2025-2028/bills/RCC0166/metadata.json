@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0166",
   "title": "Para establecer el \u201cProyecto Piloto de Alumbrado P\u00fablico Solar\u201d, para instalar diodos emisores de luz (Light-Emitting Diode) con paneles solares fotovoltaico y una bater\u00eda recargable en los postes de alumbrado el\u00e9ctrico de dominio p\u00fablico ubicados en la Carretera Estatal PR-2; el proyecto piloto se centrar\u00e1 en el Municipio de Mayag\u00fcez y deber\u00e1 estar culminado en un t\u00e9rmino que no exceder\u00e1 de tres (3) a\u00f1os; ordenar a LUMA Energy, como gerente del proyecto piloto y al Negociado de Energ\u00eda de Puerto Rico, como ente fiscalizador viabilizar y ejecutar el proyecto piloto aqu\u00ed establecido; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0723",
   "title": "Para enmendar el Inciso (o) del Art\u00edculo 3.025 de la Ley N\u00fam. 107-2020, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Municipal de Puerto Rico\u201d, a los fines de disponer que esta Ley no autoriza a la Polic\u00eda Municipal a establecer acuerdos de colaboraci\u00f3n con el Gobierno Federal para fines de ejecutar pol\u00edticas migratorias de los Estados Unidos de Am\u00e9rica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -114,11 +114,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

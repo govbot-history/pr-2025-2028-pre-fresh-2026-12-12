@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0068",
   "title": "Para ordenar a la Comisi\u00f3n Bienestar Social de la C\u00e1mara de Representantes realizar una abarcadora investigaci\u00f3n del estado actual y la cantidad de Centros de Cuidado Diurno, de Establecimientos de Cuidado Prolongado, Instituciones y Hogares Sustitutos para personas de edad avanzada existentes en el Distrito Representativo N\u00fam. 35 que comprende los municipios de Las Piedras, Humacao, Naguabo y las necesidades de servicios prestados que necesiten ser mejorados para una mejor calidad de vida de nuestros ciudadanos de la edad de oro.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     }
   ],

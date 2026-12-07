@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0010",
   "title": "Para ordenar a la Administraci\u00f3n de Terrenos de Puerto Rico traspasar a t\u00edtulo gratuito al Municipio Aut\u00f3nomo de San Juan dos (2) propiedades localizadas en la Avenida Ponce de Le\u00f3n 1002 y Calle Gonz\u00e1lez 1005 del Desarrollo Santa Rita en el sector de R\u00edo Piedras con n\u00famero de catastro 087-002-467-06 y 087-002-467-24 (las \u201cPropiedades\u201d) para que el Municipio Aut\u00f3nomo de San Juan, a su vez, arriende dichas Propiedades por el canon de un d\u00f3lar a la Fundaci\u00f3n Sila M. Calder\u00f3n, Inc. (d/b/a Centro para Puerto Rico) para construir un centro que ofrezca servicios educativos y de capacitaci\u00f3n junto a programas de acci\u00f3n social, empresarismo y empoderamiento comunitario.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,27 +66,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

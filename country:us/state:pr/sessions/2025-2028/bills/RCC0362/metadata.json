@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0362",
   "title": "Para ordenar a la Autoridad de Tierras de Puerto Rico y a la Junta de Planificaci\u00f3n a liberar de las restricciones y condiciones sobre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas seg\u00fan dispuesto en la Ley 107 del 3 de julio de 1974, seg\u00fan enmendada, al predio de terreno marcado con el n\u00famero veinte (20) en el Plano de Subdivisi\u00f3n de la finca Pasto, sita en el barrio Pasto del t\u00e9rmino Municipal de Morovis, Puerto Rico, compuesta 16.3460 cuerdas, equivalentes a sesenticuatro mil doscientos cuarentiseis punto veinticuatro sesentinueve (64,246.2469) metros cuadrados, finca n\u00famero 7539 inscripci\u00f3n primera, inscrita al folio 132 del tomo 150 de Orocovis, Registro de la Propiedad de Barranquitas, a favor de Don Germ\u00e1n Soto Ortiz y Do\u00f1a Cristina Salgado.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

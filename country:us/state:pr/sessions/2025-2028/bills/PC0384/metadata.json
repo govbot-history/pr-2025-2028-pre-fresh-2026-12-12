@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0384",
   "title": "Para enmendar los Art\u00edculos 2, 3, 4, 5, y 6 de la Ley N\u00fam. 139-2019, mejor conocida como la \u201cLey de Consentimiento por Representaci\u00f3n para Tratamiento M\u00e9dico No Urgente a Menores de Edad\u201d, a los fines de establecer un marco jur\u00eddico que empodere a la juventud de Puerto Rico en lo que concierne a su salud f\u00edsica y mental, de manera que los menores que hayan cumplido dieciocho (18) a\u00f1os o m\u00e1s puedan recibir atenci\u00f3n m\u00e9dica no urgente sin la compa\u00f1\u00eda, o el consentimiento escrito directo o por representaci\u00f3n de su padre o madre con patria potestad o tutor legal; disponer para la divulgaci\u00f3n de lo aqu\u00ed dispuesto; facultar al Departamento de Salud a imponer multas administrativas ante la violaci\u00f3n del deber de divulgaci\u00f3n; fijar penalidades ante el impago de las multas expedidas por el Departamento de Salud al amparo de esta Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -206,11 +206,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

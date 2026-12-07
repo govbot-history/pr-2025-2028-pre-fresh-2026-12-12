@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0095",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Federales y Veteranos de la C\u00e1mara de Representantes de Puerto Rico a realizar una investigaci\u00f3n sobre todo asunto concerniente a las relaciones entre el Gobierno de Puerto Rico, el gobierno federal, los gobiernos de los dem\u00e1s territorios y los estados de los Estados Unidos de Am\u00e9rica y sus subdivisiones pol\u00edticas; a los acuerdos y contratos intergubernamentales; con la participaci\u00f3n de Puerto Rico y de la C\u00e1mara de Representantes en organizaciones p\u00fablicas y privadas de car\u00e1cter intergubernamental; al estudio de planes, organizaci\u00f3n y prestaci\u00f3n de servicios ordenados por la \u201cLey de la Administraci\u00f3n de Asuntos Federales\u201d, as\u00ed como a todas las oficinas y actividades de las instrumentalidades del Gobierno de Puerto Rico que se desarrollen fuera de Puerto Rico; a los servicios y el trato que prestan las agencias federales que operan en la Isla o que tienen jurisdicci\u00f3n sobre la prestaci\u00f3n de esos servicios a residentes de Puerto Rico; a propuestas a agencias o entidades federales o internacionales para el establecimiento de programas o proyectos en la Isla.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,19 +142,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

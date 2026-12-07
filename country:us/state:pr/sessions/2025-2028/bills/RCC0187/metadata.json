@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0187",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas (DTOP), en coordinaci\u00f3n con el Puerto Rico Innovation and Technology Service (PRITS), que realicen la programaci\u00f3n necesaria, para que se pueda adjuntar una certificaci\u00f3n de validaci\u00f3n de direcci\u00f3n a trav\u00e9s de la aplicaci\u00f3n de CESCO Digital, cuando la persona a renovar su licencia resida en la residencia de sus padres o de alg\u00fan familiar y no tiene alguna evidencia de direcci\u00f3n a su nombre; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1313",
   "title": "Para enmendar el Art\u00edculo 16, inciso (e) de la Ley N\u00fam. 8 \u2013 2004, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica del Departamento de Recreaci\u00f3n y Deportes\u201d; a los fines de eximir del pago de los costos y cargos relacionados con la expedici\u00f3n o renovaci\u00f3n de licencia a toda persona que presente una solicitud de licencia ante el Instituto Puertorrique\u00f1o para el Desarrollo del Deporte y la Recreaci\u00f3n, adscrito al Departamento de Recreaci\u00f3n y Deportes de Puerto Rico, para desempe\u00f1arse, de manera voluntaria y sin inter\u00e9s ni intenci\u00f3n de obtener remuneraci\u00f3n o compensaci\u00f3n alguna por su trabajo y servicios prestados; ya sea como instructor, l\u00edder recreativo, entrenador deportivo, \u00e1rbitro, oficial o juez.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     }
   ],

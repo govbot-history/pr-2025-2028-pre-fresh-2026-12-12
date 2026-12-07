@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0310",
   "title": "Para enmendar el Articulo 14.1 de la Ley 161-2009, seg\u00fan enmendada, conocida como \"Ley para la Reforma del Proceso de Permisos de Puerto Rico\", a los fines de establecer que cualquier persona, ya sea natural o jur\u00eddica, para presentar una acci\u00f3n de injunction, mandamus, sentencia declaratoria u otro recurso adecuado, deber\u00e1 alegar de manera espec\u00edfica que posee un inter\u00e9s propietario o personal sujeto a un da\u00f1o inminente, que dicho da\u00f1o puede vincularse razonablemente a la conducta de la parte promovida y que el da\u00f1o sufrido en el inter\u00e9s propietario\no personal es susceptible de reparaci\u00f3n mediante el remedio solicitado; a\u00f1adir al inciso (1) de dicho Art\u00edculo que cuando se solicite la revocaci\u00f3n de una determinaci\u00f3n final otorgada, cuya solicitud se haya hecho utilizando informaci\u00f3n incorrecta o falsa, haya sido con la intenci\u00f3n de inducir a error al ente que emite el permiso, y que en cualquiera de los casos, ya sea por la informaci\u00f3n incorrecta o falsa, de haberse considerado todos los factores reales, no lo hubiera aprobado; enmendar el Art\u00edculo 6.007 de la Ley 107-2020, seg\u00fan enmendada, conocida como\n\"C\u00f3digo Municipal de Puerto Rico\", a los fines de armonizar las disposiciones sobre ordenaci\u00f3n territorial y desarrollo de terrenos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -334,19 +334,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Jim\u00e9nez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Jim\u00e9nez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

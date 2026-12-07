@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0208",
   "title": "Para solicitarle a la Gobernadora de Puerto Rico, Hon. Jenniffer Gonz\u00e1lez Col\u00f3n, que declare un estado de emergencia ante la crisis de sobrepoblaci\u00f3n de animales realengos en la isla y se implemente un plan de acci\u00f3n integral que proteja el bienestar animal y la salud p\u00fablica, mediante una colaboraci\u00f3n efectiva entre agencias gubernamentales, municipios y organizaciones sin fines de lucro; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  A. Fourquet Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
       "organization_id": null
     }
   ],

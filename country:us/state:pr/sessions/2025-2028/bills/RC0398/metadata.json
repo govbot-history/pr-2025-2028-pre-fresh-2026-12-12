@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0398",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre la aprobaci\u00f3n de permisos otorgados al Grupo Normandie Oz, LLc. para la restauraci\u00f3n del Hotel Normandie; as\u00ed como la garant\u00eda del libre acceso al Balneario del Escambr\u00f3n; la raz\u00f3n de los nuevos requisitos a las tiendas de buceo aun cuando est\u00e1n operando legalmente; el impacto econ\u00f3mico de las nuevas exigencias a las tiendas de buceo; la raz\u00f3n de las concesiones que exige el Departamento de Recursos Naturales y Ambientales (DRNA) para actividades tradicionales en zonas marinas; los mecanismos legales existentes para fiscalizar estas alianzas con entidades privadas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

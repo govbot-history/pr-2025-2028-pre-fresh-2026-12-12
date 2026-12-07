@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0384",
   "title": "Para ordenar a la Autoridad de Acueductos y Alcantarillados del Gobierno de Puerto Rico establecer y conceder un Cr\u00e9dito Autom\u00e1tico General por Interrupci\u00f3n o Deficiencia del Servicio, equivalente al cien por ciento (100%) de la facturaci\u00f3n aplicable a los abonados residenciales y comerciales ubicados en municipios, comunidades y sectores que hayan sido afectados por interrupciones prolongadas o recurrentes del servicio de agua potable, racionamiento, baja presi\u00f3n, ausencia de servicio, sequ\u00eda, reducci\u00f3n en las fuentes de abasto, fallas t\u00e9cnicas, aver\u00edas o deficiencias operacionales durante los pasados cuatro (4) meses; disponer que dicho cr\u00e9dito sea aplicado autom\u00e1ticamente por la Autoridad, sin necesidad de reclamaci\u00f3n, solicitud o gesti\u00f3n individual por parte del abonado; establecer su aplicaci\u00f3n retroactiva y prospectiva mientras persistan las condiciones que dieron lugar al cr\u00e9dito; establecer mecanismos para identificar las \u00e1reas y periodos cubiertos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0142",
   "title": "Para enmendar los Articulos 2 y 7 de la Ley 151-2004, segun ernnendada, conocida como \"Ley de \nGobierno Electr\u00f3nico\", a los fines de consolidar denh\u00b7o de dicha Ley, las disposiciones relativas a \nla aplicaci\u00f3n de la polftica p\u00fablica que establece que las agendas y corporaciones publicas que \nrinden servicios basicos a la ciudadania, deben instituir programas de informaci\u00f3n y educaci\u00f3n \nsabre los planes y proyectos de mejoras que lleven a cabo; derogar la Ley 98-2002, conocida coma \n\"Ley de Informaci\u00f3n de Educaci\u00f3n e Informaci\u00f3n al Usuario de Servicios Gubernamentales\"; y para \notros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -324,11 +324,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0059",
   "title": "Para enmendar el Art\u00edculo 10 de la Ley N\u00fam. 25 de 25 de septiembre de 1983, seg\u00fan enmendada, para a los fines de incluir de forma expresa la influenza en el listado de enfermedades para los cuales todo ni\u00f1o en etapa pre-escolar o escolar debe vacunarse, conforme las pr\u00e1cticas m\u00e9dicas reconocidas en Puerto Rico; facultar al Secretario del Departamento de Salud a enmendar, no m\u00e1s tarde de 90 d\u00edas de aprobada esta Ley, todo reglamento creado al amparo de Ley N\u00fam. 25 de 25 de septiembre de 1983, para incluir la influenza como una de las enfermedades requeridas a vacunaci\u00f3n, vigencia y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

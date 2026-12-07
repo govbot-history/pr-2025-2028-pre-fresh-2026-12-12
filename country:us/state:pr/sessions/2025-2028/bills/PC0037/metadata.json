@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0037",
   "title": "Para crear la \u201cLey sobre la Venta, Uso de Pirotecnia y Fuegos Artificiales en Puerto Rico\u201d, con el fin de regular la tenencia, fabricaci\u00f3n, manufactura, venta, distribuci\u00f3n y expedici\u00f3n de licencias y permisos para el uso de pirotecnia o fuegos artificiales en Puerto Rico; disponer su prop\u00f3sito, definiciones y prohibiciones; implantar requisitos para obtener licencias y permisos; establecer un periodo autorizado para ventas; promover una campa\u00f1a de educaci\u00f3n y concientizaci\u00f3n sobre el uso adecuado de estos productos; imponer penalidades; derogar la Ley N\u00fam. 83 de 8 de agosto de 1963, seg\u00fan enmendada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -198,19 +198,19 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

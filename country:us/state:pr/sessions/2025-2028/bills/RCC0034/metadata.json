@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0034",
   "title": "Para designar la Carretera PR-863 ubicada en el Municipio de Toa Baja con el nombre de \u201cJos\u00e9 \u2018Manrique\u2019 Rivera Torres\u201d, en reconocimiento a su destacada trayectoria educativa, comunitaria, espiritual y familiar, as\u00ed como a su impacto perdurable en el Barrio P\u00e1jaros-Candelaria y el Municipio de Toa Baja, Puerto Rico, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -222,11 +222,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

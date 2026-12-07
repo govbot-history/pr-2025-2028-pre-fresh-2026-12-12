@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0114",
   "title": "Para enmendar el Art\u00edculo XI del Plan de Reorganizaci\u00f3n N\u00fam. 1 de 28 de julio de 1995, seg\u00fan enmendado, mediante el cual se renombra y reorganiza el Departamento de Servicios Sociales como Departamento de la Familia, a los fines de disponer que en los Centros de Servicios Integrales de la Familia se designen o habiliten \u00e1reas a denominarse como \u201cPuntos de Encuentro Familiar\u201d, que funcionen durante horario extendido, los siete d\u00edas de la semana, y desde donde se promueva el fortalecimiento de las relaciones entre las personas no custodias y sus hijos e hijas, al proveer un espacio seguro para realizar visitas, visitas supervisadas y un lugar neutral para la entrega y recogido de menores para visitas familiares; hacer correcciones t\u00e9cnicas a la Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -230,11 +230,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

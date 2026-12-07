@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0326",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos de la Juventud de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n sobre la pol\u00edtica p\u00fablica y los protocolos institucionales que rigen el uso de mecanismos de intervenci\u00f3n, tales como el gas pimienta, en instituciones que albergan menores de edad, evaluando su legalidad, proporcionalidad y compatibilidad con los derechos fundamentales de los menores y la necesidad de garantizar la seguridad institucional.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -212,11 +212,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

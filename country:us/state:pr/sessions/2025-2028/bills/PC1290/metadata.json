@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1290",
   "title": "Para enmendar los Art\u00edculos 2, 4, 5 y 12 de la Ley 36-2020, seg\u00fan enmendada, conocida como la \u201cLey de Trabajo a Distancia del Gobierno de Puerto Rico\u201d, a los fines de ampliar la pol\u00edtica p\u00fablica all\u00ed dispuesta; incluir definiciones, deberes y requisitos; as\u00ed como adoptar o atemperar la reglamentaci\u00f3n vigente para establecer mecanismos de evaluaci\u00f3n individualizada y consideraci\u00f3n preferente dentro de los programas de teletrabajo en el servicio p\u00fablico para empleados que cualifiquen y sean adultos mayores, con diversidad funcional o que requieran acomodo razonable relacionado con condiciones f\u00edsicas o mentales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0344",
   "title": "Para designar el tramo de la Carretera PR-102 que ubica frente al Coliseo Arquelio Torres Ram\u00edrez, en el municipio de San Germ\u00e1n, con el nombre de \u201cAvenida Jos\u00e9 Rafael Ortiz Rijos (Picul\u00edn Ortiz)\u201d; ordenar la instalaci\u00f3n de r\u00f3tulos; disponer para la celebraci\u00f3n de un acto oficial de develaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

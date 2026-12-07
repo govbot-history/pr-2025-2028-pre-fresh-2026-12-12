@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1017",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley 21-2021, seg\u00fan enmendada, mejor conocida como \u201cLey contra la Venganza Pornogr\u00e1fica de Puerto Rico\u201d para tipificar delito grave los casos en que una persona amenace a la victima de divulgar, difundir, revelar o entregar a terceros materiales explicito que la involucre, por cualquier medio de comunicaci\u00f3n, incluyendo medios electr\u00f3nicos y digitales, en el contexto de una relaci\u00f3n de pareja, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,19 +220,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0005",
   "title": "Para ordenar a la Comisi\u00f3n Conjunta de Programa C\u00f3rdova y Fern\u00f3s de Internados Congresionales, creado en virtud de la Ley N\u00fam. 59 de 5 de agosto de 1993, seg\u00fan enmendada evaluar e identificar los fondos necesarios para aumentar el estipendio mensual de los participantes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -108,11 +108,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

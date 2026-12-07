@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0001",
   "title": "Para enmendar los Art\u00edculos 2, 3 y 4 de la Ley 7-2019, conocida como \"Ley de Transparencia en el \nPrecio de Medicamentos Recetados\"; para atemperar la misma a la intenci\u00f3n legislativa original; \nordenar al Departamento de Asuntos del Consumidor a que recopile una muestra de los precios al \ndetal de los cien (100) medicamentos recetados con m\u00e1s frecuencia, que se despachan en las \nfarmacias autorizadas a operar en Puerto Rico cuyo valor al detal sobrepasen los cien (100) \nd\u00f3lares; requerir que el Departamento de Asuntos del Consumidor (DACO) y la Puerto Rico Innovation \nand Technology Service (PRITS) dise\u00f1en el formulario que ser\u00e1 utilizado para que la informaci\u00f3n sea \n sometida; incluir en el Comit\u00e9 Interagencial  a  un  farmac\u00e9utico  licenciado,  designado  por  el \n Colegio  de Farmac\u00e9uticos de Puerto Rico; requerir al Comit\u00e9 el establecer las garant\u00edas de \nconfidencialidad para el manejo de la informaci\u00f3n recibida de parte de las farmacias; y para otros \nfines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -366,19 +366,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     },
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para asignar la cantidad de ciento veinte mil d\u00f3lares ($120,000) de d\u00f3lares, los cuales\nproceder\u00e1n de la Resoluci\u00f3n Conjunta de Presupuesto para el A\u00f1o Fiscal 2026-\n2027, para proveer asignaciones a entidades e instituciones semip\u00fablicas, p\u00fablicas\ny privadas cuyas actividades o servicios propendan al desarrollo de programas y\nbienestar social, de la salud, educaci\u00f3n, cultura, y a mejorar la calidad de vida de\nlos puertorrique\u00f1os; establecer que los beneficiarios de los fondos aqu\u00ed asignados\ndeber\u00e1n cumplir con los requisitos establecidos en la Ley 20-2015, de la Comisi\u00f3n\nEspecial Conjunta de Fondos Legislativos para Impacto Comunitario; autorizar el\npareo de los fondos asignados; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -140,19 +140,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     }
   ],

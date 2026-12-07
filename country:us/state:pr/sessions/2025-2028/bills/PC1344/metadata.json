@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1344",
   "title": "Para adicionar un nuevo inciso (46) y renumerar los actuales incisos (46) al (59), respectivamente, como incisos (47) al (60) del Art\u00edculo 1.03; a\u00f1adir un nuevo Cap\u00edtulo XV y reenumerar los actuales Cap\u00edtulos XV y XVI, respectivamente, como Cap\u00edtulos XVI y XVII, renumerar el Art\u00edculo 15.01 como Art\u00edculo 16.01, y los Art\u00edculos 16.01 al 16.07, respectivamente, como Art\u00edculos 17.01 al 17.07 de la Ley N\u00fam. 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a fin de establecer el Programa de Escuela Virtual con el prop\u00f3sito de ofrecerles a los estudiantes del sistema p\u00fablico las herramientas necesarias y modelos de ense\u00f1anza \u00e1giles que vayan acorde con las necesidades del mundo moderno; incorporar definiciones; crear el Centro de Innovaci\u00f3n, Tecnolog\u00eda y Aprendizaje Digital; y ordenar reglamentaci\u00f3n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0674",
   "title": "Para a\u00f1adir un nuevo subinciso (25) al inciso (c) del Art\u00edculo 2.25 de la Ley 22-2000, seg\u00fan enmendada, conocida como \"Ley de Veh\u00edculos y Transito de Puerto Rico\", con el prop\u00f3sito de disponer que, a los pacientes de lupus, bajo todas sus modalidades, incluyendo eritematoso sistem\u00e1tico, lupus eritematoso cut\u00e1neo o discoide, puedan solicitar el r\u00f3tulo removible, como permiso autorizando a estacionar en \u00e1reas para personas con impedimentos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -314,11 +314,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

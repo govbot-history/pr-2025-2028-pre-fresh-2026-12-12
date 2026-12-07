@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0391",
   "title": "Para ordenar a la Comisi\u00f3n del Trabajo y Asuntos Laborales de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar un abarcador estudio sobre la grave crisis de empleo que confrontan los ciudadanos en el Municipio de San Sebasti\u00e1n con el prop\u00f3sito de encontrar alternativas dirigidas a fomentar el establecimiento de industrias y fuentes de empleos en dicho municipio.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

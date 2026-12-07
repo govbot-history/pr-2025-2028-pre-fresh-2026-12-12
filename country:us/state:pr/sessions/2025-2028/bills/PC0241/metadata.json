@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0241",
   "title": "Para establecer la \u201cLey de Justicia al Retirado 2000 del Sistema de Retiro del Gobierno Puerto Rico\u201d; enmendar el Art\u00edculo 1-105 y Art\u00edculo 3-102, de la Ley N\u00fam. 447 de 15 de mayo de 1951, seg\u00fan enmendada, conocida como la \u201cSistema de Retiro de los Empleados del Gobierno del Estado Libre Asociado de Puerto Rico\u201d, a los fines de eliminar la irrevocabilidad de la transferencia al programa de cuentas del ahorro, y disponer sobre la notificaci\u00f3n de esta al Administrador del Sistema de Retiro; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0571",
   "title": "Para enmendar los art\u00edculos 221, 228 y 229 de la Ley 146-2012, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo Penal de Puerto Rico\u201d, a los fines de aumentar de ocho (8) a quince (15) a\u00f1os, la pena por la comisi\u00f3n de ciertos delitos contra la seguridad en las transacciones comerciales.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

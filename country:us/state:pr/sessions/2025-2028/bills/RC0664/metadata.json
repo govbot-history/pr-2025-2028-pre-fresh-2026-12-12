@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0664",
   "title": "Para ordenar a la Comisi\u00f3n de Recreaci\u00f3n y Deportes de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el estatus, las condiciones f\u00edsicas, operacionales y administrativas de las instalaciones deportivas y recreativas ubicadas en los municipios que componen el Distrito Representativo N\u00fam. 13, a saber, Arecibo, Barceloneta, Florida y Manat\u00ed; evaluar la respuesta, los planes de mantenimiento y el uso de fondos del Departamento de Recreaci\u00f3n y Deportes (DRD) y de los municipios concernidos respecto a dichas facilidades; indagar sobre los programas vigentes para la rehabilitaci\u00f3n, conservaci\u00f3n y uso \u00f3ptimo de parques, canchas, estadios, pistas atl\u00e9ticas, complejos deportivos y \u00e1reas recreativas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

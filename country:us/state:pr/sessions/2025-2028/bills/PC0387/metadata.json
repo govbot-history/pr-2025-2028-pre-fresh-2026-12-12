@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0387",
   "title": "Para establecer la \u201cLey del Expediente Digital \u00danico para Personas con Diversidad Funcional\u201d y ordenar a la \u201cPuerto Rico Innovation and Technology Service\u201d (PRITS) la creaci\u00f3n, implementaci\u00f3n y mantenimiento de un expediente digital centralizado que contenga informaci\u00f3n sobre los servicios prestados por el Departamento de Salud, el Departamento de Educaci\u00f3n y la Administraci\u00f3n de Rehabilitaci\u00f3n Vocacional a personas con diversidad funcional; establecer los deberes de las agencias concernidas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -188,19 +188,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

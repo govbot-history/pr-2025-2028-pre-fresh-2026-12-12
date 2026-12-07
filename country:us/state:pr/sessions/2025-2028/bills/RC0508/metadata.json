@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0508",
   "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n sobre la implementaci\u00f3n y resultados de la inclusi\u00f3n en el curr\u00edculo de ense\u00f1anza, seg\u00fan la Ley 85-2018, seg\u00fan enmendada, mejor conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, de temas orientados a la planificaci\u00f3n y el manejo de las finanzas, incluyendo, pero sin limitarse a, manejo de deudas, ahorro, manejo e importancia del cr\u00e9dito, compra de hogar, prevenci\u00f3n de fraude y planificaci\u00f3n del retiro; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -206,11 +206,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

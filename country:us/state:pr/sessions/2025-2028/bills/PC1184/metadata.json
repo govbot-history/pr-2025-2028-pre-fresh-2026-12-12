@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1184",
   "title": "Para crear el Programa de Revitalizaci\u00f3n \u201cCorredor del Norte\u201d con el prop\u00f3sito de transformar los cascos urbanos de los municipios desde Toa Alta hasta Quebradillas en distritos de uso mixto que integren vivienda asequible, comercio local y turismo cultural; establecer \u201cZonas de Incentivo Urbano\u201d con beneficios fiscales para nuevos comercios; crear una oficina de permisos de \u201cv\u00eda r\u00e1pida\u201d para proyectos de rehabilitaci\u00f3n de estructuras abandonadas; implementar el redise\u00f1o de infraestructura vial bajo el modelo de \u201cCalles Completas\u201d y urbanismo t\u00e1ctico; establecer un sistema de transporte colectivo entre cascos urbanos; crear el sello \u201cIdentidad del Norte\u201d para la especializaci\u00f3n econ\u00f3mica por distrito; establecer comit\u00e9s de gesti\u00f3n comunitaria; facultar a las agencias concernidas; asignar fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,19 +74,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgardo   Feliciano S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez\"}",
       "organization_id": null
     },
     {
-      "name": "Edgardo   Feliciano S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgardo   Feliciano S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

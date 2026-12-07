@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0199",
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales (DRNA) y a la Oficina de Gerencia de Permisos (OGPe) realizar, de forma conjunta o coordinada, un estudio abarcador sobre el estatus de los permisos y el impacto que tienen las operaciones de la compa\u00f1\u00eda de reciclaje de metales Gema Recycling Services, ubicada en el Barrio Campanilla, Carr. 865 Interior (frente a la empresa Indulac) en el municipio de Toa Baja; evaluar si existe un riesgo a la salud y seguridad de los colindantes; identificar si existe un impacto adverso en el cuerpo de agua aleda\u00f1o; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -152,15 +152,37 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:21Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido sin enmiendas",
+      "date": "2026-11-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Remitido a la Comisi\u00f3n de Reglas y Calendario del Senado",
+      "date": "2026-11-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],
@@ -209,6 +231,17 @@
       ],
       "date": "2026-06-23",
       "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido sin enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/158440/rcc0199-inf.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-06",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -227,7 +260,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:35:14Z",
     "text_extraction_latest_update": "2026-07-22T04:43:57.880691Z"
   }
 }

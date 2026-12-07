@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0626",
   "title": "Para requerir a todos los aseguradores, organizaciones de servicios de salud constituidas, planes de seguros y asociaciones con fines no pecuniarios, que suscriben seguros de servicios de salud en Puerto Rico, que le incluyan, a aquellos asegurados interesados, como parte de sus cubiertas, el servicio de int\u00e9rprete de lenguaje de se\u00f1as a personas sordas, con discapacidad auditiva o impedimentos del habla, cuando estos acudan a citas m\u00e9dicas debidamente concertadas con anterioridad.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

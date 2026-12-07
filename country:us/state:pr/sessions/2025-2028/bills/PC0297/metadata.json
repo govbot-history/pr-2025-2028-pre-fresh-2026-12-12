@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0297",
   "title": "Para establecer la \u201cLey para la Permanencia de Fondos para la Educaci\u00f3n Especializada de Estudiantes Dotados\u201d; con el prop\u00f3sito de mantener una asignaci\u00f3n anual de trescientos cincuenta mil d\u00f3lares ($350,000.00) para la educaci\u00f3n especializada de estudiantes dotados y dar continuidad al trabajo del Instituto de Investigaci\u00f3n y Desarrollo para Estudiantes Dotados, Inc. (IIDED); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

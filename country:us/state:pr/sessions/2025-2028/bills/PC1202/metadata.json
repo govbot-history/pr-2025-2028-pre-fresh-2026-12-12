@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1202",
   "title": "Para crear el\u201cC\u00f3digo Anticorrupci\u00f3n y \u00c9tica de Puerto Rico de 2025\u201d; establecer la normas \u00e9ticas para contratistas, suplidores ysolicitantes de incentivos econ\u00f3micos del Gobierno; enmendar los Art\u00edculos 191 y 280, a\u00f1adir un nuevo Art\u00edculo250 derogar los actuales Art\u00edculos 250 al 267 y reenumerar los Art\u00edculos 268 al 309 como los Art\u00edculos 251 al 292 de la Ley 146-2012, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Penal de Puerto Rico\u201d; derogar la Ley 2-2018, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Anticorrupci\u00f3n para el Nuevo Puerto Rico\u201d; derogar la Ley 99 de 5 de mayo de 1941, seg\u00fan enmendada; y para otros fines",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PPD - - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD - - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

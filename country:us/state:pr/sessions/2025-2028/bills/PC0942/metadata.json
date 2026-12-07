@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0942",
   "title": "Para enmendar la Ley N\u00fam. 97 de 10 de junio de 2000, seg\u00fan enmendada, conocida como \u201cLey de Rehabilitaci\u00f3n Vocacional de Puerto Rico\u201d, a los fines de ordenar a la Administraci\u00f3n de Rehabilitaci\u00f3n Vocacional la revisi\u00f3n y actualizaci\u00f3n de las tablas de subsidio de transportaci\u00f3n para estudiantes participantes de sus programas; establecer un mecanismo de revisi\u00f3n peri\u00f3dica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -420,11 +420,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

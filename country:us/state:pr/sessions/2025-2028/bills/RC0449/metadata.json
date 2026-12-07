@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0449",
   "title": "Para ordenar a las comisiones de Salud; y de Educaci\u00f3n de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva en torno a la incidencia de la apraxia del habla infantil en Puerto Rico, los servicios y tratamientos disponibles para atenderla, y la respuesta provista por los programas de Educaci\u00f3n Especial del Departamento de Educaci\u00f3n con el fin de identificar medidas administrativas o legislativas que contribuyan a mejorar la detecci\u00f3n, diagn\u00f3stico y tratamiento de esta condici\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

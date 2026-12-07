@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0308",
   "title": "Para enmendar el Art\u00edculo 3; y a\u00f1adir un nuevo inciso (aa) al Art\u00edculo 7 de la Ley 15-2017, seg\u00fan enmendada, conocida como \u201cLey del Inspector General de Puerto Rico\u201d, a los fines de ampliar la jurisdicci\u00f3n de la Oficina del Inspector General para incluir a exservidores p\u00fablicos, contratistas y excontratistas gubernamentales, permitiendo la investigaci\u00f3n de actos o irregularidades cometidos durante su servicio p\u00fablico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

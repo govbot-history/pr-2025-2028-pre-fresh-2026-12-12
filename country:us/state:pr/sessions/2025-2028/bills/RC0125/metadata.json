@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0125",
   "title": "Para ordenar a la Comisi\u00f3n de Banca, Seguros y Comercio de la C\u00e1mara de Representantes del Gobierno de Puerto Rico llevar a cabo una investigaci\u00f3n de naturaleza continua sobre el mercado emergente de las criptomonedas, considerando la complejidad de su funcionamiento y la necesidad de un estudio detallado para evaluar su impacto en el sistema financiero; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

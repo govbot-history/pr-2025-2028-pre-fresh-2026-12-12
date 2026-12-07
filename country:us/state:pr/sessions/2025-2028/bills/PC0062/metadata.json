@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0062",
   "title": "Para enmendar el Art\u00edculo 5-A de la Ley N\u00fam. 45 de 18 de abril de 1935, seg\u00fan enmendada, a fin de disponer que en el caso de accidentes graves que sean manejados por la Corporaci\u00f3n del Fondo del Seguro del Estado y que requieran tratamientos prolongados, seg\u00fan se defina mediante reglamento, el t\u00e9rmino para solicitar reposici\u00f3n de empleo ser\u00e1 de quince (15) d\u00edas luego de que el trabajador sea dado de alta; siempre y cuando no hayan transcurrido veinticuatro (24) meses desde la fecha del accidente; y para otros fines.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

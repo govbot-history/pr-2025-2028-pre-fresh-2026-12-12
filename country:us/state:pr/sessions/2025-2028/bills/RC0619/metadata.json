@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0619",
   "title": "Para ordenar a la Comisi\u00f3n de lo Jur\u00eddico de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva relacionada con los programas, iniciativas y mecanismos existentes en Puerto Rico dirigidos a la rehabilitaci\u00f3n, reeducaci\u00f3n y manejo conductual de personas convictas por delitos de violencia de g\u00e9nero y/o violencia dom\u00e9stica; evaluar su base legal, efectividad, alcance, coordinaci\u00f3n con el sistema de justicia, cumplimiento con la pol\u00edtica p\u00fablica vigente y su impacto en la reducci\u00f3n de la reincidencia; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Axel  Roque Gracia - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     }
   ],

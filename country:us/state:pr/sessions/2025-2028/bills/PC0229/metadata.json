@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0229",
   "title": "Para enmendar los Art\u00edculos 5, 12 y 15 de la Ley 267-1998, seg\u00fan enmendada, conocida como \u201cLey del Centro de Coordinaci\u00f3n de Excavaciones y Demoliciones de Puerto Rico\u201d, con el fin de excluir a los municipios de la fijaci\u00f3n de cargos establecidos en la referida legislaci\u00f3n; atemperarla a las disposiciones de la Ley N\u00fam. 107-2020, seg\u00fan enmendada; y otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -258,11 +258,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

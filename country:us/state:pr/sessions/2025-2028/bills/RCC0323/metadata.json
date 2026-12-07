@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0323",
   "title": "Para designar el tramo de la Marginal de la Carretera Estatal PR-26 (Avenida Baldorioty de Castro), en direcci\u00f3n de oeste a este (San Juan hacia Carolina), a la altura de la Panader\u00eda Espa\u00f1a, en el Municipio de Carolina, con el nombre de \u201cJos\u00e9 Mar\u00eda \u201cPep\u00edn\u201d Rodr\u00edguez L\u00f3pez\u201d; autorizar la instalaci\u00f3n de r\u00f3tulos; autorizar el pareo de fondos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

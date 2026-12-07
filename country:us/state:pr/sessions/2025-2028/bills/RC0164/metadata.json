@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0164",
   "title": "Para ordenar al Secretario de Educaci\u00f3n de Puerto Rico Eliezer Ramos Par\u00e9s, llevar a cabo un estudio de viabilidad, a fin de determinar la posibilidad de establecer una escuela especializada en deportes en el Distrito 20.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

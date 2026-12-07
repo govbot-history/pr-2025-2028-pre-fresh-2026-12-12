@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0747",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre la determinaci\u00f3n del Departamento de Salud de no renovar el contrato de servicios de vigilancia de la empresa Genesis Security Services, Inc. en el Hospital Universitario Ram\u00f3n Ruiz Arnau, con el prop\u00f3sito de otorgarlo a otras compa\u00f1\u00edas; indagar sobre los criterios econ\u00f3micos y operacionales que justifican esta decisi\u00f3n cuando la propuesta de Genesis hab\u00eda sido catalogada como la m\u00e1s ventajosa para el erario; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

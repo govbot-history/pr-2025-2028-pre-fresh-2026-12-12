@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0361",
   "title": "Para enmendar el Art\u00edculo 5 de Ley N\u00fam. 20 de 9 de abril de 1941, seg\u00fan enmendada, conocida como la \u201cLey de la Junta Examinadora de Candidatos al Ejercicio de la Agronom\u00eda y de Agr\u00f3nomos, y del Colegio de Agr\u00f3nomos\u201c, para a\u00f1adir un nuevo inciso cinco (5) que leer\u00e1 de la siguiente manera: \u201cPoseer un t\u00edtulo o grado de Bachillerato en Artes en Agricultura Sustentable conferido por una instituci\u00f3n acreditada por la Junta de Instituciones Postsecundarias (JIP), habiendo aprobado no menos de cuarenta (40) cr\u00e9ditos, al nivel de Bachillerato, en cursos formales en la especialidad de Agricultura Sustentable; realizar enmiendas t\u00e9cnicas y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,19 +282,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

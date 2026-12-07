@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0332",
   "title": "Para enmendar la Secci\u00f3n 2022.04 de la Ley 60-2019, seg\u00fan enmendada, conocida como \u201cC\u00f3digo de Incentivos de puerto Rico\u201d, a los fines de disponer que, partir del 1 de julio de 2025, los M\u00e9dicos Cualificados, conforme a las disposiciones de este C\u00f3digo, estar\u00e1n sujetos, en lugar de cualquier otra contribuci\u00f3n sobre ingresos dispuesta por el C\u00f3digo de Rentas Internas de Puerto Rico o cualquier otra ley, a una tasa fija preferencial de contribuci\u00f3n sobre ingresos de diez por ciento (10%); aclarar que, tanto los M\u00e9dicos Cualificados, as\u00ed como los Cirujanos Cardiovasculares acogidos a la tasa fija preferencial de contribuci\u00f3n sobre ingresos de cuatro por ciento (4%), continuar\u00e1n gozando de la misma; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

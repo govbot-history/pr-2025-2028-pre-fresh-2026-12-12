@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0582",
   "title": "Para enmendar los Art\u00edculos 511-A, 511-B y 512 de la Ley Num. 4 del 23 de junio de 1971 seg\u00fan \nenmendada, conocida como Ley de Sustancias Controladas de Puerto Rico a los fines de precisar su \nlenguaje con relaci\u00f3n a las facultades delegadas al Departamento de Salud; hacer emniendas \nt\u00e9cnicas; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -324,11 +324,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

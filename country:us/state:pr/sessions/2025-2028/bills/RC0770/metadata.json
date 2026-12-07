@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0770",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva en torno a que la Puerto Ricio Innovation and Technology Service (PRITS), no desarroll\u00f3 ni implement\u00f3 una plataforma digital para que los distintos componentes del Gobierno se comunicaran entre s\u00ed y compartieran informaci\u00f3n de los programas y servicios de asistencia econ\u00f3mica a los ciudadanos; as\u00ed como auscultar las razones por las cuales no se prepar\u00f3 ni se actualiz\u00f3 un Plan Estrat\u00e9gico de Innovaci\u00f3n y Tecnolog\u00eda para el Gobierno de Puerto Rico; indagar las razones por las cuales no se requiri\u00f3, indag\u00f3 ni se evaluaron los programas de ciberseguridad de cada agencia para validar que estos eran afines a los est\u00e1ndares adoptados por PRITS; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

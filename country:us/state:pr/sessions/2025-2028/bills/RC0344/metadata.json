@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0344",
   "title": "Para ordenar a la Comisi\u00f3n de Bienestar Social de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico llevar a cabo un estudio y evaluaci\u00f3n en torno a la implantaci\u00f3n de los estatutos contenidos en la Ley N\u00fam. 22 de 5 de agosto de 2021 conocida como \u201cLey de la Oficina Enlace de la Comunidad Sorda con el Gobierno de Puerto Rico\u201d; as\u00ed mismo justipreciar su efectividad para cumplir con su objetivo.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

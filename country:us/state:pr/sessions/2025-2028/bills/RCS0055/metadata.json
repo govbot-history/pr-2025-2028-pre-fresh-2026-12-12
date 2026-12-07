@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenarle al Departamento de Educaci\u00f3n realizar, en colaboraci\u00f3n con la Autoridad de\nAsesor\u00eda Financiera y Agencia Fiscal, un estudio de an\u00e1lisis de costo que permita fijar par\u00e1metros\ngenerales sobre los costos reales y razonables en el mercado de los servicios educativos,\nrelacionados y suplementarios que t\u00edpicamente subcontrata la agencia cuando no cuenta con la\nopci\u00f3n de provisi\u00f3n directa, sin abandonar el principio rector de las necesidades individuales de\ncada estudiante o las variables asociadas a la inflaci\u00f3n; establecer un sistema de monitoreo que\npermita fiscalizar el cumplimiento de las instituciones y proveedoras privadas a las que se les\notorgan contratos de ubicaci\u00f3n (o de provisi\u00f3n de servicios relacionados) desde la Secretar\u00eda\nAsociada de Educaci\u00f3n Especial, en atenci\u00f3n a las propuestas de servicios, los contratos convenidos\ny los Programas Educativos Individualizados; dise\u00f1ar un mecanismo alterno para que las personas\nencargadas de menores que reciban servicios mediante el mecanismo de compra procuren los\nreembolsos a que son acreedoras, de manera que no tengan que identificarse o registrarse como\nproveedoras, cuando no lo son; y revisar sus procesos de contabilidad dirigidos a evaluar facturas y\ndesembolsar pagos o reembolsos por concepto de compras de servicios de Educaci\u00f3n Especial, as\u00ed\ncomo la conciliaci\u00f3n adecuada de facturas y desembolsos; y para establecer otras disposiciones\ncomplementarias.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -106,19 +106,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adri\u00e1n   Gonz\u00e1lez  Costa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adri\\u00e1n   Gonz\\u00e1lez  Costa\"}",
       "organization_id": null
     }
   ],

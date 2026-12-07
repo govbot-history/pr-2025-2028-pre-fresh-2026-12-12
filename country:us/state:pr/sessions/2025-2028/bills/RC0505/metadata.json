@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0505",
   "title": "Para ordenar a las Comisiones de Agricultura; y de Recursos Naturales de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar un estudio sobre las condiciones en que se encuentran los r\u00edos, quebradas y dem\u00e1s cuerpos de agua localizados en las comunidades, sectores y zonas que comprenden el Distrito Representativo N\u00fam. Diecinueve (19); sitas en los Municipios Mayag\u00fcez y San Germ\u00e1n.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0314",
-  "title": "Para enmendar el Art\u00edculo 3, as\u00ed como a\u00f1adir un nuevo Art\u00edculo 9, renumerando los actuales Art\u00edculos 9 y 10 como Art\u00edculos 10 y 11 respectivamente, de la Ley 8-2024, conocida como \u201cLey del Plan de Prevenci\u00f3n, Acci\u00f3n y Mitigaci\u00f3n de Incidentes de Tiradores Activos para las Instalaciones P\u00fablicas y Docentes de Puerto Rico\u201d, a los fines de ordenar expresamente que dicho plan se implemente de manera obligatoria en todos los departamentos, agencias, corporaciones e instituciones p\u00fablicas en Puerto Rico estableciendo a su vez, que se aprobar\u00e1 o atemperar\u00e1 la reglamentaci\u00f3n, \u00f3rdenes, directrices y protocolos necesarios conforme al plan en un t\u00e9rmino no mayor de sesenta (60) d\u00edas desde la aprobaci\u00f3n de esta Ley, as\u00ed como ordenar se establezcan los acuerdos pertinentes con los municipios del pa\u00eds e instituciones privadas para la adopci\u00f3n del mismo; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "title": "Para enmendar el Art\u00edculo 3, as\u00ed como a\u00f1adir un nuevo Art\u00edculo 9, renumerando los actuales Art\u00edculos 9 y 10 como Art\u00edculos 10 y 11 respectivamente, de la Ley N\u00fam. 8-2024, conocida como \u201cLey del Plan de Prevenci\u00f3n, Acci\u00f3n y Mitigaci\u00f3n de Incidentes de Tiradores Activos para las Instalaciones P\u00fablicas y Docentes de Puerto Rico\u201d, a los fines de ordenar expresamente que dicho plan se implemente de manera obligatoria en todos los departamentos, agencias, corporaciones e instituciones p\u00fablicas en Puerto Rico estableciendo a su vez, que se aprobar\u00e1 o atemperar\u00e1 la reglamentaci\u00f3n, \u00f3rdenes, directrices y protocolos necesarios conforme al plan en un t\u00e9rmino no mayor de sesenta (60) d\u00edas desde la aprobaci\u00f3n de esta Ley, as\u00ed como ordenar se establezcan los acuerdos pertinentes con los municipios e instituciones privadas para la adopci\u00f3n del mismo; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -282,15 +282,35 @@
       "_processing": {
         "log_file_created": "2026-09-23T10:27:03Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Ley 215-2026",
+      "date": "2026-10-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],
@@ -405,6 +425,17 @@
       ],
       "date": "2026-09-14",
       "classification": ""
+    },
+    {
+      "note": "Ley 215-2026",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153607/Ley 215-2026.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-29",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -423,7 +454,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-23T10:27:03Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-09-23T10:35:50.752610Z"
   }
 }

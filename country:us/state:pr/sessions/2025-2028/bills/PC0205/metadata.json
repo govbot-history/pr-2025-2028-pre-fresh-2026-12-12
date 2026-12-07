@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0205",
   "title": "Para crear la \u201cLey de Empleo de Menores en Puerto Rico\u201d, a los fines de establecer los requisitos, disposiciones, prohibiciones, mecanismos y responsabilidades para emplear a un menor en el Estado Libre Asociado de Puerto Rico; establecer penalidades por la violaci\u00f3n a sus t\u00e9rminos, derogar la Ley N\u00fam. 230 de 12 de mayo de 1942, seg\u00fan enmendada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

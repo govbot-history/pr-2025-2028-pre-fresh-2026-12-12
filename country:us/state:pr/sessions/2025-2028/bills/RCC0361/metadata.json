@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0361",
   "title": "Para ordenar a la Comisi\u00f3n para la Seguridad en el Tr\u00e1nsito, conforme a los estatutos de la Ley N\u00fam. 33 de 25 de mayo de 1972, seg\u00fan enmendada, establecer e implantar un plan de acci\u00f3n dise\u00f1ado para prevenir y evitar muertes, heridos y da\u00f1os a la propiedad causados por accidentes de tr\u00e1nsito en la Avenida Alfonso Vald\u00e9s Cobi\u00e1n, carretera PR \u2013 2R, intersecci\u00f3n 65 en el Municipio de Mayag\u00fcez; incluyendo identificar recursos financieros para implementar eficientemente las estrategias, alternativas necesarias y viables recomendadas, a fin de solucionar el grave problema ante la alta incidencia de percances viables que ocurren en dicho tramo de la v\u00eda de rodaje antes identificada.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

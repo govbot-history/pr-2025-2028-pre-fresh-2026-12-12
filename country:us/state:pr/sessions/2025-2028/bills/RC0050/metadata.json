@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0050",
   "title": "Para ordenar a las comisiones de Salud; y de Educaci\u00f3n, investigar la implantaci\u00f3n y cumplimiento de la Ley N\u00fam. 183 de 11 de diciembre de 2007, conocida como \u201cLey del Colegio de los Profesionales de Terapia Ocupacional de Puerto Rico\u201d; la oferta acad\u00e9mica para esta profesi\u00f3n; los procesos de contrataci\u00f3n en el Departamento de Educaci\u00f3n de estos profesionales; la cantidad de ni\u00f1os y servicios que reciben o necesitan servicios de estos profesionales; asuntos relevantes de este grupo de profesionales;  y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -192,11 +192,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

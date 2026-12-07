@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0285",
   "title": "Para ordenar al Departamento de la Familia y al Departamento de Educaci\u00f3n de Puerto Rico, a crear e implementar una campa\u00f1a educativa de prevenci\u00f3n contra el maltrato de menores, utilizando recursos internos de las agencias y estableciendo colaboraciones con la Universidad de Puerto Rico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

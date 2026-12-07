@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0668",
   "title": "Para ordenar a la Comisi\u00f3n de la Regi\u00f3n Norte de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre el estado de la infraestructura, la operaci\u00f3n, la continuidad y la idoneidad de las estaciones de bombeo provisionales de la Autoridad de Acueductos y Alcantarillados (A.A.A.) ubicadas en el municipio de Arecibo, particularmente en los sectores La Puntilla y El Fuerte; evaluar los riesgos que su condici\u00f3n representa para la salud, el ambiente y la actividad econ\u00f3mica; formular recomendaciones y propuestas dirigidas a mejorar la calidad, eficiencia, confiabilidad y continuidad de los servicios provistos por dichas instalaciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -148,15 +148,25 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:45:13Z"
       }
+    },
+    {
+      "description": "Inspecci\u00f3n Ocular:   Municipio de Arecibo",
+      "date": "2026-10-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:16Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],
@@ -223,7 +233,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:45:13Z",
+    "logs_latest_update": "2026-12-07T16:35:16Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-15T15:26:16.392934Z"

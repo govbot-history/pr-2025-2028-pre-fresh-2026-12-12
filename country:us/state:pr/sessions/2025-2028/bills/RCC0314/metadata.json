@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0314",
   "title": "Para ordenar al Departamento de Transportaci\u00f3n y Obras P\u00fablicas y a la Autoridad de Carreteras y Transportaci\u00f3n del Estado Libre Asociado de Puerto Rico, conforme a los estatutos de la Resoluci\u00f3n Conjunta N\u00fam. 113 de 8 de agosto de 2016, en coordinaci\u00f3n con el Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Bienes Inmuebles, creado por virtud de la Ley N\u00fam. 26-2017, seg\u00fan enmendada, conocida como \u201cLey de Cumplimiento con el Plan Fiscal\u201d, transferir libre de costo, al Municipio de Mayag\u00fcez, la titularidad del edificio y el terreno del antiguo Almac\u00e9n Tolosa, cuya estructura ubica en la calle Comercio, localizada en el Frente Portuario Tradicional de dicho municipio; a fin de cumplir cabal y eficazmente con el objetivo y el ordenamiento que tiene fuerza de ley decretado en la Resoluci\u00f3n Conjunta N\u00fam. 113, antes cita.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

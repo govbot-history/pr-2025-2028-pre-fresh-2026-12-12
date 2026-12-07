@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0267",
   "title": "Para ordenar a las comisiones de Vivienda y Desarrollo Urbano; y de Adultos Mayores y Bienestar Social de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el cumplimiento de los deberes legales y administrativos por parte de las Juntas de Directores o Consejos de Titulares en propiedades sujetas al  r\u00e9gimen de propiedad horizontal en Puerto Rico, particularmente en lo relativo al manejo de cuotas, derramas y fondos de seguros, el acceso a informaci\u00f3n financiera y la protecci\u00f3n de los derechos de los adultos mayores residentes, incluyendo una evaluaci\u00f3n de la capacidad fiscalizadora del Departamento de Asuntos del Consumidor (DACO), conforme a las facultades que le otorga la ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -182,11 +182,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ricardo  R. Ocasio  Ramos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ricardo  R. Ocasio  Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
       "organization_id": null
     }
   ],

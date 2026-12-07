@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1032",
   "title": "Para enmendar los Art\u00edculos 1, 2, 5; a\u00f1adir un nuevo Art\u00edculo 5-A; enmendar los Art\u00edculos 6, 7, 9, 10, 11, 12, 13 de la Ley N\u00fam. 71-2017, conocida como \u201cLey para Regular la Profesi\u00f3n de M\u00e9dicos Asistentes de Puerto Rico\u201d, y enmendar el Art\u00edculo 4 de la Ley 139-2008, seg\u00fan enmendada, conocida como \u201cLey de la Junta de Licenciamiento y Disciplina M\u00e9dica\u201d a los fines de reconocer y regular la profesi\u00f3n de Asociado M\u00e9dico Certificado; establecer sus requisitos de preparaci\u00f3n acad\u00e9mica, certificaci\u00f3n, responsabilidades, \u00e9tica profesional y procesos de educaci\u00f3n continua; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -270,19 +270,19 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0728",
   "title": "Para disponer que todo proveedor de servicios esenciales a la ciudadan\u00eda, p\u00fablico o privado, deber\u00e1 habilitar una l\u00ednea directa de comunicaci\u00f3n telef\u00f3nica o digital para que las agencias de seguridad, bomberos, o de emergencias m\u00e9dicas, puedan comunicarse con tal empresa en caso de necesidad por estarse atendiendo situaciones que les competan a dichas agencias en sus gestiones de servicio a la ciudadan\u00eda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

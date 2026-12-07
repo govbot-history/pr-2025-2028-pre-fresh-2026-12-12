@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0781",
   "title": "Para enmendar los incisos (a), (f), (j), (k) y (l) del Art\u00edculo 2, de la Ley 8 -2010, conocida como \u201cLey del Profesional Combatiente\u201d a los fines de reconocer en dicho estatuto la existencia de la nueva rama de las Fuerzas Armadas, el \u201cSpace Force\u201d; reconocer estos beneficios a miembros de dicha nueva rama; aclarar que esta Ley, tambi\u00e9n ser\u00e1 de aplicaci\u00f3n en activaciones de \u201cMisiones humanitarias\u201d y \u201cMisiones de mantenimiento de paz y estabilizaci\u00f3n\u201d realizadas dom\u00e9sticamente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

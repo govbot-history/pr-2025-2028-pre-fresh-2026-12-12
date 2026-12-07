@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1231",
   "title": "Para enmendar los art\u00edculos 2, 4, 5, 6, 9, 10, 12,13, 13A, 13B, 15, 16, 18 y 19 de la Ley N\u00fam. 77 de 25 de junio de 1964, seg\u00fan enmendada, conocida como \u201cLey Antimonopol\u00edstica de Puerto Rico\u201d, a los fines de atemperar sus multas y penas con la Ley N\u00fam. 146 de 30 de julio de 2012, seg\u00fan enmendada, conocida como \u201cC\u00f3digo Penal de Puerto Rico\u201d; aumentar la gravedad de ciertos delitos; actualizar ciertos t\u00e9rminos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -128,11 +128,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

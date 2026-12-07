@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1346",
   "title": "Para a\u00f1adir un nuevo inciso (c) y designar el actual inciso (c) como inciso (d) al Art\u00edculo 5 de la Ley N\u00fam. 123-2014, seg\u00fan enmendada, conocida como \u201cLey de la Autoridad de Transporte Integrado de Puerto Rico\u201d, a los fines de establecer y mantener una Oficina de Ayuda al Ciudadano dirigida a brindar orientaci\u00f3n, informaci\u00f3n, coordinaci\u00f3n de servicios y asistencia a los residentes de las Islas Municipio de Vieques y Culebra que utilicen el sistema de transporte mar\u00edtimo; disponer sobre sus funciones; facultar a la Autoridad de Transporte Integrado de Puerto Rico para adoptar la reglamentaci\u00f3n necesaria para su implantaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

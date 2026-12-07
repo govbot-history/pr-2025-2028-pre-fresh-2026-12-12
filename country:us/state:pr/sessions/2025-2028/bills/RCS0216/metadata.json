@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales enmendar el\nReglamento N\u00fam. 4860, \u201cReglamento para el Aprovechamiento, Vigilancia,\nConservaci\u00f3n y Administraci\u00f3n de las Aguas Territoriales, los Terrenos Sumergidos\nbajo estas y la Zona Mar\u00edtimo-Terrestre,\u201d a los fines de establecer que las concesiones\notorgadas a industrias tur\u00edsticas se mantengan vigentes o que se expida una\nautorizaci\u00f3n provisional, mientras el Departamento eval\u00faa una solicitud de\nrenovaci\u00f3n oportunamente presentada; ordenar la tramitaci\u00f3n de dicha enmienda\nconforme a la Ley 38-2017, seg\u00fan enmendada; requerir un informe a la Asamblea\nLegislativa; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Nitza  Moran Trinidad - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nitza  Moran Trinidad",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nitza  Moran Trinidad - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0693",
   "title": "Para enmendar el Art\u00edculo 1.02 y el Art\u00edculo 2.02 (e) de la Ley 168-2019, mejor conocida como la \u201cLey de Armas de Puerto Rico de 2020\u201d, seg\u00fan enmendada con el prop\u00f3sito de a\u00f1adir un inciso (rr) y enmendar el Art\u00edculo 2.02 (e) con el prop\u00f3sito de a\u00f1adir nuevos incisos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -198,11 +198,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

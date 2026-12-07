@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0884",
   "title": "Para enmendar el inciso (e) del Art\u00edculo 1 de la Ley N\u00fam. 12 de 12 de junio de 1992 mediante la que se crea el Fondo Permanente para la Administraci\u00f3n, Operaci\u00f3n y Desarrollo de Bienes Destinados al Movimiento Ol\u00edmpico de Puerto Rico con el prop\u00f3sito de autorizar y ratificar la facultad de la Junta de Fiduciarios del Fideicomiso Ol\u00edmpico para reconocer y declarar el terreno y las estructuras del Albergue Ol\u00edmpico de Puerto Rico, Germ\u00e1n Rieckehoff Sampayo, como un centro estatal para manejo de emergencias y administraci\u00f3n de desastres; ceder su uso y disfrute al Gobierno de Puerto Rico en todo momento que el Gobernador (a) de Puerto Rico decrete un estado de emergencia mediante una orden ejecutiva.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

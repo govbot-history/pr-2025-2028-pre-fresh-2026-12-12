@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0422",
   "title": "Para enmendar el Art\u00edculo 2.3 de la Ley N\u00fam. 82-2010, seg\u00fan enmendada, conocida como \u201cLey de Pol\u00edtica P\u00fablica de Diversificaci\u00f3n Energ\u00e9tica por Medio de Energ\u00eda Renovable Sostenible y Alterna en Puerto Rico\u201d para establecer que el Negociado de Energ\u00eda determinar\u00e1 el por ciento de producci\u00f3n de energ\u00eda mediante fuentes renovables que se deber\u00e1 de cumplir hasta alcanzar el cien por ciento para el 2050; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -252,11 +252,11 @@
   ],
   "sponsorships": [
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

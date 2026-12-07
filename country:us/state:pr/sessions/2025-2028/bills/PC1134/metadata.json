@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1134",
   "title": "Para enmendar la Ley N\u00fam. 1-2011, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d, a los fines de a\u00f1adir un nuevo Art\u00edculo 1052.18A al Subt\u00edtulo A, para crear un cr\u00e9dito contributivo reembolsable a favor de contribuyentes que tengan bajo su responsabilidad legal a un miembro del hogar cuya condici\u00f3n de salud lo mantenga discapacitado; disponer que el cr\u00e9dito ser\u00e1 equivalente a las cantidades efectivamente pagadas por concepto de servicios de cuidador o enfermero en un centro de cuidado diurno o en el hogar; establecer l\u00edmites, requisitos y penalidades; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

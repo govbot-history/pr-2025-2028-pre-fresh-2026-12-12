@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0630",
   "title": "Para ordenar a la Comisi\u00f3n de Gobierno de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre las inversiones realizadas por la Corporaci\u00f3n del Fondo del Seguro del Estado en instrumentos financieros vinculados al denominado Phoenix Fund y a PUC Holdings, LLC, por un total de ochenta (80) millones de d\u00f3lares; examinar posibles fallas en los controles internos, conflictos de inter\u00e9s, cumplimiento con las leyes y reglamentos aplicables, y cualquier otra irregularidad relacionada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

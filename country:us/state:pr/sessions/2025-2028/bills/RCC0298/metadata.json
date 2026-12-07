@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0298",
   "title": "Para ordenar a la Autoridad de Tierras que ceda y traspase por el precio nominal de un (1) d\u00f3lar a los actuales residentes que son descendientes directos de los agregados del Batey de la Central Coloso, los t\u00edtulos de propiedad de los terrenos donde ubican las referidas familias, eximiendo a estos del cumplimiento del requisito de ingresos establecidos en la Ley N\u00fam. 132 de 1 de julio de 1975, seg\u00fan enmendada, y seg\u00fan establecido en el Articulo 3 de la Ley 142-2000, seg\u00fan enmendada.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     }
   ],

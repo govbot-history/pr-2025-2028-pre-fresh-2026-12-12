@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1116",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley N\u00fam. 52-2008, conocida como \u201cLey para la Certificaci\u00f3n de Gu\u00edas Tur\u00edsticos\u201d, a los fines de autorizar la expedici\u00f3n de certificaciones de gu\u00edas tur\u00edsticos a personas que, adem\u00e1s de satisfacer otros requisitos dispuestos en la ley, hayan cumplido diecis\u00e9is a\u00f1os y est\u00e9n cursando estudios conducentes al cuarto a\u00f1o de escuela superior o sean estudiantes universitarios o graduados universitarios; ordenar a la Compa\u00f1\u00eda de Turismo de Puerto Rico la creaci\u00f3n de un programa de formaci\u00f3n para gu\u00edas tur\u00edsticos que culmine, con su aprobaci\u00f3n, en la certificaci\u00f3n de su estudiantado; disponer, adem\u00e1s, que este programa deber\u00e1 ofrecerse principalmente mediante sistemas de videoconferencia y fuera del horario escolar regular; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

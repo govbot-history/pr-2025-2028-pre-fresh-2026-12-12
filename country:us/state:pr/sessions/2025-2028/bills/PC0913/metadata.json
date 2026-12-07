@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0913",
   "title": "Para demarcar la extensi\u00f3n del Frente Mar\u00edtimo del Municipio Aut\u00f3nomo de Cata\u00f1o, incluyendo  el  \nMalec\u00f3n  Edwin  Rivera  Sierra,  como  \"Zona  de  Turismo Gastron\u00f3mico\", comprendiendo la Avenida \nLas Nereidas, desde la Calle Destino hasta la Avenida Barbosa, y la Avenida Barbosa, desde la Calle \nJos\u00e9 l. Correa hasta La Puntilla de Cata\u00f1o; establecer un Comit\u00e9 de Trabajo de la Compa\u00f1\u00eda de \nTurismo de Puerto Rico, para que pueda identificar, tomar acci\u00f3n affrmativa y dar debido  \ncumplimiento  a  todos  los requerimientos dispuestos  en  esta  Ley; incluyendo el establecimiento \nde acuerdos colaborativos con el Municipio de Cata\u00f1o y/ o cualquier oh\u00b7a entidad p\u00fablica o privada; \ndesarrollar los planes de mercadeo y promoci\u00f3n que se estime necesario; someter un Informe Anual \nante la Asamblea Legislativa pormenorizando su cumplimiento con los requerimientos y exigencias  de \n esta  Ley; coordinar  con otras agencias;  y  para  otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -250,19 +250,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     },
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

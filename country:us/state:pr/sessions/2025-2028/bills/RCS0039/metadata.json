@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Departamento de Salud a establecer un \u201cProtocolo Uniforme para la atenci\u00f3n de\nPacientes con trastornos sangu\u00edneos y condiciones de sangrado\u201d, a los fines de disponer que todas\nlas instalaciones de servicios de salud primaria, secundaria, terciaria y supra terciaria en Puerto\nRico, ya sean p\u00fablicas o privadas, cuenten con un protocolo uniforme adoptado por el\nDepartamento de Salud, para atender a pacientes con estas condiciones; y para otros fines\nrelacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 Luis  Dalmau Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 Luis  Dalmau Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 Luis  Dalmau Santiago\"}",
       "organization_id": null
     }
   ],

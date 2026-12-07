@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0027",
   "title": "Para proponer al Pueblo de Puerto Rico que se enmienden los Art\u00edculos IV, III y VI de la Constituci\u00f3n del Estado Libre Asociado de Puerto Rico, a los fines de crear el cargo de Vicegobernador de Puerto Rico, disponer el modo de su elecci\u00f3n, definir sus deberes, funciones y atribuciones, disponer el modo de su destituci\u00f3n y residenciamiento; disponer que dichas enmiendas sean sometidas para su aprobaci\u00f3n o rechazo a los electores capacitados de Puerto Rico en un refer\u00e9ndum especial; disponer sobre la publicaci\u00f3n de los resultados de dicho refer\u00e9ndum especial; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

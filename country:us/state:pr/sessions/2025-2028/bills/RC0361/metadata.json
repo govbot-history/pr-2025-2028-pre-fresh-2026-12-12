@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0361",
   "title": "Para ordenar a la Comisi\u00f3n de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n abarcadora, a los fines de identificar si la Autoridad de los Puertos ha cumplido el mandato establecido en la Ley N\u00fam. 12-2008, para desarrollar y mantener un sistema de seguridad portuaria m\u00e1s efectivo o si las medidas implementadas por dicha entidad  relacionadas con la inspecci\u00f3n del 100% de los contenedores ha redundado exclusivamente en un incremento al costo de hacer negocios en Puerto Rico o un impuesto adicional para el consumidor puertorrique\u00f1o, sin los resultados esperados para detener el tr\u00e1fico de drogas y armas ilegales a trav\u00e9s de los muelles, as\u00ed como la evasi\u00f3n contributiva; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3 - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3 - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

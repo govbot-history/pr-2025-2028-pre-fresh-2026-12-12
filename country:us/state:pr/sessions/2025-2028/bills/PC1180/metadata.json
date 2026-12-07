@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1180",
   "title": "Para a\u00f1adir una nueva Secci\u00f3n 1033.23 al Subt\u00edtulo A del \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d, Ley N\u00fam. 1-2011, seg\u00fan enmendada, a los fines de establecer una deducci\u00f3n contributiva aplicable a la compensaci\u00f3n elegible recibida por concepto de horas extras trabajadas; establecer l\u00edmites, criterios de elegibilidad y mecanismos de fiscalizaci\u00f3n; delegar facultades reglamentarias al Secretario de Hacienda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

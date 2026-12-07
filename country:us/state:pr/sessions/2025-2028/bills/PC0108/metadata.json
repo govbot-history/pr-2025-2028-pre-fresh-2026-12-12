@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0108",
   "title": "Para enmendar el inciso (b) del Art\u00edculo 8.01 de la Ley 85-2018, seg\u00fan enmendada, conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de disponer para que el secretario del Departamento de Educaci\u00f3n, junto con el secretario del Departamento de Recursos Naturales y Ambientales y el director ejecutivo de la Autoridad de Edificios P\u00fablicos, promulguen pol\u00edtica p\u00fablica con respecto al problema del ruido y la ac\u00fastica de los salones de clases de las escuelas p\u00fablicas e implanten planes con la meta de mejorar su ac\u00fastica interna y asegurarse de que los que sean construidos en el futuro, cumplan con los est\u00e1ndares desarrollados por la \u201cAmerican National Standard Acoustical Performance Criteria, Design Requirements and Guidelines for Schools\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

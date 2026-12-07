@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0309",
   "title": "Para enmendar los Art\u00edculos 4 y 8 de la Ley N\u00fam. 2 de 23 de febrero de 1988, seg\u00fan enmendada, conocida como \u201cLey de la Oficina del Panel del Fiscal Especial Independiente\u201d; enmendar el Art\u00edculo 10 de la Ley 15-2017, seg\u00fan enmendada, conocida como \u201cLey del Inspector General de Puerto Rico\u201d, a los fines de facultar a la Oficina del Inspector General a referir a la Oficina del Panel del Fiscal Especial Independiente cualquier informe, hallazgo o determinaci\u00f3n cuando los hechos demuestren alg\u00fan delito contra la funci\u00f3n p\u00fablica, sin dilaciones innecesarias; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

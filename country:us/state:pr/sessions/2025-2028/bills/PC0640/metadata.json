@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0640",
   "title": "Para a\u00f1adir un nuevo inciso (l), y redesignar el actual inciso (l), como (m), en el Art\u00edculo 8 de la Ley 76-2013, conocida como \u201cLey del Procurador de las Personas de Edad Avanzada de Puerto Rico\u201d, a los fines de adicionarle nuevas funciones y deberes a la Oficina del Procurador de las Personas de Edad Avanzada, en atenci\u00f3n al aumento vertiginoso de abuelos criando nietos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -304,11 +304,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

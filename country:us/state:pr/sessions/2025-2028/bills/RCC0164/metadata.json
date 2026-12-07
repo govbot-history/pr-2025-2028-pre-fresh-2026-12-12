@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0164",
   "title": "Para ordenar a la Junta de Directores de la Corporaci\u00f3n de Puerto Rico para la Difusi\u00f3n P\u00fablica (WIPR), a trav\u00e9s de su Presidente, en colaboraci\u00f3n y pericia de entidades sin fines de lucro y organizaciones de bases de fe, comunitarias, profesionales, universitarias, entre otras, realizar a trav\u00e9s de todos los medios de comunicaci\u00f3n, a su cargo, una campa\u00f1a educativa para rescatar los principios y valores de integridad, justicia, valor, tolerancia, honestidad, rendici\u00f3n de cuentas, cooperaci\u00f3n, responsabilidad, respeto, paz, lealtad, trabajo, amor y esperanza en aras de forjar una mejor sociedad. La campa\u00f1a incluir\u00e1, sin que se entienda como una limitaci\u00f3n, las estaciones de televisi\u00f3n, canales seis (6) y tres (3) y las estaciones de radio 940 AM y Allegro 91.3 as\u00ed como la cobertura a trav\u00e9s de sus redes sociales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0008",
   "title": "Para ordenar a las comisiones de Educaci\u00f3n, Arte y Cultura, y de Seguridad P\u00fablica, Ciencia y Tecnolog\u00eda de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n exhaustiva del curr\u00edculo del Negociado de la Polic\u00eda de Puerto Rico en los temas relacionados con la violencia dom\u00e9stica; el cumplimiento del NPPR con todas las disposiciones relacionadas a los adiestramientos de violencia dom\u00e9stica contenidos en el \u201cAcuerdo para la Reforma Sostenible de la Polic\u00eda de Puerto Rico\u201d del 17 de junio de 2013; la preparaci\u00f3n y experiencia de los adiestradores e instructores; as\u00ed como los datos recopilados sobre la efectividad y eficiencia de los mismos; para que ofrezca sus recomendaciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -164,11 +164,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

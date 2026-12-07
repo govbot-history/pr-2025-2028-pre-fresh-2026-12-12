@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0752",
   "title": "Para felicitar y expresar el m\u00e1s caluroso reconocimiento de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico al Equipo Nacional de Baloncesto Femenino de Puerto Rico, a su cuerpo t\u00e9cnico y a la Federaci\u00f3n de Baloncesto de Puerto Rico (FBPUR), tras lograr la medalla de oro y coronarse campeonas en el Torneo Centrobasket Femenino por quinta vez consecutiva y sexta en la historia del Centrobasket Femenino; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

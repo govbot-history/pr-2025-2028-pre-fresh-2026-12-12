@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1276",
   "title": "Para declarar el 7 de enero de cada a\u00f1o como el \u201cD\u00eda Nacional del Caballista\u201d en Puerto Rico; reconocer la aportaci\u00f3n social, cultural, deportiva y econ\u00f3mica del sector ecuestre y de los caballistas puertorrique\u00f1os; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     }
   ],

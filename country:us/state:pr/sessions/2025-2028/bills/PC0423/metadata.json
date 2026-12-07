@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0423",
   "title": "Para crear \u201cLey para la Protecci\u00f3n para Animales de Apoyo y Servicio\u201d con el prop\u00f3sito de fortalecer los derechos de personas con diversidad funcional y personas que por otras condiciones de salud ameriten recurrir al uso de animales de apoyo y servicio para asistirles y mejorar su calidad de vida; asignar a las Agencias del Gobierno de Puerto Rico las responsabilidades contenidas en dicha ley; derogar la Ley 51-1970 de 29 de mayo de 1970, seg\u00fan enmendada; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerry   Nieves Rosario - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     }
   ],

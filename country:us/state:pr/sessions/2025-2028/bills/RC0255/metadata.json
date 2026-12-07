@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0255",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Federales y Veteranos de la C\u00e1mara de Representantes de Puerto Rico, realizar una investigaci\u00f3n sobre el proceso de adjudicaci\u00f3n y las condiciones del contrato de arrendamiento, suscrito entre la Autoridad del Puerto de Ponce y Soluciones de Energ\u00eda Limpia PR LLC, subsidiaria de New Fortress Energy, con respecto a un solar de cuatro cuerdas en el Puerto de Ponce y el acceso al Muelle 8; donde se proyecta la realizaci\u00f3n de operaciones de trasbordo industrial de gas natural licuado (GNL); a fin de verificar el cumplimiento de las disposiciones y procesos legales aplicables, tanto federales como estatales, incluyendo aspectos de seguridad nacional, comercio interestatal y regulaciones mar\u00edtimas federales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

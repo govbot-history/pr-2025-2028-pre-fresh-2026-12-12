@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0227",
   "title": "Para ordenar al Departamento de Recursos Naturales y Ambientales, realizar un estudio Geomorfol\u00f3gico en el \u00e1rea afectada por la erosi\u00f3n costera en la comunidad Parcelas Su\u00e1rez del Municipio de Lo\u00edza, para determinar las alternativas posibles para corregir y evitar la erosi\u00f3n costera; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -78,11 +78,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Carmen   Medina Calder\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     }
   ],

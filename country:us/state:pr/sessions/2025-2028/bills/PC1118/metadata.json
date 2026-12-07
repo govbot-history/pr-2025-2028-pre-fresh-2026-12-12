@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1118",
   "title": "Para enmendar el Art\u00edculo 4 de la Ley N\u00fam. 44 de 2 de julio de 1985, seg\u00fan enmendada, conocida como la \u201cLey para Prohibir el Discrimen Contra las Personas con Impedimentos F\u00edsicos, Mentales o Sensoriales\u201d, a los fines de prohibir que cualquier instituci\u00f3n p\u00fablica o privada que ofrezca a la venta boletos para eventos p\u00fablicos, espect\u00e1culos o actividades recreativas exija a las personas con impedimentos la presencia f\u00edsica o la presentaci\u00f3n de evidencia m\u00e9dica como condici\u00f3n para la compraventa de boletos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -204,15 +204,35 @@
       "_processing": {
         "log_file_created": "2026-09-29T11:31:21Z"
       }
+    },
+    {
+      "description": "En el Calendario de Ordenes Especiales del Senado",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Qued\u00f3 Pendiente de Acci\u00f3n Posterior en el Senado",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],
@@ -312,7 +332,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T11:31:21Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-09-29T11:34:38.676610Z"
   }
 }

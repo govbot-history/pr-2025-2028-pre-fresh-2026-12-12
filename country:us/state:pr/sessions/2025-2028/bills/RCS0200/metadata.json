@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Salud documentar la cantidad de atenciones m\u00e9dicohospitalarias ofrecidas a pacientes v\u00edctimas de golpes de calor; facilitar la\nidentificaci\u00f3n de golpe de calor como causa contribuyente de muerte en los\ncertificados de defunci\u00f3n autorizados por el facultativo m\u00e9dico; ordenar al\nDepartamento de Salud y al Instituto de Estad\u00edsticas de Puerto Rico documentar y\npublicar anualmente la cantidad de v\u00edctimas de golpes de calor en nuestra\njurisdicci\u00f3n; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0731",
   "title": "Para ordenar a la Comisi\u00f3n de Recursos Naturales de la C\u00e1mara de Representantes de Puerto Rico realizar un estudio exhaustivo sobre las distintas alternativas que se est\u00e9n implementando o podr\u00edan implementarse para la captaci\u00f3n, almacenamiento y aprovechamiento del agua proveniente de la precipitaci\u00f3n pluvial; evaluar la viabilidad de su adopci\u00f3n en Puerto Rico; identificar posibles fuentes de financiamiento estatal y federal; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
       "organization_id": null
     }
   ],

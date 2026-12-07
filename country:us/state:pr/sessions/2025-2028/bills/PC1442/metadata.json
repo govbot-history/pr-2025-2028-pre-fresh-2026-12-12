@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1442",
   "title": "Para crear la \"Ley para la Evaluaci\u00f3n Anual del Desempe\u00f1o de los Jueces Administrativos y Oficiales Examinadores del Gobierno de Puerto Rico\", a los fines de establecer un sistema uniforme, confidencial y anual de evaluaci\u00f3n del desempe\u00f1o de los funcionarios y empleados que adjudican casos y controversias en las agencias del Gobierno de Puerto Rico, tomando como referencia el modelo de evaluaci\u00f3n judicial de la Rama Judicial; disponer que la evaluaci\u00f3n se nutra principalmente de cuestionarios electr\u00f3nicos remitidos por correo electr\u00f3nico a los abogados, abogadas, funcionarios y partes que comparecieron ante el juez administrativo u oficial examinador durante el per\u00edodo evaluado; establecer los criterios y la escala de calificaci\u00f3n; delegar en la Oficina de Administraci\u00f3n y Transformaci\u00f3n de los Recursos Humanos del Gobierno de Puerto Rico la administraci\u00f3n del sistema y la adopci\u00f3n de la reglamentaci\u00f3n correspondiente; establecer normas de confidencialidad, prohibir las represalias, disponer sobre medidas remediales y sobre el uso de los resultados; ordenar la rendici\u00f3n de un informe anual a la Asamblea Legislativa; enmendar la Secci\u00f3n 3.3 de la Ley 38-2017, seg\u00fan enmendada, 3 conocida como \"Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico\", a los fines de atemperarla a esta Ley; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

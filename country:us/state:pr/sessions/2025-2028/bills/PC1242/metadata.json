@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1242",
   "title": "Para enmendar los incisos (e), (f) y (g) del Art\u00edculo 4 (B), y el Art\u00edculo 15 de la Ley N\u00fam. 108 de 29 de junio de 1965, seg\u00fan emendada, de la \u201cLey para Regular las Profesiones de Detectives Privados y Guardias de Seguridad en Puerto Rico\u201d a los fines de establecer para los guardias de seguridad el requisito de readiestramientos y el uso de armas no letales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

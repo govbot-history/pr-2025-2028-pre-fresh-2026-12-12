@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0537",
   "title": "Para ordenar a la Comisi\u00f3n de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre los lanzamientos, desahucios, terminaciones de arrendamiento, remociones y/o radicaciones de casos de desahucio en vivienda p\u00fablica, vivienda subsidiada, proyectos financiados bajo el Programa de Cr\u00e9ditos Contributivos para Viviendas de Ingresos Bajos (LIHTC, por sus siglas en ingl\u00e9s) y \u00e9gidas en Puerto Rico; con \u00e9nfasis particular en las personas adultas mayores, sin excluir a otras poblaciones afectadas; evaluar los criterios, procedimientos y salvaguardas aplicables; examinar los mecanismos de prevenci\u00f3n del desplazamiento y la provisi\u00f3n de servicios obligatorios; analizar la imposici\u00f3n de periodos de inelegibilidad para reingreso; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -152,11 +152,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

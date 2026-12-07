@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0423",
   "title": "Para ordenar a las Comisiones de Transportaci\u00f3n e Infraestructura; y de Seguridad P\u00fablica de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico llevar a cabo una investigaci\u00f3n y un examen abarcador sobre el estado de situaci\u00f3n, funcionamiento y mantenimiento de los hidrantes, tambi\u00e9n conocidos como\n\u201cbombas o bocas de agua para incendios\u201d, de los que se sirve el Cuerpo de Bomberos de Puerto Rico, sitos en el Municipio de Mayag\u00fcez; asimismo, estudiar la necesidad y viabilidad de instalar hidrantes en zonas delimitadas conforme a las condiciones o a las necesidades de los barrios, sectores y comunidades de dicho ayuntamiento.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

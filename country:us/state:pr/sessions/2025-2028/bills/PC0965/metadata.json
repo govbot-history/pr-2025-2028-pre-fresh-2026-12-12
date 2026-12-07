@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0965",
   "title": "Para a\u00f1adir un nuevo Art\u00edculo 5.005-A a la Ley 201-2003, seg\u00fan enmendada, conocida como la \u201cLey de la Judicatura de Puerto Rico de 2003\u201d, a los fines de crear las \u201cSalas Especializadas en Asuntos Laborales\u201d del Tribunal de Primera Instancia, a modo de plan piloto por un t\u00e9rmino de tiempo no mayor de tres (3) a\u00f1os; establecer su autoridad, y; fuente de financiamiento; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -174,15 +174,25 @@
       "_processing": {
         "log_file_created": "2026-09-18T10:04:13Z"
       }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-11-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:12Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],
@@ -242,6 +252,17 @@
       ],
       "date": "2026-09-14",
       "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/159383/pc0965-Inf (negativo).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-13",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -260,7 +281,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-18T10:04:13Z",
+    "logs_latest_update": "2026-12-07T16:35:12Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-09-07T10:14:09.664988Z"

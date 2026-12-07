@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Educaci\u00f3n dise\u00f1ar y ejecutar un plan para el acondicionamiento de los planteles escolares del sistema p\u00fablico de ense\u00f1anza, a los fines de garantizar la seguridad del estudiantado y el personal escolar durante periodos de intenso calor; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -138,11 +138,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ada   \u00c1lvarez Conde - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     }
   ],

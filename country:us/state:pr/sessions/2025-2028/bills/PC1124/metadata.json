@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1124",
   "title": "Para enmendar el Art\u00edculo 5.01; a\u00f1adir un inciso (j) al Art\u00edculo 5.05; enmendar los incisos (a) y (d) del Art\u00edculo 5.06; y enmendar el Art\u00edculo 5.07 de la Ley N\u00fam. 26-2017, seg\u00fan enmendada, conocida como \u201cLey de Cumplimiento con el Plan Fiscal\u201d, a fin de ampliar los deberes del Comit\u00e9 de Evaluaci\u00f3n y Disposici\u00f3n de Propiedades Inmuebles con respecto al inventario oficial de propiedades del Gobierno de Puerto Rico; y autorizar la transferencia de propiedades inmuebles en total desuso a los municipios, entidades sin fines de lucro o desarrolladores comunitarios para ser destinadas exclusivamente al desarrollo de vivienda social y asequible.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0257",
   "title": "Para ordenar a la Comisi\u00f3n de Salud de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n exhaustiva en torno al cumplimiento de la Ley N\u00fam. 212 de 9 de agosto de 2008, conocida como \u201cLey para Requerir que en Todo Contrato de Seguros de Salud, se Incluya dentro de su P\u00f3liza el Pago de la Cubierta de Servicios Cl\u00ednicos para el Tratamiento de la Obesidad M\u00f3rbida y el S\u00edndrome Metab\u00f3lico con la Cirug\u00eda Bari\u00e1trica\u201d; analizar el proceso de autorizaci\u00f3n y aprobaci\u00f3n por parte de los Planes M\u00e9dicos, para los pacientes que necesitan este tipo de cirug\u00eda; identificar la disponibilidad de recursos de ambulancias bari\u00e1tricas p\u00fablicas y privadas para atender emergencias de dichos pacientes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

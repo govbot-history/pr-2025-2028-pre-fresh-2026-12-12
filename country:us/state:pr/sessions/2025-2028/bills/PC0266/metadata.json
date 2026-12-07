@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0266",
   "title": "Para declarar Primeros Respondedores a los Oficiales de Custodia del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n que trabajen presencialmente durante una emergencia; enmendar el Art\u00edculo 58 del Plan 2-2011, seg\u00fan enmendado, conocido como \u201cPlan de Reorganizaci\u00f3n del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n de 2011\u201d, a los fines de incluir que los Oficiales de Custodia adscritos al Departamento de Correcci\u00f3n vendr\u00e1n obligados a trabajar en exceso de la jornada legal de trabajo en ocasi\u00f3n de fuerza mayor o emergencia, y cuando por necesidad del servicio fuera necesario seg\u00fan determine el Secretario del Departamento de Correcci\u00f3n y Rehabilitaci\u00f3n; para enmendar la Secci\u00f3n 1031.02 de la Ley 1-2011, seg\u00fan enmendada, conocida como el \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d, a los fines de eximir a los Oficiales Custodios del Departo de Correcci\u00f3n del pago de contribuciones sobre los ingresos recibidos por concepto del pago de las horas extras trabajadas; y otros asuntos relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

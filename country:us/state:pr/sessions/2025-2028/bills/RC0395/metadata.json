@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0395",
   "title": "Para ordenar a la Comisi\u00f3n de Adultos Mayores y Bienestar Social y a la Comisi\u00f3n de Educaci\u00f3n de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva sobre el n\u00famero de estudiantes que provienen de hogares cuyos cuidadores principales son sus abuelos o adultos mayores de sesenta (60) a\u00f1os en adelante, ante el elevado n\u00famero de estudiantes que fracasaron en el a\u00f1o escolar 2023-2024 y 2024-2025 en las escuelas del Departamento de Educaci\u00f3n de Puerto Rico por falta de destrezas o conocimiento tecnol\u00f3gico; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,11 +98,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

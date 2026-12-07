@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0269",
   "title": "Para ordenar al Secretario del Departamento de Asuntos del Consumidor (DACO) a realizar las gestiones administrativas necesarias para dotar a los Inspectores de Pesas y Medidas con armas de fuego oficiales provistas por dicha agencia, y a realizar los convenios pertinentes con la Polic\u00eda de Puerto Rico o con agencias federales de ley y orden, para el recibo de donaciones de armas de fuego destinadas ser asignadas para el uso oficial por parte de dichos Inspectores; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar  Robles  Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     }
   ],

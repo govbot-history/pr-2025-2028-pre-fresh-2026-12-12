@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0314",
   "title": "Resoluci\u00f3n para ordenar a la Comisi\u00f3n de Salud y la Comisi\u00f3n de Asuntos Municipales de la C\u00e1mara de Representantes de Puerto Rico a investigar el proceso actual del Departamento de Salud y la Oficina de Gerencia y Presupuesto de Puerto Rico en la evaluaci\u00f3n de solicitudes de subvenciones para los Centros de Diagn\u00f3stico y Tratamiento de los Municipios de Puerto Rico, as\u00ed como para corroborar los esfuerzos realizados para asegurar que los Gobiernos Municipales est\u00e9n debidamente informados sobre la existencia de fondos disponibles y los procedimientos para solicitarlos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Fernando   Sanabria  Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0149",
   "title": "Para ordenar a la Comisi\u00f3n de Banca, Seguros y Comercio de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n abarcadora en torno al proceso de gesti\u00f3n y contrataci\u00f3n de los seguros del Gobierno de Puerto Rico y sus municipios, corporaciones y autoridades p\u00fablicas as\u00ed como la gesti\u00f3n y la contrataci\u00f3n de seguros y fianzas para proteger a las agencias, a las corporaciones p\u00fablicas y a los municipios contra toda clase de riesgos previsibles; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jorge  Navarro  Su\u00e1rez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jorge  Navarro  Su\u00e1rez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
       "organization_id": null
     }
   ],

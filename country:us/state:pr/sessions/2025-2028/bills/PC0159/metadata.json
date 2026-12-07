@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0159",
   "title": "Para derogar la Ley N\u00fam. 90 de 21 de junio de 1966, seg\u00fan enmendada, conocida como\n\"Ley de la Compa\u00f1\u00eda de Desarrollo Cooperativo de Puerto Rico\", por haberse convertido esta Ley, en una obsoleta e inoficiosa.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

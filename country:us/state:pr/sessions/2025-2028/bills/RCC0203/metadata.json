@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0203",
   "title": ". Para ordenar a la Oficina Estatal de Conservaci\u00f3n Hist\u00f3rica, adscrita a la Oficina del Gobernador, coordinar y llevar a cabo un estudio de reconocimiento de los bienes patrimoniales e hist\u00f3ricos localizados en el Municipio de Mayag\u00fcez, establecer un t\u00e9rmino para su realizaci\u00f3n; decretar, adem\u00e1s, la estructuraci\u00f3n y mantenimiento de un inventario de dichos muebles e inmuebles. Asimismo, identificar, nominar y distribuir al Municipio de Mayag\u00fcez las solicitudes de nominaciones de aquel patrimonio que a juicio de la Oficina Estatal de Conservaci\u00f3n Hist\u00f3rica, son elegibles al Registro Nacional de Lugares Hist\u00f3ricos de los Estados Unidos de Am\u00e9rica.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

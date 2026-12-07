@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0173",
   "title": "Para a\u00f1adir una nueva Regla 57.5 y renumerar las actuales Reglas 57.5, 57.6 y 57.7 como Reglas \n57.6, 57.7 y 57.8 de las Reglas de Procedimiento Civil de Puerto Rico, seg\u00fan enmendadas,  a\u00f1adir  \nun  nuevo  inciso  (8)  al  Art\u00edculo  677  del  C\u00f3digo  de Enjuiciamiento Civil de 1933, seg\u00fan \nenmendado, a los fines de disponer los criterios que deber\u00e1 considerar el h\u00b7ibunal antes de expedir \nun injunction permanente; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

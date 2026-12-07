@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1272",
   "title": "Para crear la \u201cLey del Fideicomiso para el Retiro del Negociado de Investigaciones Especiales (NIE)\u201d; y enmendar el Art\u00edculo 21 de la Ley N\u00fam. 83 de 2 de julio de 1987, seg\u00fan enmendada, conocida como \u201cLey de la Industria y el Deporte H\u00edpico de Puerto Rico\u201d, a los fines de incluir a los agentes del NIE como beneficiarios del Fideicomiso; establecer una aportaci\u00f3n recurrente del veinte por ciento (20%) de los ingresos netos del sistema de v\u00eddeo juego electr\u00f3nico \u201cLucky Cash\u201d para garantizar una pensi\u00f3n del cincuenta por ciento (50%) a los agentes bajo las Leyes 1 y 447; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "F\u00e9lix E. Pacheco  Burgos - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

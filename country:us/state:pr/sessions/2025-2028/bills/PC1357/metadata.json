@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1357",
   "title": "Para crear la \u201cLey para la Protecci\u00f3n de la Integridad Biol\u00f3gica y la Supervisi\u00f3n de las Tecnolog\u00edas de ARN Mensajero (ARNm) en Puerto Rico\u201d; establecer la pol\u00edtica p\u00fablica del Gobierno de Puerto Rico respecto al uso de determinadas tecnolog\u00edas biom\u00e9dicas emergentes; declararlas como armas de destrucci\u00f3n masiva; disponer su prohibici\u00f3n, distribuci\u00f3n y administraci\u00f3n conforme al principio de precauci\u00f3n; establecer deberes de las agencias concernidas y obligaci\u00f3n para ciertos funcionarios estatales de investigar o hacer cumplir la prohibici\u00f3n; disponer remedios civiles y administrativos; fijar penalidades; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lisie J. Burgos Mu\u00f1iz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
       "organization_id": null
     }
   ],

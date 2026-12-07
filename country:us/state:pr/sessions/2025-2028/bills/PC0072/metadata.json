@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0072",
   "title": "Para enmendar los Art\u00edculos 3, 4 y 5, a\u00f1adir nuevos Art\u00edculos 6 y 13, y renumerar el Art\u00edculo 13 como Art\u00edculo 14 de la Ley N\u00fam. 10 de 18 de junio de 1970, seg\u00fan enmendada, conocida como \u201cLey de la Oficina de Turismo del Departamento de Desarrollo Econ\u00f3mico y Comercio del Gobierno de Puerto Rico\u201d, a fin de establecer las funciones de un agente de viajes; incluir nuevas definiciones; establecer facultades al Director Ejecutivo de la Oficina de Turismo; requerir la presentaci\u00f3n de una fianza del tipo \u201cTravel Agency Bond\u201d; atemperar la jurisdicci\u00f3n a los nuevos modelos de negocios; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

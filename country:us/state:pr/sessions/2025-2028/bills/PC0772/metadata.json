@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0772",
   "title": "Para enmendar los Art\u00edculos 4.06 y 6.09 de la Ley 255-2002, seg\u00fan enmendada, conocida como la \u201cLey de Sociedades Cooperativas de Ahorro y Cr\u00e9dito de 2002\u201d al Art\u00edculo 4.06, a los fines de permitir que las cooperativas inicien un procedimiento de separaci\u00f3n contra un socio cuando \u00e9ste haya dejado de efectuar aportaciones peri\u00f3dicas a su cuenta de acciones o no haya realizado transacci\u00f3n alguna en dicha en dicha cuenta durante cinco (5) a\u00f1os consecutivos; establecer la advertencia en la notificaci\u00f3n de acci\u00f3n para separar al socio en la cual se le informe sobre el balance en su cuenta de acciones y que este ser\u00e1 declarado fondos no reclamados, sujetos a los procedimientos establecidos en el Art\u00edculo 6.09 de la Ley 255-2002, y a los fines de permitir la transferencia de las acciones no reclamadas al Capital Social o al Capital Indivisible, a discreci\u00f3n de la Junta de Directores de cada cooperativa, siempre que las mismas no sean reactivadas por el socio; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Christian  Muriel S\u00e1nchez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
       "organization_id": null
     },
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0988",
   "title": "Para enmendar el Art\u00edculo 6 de la Ley N\u00fam. 34 de 12 de junio de 1969, seg\u00fan enmendada, a los fines de disponer que el bono de navidad otorgado en dicha ley a los empleados y funcionarios del Gobierno de Puerto Rico, sus corporaciones p\u00fablicas y municipios, se otorgar\u00e1 sin deducciones estatales; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

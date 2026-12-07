@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0060",
   "title": "Para enmendar el Art\u00edculo 9.07 de la Ley 85-2018, seg\u00fan enmendada, mejor conocida como \u201cLey de Reforma Educativa de Puerto Rico\u201d, a los fines de a\u00f1adir dos nuevos incisos (j) y (k), con el prop\u00f3sito de que cualquier empleado o funcionario de una instituci\u00f3n de educaci\u00f3n p\u00fablica, que presencie o advenga en conocimiento de una actuaci\u00f3n de un estudiante que afecte la integridad f\u00edsica de otro, o que tenga conocimiento personal sobre la inminente actuaci\u00f3n de un estudiante para ocasionar da\u00f1o real o inminente a alg\u00fan otro estudiante o a otras personas, estar\u00e1 obligado a informar tal hecho de forma inmediata al Director Escolar, y a los padres de ambos estudiantes; y para ordenar al Departamento de Educaci\u00f3n a que enmiende su Reglamento General de Estudiantes del Sistema de Educaci\u00f3n P\u00fablica de Puerto Rico, a los fines de atemperarlo con las directrices en cuanto a la pol\u00edtica p\u00fablica sobre el hostigamiento o \u201cbullying\u201d.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

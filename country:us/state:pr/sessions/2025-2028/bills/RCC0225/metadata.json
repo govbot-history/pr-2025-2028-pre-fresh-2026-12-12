@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0225",
   "title": "Para designar el tramo que comprende la Ave. Degetau del Municipio Aut\u00f3nomo de Caguas, desde la intersecci\u00f3n de la Ave. Luis Mu\u00f1os Mar\u00edn hasta la Carr. PR 183, con el nombre \u201cDon Efra\u00edn L\u00f3pez Neris\"; y para otros fines relacionados.\u201d",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

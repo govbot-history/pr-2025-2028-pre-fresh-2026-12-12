@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RKC0009",
   "title": "Para expresar el m\u00e1s en\u00e9rgico rechazo de la Asamblea Legislativa de Puerto Rico a la determinaci\u00f3n de la Jueza Federal Laura Taylor Swain que ha reducido de manera dr\u00e1stica, unilateral y sin considerar el da\u00f1o sufrido por los afectados el monto que podr\u00e1n recibir las familias e individuos afectos por el pleito de clase contra el Departamento de Educaci\u00f3n (DE) y el Gobierno de Puerto Rico, confirmando la determinaci\u00f3n de la Junta de Control Fiscal. Expresamos nuestra solidaridad con las miles de familias afectadas por el da\u00f1os que sufrieron por parte del DE y el Estado, y exigimos que la Jueza Laura Taylor Swain reconsidere la reducci\u00f3n en los da\u00f1os que puede recibir cada persona afectada particularmente a la luz de los c\u00e1lculos impuestos por el plan de ajuste de la deuda.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "concurrent resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

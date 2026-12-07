@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0144",
   "title": "Para designar con el nombre de \"Doctor Hern\u00e1n Ortiz Camacho\", la carretera estatal PR-679 en su \ntotalidad, a sus 2.8 kil\u00f3meh\u00b7os, en el Municipio de Dorado, en un merecido reconocimiento a este \ndorade\u00f1o, destacado por su h\u00b7ayectoria en la medicina y amor por su pueblo; establecer sobre la \nse\u00f1alizaci\u00f3n de la v\u00eda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -316,11 +316,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

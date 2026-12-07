@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0986",
   "title": "Para disponer que todo evento de competici\u00f3n ya sea deportiva, cultural, art\u00edstico, de belleza, o cualquier otro an\u00e1logo, en el que el Gobierno de Puerto Rico invierta fondos p\u00fablicos a modo de auspicio, compra o inversi\u00f3n, deber\u00e1 contar con un sistema de contabilizaci\u00f3n de los criterios de evaluaci\u00f3n, el cual se publicar\u00e1 electr\u00f3nicamente de forma simult\u00e1nea al anuncio de los ganadores premiados en dichas competiciones; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Swanny  E. Vargas Laureano - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

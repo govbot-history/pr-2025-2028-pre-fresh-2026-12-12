@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0147",
   "title": "Para enmendar la Secci\u00f3n 14(b) de la Ley N\u00fam. 55 de 12 de mayo de 1933, seg\u00fan enmendada, conocida como \u201cLey de Bancos\u201d, con el prop\u00f3sito de establecer que, todo banco organizado bajo las disposiciones de esta Ley, vendr\u00e1 obligado a facilitarle y permitirle a sus clientes realizar sus transacciones bancarias y que se ofrezcan los servicios a sus cuentas, totalmente en l\u00ednea, salvo que haya una ley que impida su realizaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -250,11 +250,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

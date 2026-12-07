@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0063",
   "title": "Para ordenar a la Autoridad de Carreteras y Transportaci\u00f3n de Puerto Rico, conforme a los estatutos de la Ley N\u00fam. 74 de 23 de junio de 1965, seg\u00fan enmendada, establecer e implantar los mecanismos necesarios para el funcionamiento eficiente de los sistemas de alumbrado el\u00e9ctrico en las calles y carreteras que posibilitan y viabilizan el tr\u00e1nsito de veh\u00edculos y peatones en los sectores propios de los barrios Duey Bajo, Rosario Bajo, Rosario Pe\u00f1\u00f3n, Rosario Alto, Ca\u00edn Alto, Hoconuco Alto, Ca\u00edn Bajo, Hoconuco Bajo y Duey Alto en el Municipio de San Germ\u00e1n; igualmente, desarrollar planes de mantenimiento y provisi\u00f3n de servicios para garantizar la existencia y ejecuci\u00f3n efectiva de la infraestructura que genere energ\u00eda para iluminaci\u00f3n precisa y adecuada en las v\u00edas de rodaje y caminos antes referidos.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -280,15 +280,37 @@
       "_processing": {
         "log_file_created": "2026-09-24T11:22:15Z"
       }
+    },
+    {
+      "description": "Enviado a la Gobernadora",
+      "date": "2026-10-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
+    },
+    {
+      "description": "Veto Expreso",
+      "date": "2026-10-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:15Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],
@@ -403,6 +425,17 @@
       ],
       "date": "2026-09-14",
       "classification": ""
+    },
+    {
+      "note": "Veto Expreso",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/153888/Veto Expreso RCC0063.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-16",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -421,7 +454,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-24T11:22:15Z",
+    "logs_latest_update": "2026-12-07T16:35:15Z",
     "text_extraction_latest_update": "2026-09-24T11:27:30.930457Z"
   }
 }

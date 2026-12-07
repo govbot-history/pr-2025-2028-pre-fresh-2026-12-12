@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0570",
   "title": "Para enmendar el inciso (E) del Art\u00edculo 2 y el Art\u00edculo 5 de la Ley N\u00fam. 1-2022, seg\u00fan enmendada, mejor conocida como \u201cCarta de Derechos de los Polic\u00edas\u201c a los fines de extender los derechos y beneficios all\u00ed establecidos a los polic\u00edas retirados, sus c\u00f3nyuges e hijos, seg\u00fan aplique; entre otros fines relacionados. EXPOSICI\u00d3N DE MOTIVOS",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -178,11 +178,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

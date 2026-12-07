@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0713",
   "title": "Para enmendar los Art\u00edculos 1 y 3 de la Ley N\u00fam. 18 de 30 de octubre de 1975, seg\u00fan enmendada, conocida como \u201cLey de Registros de Contratos\u201d, a los fines de que se incluya en dicho registro una certificaci\u00f3n de la persona jur\u00eddica o natural contratante, expresamente autorizada para subcontratar, que identifique a los subcontratistas para llevar a cabo los servicios o labores que se establecen en el contrato otorgado, as\u00ed como que se remita dicha certificaci\u00f3n dentro de los t\u00e9rminos dispuestos a la Oficina del Contralor(a); y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -74,11 +74,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ram\u00f3n  A. Torres Cruz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

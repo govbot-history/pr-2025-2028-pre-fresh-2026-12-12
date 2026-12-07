@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1435",
   "title": "Para enmendar los Art\u00edculos 234, 236, 237 y 238; a\u00f1adir el Art\u00edculo 238-A; enmendar los Art\u00edculos 239, 242, 245 y 255; y a\u00f1adir el Art\u00edculo 255-A a la Ley N\u00fam. 210-2015, seg\u00fan enmendada, conocida como \u201cLey del Registro de la Propiedad Inmobiliaria del Estado Libre Asociado de Puerto Rico\u201d, a fin de definir con precisi\u00f3n cuando una notificaci\u00f3n electr\u00f3nica se considera v\u00e1lida y eficaz; la forma para computar los t\u00e9rminos a partir de ella; y para establecer protocolos ante fallas tecnol\u00f3gicas.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
       "organization_id": null
     }
   ],

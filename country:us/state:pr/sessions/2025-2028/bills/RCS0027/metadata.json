@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Agricultura y a la Junta de Planificaci\u00f3n de Puerto Rico a proceder con la liberaci\u00f3n de las condiciones y restricciones contenidas en la Certificaci\u00f3n de T\u00edtulo de la finca #1894 del Proyecto finca Rodr\u00edguez Hevia del t\u00e9rmino municipal de Aguas Buenas, Puerto Rico, otorgada por la Corporaci\u00f3n para el Desarrollo Rural de Puerto Rico el d\u00eda 12 de marzo de 1982 a favor de los se\u00f1ores Benigno Castro Rivera y esposa Ignacia Pag\u00e1n.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -364,11 +364,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Juan O. Morales Rodr\u00edguez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Juan O. Morales Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Juan O. Morales Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

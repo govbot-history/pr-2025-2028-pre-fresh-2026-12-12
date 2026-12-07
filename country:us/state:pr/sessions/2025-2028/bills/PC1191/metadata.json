@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1191",
   "title": "Para enmendar el Art\u00edculo 3 de la Ley N\u00fam. 40-1993, seg\u00fan enmendada, conocida como \u201cLey para Reglamentar la Pr\u00e1ctica de Fumar en Determinados Lugares P\u00fablicos y Privados\u201d, a los fines de incluir una prohibici\u00f3n total en determinadas \u00e1reas en las cuales no se podr\u00e1 fumar; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 E. Torres Zamora - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
       "organization_id": null
     }
   ],

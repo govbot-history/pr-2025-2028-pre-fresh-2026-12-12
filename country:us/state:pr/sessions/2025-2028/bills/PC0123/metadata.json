@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0123",
   "title": "Para enmendar la Secci\u00f3n 1, inciso (d); y la Secci\u00f3n 9 de la Ley N\u00fam. 132 de 1 de julio     de 1975, seg\u00fan enmendada, la cual establece las disposiciones sobre las viviendas enclavadas en terrenos ajenos, a los fines de actualizar el porciento que le corresponde a la familia seg\u00fan sus ingresos y autorizar planes de pago; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

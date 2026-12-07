@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1404",
   "title": "Para enmendar el Art\u00edculo 2 y a\u00f1adir un nuevo Art\u00edculo 6-A a la Ley N\u00fam. 241 de 15 de agosto de 1999, seg\u00fan enmendada, conocida como la \u201cNueva Ley de Vida Silvestre de Puerto Rico\u201d, a los fines de establecer los t\u00e9rminos \u201cFuturo Previsible\u201d, \u201cDa\u00f1o\u201d, \u201cH\u00e1bitat Esencial\u201d y \u201cAve Migratoria Protegida\u201d; disponer los criterios obligatorios para la inclusi\u00f3n, revisi\u00f3n peri\u00f3dica y exclusi\u00f3n de especies vulnerables, amenazadas o en peligro de extinci\u00f3n; regular el proceso de petici\u00f3n ciudadana; autorizar la designaci\u00f3n de h\u00e1bitats esenciales; tipificar prohibiciones espec\u00edficas sobre vida silvestre no cineg\u00e9tica y aves migratorias; ordenar la reglamentaci\u00f3n del manejo de aves migratorias que ocasionen da\u00f1os significativos a la agricultura bajo ciertas condiciones; incluir una cl\u00e1usula de separabilidad; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],

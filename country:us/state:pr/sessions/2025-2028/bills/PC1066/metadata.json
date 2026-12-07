@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1066",
   "title": "Para establecer que, en caso de fallecimiento de un miembro activo de la Polic\u00eda de Puerto Rico, sus hijos menores de edad recibir\u00e1n el cien por ciento (100%) de la pensi\u00f3n que le hubiese correspondido al agente; disponer que dicha pensi\u00f3n se otorgar\u00e1 hasta que los hijos beneficiarios cumplan dieciocho (18) a\u00f1os, o hasta los veinti\u00fan (21) a\u00f1os si est\u00e1n matriculados en una instituci\u00f3n educativa reconocida luego de haberse graduado de escuela superior; establecer que este beneficio aplicar\u00e1 independientemente de si el fallecimiento ocurri\u00f3 en cumplimiento del deber o por causas no relacionadas al servicio; y para otros fines relacionados",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  A. Fourquet Cordero - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
       "organization_id": null
     }
   ],

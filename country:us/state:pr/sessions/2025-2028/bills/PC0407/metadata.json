@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0407",
   "title": "Para declarar como Reserva Agr\u00edcola de Puerto Rico a los terrenos que comprenden el \u201cBosque\u201d de la \u201cEscuela Especializada Agroecol\u00f3gica Laura Mercado\u201d; establecer la pol\u00edtica p\u00fablica del Gobierno de Puerto Rico en torno al desarrollo agr\u00edcola de los terrenos; ordenar la promulgaci\u00f3n y adopci\u00f3n de una resoluci\u00f3n de zonificaci\u00f3n especial para estimular la producci\u00f3n y desarrollo agr\u00edcola; asignar las responsabilidades de las agencias que tendr\u00e1n participaci\u00f3n en la promoci\u00f3n de los objetivos de esta Ley; describir los l\u00edmites registrales de los terrenos; fijar los objetivos, deberes y responsabilidades de la escuela; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -328,11 +328,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

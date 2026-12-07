@@ -4,7 +4,7 @@
   "title": "Para ordenar  a la Autoridad de Tierras y a la Junta de Planificaci\u00f3n de Puerto Rico,  conforme lo dispuesto por la Ley N\u00fam. 107 de 3 de julio de 1974, seg\u00fan enmendada, com\u00fanmente llamada \u201cLey de Preservaci\u00f3n de Tierras para Uso Agr\u00edcola\u201d, a proceder con la liberaci\u00f3n de las condiciones y restricciones contenidas en la Escritura P\u00fablica n\u00famero 64, otorgada en San Juan, Puerto Rico, el d\u00eda 11 de mayo de 1972 ante el Notario P\u00fablico Bol\u00edvar Dones Rivera, sobre la finca n\u00famero 4,281, inscrita en el folio 18 del tomo 94 del Registro de la Propiedad de Barranquitas. Dicha escritura consta a favor de don Pablo Otero Rodr\u00edguez y do\u00f1a Eulogia Ortiz.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -270,11 +270,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Rafael   Santos Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

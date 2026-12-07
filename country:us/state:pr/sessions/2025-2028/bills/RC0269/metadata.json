@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0269",
   "title": "Para ordenar a la Comisi\u00f3n de Comisi\u00f3n de Transportaci\u00f3n e Infraestructura de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n sobre la exposici\u00f3n de los aeropuertos que ubican en o cerca de la zona costanera, como el Aeropuerto Internacional Luis Mu\u00f1oz Mar\u00edn en Carolina, el Aeropuerto Internacional Rafael Hern\u00e1ndez Mar\u00edn en Aguadilla, el Aeropuerto Jos\u00e9 Aponte de la Torre en Ceiba, el Aeropuerto Fernando Luis Ribas Dominicci en Isla Grande, el Aeropuerto Eugenio Mar\u00eda de Hostos de Mayag\u00fcez y el Aeropuerto Internacional de Mercedita en Ponce, ante los escenarios del aumento del nivel del mar; y sobre la necesidad de dise\u00f1ar un plan de acci\u00f3n de operaci\u00f3n de las instalaciones por fases para enfrentar el aumento del nivel del mar y otras manifestaciones del cambio clim\u00e1tico que incluya la combinaci\u00f3n de estrategias de protecci\u00f3n, adaptaci\u00f3n y relocalizaci\u00f3n seg\u00fan apliquen; y fortalecer la infraestructura m\u00e1s segura ante las manifestaciones del cambio clim\u00e1tico con planes de transporte por tierra y extensi\u00f3n de instalaciones, entre otras.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -98,27 +98,27 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     },
     {
-      "name": "Adriana   Guti\u00e9rrez Col\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Denis   M\u00e1rquez Lebr\u00f3n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Denis   M\u00e1rquez Lebr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Denis   M\\u00e1rquez Lebr\\u00f3n\"}",
       "organization_id": null
     }
   ],

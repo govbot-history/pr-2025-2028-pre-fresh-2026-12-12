@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1073",
   "title": "Para establecer la \u201cLey de Orientaci\u00f3n previo a la Deuda de Pr\u00e9stamos Estudiantiles\u201d a los fines de establecer la responsabilidad de las instituciones de educaci\u00f3n superior de fomentar la transparencia, la educaci\u00f3n financiera, y la orientaci\u00f3n adecuada previo a toda transacci\u00f3n de pr\u00e9stamos estudiantiles, garantizando que los estudiantes comprendan plenamente las obligaciones financieras que asumen, y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "H\u00e9ctor E. Ferrer Santiago - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     }
   ],

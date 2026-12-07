@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0046",
   "title": "Para ordenar a las Comisiones de Vivienda y Desarrollo Urbano; y de Regi\u00f3n Sur de la C\u00e1mara de Representantes del Gobierno de Puerto Rico, realizar una investigaci\u00f3n exhaustiva dirigida a evaluar la magnitud del deslizamiento que afecta el Barrio B\u00e9lgica del Municipio de Gu\u00e1nica, determinar las condiciones del terreno y el impacto sobre las familias afectadas, as\u00ed como identificar los recursos necesarios para atender esta situaci\u00f3n de manera efectiva;  incluir un an\u00e1lisis del estado actual de las ayudas gubernamentales disponibles y que puedan recibir estas familias; analizar la coordinaci\u00f3n entre las agencias concernidas y para mitigar y/o solucionar esta emergencia; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -156,11 +156,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
       "organization_id": null
     }
   ],

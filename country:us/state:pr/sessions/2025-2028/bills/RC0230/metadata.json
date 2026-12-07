@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0230",
   "title": "Para ordenar a las Comisiones de la Regi\u00f3n Oeste; y de Desarrollo Econ\u00f3mico de la C\u00e1mara de Representantes del Estado Libre Asociado de Puerto Rico realizar una investigaci\u00f3n abarcadora, en torno al proceso tramitado para la obtenci\u00f3n de los permisos para la construcci\u00f3n y uso de una torre de telecomunicaciones en el Kil\u00f3metro 1.9 de la carretera estatal PR-4466, Barrio Bajuras en el Municipio de Isabela, donde se propone la instalaci\u00f3n de una estaci\u00f3n de trasmisi\u00f3n de frecuencia radial (antena) con una torre de acero de ochenta (80) pies sobre el terreno para la co-ubicaci\u00f3n de antenas; igualmente, el impacto y los efectos que esta construcci\u00f3n causar\u00eda en los residentes de la comunidad, as\u00ed como en los inmuebles adyacentes.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -88,11 +88,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

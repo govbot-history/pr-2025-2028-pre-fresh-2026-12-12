@@ -2,9 +2,9 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0123",
   "title": "Para designar con el nombre de Pedro A. \"Pey\u00edn\" L\u00f3pez Maldonado, el tramo conocido como Calle \nIndustria, que discurre entre el Desv\u00edo Felisa Rinc\u00f3n de Gautier y la Calle M\u00e9ndez Vigo de la \nCarretera Estatal PR-6693, dentro de la jurisdicci\u00f3n del Municipio de Dorado, en un merecido \nreconocimiento a este dorade\u00f1o destacado por su trayectoria de Servicio Militar, liderazgo \ncomunitario, administrativo y su aportaci\u00f3n al desarrollo agr\u00edcola de Puerto Rico; autorizar la \ninstalaci\u00f3n de r\u00f3tulos; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -358,11 +358,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Elinette  Gonz\u00e1lez Aguayo - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
       "organization_id": null
     }
   ],

@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0810",
   "title": "Para ordenar a la Comisi\u00f3n Regi\u00f3n Este Central de la C\u00e1mara de Representantes de Puerto Rico a llevar a cabo una investigaci\u00f3n exhaustiva sobre la viabilidad y posibilidad de extender el sistema de carriles din\u00e1micos (DTL) hacia la carretera PR-30, evaluando su impacto en la conectividad regional y el alivio de la congesti\u00f3n vehicular en la zona este-central; as\u00ed como estudiar los m\u00e9todos de determinaci\u00f3n y cobro de peajes en los carriles din\u00e1micos (DTL) de las autopistas PR-18 y PR-52, incluyendo, entre otros aspectos, la metodolog\u00eda utilizada para establecer tarifas, las f\u00f3rmulas, \u00edndices y criterios t\u00e9cnicos aplicados, as\u00ed como la consideraci\u00f3n del flujo vehicular y del volumen de tr\u00e1fico en diferentes periodos de demanda; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -50,15 +50,25 @@
       "_processing": {
         "log_file_created": "2026-09-26T10:28:50Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-11-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:13Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
       "organization_id": null
     }
   ],
@@ -92,7 +102,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-26T10:28:50Z",
+    "logs_latest_update": "2026-12-07T16:35:13Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:59.168124Z"

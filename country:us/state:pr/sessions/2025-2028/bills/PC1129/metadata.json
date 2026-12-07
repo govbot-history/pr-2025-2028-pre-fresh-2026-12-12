@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC1129",
   "title": "Para enmendar el Art\u00edculo 1; a\u00f1adir un nuevo Art\u00edculo 2; reenumerar el actual Art\u00edculo 2 como Art\u00edculo 3 y enmendarlo; y reenumerar los actuales Art\u00edculos 3 y 4 como 4 y 5 de la Ley 20-2023 con el prop\u00f3sito de declarar el s\u00e1bado siguiente al Dia de Acci\u00f3n de Gracias de cada a\u00f1o como el \"Dia Nacional del Mundillo Puertorrique\u00f1o\u201d; reconocer al Municipio de Moca como \"La Capital del Mundillo Puertorrique\u00f1o\"; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -316,11 +316,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
       "organization_id": null
     }
   ],

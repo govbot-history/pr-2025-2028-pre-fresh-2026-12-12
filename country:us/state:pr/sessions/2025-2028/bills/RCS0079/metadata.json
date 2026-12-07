@@ -4,7 +4,7 @@
   "title": "\u201cPara ordenar al Centro de Recaudaci\u00f3n de Ingresos Municipales, y a su Junta de Gobierno, a crear\ne implementar un Proyecto Especial en beneficio de los municipios de Las Mar\u00edas; Florida;\nMaricao; Comer\u00edo; Maunabo; Villalba; Adjuntas; Jayuya; Ciales; Guayanilla; Patillas; Gu\u00e1nica;\nLo\u00edza; Arroyo; Corozal; Ceiba; Naguabo y Orocovis, ante la merma en las transferencias del\nGobierno Central al Fondo de Equiparaci\u00f3n; y para otros fines relacionados.\u201d",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 A. Santiago Rivera - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Jos\u00e9 A. Santiago Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera\"}",
       "organization_id": null
     },
     {
-      "name": "Marially  Gonz\u00e1lez Huertas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

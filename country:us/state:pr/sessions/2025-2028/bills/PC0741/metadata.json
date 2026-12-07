@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0741",
   "title": "Para enmendar en parte y derogar en parte la Secci\u00f3n 3050.02 de la Ley 1-2011 conocida como el \u201cC\u00f3digo de Rentas Internas para un Nuevo Puerto Rico\u201d o \u201cC\u00f3digo de Rentas Internas de Puerto Rico de 2011\u201d; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

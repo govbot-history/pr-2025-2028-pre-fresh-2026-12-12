@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0102",
   "title": "Para enmendar los Art\u00edculos 1.11 y 2.04 de la Ley 20-2017, seg\u00fan enmendada, conocida como \u201cLey del Departamento de Seguridad P\u00fablica de Puerto Rico\u201d, a los fines de proveer para la creaci\u00f3n de un curr\u00edculo que ofrezca un adiestramiento hol\u00edstico e integral sobre violencia dom\u00e9stica, proporcionando herramientas \u00fatiles a los miembros del Negociado de la Polic\u00eda de Puerto Rico para intervenir, interactuar, orientar y proteger a las personas v\u00edctimas de violencia dom\u00e9stica; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -188,11 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],

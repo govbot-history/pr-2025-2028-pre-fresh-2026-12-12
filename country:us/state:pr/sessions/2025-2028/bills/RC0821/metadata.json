@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0821",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos Municipales de la C\u00e1mara de Representantes de Puerto Rico que investigue qu\u00e9 agencia de gobierno y bajo qu\u00e9 par\u00e1metros se est\u00e1 autorizando la tala de \u00e1rboles en las v\u00edas p\u00fablicas de Carolina; cu\u00e1l es el motivo de la tala de \u00e1rboles y cu\u00e1l es el plan de mitigaci\u00f3n y reemplazo de \u00e1rboles eliminados de las v\u00edas p\u00fablicas en el Municipio de Carolina.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Nelie  Lebr\u00f3n Robles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico el cumplimiento con la Ley\n85-2019, seg\u00fan enmendada y conocida como la \u201cLey de Reforma Educativa de\nPuerto Rico:\u201d, espec\u00edficamente con los Art\u00edculos 10.10 y 11.01 del referido estatuto,\nlos cuales garantizan los derechos de los estudiantes de educaci\u00f3n especial, as\u00ed como\nlos derechos de los padres, tutores y encargados, as\u00ed mismo, con la como la Ley 163-\n2024, conocida como la \u201cLey para la Protecci\u00f3n, Integraci\u00f3n, Bienestar y Desarrollo\nIntegral de las Personas con los Trastornos del Especto Autista\u201d; y para otros fines\nrelacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "resolution"
+    "joint resolution"
   ],
   "subject": [],
   "abstracts": [],
@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     }
   ],

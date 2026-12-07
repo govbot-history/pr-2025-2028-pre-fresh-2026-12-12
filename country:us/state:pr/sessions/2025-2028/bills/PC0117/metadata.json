@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0117",
   "title": "Para enmendar los art\u00edculos 2, 4, 5, 5.1 y 13 en la Ley N\u00fam. 66 de 17 de agosto de 1989, seg\u00fan enmendada, conocida como \u201cLey Org\u00e1nica de la Administraci\u00f3n de la Vivienda P\u00fablica de Puerto Rico\u201d; enmendar los art\u00edculos 2, 5 y 9 de la Ley N\u00fam. 283-2003, seg\u00fan enmendada, a los fines de disponer para el establecimiento de un Centro de Cuidado Diurno para Ni\u00f1os de Edad Pre-Escolar en todo complejo de vivienda p\u00fablica, el cual podr\u00e1 ser utilizado por todo menor que se encuentre dentro de la edad preescolar, y cuyos padre, madre, o familiar, con la custodia legal de \u00e9ste se vea imposibilitado de cuidarlo por razones de trabajo o estudio, y siempre que sea residente del respectivo complejo de vivienda en donde ubica el referido Centro al que asistir\u00e1; hacer correcciones t\u00e9cnicas en la Ley N\u00fam. 66 de 17 de agosto de 1989, seg\u00fan enmendada ; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -50,15 +50,35 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:19Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina Hon. Ricardo R. Ocasio Ramos",
+      "date": "2026-11-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
+    },
+    {
+      "description": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "date": "2026-11-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-07T16:35:14Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Wanda   Del Valle Correa - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Wanda   Del Valle Correa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
       "organization_id": null
     }
   ],
@@ -73,6 +93,17 @@
         }
       ],
       "date": "2025-01-03",
+      "classification": ""
+    },
+    {
+      "note": "Comisi\u00f3n no recomienda aprobaci\u00f3n de la medida",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/152748/PC0117-n.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-11-11",
       "classification": ""
     }
   ],
@@ -92,7 +123,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "logs_latest_update": "2026-12-07T16:35:14Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-11-27T17:53:58.849456Z"

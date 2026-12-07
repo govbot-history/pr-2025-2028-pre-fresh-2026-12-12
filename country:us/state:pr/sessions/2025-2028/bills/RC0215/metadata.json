@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0215",
   "title": "Para ordenar a la Comisi\u00f3n de Asuntos de la Juventud a realizar una investigaci\u00f3n exhaustiva sobre la implementaci\u00f3n, ejecuci\u00f3n y resultados de la Ley N\u00fam. 503 de 29 de septiembre de 2004, seg\u00fan enmendada, conocida como \"Ley para Crear la Cumbre Anual de la Juventud Puertorrique\u00f1a (CAJUP)\", incluyendo su impacto social, educativo y econ\u00f3mico; a los fines de evaluar su grado de cumplimiento, la efectividad de la coordinaci\u00f3n interagencial, la suficiencia de recursos asignados y su repercusi\u00f3n en el dise\u00f1o de pol\u00edticas p\u00fablicas dirigidas a la juventud, con el fin de formular recomendaciones espec\u00edficas que fortalezcan la pol\u00edtica p\u00fablica y promuevan acciones efectivas orientadas al bienestar integral y desarrollo sostenible de la juventud puertorrique\u00f1a.",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     }
   ],

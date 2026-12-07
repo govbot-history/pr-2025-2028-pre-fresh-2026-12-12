@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0809",
   "title": "Para adicionar un nuevo Art\u00edculo 34.7 y un Art\u00edculo 34.8; renumerar el Art\u00edculo 34.7 como Art\u00edculo 34.9 de la Ley N\u00fam. 239 de 1 de septiembre de 2004, seg\u00fan enmendada, conocida como \u201cLey General de Sociedades Cooperativas de Puerto Rico de 2004\u201d, a fin de establecer mecanismos flexibles para aquellas cooperativas de trabajo asociado que se organicen con s\u00f3lo ocho (8) miembros, y no menos de cinco (5).",
-  "from_organization": "~{\"classification\": \"upper\"}",
+  "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas - Sistema \u00danico de Tr\u00e1mite Legislativo",
+      "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas - Sistema \\u00danico de Tr\\u00e1mite Legislativo\"}",
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],
