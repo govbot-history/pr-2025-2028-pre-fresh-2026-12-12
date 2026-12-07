@@ -1,0 +1,669 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1606
+27 de octubre de 2026
+Presentado por la señora Soto Aguilú
+Referido a
+LEY
+Para añadir los Artículos 2.18 al 2.26 y enmendar el Artículo 2.10 de la Ley 168-2019, según
+enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de
+establecer un sistema de certificación balística de referencia y fortalecer la notificación de
+pérdidas o robos de armas y municiones; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La seguridad pública exige que el gobierno local disponga de herramientas
+investigativas eficaces, verificables y compatibles con los derechos individuales. El
+movimiento, circulación y utilización delictiva de armas de fuego plantea retos que no se
+resuelven exclusivamente mediante la identificación de quien adquiere legalmente un
+arma, el registro de su número de serie o la documentación de las transacciones de
+municiones. Cuando ocurre un incidente en el cual se utiliza un arma de fuego, la
+investigación puede depender de evidencia física recuperada en el lugar de los hechos,
+incluidos casquillos, proyectiles y otros elementos que permiten practicar estudios
+especializados.
+Una conservación ordenada de información de referencia, obtenida bajo controles
+conocidos y vinculada con un arma determinada, puede contribuir a orientar esas
+investigaciones y a corroborar o descartar hipótesis mediante procedimientos científicos.
+El marco jurídico, creado bajo la ley 168-2019, según enmendada, conocida como “Ley de
+Armas de Puerto Rico de 2020”, creó un régimen de licencias, inscripción de armas y
+registro de operaciones relacionadas con armas de fuego y municiones. Su estructura
+permite identificar al titular registral, documentar transacciones y exigir determinadas
+notificaciones. Esa información cumple una función administrativa fundamental; sin
+1
+
+embargo, la identidad del propietario, el número de serie del arma y la constancia de
+compra de municiones no equivalen a una muestra balística de referencia.
+Si bien el articulado contenido en dicha medida, organiza y regula de manera efectiva,
+los tiempos exigen que hagamos una verificación constante de las estructuras, derechos,
+limitaciones y obligaciones que se imponen en esta piza legislativa. Al examinar el texto
+vigente, podemos observar que el mismo no establece, con carácter general para las armas
+inscritas a nombre de particulares, un procedimiento uniforme para obtener, certificar,
+conservar y vincular al Registro Electrónico las características observables en los elementos
+de munición después de un disparo controlado. Precisamente esa diferencia entre el
+registro de titularidad y la documentación balística es el asunto específico que atiende esta
+legislación.
+Desde la perspectiva de las ciencias forenses, el funcionamiento de un arma de fuego
+puede producir marcas microscópicas sobre los componentes de la munición disparada.
+Según las características del arma, la aguja percutora, la cara de cierre, el extractor, el
+eyector y las superficies internas del cañón pueden generar impresiones o estrías
+susceptibles de examen comparativo. Las características que resulten útiles dependen del
+diseño, del funcionamiento y del estado del arma, así como del tipo de munición. Debe
+advertirse, además, que no toda arma expulsa automáticamente un casquillo al disparar y
+que ciertas clases de armas o determinadas condiciones materiales pueden requerir
+métodos alternos de recuperación y documentación.
+Por ello, esta Ley no impone un procedimiento mecánico idéntico para todas las armas
+ni presupone que toda prueba producirá necesariamente información comparativa
+suficiente. El Instituto Nacional de Estándares y Tecnología de Estados Unidos (NIST, por
+sus siglas en inglés) ha documentado tanto la utilidad potencial de las marcas de armas de
+fuego como la necesidad de desarrollar estándares para su medición, adquisición de
+imágenes, interoperabilidad y evaluación de incertidumbre.
+Esa realidad obliga a distinguir una fotografía ordinaria de una imagen balística
+obtenida mediante equipos y procedimientos validados. También obliga a reconocer que
+las similitudes entre muestras no pueden interpretarse, por sí solas, como una
+identificación infalible. La imagen de alta resolución, la muestra física recuperada, la
+documentación de su procedencia y el examen pericial son componentes diferentes de una
+misma secuencia de trabajo.
+2
+
+En consecuencia, la presente Ley exige controles de calidad, trazabilidad e integridad,
+y reserva las conclusiones comparativas pertinentes a personal científico cualificado.
+Actualmente existen herramientas de comparación balística asociadas con investigaciones
+criminales. Entre ellas se encuentra la Red Nacional Integrada de Información Balística
+(NIBIN, por sus siglas en inglés), administrada por la Oficina de Alcohol, Tabaco, Armas
+de Fuego y Explosivos de Estados Unidos. No obstante, las normas de ese programa no lo
+conciben como un archivo general de muestras obtenidas rutinariamente al fabricar,
+importar o vender armas de fuego.
+Por tal razón, sería incorrecto fundamentar esta iniciativa en la premisa de que toda
+muestra producida por un propietario particular puede incorporarse automáticamente a
+NIBIN. La política pública aquí establecida prevé un componente local de acceso
+restringido, con procedimientos y capacidad propios, sin alterar las condiciones federales
+de participación ni imponer obligaciones a las autoridades federales. La finalidad del
+Sistema de Certificación Balística de Referencia no es presumir que quien posee legalmente
+un arma constituye una amenaza, ni convertir la adquisición lícita de municiones en
+evidencia de conducta criminal.
+Por el contrario, se procura generar una constancia objetiva de que una muestra se
+obtuvo de un arma identificada, en una instalación autorizada, en una fecha y hora
+determinadas y bajo condiciones documentadas. Esa información puede servir de
+referencia cuando, en una investigación posterior debidamente autorizada, deba evaluarse
+evidencia balística recuperada. El registro de una muestra tampoco demuestra, por sí
+mismo, la intervención del titular en un hecho delictivo; la determinación de
+responsabilidades continúa sujeta a la investigación, a las reglas de evidencia, al debido
+proceso de ley y a la valoración judicial que corresponda.
+Para que la obligación tenga contenido concreto y no dependa de actuaciones
+informales, el disparo de prueba debe ejecutarse exclusivamente en instalaciones
+habilitadas para ello, por personal adiestrado y conforme a protocolos científicos y de
+seguridad. La certificación habrá de identificar el arma y su inscripción registral, la
+instalación y su autorización, la persona responsable de la prueba, la fecha, la hora, el tipo
+de munición utilizado y la identificación de las muestras obtenidas. Debe quedar
+constancia de si las municiones fueron aportadas por el titular o suministradas por el
+establecimiento, con los datos de procedencia razonablemente disponibles. La expedición
+3
+
+inmediata de la constancia del disparo se distingue de la obtención, validación y
+vinculación posterior de las imágenes de calidad forense, para impedir que retrasos del
+laboratorio se atribuyan indebidamente al ciudadano que cumplió oportunamente con su
+obligación.
+La medida también atiende la situación de quienes ya poseen armas debidamente
+inscritas. Para esas personas se contempla una incorporación progresiva, precedida de
+avisos claros, disponibilidad efectiva de instalaciones y términos de cumplimiento
+conocidos. Si el titular posee municiones compatibles y aptas, podrá utilizarlas
+preferentemente para la prueba, sin exigir el disparo de la totalidad de las municiones
+almacenadas; si no conserva municiones o las disponibles no son apropiadas, la instalación
+autorizada suministrará las estrictamente necesarias bajo sus controles de seguridad. Se
+evita así que la falta de municiones, por sí sola, impida cumplir, o que el Estado transforme
+la certificación en una obligación de comprar cantidades adicionales de munición.
+Con relación a las adquisiciones nuevas, la documentación balística se integrará al
+trámite registral sin desconocer las reglas existentes sobre compraventa, entrega y
+transporte de armas. Cuando una persona adquiera un arma y municiones
+simultáneamente, o compre municiones después de haber adquirido un arma cuya
+certificación esté pendiente, el armero deberá verificar la condición registral aplicable y
+facilitar un apercibimiento escrito y uniforme sobre el término de cumplimiento, las
+instalaciones autorizadas y los medios disponibles para acreditarlo.
+Una armería podrá realizar el disparo únicamente si cuenta con una instalación de tiro
+legalmente autorizada; de otro modo, canalizará la orientación correspondiente. La
+obligación no se repetirá por cada compra ordinaria de municiones respecto de un arma
+que ya tenga certificación válida. Las transferencias permanentes entre particulares
+merecen una regulación igualmente definida. La legislación vigente ya establece cómo se
+formalizan y registran las compraventas, donaciones, traspasos y cesiones legales.
+Esta Ley no crea una vía alterna para legalizar ventas clandestinas ni sustituye las
+verificaciones exigidas para cambiar de titular. Añade, en cambio, la vinculación de las
+muestras previamente conservadas con el historial del arma y la obtención de una muestra
+complementaria cuando corresponda al nuevo adquirente, conforme a procedimientos
+científicos y términos conocidos. De esa forma se documenta la sucesión de titularidades
+4
+
+sin borrar información histórica que podría resultar pertinente para una investigación, ni
+exigir indiscriminadamente la repetición de pruebas sin fundamento técnico.
+La baja, entrega o disposición definitiva de un arma plantea una consideración distinta:
+una vez el arma sale de circulación, puede resultar imposible obtener posteriormente una
+muestra de referencia. Por ello, el procedimiento propuesto exige documentar el destino
+final del arma y de las municiones que se entreguen o dispongan, y contempla la obtención
+de una muestra complementaria cuando el arma pueda dispararse de forma segura. La
+norma reconoce expresamente que un arma deteriorada, alterada o insegura no debe
+dispararse para satisfacer una formalidad administrativa.
+En dichos escenarios se expedirá la constancia de imposibilidad técnica
+correspondiente, conforme a los protocolos aprobados, sin comprometer la seguridad del
+personal ni la integridad de la evidencia. La pérdida, desaparición, robo o apropiación
+ilegal de armas y municiones requiere, además, una comunicación pronta que permita
+activar medidas de investigación y actualizar los registros. La Ley 168-2019 ya impone un
+deber de notificación; esta iniciativa propone precisar su contenido y adelantar el aviso
+inicial a veinticuatro (24) horas desde que la persona adviene en conocimiento de lo
+ocurrido, con mecanismos presenciales y remotos que produzcan constancia verificable de
+recibo.
+Los datos sobre la cantidad de municiones, su calibre, marca y procedencia puede ser
+particularmente útil, pero no siempre estará disponible de inmediato. Por tal motivo se
+admite una cantidad aproximada declarada de buena fe y una comunicación
+complementaria, sin exigir al querellante que afirme como ciertos datos que desconoce. La
+legislación distingue el incumplimiento injustificado de una obligación de aviso de la
+imposibilidad objetiva de suministrar todos los detalles en el primer momento.
+Para que el esquema sea viable dependerá de reconocer las competencias
+institucionales existentes. La Policía de Puerto Rico, creada como organismo autónomo
+mediante la Ley 83-2025, dispone de responsabilidades registrales, administrativas y de
+seguridad pública. El Instituto de Ciencias Forenses, regulado por la Ley 135-2020, posee
+las competencias especializadas para establecer o validar los métodos científicos
+relacionados con el análisis de evidencia. En consecuencia, la Policía administrará el
+componente registral y la fiscalización de las obligaciones legales, mientras que el Instituto
+determinará los protocolos de obtención de muestras, requisitos de imagen, calibración,
+5
+
+controles de calidad y condiciones técnicas de evaluación. Las armerías y los polígonos
+participarán exclusivamente dentro de las licencias, autorizaciones y capacidades que les
+correspondan. Dicha distribución procura evitar la creación de competencias superpuestas
+y que instrucciones administrativas sustituyan criterios periciales.
+Esta Asamblea Legislativa reconoce que toda medida relacionada con armas de fuego
+debe considerar la Segunda Enmienda de la Constitución de Estados Unidos, las garantías
+de debido proceso de ley y las protecciones de intimidad y confidencialidad aplicables. Por
+ello, la certificación no puede operar como una prohibición encubierta de adquirir o
+conservar armas legalmente autorizadas; tampoco debe generar consecuencias adversas
+por falta de turnos, fallas tecnológicas o dilaciones atribuibles al propio Gobierno. Los
+términos y sanciones han de ser determinados por ley, con notificación suficiente,
+oportunidad de corregir incumplimientos y revisión administrativa.
+El acceso a los registros balísticos debe limitarse a fines legítimos de fiscalización e
+investigación, con controles auditables y sin establecer una base de datos pública que
+exponga indebidamente la identidad o ubicación de los propietarios. La experiencia
+acumulada en otras jurisdicciones aconseja asimismo evitar que una obligación general se
+implante antes de acreditar su efectividad y sostenibilidad. El establecimiento de un
+archivo de referencia demanda equipos de adquisición de imágenes, conservación de
+muestras, personal capacitado, infraestructura tecnológica, instalaciones geográficamente
+accesibles y fondos para su operación continua. La existencia de esos recursos no debe
+presumirse.
+Por esa razón, el proyecto dispone una fase piloto, evaluaciones científicas,
+operacionales y fiscales, y la activación gradual de obligaciones únicamente después de
+acreditarse las condiciones necesarias. También exige información agregada sobre costos,
+tiempos de servicio, cumplimiento y utilidad investigativa, para que la Asamblea
+Legislativa pueda fiscalizar los resultados y evitar que un procedimiento diseñado para
+fortalecer la seguridad pública se convierta en una carga desproporcionada o ineficiente.
+Esta legislación responde, pues, a un propósito delimitado: añadir al registro de armas
+un mecanismo de referencia balística documentado, técnicamente válido y sujeto a
+controles institucionales, sin desplazar el régimen vigente de licencias, transacciones y
+responsabilidades criminales.
+6
+
+La obtención oportuna de muestras, la certificación de los disparos de prueba, el
+seguimiento de cambios de titularidad y bajas, y la notificación detallada de pérdidas o
+robos buscan mejorar la disponibilidad de información verificable para las autoridades
+competentes. Su implantación condicionada y sus garantías procuran armonizar ese interés
+público con la seguridad de las operaciones, la confiabilidad de la prueba científica, la
+capacidad económica del Gobierno y el respeto de los derechos de quienes cumplen con la
+ley. Bajo esas premisas se aprueba la presente medida.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añaden los Artículos 2.18, 2.19, 2.20, 2.21, 2.22, 2.23, 2.24, 2.25 y 2.26 a la
+2 Ley 168-2019, según enmendada, para que lean como sigue:
+3 “Artículo 2.18.- Sistema de identificación balística; alcance y definiciones.
+4 (a) Se establece el Sistema de Certificación Balística de Referencia, en adelante el Sistema, como
+5 componente de acceso restringido del Registro Electrónico de Armas de la Policía de Puerto Rico. Su
+6 finalidad será vincular las muestras balísticas de referencia de cada arma elegible con su información
+7 registral y facilitar comparaciones periciales autorizadas.
+8 (b) Para fines de los Artículos 2.18 al 2.26, los siguientes términos tendrán el significado que
+9 se expresa:
+10 (1) Arma elegible: arma de fuego inscrita a nombre de un titular particular en el Registro
+11 Electrónico de Armas, perteneciente a una categoría para la cual el Instituto de Ciencias Forenses
+12 haya validado un procedimiento de obtención de muestras. Se excluyen las armas expresamente
+13 exentas de inscripción y las asignadas a organismos del orden público en funciones oficiales. Cuando
+14 una unidad específica sea insegura o técnicamente no evaluable, se expedirá una constancia
+15 individual de excepción documentada.
+16 (2) Muestra balística de referencia: casquillo, proyectil u otro elemento de munición disparada
+17 recuperado bajo control y documentado de manera que pueda asociarse a un arma identificada,
+7
+
+1 conforme al protocolo validado para ese tipo de arma. La obtención de un casquillo no dependerá de
+2 que el arma lo expulse automáticamente.
+3 (3) Certificación de disparo: constancia administrativa expedida por una instalación autorizada
+4 que acredita la realización o la imposibilidad técnica de la prueba, sin constituir una identificación
+5 forense concluyente.
+6 (4) Registro balístico validado: conjunto de imágenes y datos obtenidos y procesados con
+7 equipos, condiciones y procedimientos aprobados por el Instituto de Ciencias Forenses.
+8 (5) Instalación autorizada: polígono de tiro con licencia vigente, o facilidad de la Policía de
+9 Puerto Rico o del Instituto de Ciencias Forenses, expresamente acreditada para tomar muestras y
+10 emitir certificaciones. Una armería solo podrá ejecutar disparos de prueba si cuenta, además, con
+11 una instalación de tiro debidamente autorizada.
+12 (6) Fase obligatoria: etapa cuya activación haya sido publicada mediante la certificación
+13 prevista en el Artículo 2.26, respecto de los tipos de armas y las áreas de servicio identificadas en esa
+14 certificación.
+15 (7) Certificación balística válida: constancia de disparo que ha sido vinculada en el Sistema a
+16 muestras e imágenes aceptadas bajo los procedimientos científicos aplicables. Mientras se completa
+17 el procesamiento científico, la constancia de disparo acreditará el cumplimiento oportuno del deber
+18 del titular.
+19 (c) Este Sistema no sustituye el Registro Electrónico de Armas ni altera los requisitos
+20 sustantivos para adquirir, poseer, portar, transferir o disponer de armas establecidos en esta Ley y
+21 en la legislación federal aplicable.
+22 Artículo 2.19.- Competencias institucionales y requisitos científicos.
+23 (a) La Policía de Puerto Rico tendrá a su cargo el componente registral y administrativo del
+24 Sistema, la expedición y verificación de certificaciones, la acreditación administrativa de
+25 instalaciones y la fiscalización de los deberes establecidos en estos Artículos.
+8
+
+1 (b) El Instituto de Ciencias Forenses, conforme a sus atribuciones bajo la Ley 135-2020, según
+2 enmendada, aprobará por escrito los protocolos científicos para la selección de muestras, las
+3 condiciones de disparo y recuperación, la calidad y resolución de las imágenes, la validación y
+4 calibración de equipos, la identificación de muestras y su manejo, almacenamiento y conservación.
+5 Los protocolos determinarán qué tipos de armas pueden evaluarse y cuáles requieren métodos
+6 alternos.
+7 (c) Los procedimientos de adquisición y comparación deberán reconocer las limitaciones propias
+8 de la identificación balística y requerir la intervención de personal pericial cualificado para cualquier
+9 conclusión de comparación que se utilice en una investigación o proceso judicial. Una coincidencia
+10 informática constituirá únicamente un indicio sujeto a corroboración pericial.
+11 (d) El Sistema será independiente de las plataformas federales cuya utilización esté limitada a
+12 investigaciones criminales. Su creación no obligará a las autoridades federales a recibir, conservar,
+13 procesar o compartir muestras, ni autorizará el uso de sistemas federales en contravención de sus
+14 normas.
+15 Artículo 2.20.- Procedimiento de disparo, certificación y transmisión.
+16 (a) El disparo de prueba se efectuará exclusivamente en una instalación autorizada, por
+17 personal adiestrado, utilizando munición compatible y en las condiciones de seguridad establecidas
+18 por el Instituto de Ciencias Forenses y las normas de operación de la instalación. Se recuperarán las
+19 muestras determinadas por el protocolo validado para el arma correspondiente.
+20 (b) Al efectuarse el disparo, la instalación generará una certificación electrónica con: número
+21 de certificación; fabricante, modelo, calibre y número de serie del arma; número de registro;
+22 identificación del responsable; nombre, licencia y localización de la instalación; fecha y hora de inicio
+23 y culminación; cantidad y clase de muestras; fabricante, calibre y lote de los cartuchos utilizados,
+24 cuando consten en su empaque o en los registros disponibles; procedencia declarada de la munición,
+25 distinguiendo la aportada por el titular de la suministrada por la instalación; y resultado del
+9
+
+1 procedimiento. La certificación no contendrá conclusiones sobre participación en delitos. No se
+2 requerirá la utilización de todas las municiones almacenadas por el titular, sino de una muestra
+3 representativa conforme al protocolo validado.
+4 (c) La constancia del evento se entregará al titular o su representante autorizado antes de
+5 concluir la visita. La instalación transmitirá electrónicamente la certificación y los identificadores
+6 de las muestras a la Policía de Puerto Rico dentro de las veinticuatro (24) horas siguientes. Las
+7 imágenes de resolución y calidad forense deberán ser obtenidas y vinculadas a la certificación dentro
+8 de los quince (15) días laborables siguientes al disparo de prueba, por una instalación acreditada que
+9 disponga del equipo validado o por el Instituto de Ciencias Forenses mediante la remisión
+10 documentada de las muestras. Si una incidencia técnica impide cumplir ese plazo, se notificará al
+11 titular y a la Policía antes de su vencimiento, con la causa y un nuevo término no mayor de treinta
+12 (30) días laborables, prorrogable mediante determinación motivada del Instituto. La constancia del
+13 titular seguirá siendo válida sin exigir otro disparo por causas ajenas a este.
+14 (d) Una falla de comunicación no invalidará el procedimiento: la instalación expedirá
+15 constancia numerada, conservará los datos y los remitirá dentro de las veinticuatro (24) horas
+16 siguientes al restablecimiento del servicio, sin exceder cinco (5) días laborables, salvo emergencia
+17 oficialmente documentada. No se exigirá repetir un disparo por fallas de transmisión ajenas al
+18 titular.
+19 (e) Las muestras físicas y digitales estarán sujetas a cadena de custodia, controles de integridad,
+20 trazabilidad de accesos y términos de conservación definidos reglamentariamente por clases de
+21 expediente. Toda modificación dejará constancia auditable; se prohíbe la sustitución silenciosa de
+22 archivos originales.
+23 Artículo 2.21.- Armas previamente registradas y adquisición de armas.
+24 (a) Una vez activada la fase obligatoria para la categoría y área correspondiente, toda arma
+25 elegible que se adquiera o inscriba por primera vez deberá someterse a la prueba dentro de treinta
+10
+
+1 (30) días naturales desde su entrega legal al titular. La transacción y su registro se efectuarán
+2 conforme a esta Ley sin condicionarse a que el disparo de prueba haya ocurrido previamente.
+3 (b) El titular de un arma elegible inscrita antes de la activación dispondrá de veinticuatro (24)
+4 meses contados desde la notificación de disponibilidad efectuada conforme al Artículo 2.26 para
+5 completar la certificación. La Policía publicará un calendario escalonado, notificará al titular por los
+6 medios de contacto que consten en el Registro Electrónico y habilitará un mecanismo de solicitud de
+7 cita sin necesidad de adquirir municiones.
+8 (c) Cuando el arma esté asociada a una certificación balística válida, no se exigirá una nueva
+9 prueba por su mera conservación ni por una compra ordinaria de municiones compatibles. En las
+10 transferencias permanentes se observará la obtención de la muestra complementaria prevista en el
+11 Artículo 2.23, sin eliminar las muestras previamente registradas; los cambios mecánicos pertinentes
+12 se regirán por ese mismo Artículo.
+13 (d) Ni el incumplimiento previo a la activación, ni la inexistencia de una instalación accesible,
+14 ni una demora imputable a la Policía, al Instituto o a una instalación autorizada constituirán
+15 fundamento exclusivo para denegar, suspender o revocar una licencia, ocupar un arma legalmente
+16 poseída o impedir una transacción que de otro modo cumpla con esta Ley.
+17 Artículo 2.22.- Municiones, apercibimientos y certificación pendiente.
+18 (a) Cuando el titular posea municiones compatibles, estas se utilizarán preferentemente en la
+19 prueba, siempre que resulten técnicamente aptas y su uso no suponga riesgos para la instalación o
+20 los participantes. Se documentará que fueron aportadas por el titular y los datos disponibles de su
+21 procedencia. Cuando la persona no conserve municiones, o las que posea no sean apropiadas para la
+22 prueba, la instalación autorizada suministrará bajo control las estrictamente necesarias. No se
+23 obligará al titular a comprar cantidades adicionales para completar el procedimiento.
+24 (b) Durante la fase obligatoria, cuando un armero venda municiones a una persona con licencia
+25 de armas, consultará si el Registro Electrónico identifica alguna obligación balística pendiente
+11
+
+1 correspondiente al calibre adquirido. La respuesta al armero se limitará a indicar la existencia o
+2 inexistencia de un deber pendiente y el procedimiento de aviso, sin divulgar el inventario de armas,
+3 números de serie, imágenes ni información de terceros. El armero entregará al comprador un aviso
+4 uniforme con fecha, término legal aplicable, centros autorizados, instrucciones para solicitar cita y
+5 recursos administrativos. La Policía identificará en la copia confidencial dirigida al titular el arma o
+6 las armas a las que corresponda la obligación. La adquisición de municiones para un arma elegible
+7 sin certificación activará un término de treinta (30) días naturales para completar el disparo de
+8 prueba, aun cuando reste un plazo transitorio mayor, sujeto a las prórrogas por falta de
+9 disponibilidad y demás excepciones de esta Ley.
+10 (c) El armero registrará electrónicamente la entrega del aviso antes de finalizar el siguiente día
+11 laborable. El aviso no será una prohibición de venta ni autorizará retener el arma o las municiones
+12 cuando la operación sea lícita conforme a las demás disposiciones de esta Ley.
+13 (d) Si la persona adquiere un arma y municiones simultáneamente, el armero le entregará el
+14 mismo aviso cuando proceda. Podrá coordinar la prueba en la propia instalación únicamente si tiene
+15 autorización separada para operar un polígono apto; en caso contrario, orientará sobre las facilidades
+16 autorizadas sin imponer la utilización de un proveedor particular.
+17 (e) La Policía adoptará un formulario uniforme, accesible en papel y en formato electrónico, que
+18 contenga el apercibimiento en lenguaje claro y constancia de su entrega. El formulario no requerirá
+19 al comprador revelar datos médicos, tributarios o ajenos al cumplimiento registral.
+20 Artículo 2.23.- Transferencias, cambios mecánicos y disposición definitiva.
+21 (a) En toda venta, donación, traspaso o cesión permanente lícita de un arma, ya sea por armería
+22 o entre particulares debidamente autorizados, el armero o funcionario que intervenga verificará el
+23 estado de certificación en el Registro Electrónico. Si existe una certificación balística válida, esta se
+24 conservará vinculada al arma y se actualizará su titularidad. Además, durante una fase obligatoria
+25 aplicable, el nuevo adquirente obtendrá, dentro de treinta (30) días naturales desde la inscripción del
+12
+
+1 traspaso, una muestra balística complementaria que se vinculará a su adquisición y preferentemente
+2 a las municiones compatibles que el nuevo adquirente tenga disponibles, cuando sean técnicamente
+3 aptas. Si no posee municiones, la instalación suministrará las necesarias. La muestra
+4 complementaria no sustituirá ni eliminará las anteriores.
+5 (b) Si el arma transferida carece de certificación balística válida y su categoría se encuentra bajo
+6 una fase obligatoria, el adquirente completará dentro del mismo término de treinta (30) días la prueba
+7 inicial, la cual satisfará también la obligación de muestra vinculada a la nueva adquisición. Los
+8 términos establecidos en los incisos (a) y (b) quedarán sujetos a las prórrogas por falta de
+9 instalaciones, imposibilidad técnica y otras causas justificadas previstas en esta Ley. Las cesiones
+10 temporeras de custodia reguladas por el Artículo 2.10 no exigirán por sí solas otra prueba.
+11 (c) Se requerirá actualización de la muestra únicamente cuando se sustituya o altere una pieza
+12 que, según determinación técnica del Instituto de Ciencias Forenses, pueda cambiar sustancialmente
+13 las marcas registradas. El armero que realice el trabajo entregará aviso documentado; el titular
+14 tendrá treinta (30) días naturales desde la devolución del arma para realizar la actualización, sujeto
+15 a las excepciones de disponibilidad.
+16 (d) Antes de la destrucción o baja definitiva de un arma legalmente registrada, la autoridad
+17 receptora verificará su expediente balístico y documentará número de serie, causa y fecha de la baja,
+18 destino del arma e inventario de las municiones entregadas, con cantidad exacta o aproximada,
+19 calibre y, si se conocen, marca y procedencia. Cuando el arma sea segura y técnicamente apta para
+20 dispararse, se obtendrá una muestra complementaria con munición compatible aportada por el
+21 titular o, si no la posee, suministrada por la instalación, y se certificará el disparo con su fecha, hora
+22 y lugar; esta exigencia aplicará aunque exista una muestra anterior. La autoridad receptora
+23 documentará mediante certificación motivada las armas inseguras, inutilizadas o imposibles de
+24 evaluar; en ningún caso se pospondrá una entrega, ocupación o destrucción necesaria para proteger
+25 la seguridad pública a fin de efectuar el disparo.
+13
+
+1 (e) Los procedimientos de este Artículo no autorizan la adquisición clandestina, la transferencia
+2 a personas no autorizadas ni la regularización de armas ilegalmente poseídas.
+3 Artículo 2.24.- Seguridad, excepciones y acceso a la información.
+4 (a) La información sobre titulares y armas será confidencial conforme al Artículo 2.01 de esta
+5 Ley. Solo accederán a ella empleados expresamente autorizados y sujetos a controles de necesidad de
+6 conocimiento. El Sistema separará los datos de identificación personal de los archivos de comparación
+7 científica, permitiendo su vinculación únicamente mediante un código seguro.
+8 (b) El acceso a imágenes o muestras para fines investigativos requerirá una investigación
+9 criminal identificable, autorización documentada del funcionario competente y cumplimiento de las
+10 exigencias constitucionales y legales aplicables a obtención y utilización de evidencia. El Sistema no
+11 autoriza inspecciones domiciliarias, ocupaciones o registros sin fundamento legal independiente.
+12 (c) Se prohíben las consultas masivas por identidad del titular para fines ajenos al objetivo de
+13 esta Ley, así como el acceso comercial, la divulgación pública, la venta de datos y la creación de
+14 perfiles de conducta a partir de la sola inscripción en el Sistema. Las consultas tendrán bitácora
+15 auditable y revisión periódica de cumplimiento.
+16 (d) El Instituto establecerá un procedimiento de excepción documentada para armas inseguras,
+17 técnicamente no evaluables o temporalmente imposibilitadas de disparar. La constancia de excepción
+18 expresará la causa técnica y su duración cuando sea temporal. No podrá condicionarse la licencia a
+19 una prueba que haya sido declarada insegura o no validada.
+20 (e) Cuando no haya citas disponibles dentro de treinta (30) días naturales desde una solicitud,
+21 o no exista una instalación autorizada accesible a una distancia terrestre de cincuenta (50) millas, o
+22 el cumplimiento requiera un traslado marítimo que constituya una carga irrazonable para residentes
+23 de Vieques, Culebra u otras comunidades aisladas, el titular tendrá derecho a prórroga automática
+24 hasta sesenta (60) días después de que se le ofrezca una cita efectivamente accesible. La Policía
+14
+
+1 ofrecerá alternativas móviles o acuerdos de servicio en esas comunidades, sin penalizar la falta de
+2 disponibilidad institucional.
+3 Artículo 2.25.- Notificación, subsanación y revisión de incumplimientos.
+4 (a) Fuera de lo dispuesto en el Artículo 2.10 sobre pérdidas o robos, el incumplimiento de las
+5 obligaciones creadas por los Artículos 2.18 al 2.26 será de naturaleza administrativa y no constituirá
+6 por sí mismo delito ni presunción de conducta criminal.
+7 (b) Vencido un término aplicable, la Policía notificará por escrito la omisión particular, el modo
+8 de subsanarla y la disponibilidad de instalaciones, y concederá sesenta (60) días naturales
+9 adicionales. Solo podrá imponerse una multa administrativa de cien (100) dólares por obligación
+10 incumplida cuando se acredite que el incumplimiento persistió voluntariamente después de ese
+11 término, existía acceso real a una instalación y el procedimiento era técnicamente aplicable. Por una
+12 misma arma no podrán imponerse más de quinientos (500) dólares en multas durante un año natural
+13 bajo este Artículo.
+14 (c) Antes de imponer la multa, la Policía notificará los hechos, la evidencia y el derecho a
+15 solicitar vista administrativa. La reconsideración y revisión judicial se regirán por la Ley 38-2017,
+16 según enmendada, conocida como «Ley de Procedimiento Administrativo Uniforme del Gobierno de
+17 Puerto Rico». No se impondrá multa por error del Registro, falla tecnológica, imposibilidad física
+18 razonablemente acreditada, falta de disponibilidad o demora de una instalación o agencia.
+19 (d) Ninguna sanción conforme a este Artículo conllevará la suspensión o revocación automática
+20 de una licencia de armas ni la confiscación del arma por el único fundamento de carecer de
+21 certificación balística. Las demás facultades legales de la Policía conservarán su vigencia.
+22 (e) Los armeros que omitan reiteradamente entregar o registrar el apercibimiento estarán
+23 sujetos, previa notificación y oportunidad de subsanar, a multa administrativa de doscientos
+24 cincuenta (250) dólares por incumplimiento comprobado, hasta un máximo de mil (1,000) dólares
+25 por año natural, sin perjuicio de las sanciones establecidas en esta Ley por infracciones distintas.
+15
+
+1 Artículo 2.26.- Implantación, certificación de capacidad e informes.
+2 (a) Dentro de ciento ochenta (180) días de la aprobación de esta Ley, la Policía de Puerto Rico,
+3 en coordinación con el Instituto de Ciencias Forenses y el Puerto Rico Innovation and Technology
+4 Service (PRITS), adoptará la reglamentación pública necesaria conforme a la Ley 38-2017, según
+5 enmendada. El Instituto aprobará los protocolos científicos que correspondan, con independencia de
+6 criterio técnico y conforme a su ley orgánica.
+7 (b) Dentro de doscientos setenta (270) días de la aprobación y sujeto a los recursos
+8 efectivamente disponibles, se iniciará una fase piloto voluntaria limitada a las clases de armas para
+9 las cuales el Instituto haya validado los procedimientos. El piloto no será requisito para adquirir,
+10 poseer, portar o transferir armas. Si no existen recursos para comenzarlo en dicho término, la Policía
+11 presentará a la Asamblea Legislativa, dentro de ese mismo plazo, una certificación de insuficiencia
+12 presupuestaria con los recursos requeridos y una propuesta de implantación.
+13 (c) Dentro de los doce (12) meses de iniciarse el piloto, la Policía y el Instituto rendirán
+14 conjuntamente a la Asamblea Legislativa, por conducto de las Secretarías de ambos cuerpos, un
+15 informe con costos iniciales y recurrentes; costo directo promedio de cada disparo de prueba y
+16 certificación, desglosado por municiones, personal, uso de la instalación, recuperación y
+17 documentación de muestras y transmisión electrónica; gastos de adquisición y mantenimiento de
+18 equipos, procesamiento científico, almacenamiento y seguridad informática; número anual
+19 proyectado de certificaciones; fuentes de financiamiento disponibles; tarifas máximas propuestas y
+20 su metodología de cálculo; costo estimado para el titular y disponibilidad de alternativas gratuitas;
+21 volumen de pruebas, tasas de muestras técnicamente utilizables, errores y repeticiones, protección
+22 de datos, tiempos de servicio, disponibilidad geográfica, reclamaciones, resultados investigativos
+23 verificables y evaluación de proporcionalidad de los requisitos. La Oficina de Gerencia y Presupuesto
+24 validará la metodología de estimación de costos y las fuentes de financiamiento gubernamental.
+16
+
+1 (d) Una fase obligatoria solo podrá activarse mediante certificación conjunta y motivada del
+2 Superintendente de la Policía de Puerto Rico y del Director Ejecutivo del Instituto de Ciencias
+3 Forenses, con validación tecnológica de PRITS y certificación de disponibilidad presupuestaria de la
+4 Oficina de Gerencia y Presupuesto. La certificación identificará, de manera verificable: (1) categorías
+5 de armas comprendidas; (2) protocolos y equipos científicos validados; (3) instalaciones acreditadas
+6 y capacidad para ofrecer citas dentro de treinta (30) días; (4) mecanismos de prórroga y servicios
+7 móviles; (5) infraestructura digital, controles de acceso y auditoría; (6) recursos para operar el
+8 sistema sin afectar indebidamente las funciones criminalísticas ordinarias del Instituto; (7) una
+9 alternativa efectiva sin costo para titulares con insuficiencia económica; (8) evaluación científica y
+10 fiscal de la utilidad y proporcionalidad del Sistema; y (9) reglamento vigente con la tarifa máxima
+11 aplicable por certificación, su desglose y las exenciones y prohibiciones de cobros adicionales
+12 establecidas en el inciso (f). La ausencia de cualquiera de estos elementos impedirá activar la
+13 obligación en la categoría o área afectada.
+14 (e) La certificación se publicará en el portal oficial de la Policía y se notificará a los titulares
+15 afectados con al menos noventa (90) días de antelación a la activación. La notificación individual se
+16 efectuará por los medios de contacto autorizados en el Registro Electrónico y, cuando no conste
+17 recepción electrónica, mediante aviso postal a la última dirección informada; la mera publicación
+18 general no iniciará por sí sola el término individual de cumplimiento de armas previamente inscritas.
+19 No se activarán obligaciones para tipos de armas, áreas o titulares respecto de los cuales no se
+20 satisfagan los criterios del inciso (d). Toda suspensión certificada de capacidad suspenderá el
+21 cómputo del término hasta que se restablezca y se notifique la disponibilidad.
+22 (f) Financiamiento y derechos por certificación.— Ninguna disposición de este Artículo
+23 constituirá una asignación automática de fondos ni autorizará obligaciones presupuestarias sin
+24 recursos legalmente disponibles. Los costos de establecer y mantener el registro, adquirir y calibrar
+25 equipos científicos, almacenar muestras e imágenes, proteger los sistemas informáticos y realizar
+17
+
+1 análisis periciales para fines investigativos serán atendidos mediante asignaciones y recursos
+2 gubernamentales legalmente autorizados; no podrán trasladarse al ciudadano como cargos separados
+3 por cumplir la certificación ordinaria.
+4 La Policía de Puerto Rico podrá establecer, mediante reglamento adoptado conforme a la Ley
+5 38-2017, un derecho único por el servicio ordinario de obtención de la muestra y expedición de la
+6 certificación en una instalación gubernamental autorizada, sin exceder el costo directo, comprobable
+7 y razonable de ese servicio. A esos únicos fines, el costo directo comprenderá la munición
+8 estrictamente necesaria que suministre la instalación, el tiempo del personal que ejecute la prueba,
+9 el uso ordinario de la facilidad, la recuperación e identificación de las muestras, la expedición de la
+10 constancia y la transmisión registral. No comprenderá gastos generales ajenos al trámite individual,
+11 inversión de capital, financiamiento de investigaciones criminales ni márgenes de ganancia. Los
+12 derechos recaudados por una entidad pública ingresarán y se administrarán conforme a las leyes
+13 fiscales aplicables, sin constituir por sí mismos un fondo especial.
+14 Los establecimientos privados acreditados podrán cobrar únicamente un precio total por esos
+15 mismos servicios ordinarios, sujeto a una tarifa máxima uniforme aprobada y publicada por la Policía
+16 mediante reglamento, sustentada en un estudio documentado de costos por modalidad de servicio y
+17 revisable cuando cambien sustancialmente dichos costos. El reglamento dispondrá un método
+18 objetivo de cálculo, publicidad previa y revisión de tarifas, y garantizará que el titular conozca el
+19 importe total antes de solicitar la prueba. En ninguna instalación podrán cobrarse por separado
+20 cargos adicionales por registro, apercibimiento, emisión de constancia, transmisión electrónica,
+21 procesamiento digital ordinario o vinculación de imágenes, ni podrá exigirse la compra de cajas de
+22 municiones u otros productos como condición para obtener la certificación. Si el titular aporta
+23 munición técnicamente apta, el precio excluirá el componente correspondiente a municiones
+24 suministradas por la instalación.
+18
+
+1 Las repeticiones requeridas por error de la instalación, extravío de muestras, fallas de equipo,
+2 transmisión o procesamiento, o causas no atribuibles al titular, serán gratuitas. Cuando proceda una
+3 muestra complementaria legalmente exigida, solo podrá cobrarse el servicio efectivamente realizado,
+4 con sujeción a los mismos límites; no se cobrará por el mero cambio de titularidad ni por verificar
+5 una certificación existente. Toda fase obligatoria garantizará una alternativa pública o sufragada
+6 con recursos públicos sin costo para titulares cuya insuficiencia económica se acredite mediante
+7 criterios objetivos establecidos en el reglamento, sin requerir la divulgación al armero de datos
+8 económicos personales. El ciudadano no estará obligado a adquirir equipos ni licencias informáticas.
+9 Ningún derecho o tarifa será exigible antes de la vigencia del reglamento tarifario y de la activación
+10 de la fase correspondiente.
+11 (g) La Policía presentará anualmente a la Asamblea Legislativa un informe agregado, sin datos
+12 que identifiquen titulares, sobre las certificaciones realizadas, armas pendientes, facilidades
+13 disponibles, costos, tiempos de servicio, excepciones, multas impuestas y evidencia objetiva de
+14 utilidad investigativa, sin divulgar investigaciones en curso.”
+15 Sección 2.- Se enmienda el Artículo 2.10 de la Ley 168-2019, según enmendada, para
+16 que lea como sigue:
+17 “Artículo 2.10.- Pérdida y Entrega; Cesión Temporera de Custodia de Arma de Fuego;
+18 Muerte del Poseedor de Licencia.
+19 [(a) Toda persona que mediante pérdida, desaparición, robo o apropiación ilegal
+20 pierda el control, posesión, dominio o custodia de un arma de fuego y/o municiones,
+21 tiene la obligación de notificarlo, a la mayor brevedad posible, pero siempre dentro de
+22 las cuarenta y ocho (48) horas siguientes a la que advino en conocimiento de ello,
+23 mediante la presentación de querella ante el Negociado de la Policía. De no cumplir con
+24 dicha obligación, será culpable de delito menos grave y convicta que fuere, será
+25 sancionada con pena de multa no menor de quinientos (500) dólares ni mayor de mil
+19
+
+1 (1,000) dólares, por cada arma de fuego o cada quinientas (500) municiones, o fracción de
+2 quinientas (500) municiones, dejadas de informar.]
+3 (a) Toda persona que mediante pérdida, desaparición, robo o apropiación ilegal pierda el control,
+4 posesión, dominio o custodia de un arma de fuego y/o municiones tendrá la obligación de presentar
+5 una notificación inicial o querella ante la Policía de Puerto Rico a la mayor brevedad posible y dentro
+6 de las veinticuatro (24) horas siguientes a aquella en que advino en conocimiento de los hechos. Podrá
+7 hacerlo presencialmente o mediante el sistema electrónico o telefónico oficial que habilite la Policía,
+8 que expedirá constancia inmediata de fecha, hora y número de querella o aviso preliminar. Cuando
+9 se utilice el aviso preliminar remoto, la Policía deberá incorporarlo a una querella formal sin exigir
+10 que el ciudadano repita la notificación dentro del plazo inicial. La comunicación inicial contendrá,
+11 en la medida en que se conozcan, la identificación del arma, su número de serie, lugar y
+12 circunstancias del incidente y la cantidad exacta o aproximada de municiones, su calibre, marca,
+13 establecimiento de adquisición y fecha aproximada de compra. No se exigirá declarar como ciertos
+14 datos que razonablemente se desconozcan.
+15 La persona complementará los datos disponibles dentro de los cinco (5) días laborables
+16 siguientes a la notificación inicial o cuando los obtenga, lo que ocurra primero. La Policía permitirá
+17 corregir estimados sin imponer sanción por diferencias de buena fe. Si una circunstancia de fuerza
+18 mayor, peligro inmediato, hospitalización, incomunicación u otra imposibilidad objetiva impidió
+19 notificar dentro de veinticuatro (24) horas, la persona lo hará tan pronto cese la imposibilidad y hará
+20 constar su causa.
+21 La omisión injustificada de toda notificación por más de cuarenta y ocho (48) horas desde que
+22 la persona advino en conocimiento de los hechos constituirá delito menos grave y, convicta que fuere,
+23 será sancionada con multa no menor de quinientos (500) dólares ni mayor de mil (1,000) dólares por
+24 cada arma de fuego o cada quinientas (500) municiones, o fracción de quinientas (500) municiones,
+25 dejadas de informar. La mera falta de un dato no conocido o una notificación inicial presentada
+20
+
+1 después de las primeras veinticuatro (24) horas, pero dentro de las cuarenta y ocho (48) horas, no
+2 constituirá por sí sola este delito. Las disposiciones de este inciso no relevarán del cumplimiento con
+3 cualquier deber independiente de notificación que resulte aplicable.
+4 (b) Una persona que posea de armas de fuego y/o municiones, podrá dar en custodia
+5 su arma de fuego y/o municiones a otra persona con licencia de armas vigente, en casos en
+6 que se entienda que por razones particulares no debe tener consigo el arma de fuego en un
+7 momento dado. El cedente deberá notificar a la mayor brevedad posible, pero siempre
+8 dentro de las primeras cuarenta y ocho (48) horas, si la cesión es por un periodo de tiempo
+9 mayor a setenta y dos (72) horas a la Oficina de Licencias de Armas, de la cesión temporera
+10 de las armas de fuegos y/o municiones, incluyendo la fecha cuando concluye la cesión
+11 temporera. Además, el cedente notificará las razones por la cual cedió la custodia de las
+12 armas y/o municiones, el nombre, dirección y número de licencia del cesionario, el tipo de
+13 arma cedida con una descripción de la misma, incluyendo el número de serie y la dirección
+14 donde se encuentra el arma y/o municiones. Si la cesión temporera se extiende por más de
+15 treinta (30) días, las armas de fuego deberán ser devueltas al dueño registral, o deberán
+16 registrar el traspaso en el Registro Electrónico a nombre del cesionario, según establece esta
+17 Ley. De no cumplir con la obligación aquí dispuesta, será culpable de delito menos grave,
+18 y convicta que fuere, será sancionada con una multa no menor de quinientos (500) dólares
+19 ni mayor de mil (1,000) dólares.
+20 (c) Cuando falleciere una persona con Licencia de Armas y sea dueño de armas de
+21 fuego y/o municiones, será deber de los causahabientes, administrador, albacea,
+22 fideicomisario, subadministrador, agente o persona autorizada legalmente para
+23 administrar los bienes del difunto, notificar su fallecimiento a la Oficina de Licencias de
+24 Armas dentro de los veinte (20) días siguientes a la fecha del fallecimiento o en su defecto,
+21
+
+1 cinco (5) días a partir de la fecha a la que advino en conocimiento de que el difunto era
+2 dueño de armas de fuego y/o municiones. La notificación expresará el nombre, dirección,
+3 número de licencia de armas de fuego y las circunstancias personales del fallecido. De no
+4 cumplir con la notificación aquí dispuesta, se impondrá una multa administrativa de
+5 doscientos cincuenta (250) dólares y se procederá con la incautación de las armas de fuego
+6 y/o municiones. Será deber de los causahabientes, administrador, albacea, fideicomisario,
+7 subadministrador, agente o persona autorizada legalmente para administrar los bienes del
+8 concesionario, custodiar las armas y de este no poseer licencia de armas, las depositará en
+9 una armería o con una persona con licencia de armas vigente, para el almacenamiento y
+10 custodia de las mismas, mientras se hace la partición de la herencia. Si las armas de fuego
+11 fueren adjudicadas a un heredero que sea elegible para obtener una licencia de armas, y se
+12 le expidiere tal licencia, dicha arma de fuego o armas de fuego le serán entregadas. En caso
+13 de denegársele la mencionada licencia al heredero al que se le adjudicaron las armas de
+14 fuego, éste podrá proceder con la venta, donación, traspaso o cesión de estas, únicamente
+15 a una persona con licencia de armas vigente o a un armero. En los casos en que las armas
+16 de fuego y/o municiones no sean adjudicadas a un heredero en específico, la misma podrá
+17 ser vendida a una persona con licencia de armas vigente o a un armero, o en subasta pública
+18 y el dinero producto de la venta será revertido al caudal relicto.
+19 Sección 3.- Disposición transitoria.
+20 Los términos de certificación balística contemplados en los Artículos 2.18 al 2.26
+21 comenzarán a computarse únicamente después de la activación y notificación individual
+22 de la fase obligatoria aplicable. Hasta ese momento regirán, sin alteración, los requisitos de
+23 licencia, adquisición, transporte, venta, transferencia y posesión de armas y municiones
+24 vigentes. La obligación de notificación inicial dentro de veinticuatro (24) horas, establecida
+22
+
+1 en la Sección 2 de esta Ley, comenzará a regir a los sesenta (60) días de su aprobación. La
+2 Policía deberá habilitar, antes de ese término, una vía presencial y otra remota de recibo de
+3 querellas o avisos con constancia de hora y número de referencia.
+4 Sección 4.- Cláusula de separabilidad.
+5 Si cualquier artículo, disposición, inciso, oración o aplicación de esta Ley fuere
+6 declarado nulo o inconstitucional por un tribunal con jurisdicción, dicha determinación no
+7 afectará las restantes disposiciones y aplicaciones que puedan surtir efectos
+8 independientemente de la parte invalidada.
+9 Sección 5.- Cláusula de cumplimiento.
+10 En atención a los deberes de informar establecidos en el Artículo 2.26 de la Ley 168-
+11 2019, según enmendada, se rendirán los siguientes informes a la Asamblea Legislativa, por
+12 conducto de las Secretarías de ambos cuerpos:
+13 (a) Dentro de los doscientos setenta (270) días siguientes a la aprobación de esta Ley, la
+14 Policía de Puerto Rico presentará, cuando no existan recursos para iniciar la fase piloto,
+15 una certificación de insuficiencia presupuestaria con los recursos necesarios y la propuesta
+16 de implantación, conforme al Artículo 2.26(b).
+17 (b) Dentro de los doce (12) meses siguientes al inicio de la fase piloto, la Policía de
+18 Puerto Rico y el Instituto de Ciencias Forenses presentarán conjuntamente el informe
+19 técnico, fiscal y tarifario sobre costos iniciales y recurrentes, costo por certificación, fuentes
+20 de financiamiento, tarifas propuestas, exenciones, pruebas, calidad científica, seguridad de
+21 la información, disponibilidad geográfica y resultados, conforme al Artículo 2.26(c).
+22 (c) En o antes del 31 de marzo de cada año, comenzando el primer año natural siguiente
+23 a la activación de una fase obligatoria, la Policía de Puerto Rico presentará un informe
+23
+
+1 agregado sobre las certificaciones, armas pendientes, instalaciones, costos, tiempos de
+2 servicio, excepciones, multas y utilidad investigativa, conforme al Artículo 2.26(g).
+3 Sección 6.- Vigencia.
+4 Esta Ley comenzará a regir noventa (90) días después de su aprobación, excepto la
+5 obligación de notificación establecida en la Sección 2, que se regirá por el término específico
+6 dispuesto en la Sección 3. La vigencia de esta Ley no activará por sí misma los deberes de
+7 certificación balística, los cuales estarán sujetos a la certificación y notificación previstas en
+8 el Artículo 2.26.
+24

@@ -1,0 +1,415 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+TEXTO DE APROBACIÓN FINAL POR LA CÁMARA)
+(15 DE JUNIO DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 3ra. Sesión
+Legislativa Ordinaria
+CÁMARA DE REPRESENTANTES
+P. de la C. 1092
+29 DE ENERO DE 2026
+Presentado por los representantes Rodríguez Aguiló, Franqui Atiles y Morey Noble
+y suscrito por los representantes Peña Ramírez y Aponte Hernández
+Referido a la Comisión de Gobierno
+LEY
+Para enmendar los Artículos 1.2, 1.4, y 2.3 y 2.10 de la Ley 82-2010, según enmendada,
+conocida como “Ley de Política Pública de Diversificación Energética por Medio de
+la Energía Renovable Sostenible y Alterna en Puerto Rico”, Ley 82-2010, según
+enmendada,; enmendar el inciso (7) del Artículo 1.6 de la Ley 17-2019, según
+enmendada, conocida como “Ley de Política Pública Energética de Puerto Rico”; a los
+fines de actualizar la Declaración de Política Pública para reforzar la
+diversificación energética y la reducción de emisiones; añadir definiciones
+relativas a los Reactores Modulares Pequeños (SMR, por sus siglas en inglés) y
+promover la investigación sobre su posible implementación en Puerto Rico;
+ordenar a la Universidad de Puerto Rico a desarrollar currículos académicos y
+programas de investigación enfocados en alternativas energéticas modernas y de
+menor impacto ambiental, así como a diseñar y ejecutar programas educativos
+comunitarios sobre fuentes de energía limpias; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La transformación energética de Puerto Rico requiere una actualización
+responsable y visionaria de su marco legal para cumplir con los fines de diversificación,
+reducción de emisiones, estabilización de costos y preservación del medioambiente que
+
+2
+inspiraron la Ley Núm. 82-2010, según enmendada, conocida como la “Ley de Política
+Pública de Diversificación Energética por Medio de la Energía Renovable Sostenible y
+Alterna”. Esa Ley, en su Artículo 1.2, estableció como política pública reducir la
+dependencia de combustibles fósiles, controlar la volatilidad de los precios y promover
+la conservación mediante el cumplimiento de metas por mandato de ley con un enfoque
+en energía renovable, aplicables a todo proveedor de energía al detal, afianzando un
+horizonte que, en el Artículo 2.3, fija transiciones escalonadas hasta alcanzar el 100% de
+producción de renovables para el año dos mil cincuenta (2050). A más de una década de
+su adopción, los avances tecnológicos han sugerido nuevas formas de lograr las metas de
+producción, de forma más limpia y eficiente. Los marcos regulatorios internacionales
+aconsejan atemperar estas nuevas policitas energéticas para integrar, con rigor y
+prudencia, herramientas de bajas emisiones que complementen la implementación
+masiva de renovables, habilitando investigaciones y capacidades académicas que
+faciliten una transición estable, resiliente y asequible.
+Es importante destacar que la República Dominicana ha dado pasos significativos
+en la diversificación de su matriz energética mediante la creación de la posición de
+viceministro de Energía Nuclear, así como el desarrollo de regulaciones orientadas a la
+incorporación de tecnologías nucleares en su cartera de generación eléctrica. Este
+movimiento evidencia la tendencia regional hacia la adopción de fuentes energéticas
+avanzadas y seguras, lo que refuerza la necesidad de que Puerto Rico explore y evalúe
+estas alternativas como parte de su política pública energética.
+En ese contexto, la energía nucleoeléctrica, particularmente mediante diseños
+avanzados como los Reactores Modulares Pequeños (SMR, por sus siglas en inglés), se
+perfila como una tecnología de bajas emisiones de carbono durante su operación y una
+opción que garantice la descarbonización profunda, tal como señala el Organismo
+Internacional de Energía Atómica (OIEA), al destacar que las centrales nucleares no
+producen prácticamente CO₂ durante su funcionamiento y generan una parte sustantiva
+de la electricidad mundial libre de emisiones, contribuyendo a los objetivos climáticos
+cuando se integran de modo complementario con otras fuentes limpias (OIEA — La
+energía nucleoeléctrica y la transición a una energía limpia; Boletín OIEA).
+Por otra parte, los desarrollos en el campo de los reactores rápidos demuestran la
+posibilidad de aprovechar mejor el combustible nuclear, reciclar el combustible gastado
+bajo ciclos cerrados y reducir de manera significativa el volumen, toxicidad y vida útil de
+residuos de período largo, mejorando el desempeño ambiental del ciclo de vida y la
+eficiencia del sistema (Jeffrey Donovan, OIEA — Reducción de los desechos nucleares y
+aumento de la eficiencia). Según la información ofrecida por la OIEA, los SMR y micro
+reactores (MR) introducen arquitecturas con seguridad pasiva, modularidad y
+fabricación en serie, que permiten despliegues más rápidos y flexibles, con menores
+costos de capital, aptos para redes de menor escala, aplicaciones remotas y servicios no
+eléctricos como cogeneración térmica y desalación. Su potencial para integrarse en
+
+3
+sistemas híbridos junto con renovables y almacenamiento refuerza su pertinencia como
+tecnología complementaria de bajas emisiones en la transición energética (Irena Chatzis,
+OIEA — Pequeños reactores, gran potencial; OIEA — Reactores modulares pequeños: generación
+de electricidad flexible y asequible).
+Reconociendo esa evidencia y reafirmando los objetivos y métricas de la Cartera
+de Energía Renovable establecida en la Ley Núm. 82-2010, corresponde actualizar la
+Declaración de Política Pública para consignar expresamente la promoción de la
+investigación, el análisis de factibilidad y la evaluación técnica, económica, ambiental y
+regulatoria de tecnologías emergentes de bajas emisiones como instrumentos
+complementarios para mejorar la estabilidad operativa del sistema. De esta manera se
+busca facilitar la integración de renovables intermitentes, fortalecer la resiliencia ante
+eventos extremos y contribuir a la reducción de la huella de carbono en Puerto Rico.
+Sin embargo, la implementación ordenada de estos avances requiere habilitar
+capacidades académicas y de investigación en los currículos universitarios de la isla, así
+como la implementación de programas educativos en los que se promueva la orientación
+y conocimiento científico referente a las fuentes de energía alternativas, como lo es la
+energía nuclear. Estos esfuerzos servirán de columna vertebral para una política pública
+modernizada. Para ello, se dispone que la Universidad de Puerto Rico desarrolle
+currículos académicos en niveles subgraduado, graduado y de educación continua, así
+como programas de investigación aplicada y centros especializados en energías
+modernas de bajo impacto ambiental en el que incluyan fuentes de energía emergentes,
+como es el caso de la energía nuclear de baja emisiones tales como SMR y MR.
+En este contexto, es fundamental destacar el papel de la Universidad de Puerto
+Rico, Recinto de Mayagüez, que recientemente creó una concentración menor en energía
+nuclear dentro de la Facultad de Ingeniería Mecánica, que se encuentra en una etapa final
+de aprobación administrativa. Este programa, que recibe fondos federales para
+desarrollar cursos e investigaciones, surgió tras el huracán María, cuando estudiantes
+manifestaron interés en conocer sobre energía nuclear. Desde entonces, y como iniciativa
+de los propios estudiantes de ingeniería, que mostraron interés en abarcar el tema de la
+energía nuclear entendiendo que sería un paso crucial para ser competitivos en el campo
+laboral una vez graduados, actualmente se ofrecen cursos como Nuclear Power Plant
+Fundamentals, Nuclear Science y Radiation Safety. Los cursos se ofrecen a estudiantes de
+ingeniería y física.
+Este programa cuenta con el respaldo de la American Nuclear Society, así como
+con la colaboración de ingenieros egresados del Colegio de Mayagüez, que impartieron
+clases durante dos años, término de prueba que culminó con la creación del currículo
+actual. Este esfuerzo académico, que se encuentra bajo la consideración de la Junta de
+Gobierno de la UPR, representa un paso significativo hacia la formación de talento local
+en tecnologías nucleares y la creación de capacidades para investigación aplicada en
+
+4
+energía moderna. Aprovechar esta base académica y fortalecerla mediante mandato
+legislativo permitirá que Puerto Rico lidere la evaluación rigurosa de tecnologías
+emergentes, en coordinación con organismos internacionales como el OIEA y la agencia
+regulatoria federal, Nuclear Regulatory Commission (NRC por sus siglas en inglés),
+garantizando que cualquier análisis o eventual proyecto cumpla con los más altos
+estándares de seguridad, salvaguardias y protección ambiental.
+La política pública debe reflejar esta visión, incorporando la investigación sobre SMR y
+otras tecnologías limpias como parte de una estrategia integral que combine innovación,
+educación y participación ciudadana informada. Con ello, Puerto Rico no solo reafirma
+su compromiso con la energía renovable, sino que se posiciona a la vanguardia de la
+transición energética sostenible, resiliente y justa, asegurando beneficios ambientales,
+sociales y económicos para las generaciones presentes y futuras.
+DECRETESE POR LA CÁMARA DE REPRESENTANTES DE PUERTO RICO:
+1 Sección 1- Propósito
+2 Esta ley busca actualizar la declaración de política pública, enmendando la Ley 82-
+3 2010, según enmendada, conocida como “Ley de Política Pública de Diversificación
+4 Energética por Medio de la Energía Renovable Sostenible y Alterna en Puerto Rico”, Ley
+5 82-2010, según enmendada, para reconocer explícitamente expresamente la evaluación e
+6 investigación de tecnologías emergentes de bajas emisiones e incorporar fuentes de
+7 energía nuclear, como los Reactores Modulares Pequeños (SMR, por sus siglas en inglés),
+8 como herramientas complementarias para la descarbonización, resiliencia y estabilidad
+9 de costos energético en Puerto Rico.
+10 Sección 2- Se enmienda el “Artículo 1.2.” de la Ley 82-2010, según enmendada,
+11 conocida como “Ley de Política Pública de Diversificación Energética por Medio de la Energía
+12 Renovable Sostenible y Alterna en Puerto Rico”, para que lea como sigue:
+13 “Artículo 1.2. — Declaración de Política Pública
+
+5
+1 Se declara como política pública del Gobierno de Puerto Rico lograr diversificar las
+2 fuentes de electricidad y la infraestructura de tecnología energética mediante la reducción
+3 de nuestra dependencia de fuentes de energía derivados de combustibles fósiles, tales
+4 como el petróleo y el carbón; reducir y estabilizar nuestros costos energéticos; controlar
+5 la volatilidad del precio de electricidad en Puerto Rico; reducir la fuga de capital causada
+6 por la importación de combustibles derivados de fuentes fósiles; preservar y mejorar
+7 nuestro medioambiente, recursos naturales y calidad de vida; promover la conservación
+8 de energía y el bienestar social, mediante varios mecanismos, incluyendo el
+9 establecimiento y cumplimiento de metas dentro de un calendario mandatorio y
+10 mediante incentivos económicos y contributivos, para estimular la actividad de
+11 generación de energía eléctrica mediante fuentes de energía renovable sostenible y
+12 fuentes de energía renovable alternas, dentro de lo que se contemplará todo tipo de
+13 tecnología emergente, incluyendo Reactores Modulares Pequeños y otros para estimular
+14 la generación de electricidad mediante fuentes de energía renovable sostenible y alterna, y
+15 promover la evaluación y, cuando proceda, la integración de fuentes de energía limpia, incluida la
+16 energía nuclear generada mediante Reactores Modulares Pequeños (SMR, por sus siglas en
+17 inglés), conforme a los requisitos aplicables. A estos fines, el Gobierno de Puerto Rico adopta
+18 una Cartera de Energía Renovable o Limpia en forma de un calendario de cumplimiento,
+19 el cual será aplicable a todo proveedor de energía al detal en Puerto Rico.”
+20 Sección 3- Se enmienda el Artículo 1.4, de la Ley 82-2010, según enmendada,
+21 conocida como “Ley de Política Pública de Diversificación Energética por Medio de la Energía
+22 Renovable Sostenible y Alterna en Puerto Rico”, para que lea como sigue:
+
+6
+1 “Artículo 1.4. — Definiciones.
+2 Para los fines de esta Ley, los siguientes términos o frases tendrán el significado que
+3 a continuación se expresan, excepto donde claramente indique lo contrario, y los
+4 términos utilizados en singular incluirán el plural y viceversa:
+5 1) “Acuerdos de compra de energía renovable o limpia”. — significa los acuerdos
+6 para la compra de energía eléctrica producida por una fuente de energía renovable
+7 sostenible, renovable alterna o limpia. Estos acuerdos pueden incluir, aunque no
+8 necesariamente, la compra de CERs, según definido, que son producto de la
+9 energía generada por el productor de energía renovable sostenible, energía
+10 renovable alterna o limpia, bien sea por una cantidad acordada o mediante una
+11 tarifa pre-establecida e indexada a un término pre-establecido a largo plazo.
+12 2) …
+13 3) “Atributos Ambientales y Sociales”. — para fines de esta Ley, significa todas las
+14 cualidades, propiedades de los CERs que son inseparables y que comprenden
+15 beneficios a la naturaleza, al ambiente y la sociedad que son producto de la
+16 generación de energía renovable sostenible, renovable alterna o limpia, pero
+17 excluyendo los atributos energéticos, según definido; para fines de esta Ley,
+18 atributos ambientales y sociales incluye, sin limitación, la reducción de
+19 contaminantes ambientales, tales como el dióxido de carbono y otras emisiones
+20 gaseosas que producen el efecto invernadero.
+21 4) “Atributos Energéticos”. — para fines de esta Ley, se refiere a los beneficios de la
+22 producción de energía eléctrica (medida en unidades o fracciones de un megavatio
+
+7
+1 por hora (MWh)) resultando de una fuente de energía renovable sostenible,
+2 energía renovable alterna o energía limpia, e incluye el uso o consumo de
+3 electricidad, y la estabilidad de la red, y la capacidad para producción y aportación
+4 al sistema de energía eléctrica de Puerto Rico.
+5 5) …
+6 6)…
+7 7) “Cartera de Energía Renovable o Limpia”. — significa el porciento mandatorio
+8 de energía renovable sostenible, energía renovable alterna o energía limpia
+9 requerido de cada proveedor de energía al detal, según establecido en el Capítulo
+10 2 de esta Ley.
+11 8) “Certificado de Energía Renovable” o “CER”. — es un bien mueble que
+12 constituye un activo o valor económico mercadeable y negociable, que puede ser
+13 comprado, vendido, cedido y transferido entre personas para cualquier fin lícito,
+14 y que de forma íntegra e inseparable representa el equivalente de un (1)
+15 megavatio-hora (MWh) de electricidad generada por una fuente de energía
+16 renovable sostenible, energía renovable alterna o energía limpia en Puerto Rico
+17 (emitido e inscrito conforme a esta Ley) y, a su vez, comprende todos los atributos
+18 ambientales y sociales, según definidos en esta Ley.
+19 9) …
+20 10) …
+21 11) …
+22 12) …
+
+8
+1 13) “Energía limpia” o “limpia”. — significa la energía que se genera sin emitir
+2 gases de efecto invernadero, ni contaminantes a la atmósfera durante su proceso de
+3 producción. Significa la electricidad generada mediante un proceso que no produce
+4 emisiones directas de gases de efecto invernadero durante la generación. Comprende la
+5 electricidad de origen nuclear que cumpla con este criterio.
+6 14) “Energía nuclear”. — significa la forma de energía limpia, liberada del núcleo
+7 de los átomos significa la energía liberada del núcleo de los átomos mediante reacciones
+8 nucleares controladas de fisión o fusión, utilizadas para producir energía térmica
+9 aprovechable en la generación de electricidad, calor industrial, desalinización u
+10 otras aplicaciones energéticas, conforme al marco regulatorio federal aplicable.
+11 15) “Energía renovable alterna”.—significa la energía derivada de las
+12 siguientes fuentes:
+13 a. combustión de gas derivado de un sistema de relleno sanitario;
+14 b. digestión anaeróbica;
+15 c. pilas de combustible (“fuel cells”, en inglés)
+16 d. combustión de hidrógeno no derivado de combustibles fósiles (conocido como
+17 hidrógeno verde) [Nota: La Ley 92-2025 añadió un nuevo sub-inciso d.)
+18 e. energía creada desde el núcleo del átomo por fusión o fisión.
+19 16) “Energía renovable distribuida”. — significa energía renovable sostenible,
+20 energía renovable alterna o energía limpia que le suministre energía eléctrica a una
+21 compañía de servicio eléctrico o que genere para su propio consumo o venta a un
+22 tercero. Los sistemas comunitarios se consideran energía renovable distribuida a
+
+9
+1 nivel residencial y su capacidad máxima será determinada por el Negociado de
+2 Energía de Puerto Rico, con el insumo de la Autoridad de Energía Eléctrica o del
+3 Contratante de la red de transmisión y distribución, según aplique.
+4 17) “Energía renovable sostenible o limpia Energía renovable sostenible”. — significa
+5 la energía derivada de las siguientes fuentes:
+6 a. energía solar;
+7 b. energía eólica;
+8 c. energía geotérmica;
+9 d. combustión de biomasa renovable;
+10 e. combustión de gas derivado de biomasa renovable;
+11 f. combustión de biocombustibles derivados exclusivamente de biomasa
+12 renovable;
+13 g. energía hidroeléctrica;
+14 h. energía hidrocinética y marina renovable (“marine and hydrokinetic renewable
+15 energy”), según definido en la Sección 632 de la Ley de Seguridad e
+16 Independencia Energética de 2007 de los Estados Unidos de América (The
+17 Energy Independence and Security Act of 2007, Pub. L. 110-140, 42 U.S.C. §
+18 17211);
+19 i. energía océano termal;
+20 j. energía nuclear
+
+10
+1 18) “Energía verde”.—el término “energía verde” incluye conjuntamente los
+2 términos “energía renovable sostenible”, “energía renovable alterna”, y “energía
+3 renovable distribuida” y “energía limpia”.
+4 19) …
+5 20) …
+6 21) “Fuente de energía limpia”. — significa cualquiera de las fuentes de electricidad
+7 que produzcan energía eléctrica mediante el uso de energía renovable alterna, energía
+8 renovable sostenible o energía limpia según este término se define en esta Ley. Significa
+9 una instalación o unidad de generación que produce electricidad que cumple con la definición de
+10 energía limpia del inciso 13 de este Artículo.
+11 22) ...
+12 23) …
+13 24) …
+14 25) “Operador”. — significa cualquier persona que controla o administra una
+15 fuente de energía renovable sostenible, una fuente de energía renovable alterna,
+16 una fuente de energía limpia o un proveedor de energía al detal.
+17 26) …
+18 27) “Persona”. — significa cualquier individuo, sociedad, empresa, asociación,
+19 corporación, corporación pública o entidad bajo la jurisdicción de la Comisión o la
+20 Administración. El término ‘persona’ específicamente incluye, pero no se limita a,
+21 cualquier productor de energía renovable sostenible, productor de energía
+
+11
+1 renovable alterna, proveedor productor de energía limpia, proveedor de energía al
+2 detal, productor de energía renovable distribuida y la Autoridad.
+3 28) …
+4 29) …
+5 30) …
+6 31) …
+7 32) “Productor de energía limpia” — significa un operador de una fuente de
+8 energía que genera y venda electricidad y que tenga una capacidad mayor de un (1)
+9 megavatio (MW) de electricidad, incluyendo sin limitarse a, energía nuclear o cualquier
+10 fuente de energética que no emita dióxido de carbono al producirse.
+11 33) …
+12 34) …
+13 35)…
+14 36) “Reactores Modulares Pequeños o “Small Modular Reactors” (SMR)”. —
+15 significa reactores nucleares avanzados con una capacidad de generación de
+16 energía limitada por unidad, menor a la capacidad de generación de los reactores
+17 nucleares de potencia tradicionales, con la capacidad de producir grandes cantidades de
+18 electricidad con bajas emisiones de carbono.”
+19 Sección 4- Se enmiendan el título y los incisos (a) y (b) del Artículo 2.3 de la Ley 82-
+20 2010, según enmendada, conocida como “Ley de Política Pública de Diversificación Energética
+21 por Medio de la Energía Renovable Sostenible y Alterna en Puerto Rico”, y se añade un inciso
+22 (g) que leerá como sigue:
+
+12
+1 “Artículo 2.3. Cartera de Energía Renovable o Limpia.
+2 (a)… Para cada año natural entre 2015 y 2050, cada proveedor de energía al detal deberá
+3 someter al Negociado evidencia de cumplimiento con la Cartera de Energía Renovable o Limpia
+4 aplicable bajo el inciso (b) de este Artículo.
+5 (b)… Para el año 2050, cada proveedor de energía al detal deberá cumplir con una Cartera
+6 de Energía Renovable o Limpia del cien por ciento (100 %). Para acreditar el cumplimiento podrán
+7 utilizarse la energía renovable sostenible, la energía renovable alterna y la energía limpia, conforme
+8 a los Artículos 1.4 y 2.10 de esta Ley.
+9 (c)…
+10 (d)…
+11 (e)…
+12 (f)…
+13 (g) En cualquier momento en que esta o cualquier otra ley, orden administrativa o
+14 reglamento se refiera a la “Cartera de Energía Renovable” o a “Energía Renovable”, se
+15 entenderá que se hace referencia a cualquier fuente de energía limpia, alterna, sostenible
+16 o renovable según definidas en el Artículo 1.4 de esta ley. Para fines de esta Ley, toda
+17 referencia a la “Cartera de Energía Renovable” se entenderá hecha a la “Cartera de Energía
+18 Renovable o Limpia” establecida en este Artículo.”
+19 Sección 5.- Se añade un nuevo subinciso (iv) al inciso (a) del Artículo 2.10 de la Ley 82-
+20 2010, según enmendada, conocida como “Ley de Política Pública de Diversificación Energética por
+21 Medio de la Energía Renovable Sostenible y Alterna en Puerto Rico”, que leerá como sigue:
+22 “Artículo 2.10. — Cumplimiento con la Cartera de Energía Renovable.
+
+13
+1 (a) …
+2 (i) …
+3 (ii) …
+4 (iii) …
+5 (iv) Un informe que acredite los megavatios-hora (MWh) de electricidad limpia
+6 generada en Puerto Rico durante el año natural para el cual se reclama el cumplimiento, y que el
+7 proveedor haya generado para servir a sus clientes al detal o adquirido para ese fin junto con sus
+8 atributos ambientales y sociales. El informe estará sujeto a la verificación y aprobación del
+9 Negociado de Energía de Puerto Rico. El Negociado establecerá por reglamento los requisitos de
+10 medición, documentación, verificación y contabilización. Cada megavatio-hora podrá acreditarse
+11 una sola vez. La generación nuclear se acreditará mediante este informe y quedará excluida de la
+12 emisión de Certificados de Energía Renovable.
+13 Sección 6.- Se enmienda el inciso (7) del Artículo 1.6 de la Ley 17-2019, según enmendada,
+14 conocida como “Ley de Política Pública Energética de Puerto Rico”, para que lea como sigue:
+15 “Artículo 1.6. — Objetivos iniciales.
+16 La política pública energética tiene como misión alcanzar, entre otros, los siguientes
+17 objetivos iniciales:
+18 1) …
+19 …
+20 7) Mientras la tecnología permita sin comprometer la confiabilidad, estabilidad,
+21 continuidad del sistema eléctrico, reducir el uso de combustibles fósiles para la
+22 generación de energía, mediante la integración de energía renovable de forma ordenada
+
+14
+1 y progresiva, garantizando la estabilidad del Sistema Eléctrico a un costo razonable
+2 mientras se maximizan los recursos de energía renovable a corto, mediano y largo plazo.
+3 Para ello, se establece una Cartera de Energía Renovable con el fin de alcanzar un cien
+4 por ciento (100%) de la producción para suplir la demanda en o antes del 2050. Para ello,
+5 se establece una Cartera de Energía Renovable o Limpia con el fin de alcanzar, en o antes del año
+6 2050, que el cien por ciento (100 %) de la electricidad para suplir la demanda provenga de fuentes
+7 de energía renovable sostenible, energía renovable alterna o energía limpia, conforme a la Ley 82-
+8 2010, según enmendada.”
+9 Sección 5 7- Esfuerzos Educativos
+10 Se ordena a la Universidad de Puerto Rico a desarrollar currículos académicos y
+11 programas de investigación enfocados en alternativas energéticas modernas y de menor
+12 impacto ambiental, incluyendo energía nuclear, así como los Reactores Modulares
+13 Pequeños (SMR, por sus siglas en inglés), entre otros, y promover la investigación sobre
+14 su posible implementación en Puerto Rico. La UPR deberá diseñar y ejecutar programas
+15 educativos comunitarios sobre fuentes de energía nuclear.
+16 Sección 6 8- Supremacía
+17 Con esta ley, quedará derogada cualquier ley, reglamento u orden administrativa
+18 vigente en Puerto Rico que restrinja, limite o prohíba la producción de energía mediante
+19 reactores nucleares.
+20 Asimismo, todo lo relacionado con investigaciones, licenciamiento, reglamentación
+21 o cualquier requisito establecido por ley en materia de energía nuclear estará sujeto
+22 exclusivamente a las leyes, normas y reglamentos federales aplicables, incluyendo
+
+15
+1 aquellos promulgados por la Comisión Reguladora Nuclear de los Estados Unidos
+2 (Nuclear Regulatory Commission, NRC) y cualquier otra autoridad federal competente.
+3 Ninguna disposición estatal o reglamentación local podrá imponer requisitos adicionales
+4 ni establecer limitaciones más allá de las exigidas por la jurisdicción federal, en cuanto al
+5 funcionamiento y operabilidad de los reactores nucleares.
+6 No obstante, se mantendrán los acuerdos y todas aquellas funciones que hayan sido
+7 o sean delegadas por las agencias federales a cualquier dependencia del Gobierno de
+8 Puerto Rico, incluyendo, pero sin limitarse al, Departamento de Recursos Naturales, la
+9 Junta de Planificación, el Departamento de Desarrollo Económico o cualquier otra
+10 dependencia del gobierno con injerencia.
+11 Del mismo modo la Junta de Planificación de Puerto Rico, la Oficina de Gerencia de
+12 Permisos y el Departamento de Desarrollo Económico, deberán establecer un marco
+13 regulatorio adecuado, en conformidas con la Ley 17-2019 y la Ley 82-2010, para la obtención
+14 de permisos de uso, construcción, o cualquiera otro que se disponga según las funciones
+15 delegadas a estas agencias, cumpliendo con los requisitos de la NRC. Para todos los
+16 efectos de permisos, los Reactores Nucleares Pequeños o “SMR”, por sus siglas en inglés,
+17 serán considerados e incluidos a la definición de “Proyectos Estratégicos” siendo parte
+18 de la Política Pública Energética y reconociendo que representan una fuente de energía
+19 limpia, estable y resiliente para la isla.
+20 Sección 7 9- Cláusula de Separabilidad
+
+16
+1 Si cualquier disposición de esta ley fuera declarada nula o inconstitucional, tal
+2 determinación no afectará el resto de las disposiciones, las cuales permanecerán
+3 en pleno vigor y efecto.
+4 Sección 8 10- Vigencia
+5 Esta Ley entrará en vigor inmediatamente después de su aprobación.

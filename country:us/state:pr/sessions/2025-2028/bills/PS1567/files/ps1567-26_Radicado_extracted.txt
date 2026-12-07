@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1567
+16 de octubre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para enmendar el Artículo 130 de la Ley 55-2020, según enmendada, conocida como
+“Código Civil de Puerto Rico”, a los fines de aclarar los efectos de la tutela voluntaria
+diferida cuando el otorgante haya conferido, además, un mandato con poder
+duradero a una persona distinta del tutor designado; establecer la facultad del
+tribunal para armonizar, limitar, mantener o dar por terminado dicho mandato, total
+o parcialmente; autorizar funciones concurrentes, separadas o coordinadas entre el
+tutor y el mandatario; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El envejecimiento de la población exige que el ordenamiento jurídico provea
+mecanismos previsibles y eficaces para que las personas puedan planificar
+anticipadamente la administración de sus bienes, la protección de sus intereses
+personales y la toma de decisiones en caso de una futura incapacidad. Para muchas
+personas adultas mayores, esa planificación se realiza mediante instrumentos distintos,
+otorgados en momentos diferentes y con finalidades complementarias, como la tutela
+voluntaria diferida y el mandato con poder duradero. Ambos mecanismos responden a
+una misma política pública de respetar, en la mayor medida posible, la voluntad de la
+persona mientras conserva plena capacidad de obrar.
+El Artículo 130 del Código Civil permite que una persona con plena capacidad de
+obrar designe, mediante escritura pública, a quien habrá de fungir como su tutor en caso
+
+2
+de quedar incapaz en el futuro. Por su parte, el mandato con poder duradero permite que
+una persona delegue facultades a un mandatario para que continúen surtiendo efecto aun
+después de sobrevenida su incapacidad, esté o no declarada judicialmente. La
+coexistencia de ambas figuras puede ser útil y legítima, pero también puede producir
+conflictos prácticos y normativos cuando el tutor voluntario diferido y el mandatario con
+poder duradero son personas distintas, o cuando los instrumentos no delimitan con
+suficiente precisión el alcance de sus respectivas facultades.
+Esta situación cobra particular importancia en el caso de las personas adultas
+mayores. En la práctica, una persona puede haber otorgado un poder duradero para
+atender asuntos bancarios, patrimoniales, administrativos o de cuidado cotidiano, y
+posteriormente haber designado a otra persona como tutor voluntario diferido. También
+puede ocurrir que la designación de tutor sea anterior y el mandato duradero posterior.
+Si el Código no provee una regla clara de coordinación, pueden surgir controversias sobre
+quién tiene autoridad para administrar bienes, acceder a información financiera, tomar
+decisiones administrativas, pagar gastos, comparecer ante agencias, proteger activos o
+rendir cuentas. Esa incertidumbre puede afectar directamente la estabilidad económica,
+el cuidado, la seguridad y el bienestar de la persona incapaz.
+La ausencia de una regla expresa también puede colocar a terceros, instituciones
+financieras, proveedores de servicios, agencias públicas y familiares en una posición
+difícil. Sin una delimitación judicial clara, el tutor y el mandatario podrían emitir
+instrucciones incompatibles, duplicar gestiones, obstaculizar mutuamente o invocar
+autoridad concurrente sobre los mismos bienes o asuntos. Ese tipo de conflicto puede
+paralizar decisiones urgentes relacionadas con la vivienda, el pago de servicios, el manejo
+de cuentas, la conservación de bienes y la atención cotidiana de la persona adulta mayor.
+Por ello, esta Ley aclara que, cuando exista una tutela voluntaria diferida y,
+además, un mandato con poder duradero otorgado a una persona distinta, corresponderá
+al tribunal armonizar ambas instituciones conforme a la voluntad válidamente expresada
+por el otorgante, la naturaleza de las facultades delegadas y el interés óptimo de la
+persona incapaz. La enmienda no presume que una figura desplaza automáticamente a
+
+3
+la otra. Tampoco invalida de forma mecánica el mandato con poder duradero por el solo
+hecho de nombrarse un tutor. Su propósito es permitir que el tribunal determine, según
+las circunstancias del caso, si procede mantener vigente el mandato, limitarlo,
+delimitarlo, terminarlo total o parcialmente, ordenar rendición de cuentas, requerir la
+entrega de bienes o documentos, o establecer funciones concurrentes, separadas o
+coordinadas entre el tutor y el mandatario.
+La medida también reconoce que la voluntad anticipada de la persona debe ser el
+punto de partida del análisis judicial. Las personas adultas mayores, mientras conservan
+plena capacidad de obrar, deben poder organizar sus asuntos de manera flexible y
+designar a personas de confianza para funciones distintas. Esa autonomía, sin embargo,
+requiere reglas que eviten fricciones institucionales cuando sobreviene la incapacidad. La
+intervención judicial debe servir para proteger la voluntad previamente expresada,
+siempre que sea compatible con el interés óptimo de la persona incapaz y con la adecuada
+administración de sus bienes y derechos.
+Con esta enmienda, la Asamblea Legislativa fortalece los instrumentos de
+planificación personal y patrimonial disponibles para las personas, reduce conflictos
+normativos entre figuras jurídicas afines, provee mayor certeza a los tribunales y terceros,
+y promueve una administración más ordenada, transparente y protectora de los intereses
+de la persona incapaz. La finalidad central es evitar que dos mecanismos creados para
+proteger la voluntad y el bienestar de una persona terminen operando en tensión,
+duplicidad o conflicto, en perjuicio de quien precisamente requieren proteger.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 130 de la Ley 55-2020, según enmendada,
+2 conocida como “Código Civil de Puerto Rico”, para que lea como sigue:
+3 “Artículo 130. — Tutela voluntaria diferida.
+4 Cualquier persona con plena capacidad de obrar puede nombrar a otra como su
+5 tutor en escritura pública para el caso de que en el futuro quede incapaz.
+
+4
+1 Dentro de los diez (10) días siguientes al otorgamiento, el notario enviará copia de
+2 la escritura al Registro de Tutelas, para que la designación de tutor conste en un libro
+3 especial para ese tipo de nombramiento. El tribunal nombrará al tutor así designado,
+4 a menos que no convenga al interés óptimo del otorgante, por inhabilidad para ejercer
+5 el cargo o por haber cambiado significativamente las circunstancias que justificaron el
+6 nombramiento voluntario diferido.
+7 Cuando el otorgante haya conferido un mandato con poder duradero a una persona distinta
+8 de la designada como tutor, el tribunal, al hacer el nombramiento deberá armonizar las
+9 facultades conferidas por ambos instrumentos conforme a la voluntad válidamente expresada
+10 por el otorgante, la naturaleza de las facultades delegadas y el interés óptimo de la persona
+11 incapaz. A esos fines, previa oportunidad de ser oído el mandatario, el tribunal podrá:
+12 (a) mantener vigente el mandato con poder duradero;
+13 (b) limitar la eficacia del mandato con poder duradero;
+14 (c) dar por terminado el mandato con poder duradero, total o parcialmente;
+15 (d) ordenar al mandatario la rendición de cuentas de su gestión;
+16 (e) ordenar la entrega al tutor de bienes, documentos, expedientes, información
+17 financiera o cualquier otro material relacionado con la gestión del mandatario;
+18 (f) disponer que el tutor y el mandatario ejerzan funciones concurrentes, separadas o
+19 coordinadas; o
+20 (g) imponer cualquier otra medida necesaria para proteger los bienes, derechos,
+21 intereses personales y estabilidad de la persona incapaz.
+
+5
+1 La sentencia u orden que disponga sobre la coexistencia del tutor y del mandatario deberá
+2 delimitar con precisión el ámbito de autoridad de cada uno, las obligaciones de coordinación,
+3 los mecanismos de rendición de cuentas y cualquier otra medida necesaria para proteger los
+4 bienes, derechos, intereses personales y estabilidad de la persona incapaz.
+5 La designación de tutor voluntario diferido no alterará, por sí sola, las instrucciones,
+6 directrices o designaciones relativas a tratamiento médico, decisiones de salud o aceptación o
+7 rechazo de procedimientos o mecanismos de prolongación de vida otorgadas conforme a este
+8 Código. En caso de incompatibilidad entre el tutor y el mandatario, o entre sus respectivas
+9 gestiones, el tribunal resolverá conforme al interés óptimo de la persona incapaz y a la voluntad
+10 válidamente expresada por esta, en cuanto pueda determinarse y no sea contraria a dicho
+11 interés.”
+12 Sección 2. — Separabilidad.
+13 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, artículo, inciso,
+14 subinciso, sección o parte de esta Ley fuere declarada nula, inválida o inconstitucional
+15 por un tribunal con jurisdicción competente, dicha determinación no afectará,
+16 menoscabará ni invalidará las restantes disposiciones de esta Ley.
+17 El efecto de tal determinación quedará limitado exclusivamente a la cláusula,
+18 párrafo, subpárrafo, oración, palabra, artículo, inciso, subinciso, sección o parte
+19 específica que hubiese sido declarada nula, inválida o inconstitucional. Las demás
+20 disposiciones continuarán en pleno vigor y efecto, siempre que puedan ejecutarse de
+21 manera independiente y conforme a la intención legislativa.
+22 Sección 3. — Vigencia.
+
+6
+1 Esta Ley entrará en vigor inmediatamente después de su aprobación.

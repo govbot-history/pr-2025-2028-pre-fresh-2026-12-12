@@ -1,0 +1,429 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A-129
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1404
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores Colón
+La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto, el señor
+Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos, Sánchez Álvarez, Santos
+Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor Toledo López
+Referido a la Comisión de Vivienda y Bienestar Social
+LEY
+Para crear la “Ley para la Gestión de Fondos de Recuperación Destinados a la Compra
+de Viviendas y la Repoblación de Municipios”, a los fines de garantizar la
+adquisición de vivienda libre de discriminación para las personas participantes de
+programas de recuperación o mitigación tras desastres subsidiados con fondos
+federales, incluyendo los financiados mediante la Subvención en Bloque para
+Desarrollo Comunitario por Desastre (CDBG-DR) y la Subvención en Bloque para
+Desarrollo Comunitario para Mitigación (CDBG-MIT); estabilizar la población de
+los municipios durante los procesos de recuperación y reconstrucción tras
+desastres; establecer las prácticas discriminatorias que se pretenden erradicar en el
+acceso a una vivienda; disponer los mecanismos procesales para la tramitación de
+querellas y las sanciones administrativas aplicables; establecer responsabilidades
+del Departamento de la Vivienda; facultar a dicho Departamento para adoptar la
+reglamentación necesaria; disponer que la implantación se realice con recursos
+existentes y sin asignaciones adicionales del Fondo General; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+
+2
+El acceso a una vivienda segura y asequible constituye un derecho fundamental
+que, lamentablemente, sigue siendo inalcanzable para miles de familias
+puertorriqueñas. Según el Índice de Vivienda Asequible preparado por Estudios
+Técnicos, Inc., solo el cincuenta y cuatro por ciento (54%) de las familias en Puerto Rico
+cuenta con los ingresos necesarios para cualificar para un préstamo hipotecario, cifra
+que ha disminuido significativamente desde el sesenta y dos por ciento (62%) registrado
+en 2010. Esta realidad se ha agravado por los huracanes Irma y María, la pandemia del
+COVID-19 y los terremotos, eventos que profundizaron las desigualdades sociales y
+económicas en Puerto Rico.
+Tras el impacto de los huracanes Irma y María en 2017, la entonces Comisionada
+Residente Jenniffer A. González Colón, logró en el Congreso la mayor cantidad de
+fondos federales en la historia, para la recuperación de Puerto Rico. Producto de ese
+esfuerzo la Isla recibió una asignación histórica de fondos federales, entre ellos el
+programa Community Development Block Grant-Disaster Recovery (CDBG-DR),
+destinados a la reparación, reconstrucción y reubicación de viviendas en zonas seguras.1
+Estos fondos han atendido múltiples aspectos de la reconstrucción, incluyendo
+programas que subsidian la relocalización de familias que viven en áreas de riesgo o la
+adquisición de una primera vivienda. Como parte de los programas financiados con
+CDBG-DR, el Departamento de la Vivienda provee vales de reubicación mediante el
+Programa de Reparación, Reconstrucción y Reubicación (R3).
+Según datos del Programa R3, se han asignado dos mil ciento setenta y cinco
+millones de dólares ($2,175,000,000) para atender las necesidades de vivienda de las
+familias afectadas por los huracanes. No obstante, el sesenta y seis por ciento (66%) de
+las familias beneficiarias no ha logrado adquirir una vivienda debido, entre otros
+factores, al rechazo expreso de vendedores a aceptar vales federales como método de
+pago.2 Esta práctica perpetúa ciclos de desigualdad y obliga a familias a permanecer en
+1 CDBG-DR. (13 de noviembre de 2023). CDBG. https://recuperacion.pr.gov/en/cdbg-dr/
+2 Metro Puerto Rico. (8 de diciembre de 2023). Difícil lograr la reubicación con vales de Vivienda.
+https://www.metro.pr/noticias/2023/12/08/dificil-lograr-la-reubicacion-con-vales-de-vivienda/
+
+3
+viviendas inseguras o alojamientos temporeros años después de los desastres. El
+rechazo se vincula, en parte, con percepciones negativas sobre los procesos
+administrativos de estos programas y con falta de información sobre la garantía
+financiera que ofrecen.
+La discriminación basada en la procedencia de los fondos constituye una barrera
+injustificada para las familias que procuran acceder a viviendas seguras. Aunque los
+vales federales ofrecen una fuente de pago respaldada para la adquisición de
+propiedades, su rechazo menoscaba los objetivos de los programas CDBG-DR y CDBG-
+MIT y pone en riesgo el uso efectivo de los recursos asignados. Es importante destacar
+que estos fondos federales tienen un periodo definido para su utilización.
+La situación se agrava por la pérdida poblacional en municipios con alto riesgo de
+inundaciones y deslizamientos, donde una parte sustancial de las viviendas se ubica en
+zonas inundables. Según el Instituto de Estadísticas de Puerto Rico, municipios como
+Guánica, Loíza, Guayanilla, Ponce y Maricao experimentaron pérdidas poblacionales
+superiores al quince por ciento (15%) entre 2020 y 2023.3 Este fenómeno reduce la base
+de ingresos municipales y acelera el deterioro de servicios esenciales. Sin mecanismos
+para retener población mediante opciones accesibles de vivienda, estos municipios
+enfrentan un futuro marcado por el estancamiento económico.
+La experiencia de otras jurisdicciones ofrece lecciones valiosas sobre cómo atender
+este tipo de discriminación. Tras el huracán Katrina, en Nueva Orleans se adoptaron
+protecciones contra el discrimen por fuente de ingresos y aumentó la reocupación de
+viviendas en zonas afectadas durante los años siguientes.4 De igual forma,
+3 News Is My Business, 31 de marzo de 2023. https://newsismybusiness.com/puerto-ricos-population-has-shrunk-
+by-2-southwest-most-affected/
+4 “After Katrina: Rebuilding Opportunity and Equity into the New New Orleans”. The Urban Institute.
+https://www.urban.org/sites/default/files/publication/51026/900914-Rebuilding-Affordable-Housing-in-New-
+Orleans.PDF
+
+4
+jurisdicciones como California y Washington, D.C., han proscrito expresamente
+prácticas discriminatorias vinculadas al uso de vales u otras ayudas para vivienda.5
+Aunque la Ley federal de Vivienda Justa prohíbe el discrimen por determinados
+motivos, la procedencia de los fondos no constituye, por sí sola, una categoría protegida
+bajo dicha legislación. Ese vacío permite que se rechacen recursos federales de
+recuperación que satisfacen los requisitos de solvencia aplicables. Para enfrentar esta
+problemática, resulta necesario tipificar como práctica discriminatoria el rechazo de
+fondos federales en transacciones inmobiliarias y establecer reglas claras para atender
+esas actuaciones.
+El Departamento de la Vivienda respaldó el propósito de proteger a los
+participantes de los programas R3, SFM y ReSURge. A su vez, explicó que las querellas
+de discrimen recibidas por la agencia deben referirse inicialmente a la Oficina de
+Vivienda Justa y Oportunidad Equitativa del Departamento de Vivienda y Desarrollo
+Urbano de los Estados Unidos (HUD FHEO), conforme a la Política de Equidad de
+Vivienda e Igualdad de Oportunidades. Esta Ley preserva ese referido inicial y
+establece un mecanismo supletorio para evitar que una querella quede sin atender.
+La Puerto Rico Association of Realtors también apoyó la política pública contra el
+discrimen y señaló la necesidad de distinguir entre una práctica prohibida y las
+demoras, controversias judiciales, diferencias de tasación, dificultades de
+financiamiento u otras circunstancias legítimas que pueden afectar una compraventa.
+La presente Ley incorpora excepciones y limitaciones dirigidas a proteger esa
+distinción, reconoce circunstancias atenuantes, fortalece los deberes de información del
+Departamento y promueve orientación para compradores, propietarios, corredores,
+instituciones financieras y demás participantes del proceso.
+La implantación de esta política pública se realizará mediante los programas,
+procedimientos, recursos y estructuras administrativas existentes. La reglamentación se
+5 Equal Rights Center. (17 de mayo de 2023). Housing discrimination against people with vouchers in DC is illegal!
+A guide to new protections under the Eviction Record Sealing and Fairness in Renting Amendment Act.
+https://equalrightscenter.org/voucher-discrimination-new-protections/
+
+5
+adoptará en consulta con las entidades públicas y privadas concernidas, sin crear
+puestos ni requerir asignaciones adicionales del Fondo General. De este modo, se
+atienden las recomendaciones programáticas y administrativas formuladas durante el
+trámite legislativo y se preserva una ejecución responsable.
+La aprobación de esta Ley fortalecerá el uso efectivo de los fondos federales
+destinados a la recuperación, promoverá un mercado inmobiliario más inclusivo,
+facilitará la reubicación de familias fuera de zonas de riesgo y contribuirá a la
+estabilización poblacional de los municipios. Por todo lo anterior, esta Asamblea
+Legislativa reafirma su compromiso con un Puerto Rico resiliente, en el cual el acceso a
+una vivienda digna no sea menoscabado por la procedencia de los fondos utilizados
+para adquirirla.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá y podrá ser citada como la “Ley para la Gestión de Fondos de
+3 Recuperación Destinados a la Compra de Viviendas y la Repoblación de Municipios”.
+4 Artículo 2.- Propósito.
+5 El propósito de esta Ley es establecer salvaguardas para evitar el discrimen contra
+6 las personas que utilicen fondos provenientes de programas de asistencia
+7 gubernamental para adquirir una vivienda segura luego de ocurrido un desastre. La
+8 discriminación por la procedencia de los fondos atenta contra la recuperación de Puerto
+9 Rico, así como contra los derechos y la dignidad de las personas sobrevivientes de
+10 desastres.
+11 Artículo 3.- Definiciones.
+
+6
+1 Los siguientes términos tendrán los significados que a continuación se expresan,
+2 excepto cuando del contexto en que se utilicen surja claramente otra cosa:
+3 a) “Comprador participante” - se refiere a cualquier persona que haya resultado
+4 elegible para participar de un programa federal de recuperación o mitigación
+5 posterior a un desastre y que utilice tales beneficios, en todo o en parte, para
+6 adquirir, reparar o reconstruir su vivienda principal.
+7 b) “Conducta discriminatoria” - se refiere a actos, acciones, prácticas y expresiones,
+8 incluyendo conducta escrita, verbal, simbólica, física o de otro tipo, contrarios a
+9 esta Ley.
+10 c) “Corredor de bienes raíces” - significa cualquier persona, empresa, servicio de
+11 listados o clasificados, corredor, organización de bienes raíces u otro servicio de
+12 corretaje, organización, instalación o persona relacionada con la venta, subasta,
+13 alquiler, subarrendamiento o cualquier otro intercambio, oferta o intento de
+14 negociación sobre propiedad inmueble, incluyendo lotes y parcelas vacantes
+15 tendrá el significado establecido en la Ley Núm. 10 de 26 de abril de 1994, según
+16 enmendada, o en la ley que la sustituya. Los términos “vendedor de bienes raíces” y
+17 “empresa de bienes raíces”, cuando se utilicen para identificar a profesionales o empresas
+18 de corretaje, tendrán los significados dispuestos en dicha ley.
+19 d) “Departamento” - significa el Departamento de la Vivienda de Puerto Rico.
+20 e) “Fondos de recuperación” - se refiere a fondos en forma de vale o aportación
+21 similar dirigidos a la compra de una vivienda principal y provenientes de un
+
+7
+1 programa de asistencia gubernamental subsidiado con fondos federales de
+2 recuperación o mitigación posterior a un desastre, incluyendo, sin limitarse a:
+3 1) el Programa de Reparación, Reconstrucción y Reubicación (R3), financiado con
+4 fondos de la Subvención en Bloque para Desarrollo Comunitario por Desastre
+5 (CDBG-DR, por sus siglas en inglés);
+6 2) el Programa de Mitigación para Viviendas Unifamiliares (SFM, por sus siglas
+7 en inglés), financiado con fondos de la Subvención en Bloque para Desarrollo
+8 Comunitario para Mitigación (CDBG-MIT, por sus siglas en inglés);
+9 3) el Programa ReSURge, que provee asistencia a personas afectadas por los
+10 terremotos ocurridos en los años 2019 y 2020; y
+11 4) cualquier otro programa federal similar que se establezca en el futuro para la
+12 recuperación y reubicación de familias afectadas por desastres.
+13 f) “Persona” - se refiere a una o más personas naturales, patrimonios, sociedades,
+14 asociaciones, organizaciones, organismos o agencias gubernamentales,
+15 incluyendo dependencias municipales y estatales, corporaciones, representantes
+16 legales, sociedades mutuas, cooperativas, fideicomisos y fideicomisarios o
+17 administradores judiciales.
+18 g) “Persona o entidad participante en una transacción inmobiliaria” - significa toda persona
+19 que intervenga en el ofrecimiento, promoción, negociación, tasación, financiamiento o
+20 compraventa de una vivienda comprendida en esta Ley, incluyendo propietarios,
+21 vendedores, corredores, vendedores y empresas de bienes raíces, tasadores, instituciones
+22 financieras, servicios de listados o clasificados y sus agentes o empleados. La inclusión en
+
+8
+1 esta definición no confiere autorización para ejercer una profesión o actividad
+2 reglamentada ni altera los requisitos de licencia aplicables.
+3 h) “Práctica discriminatoria” - significa cualquier acto prohibido por esta Ley.
+4 Incluye los actos discriminatorios relacionados con el mercado inmobiliario y con
+5 la adquisición de una vivienda mediante vales o aportaciones similares
+6 provenientes de programas federales de recuperación o mitigación posteriores a
+7 un desastre, tales como actos relacionados con anuncios, demostraciones de
+8 propiedades, tasaciones, fijación de precios o cargos, financiamiento o compra y
+9 otras transacciones. Toda práctica discriminatoria bajo esta Ley se considerará
+10 simultáneamente conducta discriminatoria para los efectos legales pertinentes.
+11 h) i) “Vendedor” - significa una persona o grupo de personas, naturales o jurídicas,
+12 que, directamente o mediante una persona empleada, contratada o autorizada,
+13 ofrezca una vivienda o unidad de vivienda para la venta o para negociar su
+14 compraventa.
+15 i) j) “Vivienda” o “unidad de vivienda” - podrán utilizarse indistintamente y
+16 significan cualquier estructura, edificio o parte de estos que se utilice, ocupe,
+17 destine, adapte o diseñe para utilizarse u ocuparse como hogar, residencia o
+18 lugar donde pernoctar para una o más personas o familias. Incluye estructuras o
+19 edificios construidos o que se construirán en el futuro. Aplicará también a
+20 cualquier terreno o lote vacante que se ofrezca en venta o alquiler para construir
+21 o ubicar un edificio, estructura o parte de estos.
+22 Artículo 4.- Actividades prohibidas.
+
+9
+1 Constituirá una práctica discriminatoria que el dueño, agente, administrador u otra
+2 persona o grupo de personas con derecho a anunciar, vender, prometer o aprobar la
+3 venta de una unidad de vivienda construida o que se construirá en el futuro, o de un
+4 lote de terreno en el cual tenga interés, así como cualquier agente o empleado de estos,
+5 cualquier persona o entidad participante en una transacción inmobiliaria incurra, por razón de
+6 que el comprador sea participante de un programa federal de recuperación o mitigación
+7 posterior a un desastre por razón de la condición de comprador participante o de la procedencia
+8 de los fondos de recuperación que utilice o procure utilizar, en cualquiera de los actos
+9 siguientes:
+10 a) Rehusar o restringir la venta, promesa o aprobación de una venta; rehusarse a
+11 negociar; restringir la disponibilidad; alterar los términos; o denegar o retener la
+12 disponibilidad de una unidad de vivienda a cualquier persona o grupo de
+13 personas.
+14 b) Discriminar, hacer distinciones o afectar adversamente los términos, condiciones
+15 o privilegios de la venta de una unidad de vivienda a cualquier persona o grupo
+16 de personas.
+17 c) Ofrecer información falsa o incorrecta sobre la disponibilidad o falta de
+18 disponibilidad de una vivienda.
+19 d) Se considerará que un corredor, vendedor, agente o empleado de bienes raíces,
+20 tasador o agente de este una persona o entidad participante en una transacción
+21 inmobiliaria incurre en una práctica discriminatoria si:
+
+10
+1 1) se rehúsa a vender, promocionar, mostrar o anunciar una unidad de vivienda,
+2 o se rehúsa a negociar para fines de venta una unidad de vivienda;
+3 2) altera los términos y condiciones de una vivienda disponible porque los
+4 fondos provienen de programas federales de recuperación o mitigación
+5 posteriores a un desastre;
+6 3) declara, reproduce, circula o provoca que se declare, reproduzca o circule un
+7 aviso, declaración, anuncio, servicio de listados múltiples o publicación;
+8 utiliza cualquier formulario de solicitud para comprar, alquilar, arrendar o
+9 subarrendar una unidad de vivienda; o toma constancia o realiza una
+10 investigación relacionada con una posible compra, con el propósito o efecto
+11 de discriminar por la procedencia de los fondos; o
+12 4) induce o intenta inducir a una persona a no vender, opcionar o prometer una
+13 unidad de vivienda mediante representaciones explícitas o implícitas sobre la
+14 procedencia de los fondos para la transacción.
+15 e) Denegar, restringir o alterar los términos de un financiamiento para la adquisición de
+16 una vivienda por las razones prohibidas en este Artículo, sujeto a los criterios
+17 legítimos y no discriminatorios establecidos en el Artículo 5 de esta Ley.
+18 Artículo 5.- Excepciones y limitaciones.
+19 Las disposiciones de esta Ley no serán aplicables a unidades de vivienda vendidas
+20 por entidades religiosas. Tampoco serán aplicables a individuos que vendan una
+21 unidad de vivienda sin los servicios de un corredor de bienes raíces, según definido en
+22 esta Ley, a menos que el vendedor sea dueño de más de dos (2) unidades de vivienda.
+
+11
+1 Asimismo, no se considerarán prácticas discriminatorias prohibidas bajo esta Ley las
+2 siguientes situaciones:
+3 a) demoras en gestiones administrativas relacionadas con la certificación de
+4 participantes o la cualificación de propiedades por parte de agencias
+5 gubernamentales;
+6 b) procedimientos judiciales pendientes de resolución, incluyendo litigios,
+7 gravámenes u otras cargas legales que afecten la propiedad;
+8 c) diferencias en el proceso de valoración de la propiedad o dificultades relacionadas
+9 con el financiamiento que no sean atribuibles a la condición del comprador como
+10 participante del programa;
+11 d) circunstancias apremiantes del propietario que requieran una venta inmediata,
+12 tales como el fallecimiento de familiares, condiciones de salud, reubicación
+13 necesaria u otras situaciones de fuerza mayor debidamente documentadas;
+14 e) la existencia de ofertas de compra más favorables provenientes de compradores
+15 que no participan en programas gubernamentales de asistencia; o
+16 f) actos, omisiones, incumplimientos o decisiones del propietario o vendedor de la
+17 propiedad que estén fuera del control o responsabilidad del corredor, agente o
+18 vendedor de bienes raíces.
+19 Las excepciones establecidas en este Artículo deberán invocarse de buena fe y estar
+20 debidamente sustentadas con documentación apropiada cuando así lo requiera el
+21 Departamento o el Departamento de Vivienda y Desarrollo Urbano de los Estados
+22 Unidos (HUD, por sus siglas en inglés). No podrán utilizarse estas excepciones como pretexto
+
+12
+1 para discriminar por las razones prohibidas en el Artículo 4 de esta Ley. La documentación
+2 deberá identificar la circunstancia concreta y su relación con la decisión adoptada; no bastarán
+3 presunciones generales sobre las personas participantes o los programas de recuperación.
+4 Las instituciones financieras podrán aplicar criterios legítimos de evaluación crediticia,
+5 capacidad de repago, tasación, suficiencia de la garantía, cumplimiento regulatorio y requisitos
+6 aplicables de los programas de financiamiento o del mercado secundario, siempre que sean
+7 objetivos, estén documentados y se apliquen uniformemente a solicitantes en circunstancias
+8 comparables. Esta disposición no autoriza la exclusión general de los fondos de recuperación ni la
+9 imposición de condiciones discriminatorias por su procedencia. Cuando una institución
+10 financiera actúe como vendedora de una propiedad, incluyendo una propiedad reposeída, estará
+11 sujeta a las disposiciones aplicables a los vendedores y a los criterios para evaluar ofertas
+12 establecidos en este Artículo.
+13 Artículo 6.- Responsabilidad del Departamento.
+14 El Departamento tendrá la obligación de atender con premura y diligencia, en
+15 estricto cumplimiento con las normas y guías para el uso de fondos federales, los
+16 procedimientos de compraventa de propiedades inmuebles en cuyas transacciones
+17 estén involucrados fondos de recuperación.
+18 Dentro de los límites permitidos por las normas federales aplicables, el
+19 Departamento mantendrá informadas a las partes sobre las etapas y requisitos del
+20 procedimiento, los documentos pendientes, los términos aproximados y las razones de
+21 cualquier demora material que pueda afectar la transacción, de modo que el comprador
+22 y el propietario puedan tomar decisiones informadas.
+
+13
+1 El Departamento promoverá, mediante sus programas y recursos educativos o
+2 administrativos existentes, orientación o talleres para compradores, propietarios,
+3 corredores de bienes raíces, instituciones financieras y otras entidades participantes
+4 sobre los programas gubernamentales de vivienda y los procesos aplicables.
+5 Artículo 7.- Querellas y sanciones.
+6 Cualquier persona que reclame haber sido perjudicada por una práctica
+7 discriminatoria podrá presentar ante el Departamento, directamente o mediante su
+8 representante autorizado, una querella conforme a los requisitos establecidos en la
+9 Política de Equidad de Vivienda e Igualdad de Oportunidades (Política FHEO, por sus
+10 siglas en inglés) por violación a esta Ley, conforme al procedimiento adjudicativo del
+11 Departamento y a la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
+12 Administrativo Uniforme del Gobierno de Puerto Rico”. El Departamento tendrá jurisdicción
+13 para recibir, investigar y adjudicar dicha querella desde su presentación. El Departamento
+14 referirá dicha querella Cuando los hechos alegados puedan constituir una violación bajo la
+15 jurisdicción de HUD FHEO o el referido sea exigido por la normativa federal aplicable, el
+16 Departamento referirá la querella a la Oficina de Vivienda Justa y Oportunidad Equitativa
+17 del Departamento de Vivienda y Desarrollo Urbano de los Estados Unidos (HUD
+18 FHEO, por sus siglas en inglés) para su evaluación, investigación y adjudicación dentro
+19 de un término de dos (2) días laborables dentro de un término de dos (2) días laborables
+20 desde su recibo, para la acción que corresponda a dicha oficina dentro de su jurisdicción. Ese
+21 término obliga al Departamento a efectuar el referido y no fija un plazo para la actuación de
+22 HUD FHEO.
+
+14
+1 En caso de que HUD FHEO no atienda la querella dentro de un término de noventa
+2 (90) días, o decida no intervenir, el Departamento podrá retomar jurisdicción sobre el
+3 asunto y adjudicarlo conforme al Reglamento sobre Procedimientos Adjudicativos
+4 Formales del Departamento de la Vivienda y sus Agencias Adscritas, según sea
+5 enmendado para cumplir con esta Ley.
+6 El referido a HUD FHEO no constituirá un requisito previo ni suspenderá automáticamente
+7 la investigación o adjudicación de las violaciones a esta Ley. El Departamento coordinará los
+8 procedimientos concurrentes y continuará atendiendo la querella conforme a su Reglamento
+9 sobre Procedimientos Adjudicativos Formales del Departamento de la Vivienda y sus Agencias
+10 Adscritas y a la Ley 38-2017, según enmendada, sin perjuicio de las exigencias de la normativa
+11 federal aplicable. La ausencia de jurisdicción de HUD FHEO o su decisión de no intervenir no
+12 impedirá que el Departamento ejerza las facultades conferidas por esta Ley.
+13 Previa notificación y oportunidad de ser oído conforme a la Ley 38-2017, según enmendada,
+14 El el Departamento podrá sancionar el incumplimiento de esta Ley con una multa
+15 administrativa que fluctúe entre mil dólares ($1,000) y cinco mil dólares ($5,000) por
+16 cada violación, según la gravedad del incumplimiento. La sanción podrá reducirse por
+17 circunstancias atenuantes cuando se tomen medidas para mitigar los efectos del
+18 incumplimiento. La resolución que imponga una sanción expondrá las determinaciones de
+19 hechos y conclusiones de derecho que la sustenten y notificará los mecanismos y términos de
+20 reconsideración y revisión judicial aplicables.
+21 Artículo 8.- Interpretación.
+
+15
+1 Nada de lo dispuesto en esta Ley prohíbe que un tasador de bienes inmuebles
+2 evalúe el valor de una propiedad tomando en cuenta factores distintos de aquellos
+3 protegidos por esta Ley. Tampoco se interpretará que esta Ley obliga a una persona a
+4 vender su propiedad bajo términos que entienda desfavorables, ni a comprar o vender
+5 propiedades que no cumplan con los requisitos establecidos en la normativa y las
+6 políticas del Gobierno federal y de los recipientes de los fondos de recuperación.
+7 Ninguna de estas disposiciones autoriza el rechazo de una transacción por las razones prohibidas
+8 en el Artículo 4. La estabilización poblacional de los municipios se promoverá respetando la
+9 selección de una vivienda segura por el comprador participante y los requisitos del programa
+10 aplicable; esta Ley no impone la obligación de adquirir una vivienda en el municipio de origen.
+11 Artículo 9.- Reglamentación.
+12 El Secretario del Departamento queda expresamente autorizado y facultado para
+13 adoptar, promulgar, enmendar y derogar los reglamentos necesarios para implantar
+14 esta Ley. La reglamentación se adoptará conforme a la Ley 38-2017, según enmendada,
+15 conocida como “Ley de Procedimiento Administrativo Uniforme del Gobierno de
+16 Puerto Rico”.
+17 En el proceso de reglamentación, el Departamento consultará a la Autoridad para el
+18 Financiamiento de la Vivienda de Puerto Rico, al Departamento de Asuntos del
+19 Consumidor, a la Puerto Rico Association of Realtors y a otras entidades públicas o
+20 privadas relacionadas con los programas federales de recuperación y el mercado de
+21 vivienda.
+
+16
+1 Cualquier normativa aplicable que esté vigente al momento de aprobarse esta Ley se
+2 modificará o enmendará, en la medida necesaria, para garantizar el cumplimiento de
+3 sus propósitos y objetivos. El Secretario tendrá un término máximo de ciento ochenta
+4 (180) días, contado a partir de la aprobación de esta Ley, para adoptar o enmendar la
+5 reglamentación correspondiente.
+6 Artículo 10.- Implantación y neutralidad presupuestaria.
+7 La implantación de esta Ley se realizará con los recursos humanos, tecnológicos y
+8 presupuestarios existentes del Departamento y con fondos federales legalmente
+9 disponibles, cuando ello proceda. Nada de lo dispuesto en esta Ley se interpretará
+10 como una autorización o requerimiento para crear puestos, contratar servicios
+11 profesionales o imponer obligaciones no contempladas en el presupuesto certificado del
+12 Departamento. Esta Ley no requerirá asignaciones adicionales del Fondo General.
+13 Esta Ley no impone a los gobiernos municipales la obligación de financiar, administrar,
+14 investigar o adjudicar los procedimientos aquí establecidos, ni de aportar recursos para su
+15 implantación. Toda colaboración municipal para esos fines será voluntaria y se formalizará
+16 mediante acuerdo que identifique las funciones y los recursos disponibles, conforme a la
+17 legislación aplicable. Esta disposición no exime a un municipio del cumplimiento de las
+18 prohibiciones de discrimen cuando actúe como vendedor o como persona o entidad participante
+19 en una transacción inmobiliaria.
+20 Artículo 11.- Separabilidad.
+21 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+22 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+
+17
+1 fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a tal
+2 efecto dictada no afectará, perjudicará ni invalidará el remanente de esta Ley. El efecto
+3 de dicha sentencia quedará limitado a la cláusula, párrafo, subpárrafo, oración, palabra,
+4 letra, artículo, disposición, sección, subsección, título, capítulo, subcapítulo, acápite o
+5 parte que hubiere sido anulada o declarada inconstitucional. Si la aplicación a una
+6 persona o circunstancia de cualquier cláusula, párrafo, subpárrafo, oración, palabra,
+7 letra, artículo, disposición, sección, subsección, título, capítulo, subcapítulo, acápite o
+8 parte de esta Ley fuera invalidada o declarada inconstitucional, la resolución, dictamen
+9 o sentencia no afectará ni invalidará la aplicación del remanente de esta Ley a aquellas
+10 personas o circunstancias en las que pueda aplicarse válidamente.
+11 Artículo 12.- Vigencia.
+12 Esta Ley comenzará a regir inmediatamente después de su aprobación.

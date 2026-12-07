@@ -1,0 +1,334 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A-127
+ENTIRILLADO ELECTRÓNICO
+(TEXTO DE APROBACIÓN FINAL POR LA CÁMARA)
+(17 DE SEPTIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+CÁMARA DE REPRESENTANTES
+P. de la C. 1374
+19 DE AGOSTO DE 2026
+Presentado por el representante Méndez Núñez; la representante Lebrón Rodríguez; los
+representantes Peña Ramírez, Torres Zamora, Román López, Aponte Hernández, Carlo
+Acosta, Charbonier Chinea, Colón Rodríguez; la representante del Valle Correa; los
+representantes Estévez Vélez, Franqui Atiles; las representantes González Aguayo,
+González González; los representantes Hernández Concepción, Jiménez Torres, López
+Román; las representantes Martínez Vázquez, Medina Calderón; los representantes
+Morey Noble, Muriel Sánchez, Navarro Suárez, Nieves Rosario, Ocasio Ramos, Pacheco
+Burgos, Parés Otero, Pérez Cordero, Pérez Ortiz; las representantes Pérez Ramírez,
+Ramos Rivera; los representantes Robles Rivera, Rodríguez Aguiló, Rodríguez Torres,
+Roque Gracia, Sanabria Colón y Santiago Guzmán
+Referido a la Comisión de Gobierno
+LEY
+Para enmendar los incisos (a) y (c) de la Sección 4 de la Ley 83 de 2 de mayo de 1941,
+según enmendada, conocida como la “Ley de la Autoridad de Energía Eléctrica de
+Puerto Rico”, a los fines de autorizar a la Oficina del Procurador del Ciudadano
+(Ombudsman) a utilizar mecanismos electrónicos en el proceso de elección del
+representante del interés de los clientes ante la Junta de Gobierno de la Autoridad
+de Energía Eléctrica de Puerto Rico; permitir que exempleados de la Autoridad
+puedan pertenecer a la Junta de Gobierno luego de transcurridos dos (2) años
+desde su jubilación o separación del empleo; y para otros fines relacionados.
+
+2
+EXPOSICIÓN DE MOTIVOS
+La participación de los consumidores en los organismos vinculados a la prestación
+de servicios esenciales constituye un elemento fundamental de la representación
+ciudadana, la transparencia y la rendición de cuentas. En Puerto Rico, esta participación
+se reconoce mediante la elección de un representante de los consumidores ante la Junta
+de Gobierno de la Autoridad de Energía Eléctrica de Puerto Rico (AEE).
+Desde el año 2024 no se ha celebrado la elección de dicho representante, debido,
+principalmente, al elevado costo que conlleva el proceso bajo el modelo vigente, estimado
+en aproximadamente $1.5 millones, según ha señalado la Oficina del Procurador del
+Ciudadano (Ombudsman) de Puerto Rico. Esta situación ha impedido que los
+consumidores puedan elegir a su representante. Ante esta realidad, corresponde a esta
+Asamblea Legislativa viabilizar de forma inmediata la celebración de esta elección
+mediante un mecanismo electrónico que resulte ágil, accesible, seguro y costo-efectivo.
+Los avances tecnológicos permiten incorporar mecanismos electrónicos que
+faciliten la participación de los consumidores y reduzcan los costos asociados a este tipo
+de proceso. La votación electrónica representa una alternativa viable para facilitar el
+ejercicio del voto y hacer más eficiente la elección del representante de los consumidores.
+Por ello, esta Asamblea Legislativa entiende necesario establecer un mecanismo
+de votación electrónica que permita celebrar de forma inmediata la elección del
+representante de los consumidores ante la Junta de Gobierno de la AEE y que, a su vez,
+pueda utilizarse en los procesos electorales subsiguientes. Este mecanismo deberá contar
+con las salvaguardas necesarias para verificar la elegibilidad de los electores, garantizar
+la seguridad, confidencialidad y secreto del voto, evitar votos duplicados o no
+autorizados y asegurar la confiabilidad y verificabilidad de los resultados.
+Con esta Ley se procura atender de manera inmediata la ausencia de un
+representante electo por los consumidores, reducir los costos asociados al modelo vigente
+y garantizar la celebración oportuna de futuras elecciones. De esta manera, se fortalece la
+representación de los consumidores, se moderniza este mecanismo de participación
+ciudadana y se promueve el uso eficiente y responsable de los recursos públicos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Se enmienda la Sección 4 de la Ley 83 de 2 de mayo de 1941, según
+2 enmendada, conocida como “Ley de la Autoridad de Energía Eléctrica de Puerto Rico”
+3 para que se lea como sigue:
+
+3
+1 “Sección 4 – Junta de Gobierno
+2 Los poderes de la Autoridad se ejercerán y su política general y dirección
+3 estratégica se determinará por una Junta de Gobierno, que será su ente rector, en adelante
+4 llamada la (“Junta”).
+5 (a) Nombramiento y composición de la Junta. — …
+6 …
+7 El miembro restante será un representante del interés de clientes, quien se elegirá
+8 mediante una elección que será supervisada por la Oficina del Procurador del
+9 Ciudadano (Ombudsman) y que se celebrará bajo el procedimiento dispuesto en
+10 el inciso (c) de esta Sección, debiendo proveer la Autoridad las instalaciones y
+11 todos los recursos económicos necesarios a tal fin. A su vez, el operador privado
+12 del sistema de transmisión y distribución de energía deberá proveer, de serle
+13 requerido, las instalaciones físicas para colaborar en la elección del representante
+14 del interés de clientes donde se les brindará orientación y asistencia técnica para
+15 ejercer su derecho al voto de manera electrónica salvaguardando en todo
+16 momento la confidencialidad, integridad y autonomía del elector durante el
+17 proceso de votación. El candidato a representante de los clientes, entre otros
+18 requisitos, deberá contar con un trasfondo educativo y profesional, de no menos
+19 de diez (10) años de experiencia en su campo profesional. Los criterios de
+20 trasfondo educativo y profesional deberán incluir, como mínimo, el campo de la
+21 ingeniería eléctrica o mecánica, la administración de empresas, o economía y
+
+4
+1 finanzas. Además, este deberá tener pericia en asuntos de energía y no podrá ser
+2 empleado público, excepto de ser profesor del Sistema de la Universidad de Puerto
+3 Rico.
+4 …
+5 …
+6 …
+7 El miembro independiente y el miembro electo estarán sujetos a los requisitos de
+8 independencia bajo las Reglas Finales de Gobierno Corporativo de la Bolsa de
+9 Valores de Nueva York (NYSE). No podrá ser miembro de la Junta persona alguna,
+10 incluido el miembro que representa el interés de los clientes, que: (i) sea empleado,
+11 exempleado o jubilado de la Autoridad, si no han transcurrido dos (2) años de la
+12 separación de empleo o jubilación, o que tenga interés económico sustancial,
+13 directo o indirecto, en alguna empresa privada con la cual la Autoridad otorgue
+14 contratos o con quien haga transacciones de cualquier índole, incluyendo el tomar
+15 dinero a préstamo o proveer materia prima; (ii) en los tres (3) años anteriores a su
+16 cargo haya tenido una relación o interés comercial en alguna empresa privada con
+17 la cual la Autoridad otorgue contratos o haga transacciones de cualquier índole;
+18 (iii) sea empleado, miembro, asesor o contratista de cualquiera de los sindicatos de
+19 trabajadores de la Autoridad; (iv) haya sido miembro de un organismo directivo a
+20 nivel central o local de un partido político inscrito en Puerto Rico durante el año
+21 previo a la fecha de su designación; (v) no haya provisto la certificación de
+
+5
+1 radicación de planillas correspondientes a los últimos cinco (5) años contributivos,
+2 la certificación negativa de deuda emitida por el Departamento de Hacienda, la
+3 certificación negativa de deuda con la Autoridad, el Certificado de Antecedentes
+4 Penales de la Policía de Puerto Rico, así como las certificaciones negativas de
+5 deuda de la Administración para el Sustento de Menores (ASUME) y del Centro
+6 de Recaudación de Impuestos Municipales (CRIM) o cumplido con los demás
+7 requisitos aplicables a toda persona que desee ser funcionario público; o (vi)
+8 ningún miembro nombrado por el Gobernador podrá ser un oficial de la AEE ni
+9 oficial o director de la “Corporación para la Revitalización de la Autoridad de
+10 Energía Eléctrica de Puerto Rico”.
+11 …
+12 Los miembros de la Junta recibirán por sus servicios aquella compensación que
+13 determine la Junta por unanimidad. De no lograr la unanimidad, el Gobernador
+14 entonces determinará la compensación de los miembros. Esta compensación será
+15 comparable a aquella recibida por miembros de juntas de instituciones en la
+16 industria de la energía de tamaño, complejidad y riesgos similares a la Autoridad,
+17 tomando en cuenta la naturaleza de la Autoridad como corporación pública del
+18 Gobierno de Puerto Rico, y, en cualquier caso, que sea suficiente para atraer
+19 candidatos cualificados. Cuando el miembro de la Junta sea un jubilado, la
+20 compensación anual de sus servicios no podrá ser mayor que el cincuenta por
+21 ciento (50%) de la anualidad de su pensión.
+
+6
+1 No obstante a lo anterior, los miembros de la Junta que sean empleados del
+2 Gobierno de Puerto Rico no recibirán compensación alguna por sus servicios,
+3 salvo el reembolso de gastos. Para poder recibir reembolso de gastos, cada
+4 miembro de la Junta tendrá que presentar un documento que evidencie la reunión
+5 o gestión o gasto por la cual se solicita reembolso, y el objetivo de dicha reunión,
+6 gestión o gasto. Estos documentos se publicarán en el portal de Internet de la
+7 Autoridad.
+8 …
+9 (b) Organización de la Junta; quorum; designación del Director Ejecutivo.
+10 …
+11 …
+12 …
+13 …
+14 (c) Procedimiento para la elección del representante del interés de los clientes.
+15 (1) La Oficina del Ombudsman utilizará mecanismos electrónicos para la
+16 convocatoria, nominación, validación de electores, emisión y registro del voto,
+17 escrutinio, certificación y auditoría del proceso de elección del representante
+18 del interés de los clientes. Para ello, establecerá plataformas digitales, sistemas
+19 de votación electrónica u otras tecnologías análogas, siempre que se garantice
+20 la seguridad, integridad, confidencialidad, accesibilidad y transparencia del
+21 proceso.
+
+7
+1 Los sistemas utilizados deberán generar registros auditables, preservar el
+2 secreto del voto, proteger los datos personales de los electores y permitir la
+3 verificación independiente de los resultados. Asimismo, la Oficina del
+4 Ombudsman establecerá mediante reglamentación los controles de calidad,
+5 protocolos de auditoría, mecanismos de contingencia y procedimientos de
+6 certificación necesarios para asegurar la confiabilidad del proceso electoral.
+7 Igualmente, adoptará protocolos de asistencia, accesibilidad y apoyo
+8 técnico para garantizar la participación efectiva de adultos mayores, personas
+9 con diversidad funcional y ciudadanos con conocimientos limitados en el uso
+10 de herramientas digitales, en condiciones de igualdad y sin discriminación de
+11 conformidad.
+12 Asimismo, podrá utilizar los servicios y la asistencia técnica de entidades
+13 públicas o privadas con experiencia en la administración, operación, auditoría
+14 o certificación de sistemas tecnológicos y procesos electorales, sujeto al
+15 cumplimiento de los requisitos de seguridad, independencia, transparencia y
+16 protección de datos aplicables. De igual manera, el operador privado del
+17 sistema de transmisión y distribución de energía colaborará con la Oficina del
+18 Ombudsman en la promoción y divulgación de todo el proceso de elección del
+19 representante del interés de clientes.
+20 (2) La Oficina del Ombudsman adoptará o atemperará la reglamentación
+21 necesaria para implementar mecanismos de participación electrónica y
+
+8
+1 establecerá los controles y procedimientos de fiscalización y mecanismos
+2 de auditoría necesarios para garantizar la integridad, transparencia,
+3 confiabilidad y accesibilidad del proceso de selección. El reglamento para
+4 implementar el procedimiento de elección dispuesto en esta Sección deberá
+5 cumplir con lo dispuesto en el Artículo 8 de la Ley Núm. 134 de 30 de junio
+6 de 1977, según enmendada, conocida como “Ley del Procurador del
+7 Ciudadano (Ombudsman)”.
+8 Además, la Oficina del Ombudsman garantizará mecanismos de
+9 orientación, asistencia presencial y apoyo para aquellas personas que no
+10 estén familiarizadas con el uso de plataformas o herramientas tecnológicas
+11 necesarias para participar en el proceso de elección electrónica. A esos
+12 fines, los electores podrán acudir a las oficinas regionales o centrales de la
+13 Oficina del Ombudsman, o a instalaciones que esta designe, incluyendo
+14 aquellas del operador privado del sistema de transmisión y distribución,
+15 donde se les brindará orientación y asistencia técnica para ejercer su
+16 derecho al voto de manera electrónica, salvaguardando en todo momento
+17 la confidencialidad, integridad y autonomía del elector durante el proceso
+18 de votación. Además de la colaboración del operador privado del sistema
+19 de transmisión y distribución, las agencias o entidades del Gobierno y los
+20 municipios colaborarán con la Oficina del Ombudsman en proveer
+
+9
+1 instalaciones apropiadas para brindar orientación y asistencia técnica a los
+2 electores para ejercer su derecho al voto de manera electrónica.
+3 (3) En o antes de los ciento veinte (120) días previos a la fecha de
+4 vencimiento del término del representante del interés de los clientes en la
+5 Junta de Gobierno de la Autoridad, el Ombudsman emitirá una
+6 convocatoria a elección en la que especificará los requisitos de elegibilidad,
+7 nominación y radicación de candidaturas para ocupar el cargo de
+8 representante de los intereses de los clientes ante la Junta de Gobierno. La
+9 convocatoria deberá publicarse mediante avisos en los medios de
+10 comunicación, en los portales de Internet de la Autoridad y del
+11 Ombudsman, así como mediante otros medios de comunicación y
+12 divulgación que razonablemente aseguren su amplia difusión entre los
+13 abonados, incluyendo los portales electrónicos del operador privado del
+14 sistema de transmisión y distribución de energía.
+15 (4) El Ombudsman diseñará y distribuirá un formulario de Petición de
+16 Nominación, en el cual todo aspirante a ser nominado como candidato hará
+17 constar bajo juramento su nombre, circunstancias personales, dirección
+18 física, dirección postal, teléfono, lugar de trabajo, ocupación, experiencias
+19 de trabajo previas que sean relevantes, preparación académica y número de
+20 cuenta con la Autoridad. En la petición para comparecer como
+21 representante de los intereses del cliente se incluirán la firma de no menos
+
+10
+1 de treinta (30) abonados residenciales, con su nombre, dirección y número
+2 de cuenta con el operador privado de transmisión y distribución, diez (10)
+3 abonados comerciales y diez (10) abonados industriales con el número de
+4 cuenta y el nombre, título y firma de un oficial autorizado de dicho
+5 abonado, que endosan la nominación del peticionario. Se incluirá, además,
+6 una carta en papel timbrado y firmada por un (1) oficial de cada abonado
+7 comercial o industrial, certificando el endoso de dicho abonado al
+8 candidato. Estos formularios deberán estar disponibles para ser
+9 completados en su totalidad, en formato digital por los aspirantes, en los
+10 portales de Internet de la Autoridad y del Ombudsman.
+11 El Ombudsman incluirá en el reglamento un mecanismo de validación de
+12 endosos de conformidad con los propósitos de esta Ley. El reglamento
+13 dispondrá que los resultados del proceso de validación de endosos serán
+14 certificados por un notario. Igualmente, en dicho reglamento se incluirán
+15 los requisitos que, de conformidad con esta Ley y otras leyes aplicables,
+16 deberán tener los candidatos. Todo candidato deberá ser cliente bona fide
+17 de la Autoridad.
+18 (5) En o antes de los noventa (90) días previos a la fecha de vencimiento del
+19 término del representante del interés de los clientes, el Ombudsman
+20 certificará como candidatos a los siete (7) peticionarios que hayan sometido
+21 el mayor número de endosos, y que hayan cumplido con los demás
+
+11
+1 requisitos establecidos en este inciso. Disponiéndose que, cada uno de los
+2 candidatos seleccionado seleccionados podrá designar a una persona para
+3 que lo represente en los procedimientos y durante el escrutinio. Las personas
+4 designadas por los candidatos, junto a un (1) representante del Ombudsman y un
+5 (1) representante del Secretario de la Junta de Gobierno de la Autoridad,
+6 constituirán el Comité de Elección, que será presidido y dirigido por el
+7 representante del Ombudsman.
+8 (6) En o antes de los sesenta (60) días previos a la fecha de vencimiento del
+9 término del representante del interés de los clientes el Ombudsman, en
+10 consulta con el Secretario de la Junta de Gobierno de la Autoridad,
+11 procederá con el diseño y la creación de la plataforma digital o electrónica
+12 en coordinación con la Oficina de Servicios de Innovación y Tecnología de
+13 Puerto Rico (PRITS, por sus siglas en inglés) para la elección del
+14 representante del interés de los clientes. El diseño electrónico para la
+15 elección del representante del interés de los clientes deberá incluir un
+16 espacio para que el cliente escriba su número de cuenta y el número de
+17 teléfono. En caso de clientes comerciales o industriales se incluirá un
+18 espacio donde el abonado incluirá su número de cuenta y el nombre, título
+19 de un oficial autorizado a emitir el voto a nombre de dicho cliente comercial
+20 o industrial.
+
+12
+1 (7) El Comité de Elección preparará y publicará, de manera prominente en
+2 el portal de Internet de la Autoridad, información sobre los candidatos que
+3 permita a los clientes hacer un juicio sobre las capacidades de los aspirantes.
+4 (8) El Comité de Elección procurará acuerdos de colaboración de servicio
+5 público con los distintos medios de comunicación masiva en Puerto Rico
+6 para promover entre los abonados de la Autoridad el proceso de elección,
+7 así como dar a conocer, en igualdad de condiciones, a todos los aspirantes.
+8 (9) El Comité de Elección, durante la elección por medios electrónicos,
+9 procederá a realizar el escrutinio y notificará el resultado al Ombudsman,
+10 quien certificará el candidato electo y notificará la certificación al
+11 Gobernador de Puerto Rico y al Presidente de la Junta.
+12 (10) Una vez electo el representante de los clientes, éste le remitirá al
+13 Ombudsman un informe trimestral que detalle las labores realizadas,
+14 logros obtenidos y recomendaciones sobre los asuntos tratados en las
+15 reuniones de la Junta. Estableciéndose que dicho informe no incluirá
+16 información que por disposición de ley o reglamento aplicable sea
+17 confidencial o privilegiada. Recibido el informe trimestral en la Oficina del
+18 Ombudsman, éste lo publicará inmediatamente a través de su portal de
+19 Internet.
+20 (d) …
+21 (1)…
+
+13
+1 …
+2 …
+3 …”
+4 Artículo 2. Presupuesto
+5 Conforme se dispone en la Sección 4(a) de la Ley Núm. 83 de 2 de mayo de 1941,
+6 según enmendada, conocida como “Ley de la Autoridad de Energía Eléctrica de Puerto
+7 Rico”, la Autoridad de Energía Eléctrica deberá proveer todos los recursos económicos
+8 necesarios para la elección del miembro representante del interés de los clientes.
+9 De igual manera, y sin menoscabo de la obligación de la Autoridad de Energía Eléctrica
+10 establecida en el párrafo anterior la Oficina del Ombudsman deberá presentar ante la Oficina
+11 de Gerencia y Presupuesto los recursos financieros y presupuestarios requeridos,
+12 desglosados por objeto de gasto para la consecución de los objetivos de esta Ley,
+13 incluyendo la solicitud de fondos para gastos e iniciativas tecnológicas y de
+14 comunicación, conforme al Plan de Tecnología, dispuesto en la Ley 75-2019, según
+15 enmendada, conocida como “Ley de la Puerto Rico Innovation and Technology Service”
+16 (PRITS)”.
+17 La Oficina de Gerencia y Presupuesto y la Autoridad de Asesoría Financiera y
+18 Agencia Fiscal de Puerto Rico deberán ser proactivas en la identificación de los fondos
+19 necesarios para dar cumplimiento a las disposiciones de esta Ley. Durante el periodo de
+20 análisis del presupuesto para cada año fiscal deberán realizar las gestiones necesarias
+
+14
+1 para certificar la disponibilidad de los fondos necesarios para dar cumplimiento a lo aquí
+2 dispuesto.
+3 Artículo 3. Separabilidad.
+4 Si cualquier disposición de esta Ley fuera declarada inconstitucional o nula, por
+5 Tribunal competente, la sentencia a tal efecto dictada no afectará, perjudicará ni invalidará
+6 el resto de esta Ley. El efecto de dicha sentencia quedará limitado al párrafo, inciso o artículo
+7 de esta que así hubiese sido declarado inconstitucional.
+8 Artículo 4. Vigencia.
+9 Esta Ley comenzará a regir inmediatamente después de su aprobación.

@@ -1,0 +1,742 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENTIRILLADO ELECTRÓNICO
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1397
+19 de agosto de 2026
+Presentado por señor Ríos Santiago
+Referido a la Comisión de Salud
+LEY
+Para enmendar el Artículo 1.02, añadir nuevos incisos (k-1), (u-1), (u-2), (aa-1), (dd-1),
+(dd-2) y (nn-1) al Artículo 1.03, añadir un nuevo inciso (f) al Artículo 5.04, añadir un
+nuevo Artículo 5.11-A, enmendar el Artículo 5.16 y añadir un nuevo Artículo 5.18 de
+la Ley 247-2004, según enmendada, conocida como “Ley de Farmacia de Puerto Rico”,
+a los fines de establecer un marco regulatorio para los medicamentos compuestos de
+alto riesgo y las farmacias no residentes que permita la responsable protección
+salubrista de los pacientes localizados en Puerto Rico; sin imponer requisitos
+duplicativos a farmacias físicamente localizadas en la jurisdicción de Puerto Rico,
+debidamente licenciadas bajo la Ley 247-2004; requerir la publicación de informes
+bianuales por parte de la Secretaría Auxiliar para la Regulación de la Salud Pública
+(SARPS) (SARSP) junto con la Oficina de Planificación y Desarrollo sobre la
+supervisión de las prácticas de preparación de medicamentos compuestos; garantizar
+una mayor visibilidad sobre las acciones regulatorias para proteger a los pacientes de
+medicamentos preparados ilegalmente; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La preparación ilegal de medicamentos compuestos representa un desafío
+creciente y de gran magnitud en Puerto Rico, que pone en riesgo la seguridad de los
+pacientes y la integridad del sistema de salud. Los ciudadanos merecen medicamentos
+en los que puedan confiar, que sean seguros, efectivos y elaborados conforme a los más
+
+2
+altos estándares de calidad establecidos por las regulaciones estatales y federales. Sin
+embargo, en los últimos años, se ha observado un aumento alarmante en la distribución
+de medicamentos compuestos sin la supervisión adecuada, lo que constituye una
+amenaza significativa para la salud pública. Este problema es particularmente
+pronunciado en el caso de los medicamentos GLP-1 utilizados para el tratamiento de la
+diabetes y la obesidad, aunque se extiende a otras clases de medicamentos, afectando a
+diversos sectores de la población.
+La preparación de medicamentos compuestos, cuando se realiza conforme a las
+normativas, es una práctica esencial que permite adaptar tratamientos a las necesidades
+específicas de los pacientes. No obstante, la proliferación de actividades de preparación
+ilegal, especialmente en entornos no regulados como spas médicos y clínicas de bienestar,
+ha evidenciado un vacío regulatorio que trasciende la mera supervisión del
+establecimiento físico o del profesional que realiza el procedimiento. El problema
+salubrista no radica únicamente en la práctica estética, sino en el manejo y administración
+de medicamentos compuestos cuya naturaleza requiere controles y supervisión
+especializada. Cuando estos productos son preparados sin receta individual previa,
+adquiridos como ingredientes farmacéuticos activos sin adecuada trazabilidad, o
+prescritos mediante evaluaciones insuficientes, se desdibuja la línea entre la composición
+farmacéutica legítima y la manufactura no regulada. Ello coloca al paciente en una
+posición de vulnerabilidad y dificulta la intervención temprana del Estado ante eventos
+adversos o prácticas negligentes. Estos establecimientos, que a menudo operan sin la
+fiscalización de la Secretaría Auxiliar para la Regulación de la Salud Pública (en adelante,
+SARPS) (en adelante, SARSP) y la Junta Examinadora de Farmacia en materia de
+medicamentos, representan puntos ciegos regulatorios. Los actores malintencionados
+aprovechan estas lagunas legales y de cumplimiento para producir y comercializar
+medicamentos no aprobados a una escala sin precedentes, exponiendo a los pacientes a
+riesgos graves, como la administración de productos ineficaces, contaminados o
+potencialmente peligrosos.
+
+3
+A esta realidad se suma el aumento en la dispensación y envío de medicamentos
+compuestos hacia Puerto Rico por parte de farmacias ubicadas fuera de la jurisdicción,
+comúnmente denominadas farmacias no residentes. Si bien estas entidades pueden estar
+autorizadas en sus estados de origen, su operación hacia pacientes en Puerto Rico plantea
+retos particulares de fiscalización, acceso a información regulatoria y capacidad de
+respuesta ante eventos adversos o incumplimientos. La ausencia histórica de un
+mecanismo uniforme de registro y supervisión local ha limitado la visibilidad de las
+autoridades regulatorias sobre el volumen, naturaleza y riesgos asociados a
+medicamentos compuestos que ingresan a la jurisdicción desde el exterior, especialmente
+aquellos clasificados como de alto riesgo.
+A lo anterior, se añade la limitada disponibilidad de información pública sobre las
+acciones de fiscalización que realizan las entidades reguladoras para atender esta
+problemática. Actualmente, no existe un mecanismo sistemático de recopilación y
+divulgación que permita conocer, entre otros aspectos, el número de farmacias no
+residentes que preparan o dispensan medicamentos compuestos para pacientes
+localizados en Puerto Rico, las inspecciones efectuadas, la naturaleza de las violaciones
+detectadas, las investigaciones iniciadas ni las medidas correctivas o disciplinarias
+impuestas. Esta insuficiencia de datos dificulta la evaluación objetiva de la efectividad
+del marco regulatorio vigente y limita la capacidad del Estado para asignar recursos y
+diseñar estrategias basadas en evidencia que fortalezcan la protección de los pacientes.
+Por todo lo cual, resulta imperativo enmendar la “Ley de Farmacia de Puerto Rico”
+para establecer un marco legal abarcador que regule y supervise específicamente los
+medicamentos compuestos de alto riesgo, independientemente del entorno en que se
+administren. Una legislación integral debe definir con claridad estos medicamentos,
+imponer requisitos de receta individualizada, asegurar la trazabilidad de los ingredientes
+activos, exigir notificación de eventos adversos y facultar a las autoridades sanitarias para
+fiscalizar su preparación y dispensación. Solo mediante un régimen normativo coherente
+y robusto podrá el Estado cumplir con su deber indelegable de proteger la salud pública,
+
+4
+garantizar la seguridad del paciente y prevenir que prácticas comerciales emergentes
+comprometan estándares básicos de calidad y responsabilidad sanitaria.
+Ante este escenario, esta Ley enmienda la “Ley de Farmacias de Puerto Rico” para
+establecer un marco robusto de transparencia, registro y rendición de cuentas en la
+supervisión de la preparación y dispensación de medicamentos compuestos,
+particularmente aquellos clasificados como de alto riesgo. Como componente esencial, se
+dispone el requisito de registro de farmacias no residentes que envíen, dispensen o
+distribuyan medicamentos compuestos a pacientes en Puerto Rico, con el propósito de
+permitir a las autoridades regulatorias identificar, evaluar y supervisar de manera más
+efectiva estas operaciones extraterritoriales con impacto directo en la salud pública local.
+Dicho registro facilitará el acceso a información sobre licencias vigentes, historial
+disciplinario, cumplimiento con estándares federales aplicables y volumen de
+operaciones hacia la jurisdicción, fortaleciendo la capacidad de vigilancia y respuesta
+regulatoria.
+Mediante la implementación de requisitos de informes periódicos, se proveerá a
+la Asamblea Legislativa, a las entidades reguladoras y al público información clara y
+estandarizada sobre las actividades de licenciamiento, registro, inspección, investigación
+y disciplina relacionadas con establecimientos no residentes que manejen medicamentos
+compuestos. Estos informes permitirán identificar tendencias, riesgos emergentes y
+necesidades de recursos humanos y materiales, fortaleciendo la capacidad institucional
+de fiscalización.
+En última instancia, esta legislación tiene como objetivo fortalecer la protección de
+los pacientes puertorriqueños, asegurando que los medicamentos que reciben sean
+seguros, efectivos y elaborados bajo estrictos estándares de calidad. Al promover una
+supervisión más efectiva, y coordinada y transparente entre la Secretaría Auxiliar para la
+Regulación de la Salud Pública (SARSP), incluyendo supervisión de farmacias no
+residentes, esta Ley constituye un paso esencial para los riesgos asociados a la
+
+5
+preparación ilegal de medicamentos y para preservar la confianza pública en el sistema
+de salud.
+La Asamblea Legislativa reconoce que las farmacias localizadas físicamente en
+Puerto Rico, debidamente licenciadas, que realizan composición farmacéutica,
+incluyendo farmacias 503A, ya se encuentran sujetas a licenciamiento, inspección y
+fiscalización directa bajo la Ley 247-2004, los reglamentos promulgados por el
+Departamento de Salud, la Junta Examinadora de Farmacia, leyes y reglamentos
+federales y los estándares USP aplicables. Por tanto, esta Ley no tiene el propósito de
+duplicar permisos, autorizaciones, reportes ni cargas administrativas sobre dichas
+farmacias residentes.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo 1.02 de la Ley 247-2004, según enmendada,
+2 conocida como “Ley de Farmacia de Puerto Rico”, para que lea como sigue:
+3 “Artículo 1.02. — Propósito.
+4 El propósito de esta Ley es promover, preservar y proteger la salud, la
+5 seguridad y el bienestar público mediante el control y reglamentación efectivo de la
+6 práctica de farmacia, incluida la no residente y el licenciamiento, control y
+7 reglamentación de los establecimientos y personas que manufacturan, distribuyen,
+8 dispensan y expenden medicamentos y artefactos que se utilizan en el diagnóstico,
+9 tratamiento y prevención de enfermedades a pacientes localizados en [el Estado Libre
+10 Asociado] de Puerto Rico, independientemente del lugar físico donde se origine el despacho.
+11 [Esta Ley no regula o afecta de modo alguno lo referente al mercadeo de
+12 medicamentos por correo desde los Estados Unidos o el extranjero a la jurisdicción
+13 territorial del Estado Libre Asociado de Puerto Rico.]
+
+6
+1 Sección 2. - Se añaden los nuevos incisos (k-1), (u-1), (u-2), (aa-1), (dd-1) (dd-2)
+2 y (nn-1) al Artículo 1.03 de la Ley 247-2004, según enmendada, conocida como “Ley
+3 de Farmacia de Puerto Rico”, para que lea como sigue:
+4 “Artículo 1.03. — Definiciones.
+5 A los fines de esta Ley, los siguientes términos y frases tendrán el significado
+6 que a continuación se indica:
+7 (a) …
+8 …
+9 (k) …
+10 (k-1) Dispensación a paciente localizado en Puerto Rico – La dispensación o despacho
+11 que se realiza por una farmacia no residente a un paciente, prescribiente cuya dirección de
+12 entrega se encuentra en Puerto Rico. de medicamentos realizado por una farmacia no residente
+13 en cumplimiento con una receta válida, destinado a un paciente cuya dirección de entrega se
+14 encuentre en Puerto Rico, independientemente del medio utilizado para efectuar la entrega.
+15 (l) …
+16 …
+17 (u) …
+18 (u-1) Evento Adverso - Cualquier acontecimiento médico desfavorable que ocurra
+19 durante o después del uso de un medicamento y respecto del cual exista una sospecha razonable
+20 de asociación con dicho medicamento, independientemente de que dicha relación causal haya
+21 sido confirmada.
+
+7
+1 (u-2) Evento Adverso Grave - Un evento adverso que resulte en cualquiera de los
+2 siguientes resultados: muerte, una experiencia que ponga en peligro la vida, hospitalización de
+3 un paciente; una incapacidad o discapacidad persistente o significativa, una anomalía
+4 congénita o defecto de nacimiento, o un evento que requiera, según el juicio médico razonable,
+5 una intervención médica o quirúrgica para prevenir alguno de los resultados antes descritos.
+6 (v) …
+7 (aa) …
+8 (aa-1) Farmacia no residente – Establecimiento de servicio de salud dedicados a la
+9 prestación de servicios farmacéuticos, que incluye: la dispensación de medicamentos de receta,
+10 medicamentos sin receta, artefactos y otros productos relacionados con la salud, la prestación
+11 de cuidado farmacéutico y otros servicios dentro de las funciones del farmacéutico establecidas
+12 en esta Ley, incluyendo a instalaciones 503A, localizadas fuera de Puerto Rico que ejerza
+13 dispensación a paciente localizado en Puerto Rico por correo, mensajería, telemedicina o
+14 cualquier otro método remoto. Establecimiento de farmacia físicamente ubicado fuera de Puerto
+15 Rico, debidamente autorizado en su jurisdicción de origen, incluyendo a instalaciones 503ª,
+16 que dispense medicamentos directamente a pacientes localizados en Puerto Rico mediante
+17 correo, mensajería u otro medio de entrega autorizado. El certificado de registro del
+18 establecimiento no autoriza por sí solo la práctica profesional de farmacia en Puerto Rico ni
+19 altera las obligaciones de orientación farmacéutica aplicables. Las instalaciones 503B y los
+20 distribuidores no residentes estarán sujetos al régimen que expresamente se establezca para sus
+21 actividades, sin presumirse incluidos en la definición de farmacia no residente.
+
+8
+1 (aa-2) Farmacia que realiza composición conforme a la Sección 503A – Significará una
+2 farmacia o profesional que realice composición de medicamentos mediante el recibo de una
+3 receta para el paciente, conforme a los requisitos aplicables de 21 U.S.C. § 353a.
+4 (aa-3) Farmacia o Instalación de externalización (conocida como “outsourcing facility”)
+5 conforme a la Sección 503B – Aquel establecimiento que distribuye a oficinas médicas y otras
+6 facilidades de salud medicamentos de composición sin que medie una receta y reúna las
+7 condiciones de 21 U.S.C. § 353b.
+8 (bb) …
+9 …
+10 (dd) …
+11 (dd-1) Ingrediente farmacéutico activo - Toda sustancia destinada a incorporarse en un
+12 medicamento terminado y que tenga por objeto proporcionar actividad farmacológica u otro
+13 efecto directo en el diagnóstico, cura, mitigación, tratamiento o prevención de enfermedades, o
+14 afectar la estructura o cualquier función del organismo humano. El término no incluirá los
+15 intermediarios utilizados en la síntesis de dicha sustancia ni los ingredientes inactivos del
+16 medicamento, tales como agentes saborizantes o excipientes. (“Bulk” o “API”, por sus siglas
+17 en inglés).— Sustancia destinada a incorporarse a un medicamento terminado para
+18 proporcionar actividad farmacológica u otro efecto directo en el diagnóstico, cura, mitigación,
+19 tratamiento o prevención de enfermedades, o afectar la estructura o cualquier función del
+20 organismo humano, excluidos los ingredientes inactivos y los intermediarios de síntesis.
+21 (dd-2) Facilidad que fabrica un ingrediente farmacéutico activo - el establecimiento
+22 donde se creó originalmente un ingrediente farmacéutico activo mediante procedimientos o
+
+9
+1 manipulaciones químicas, físicas, biológicas o de otro tipo. No incluye a las droguerías ni los
+2 distribuidores al por mayor de medicamentos.
+3 (ee) …
+4 …
+5 (nn) …
+6 (nn-1) Medicamento compuesto de alto riesgo – Preparación farmacéutica identificada
+7 mediante reglamento del Departamento de Salud, con participación de la Junta Examinadora
+8 de Farmacia y oportunidad de comentario público, a base de evidencia científica documentada,
+9 incluyendo información de la FDA, estándares USP aplicables y otras fuentes oficiales
+10 reconocidas, y de factores tales como vía de administración, esterilidad, complejidad, margen
+11 terapéutico, eventos adversos y trazabilidad. Medicamento compuesto que, según el reglamento
+12 adoptado por el Departamento de Salud con participación de la Junta Examinadora de Farmacia
+13 y oportunidad de comentario público, presente riesgo significativo documentado por razón de
+14 esterilidad, vía de administración, complejidad de preparación, historial de eventos adversos,
+15 margen terapéutico estrecho o ausencia de controles adecuados de trazabilidad.
+16 Ningún medicamento será clasificado como medicamento compuesto de alto riesgo salvo
+17 que exista evidencia científica documentada de un riesgo significativo para la salud pública,
+18 sustentada por informes de la Food and Drug Administration (FDA).
+19 No se considerará automáticamente de alto riesgo toda preparación estéril por el solo
+20 hecho de ser estéril. La determinación deberá basarse en criterios técnicos y evidencia
+21 documentada.
+
+10
+1 No se considerará “Medicamento Compuesto de Alto Riesgo” la preparación estéril
+2 realizada dentro de un hospital debidamente licenciado en Puerto Rico, cuando: sea realizada
+3 por una farmacia institucional bajo la supervisión de un farmacéutico licenciado, siempre y
+4 cuando se demuestre el cumplimiento con los controles ambientales, ingeniería y esterilidad,
+5 según establecidos en los Capítulos 795 y 797 de la Farmacopea de los Estados Unidos (United
+6 States Pharmacopeia, “USP”, por sus siglas en inglés). Además, que se administre
+7 exclusivamente a un paciente admitido o registrado; y responda a una orden médica válida,
+8 receta o protocolo terapéutico institucional. Esta exclusión no incluirá spas médicos, clínicas
+9 de bienestar, prácticas estéticas, clínicas ambulatorias comerciales, consultorios no
+10 institucionales ni establecimientos análogos, independientemente de su licenciamiento.; se
+11 administre exclusivamente a un paciente admitido o registrado; y responda a una orden médica
+12 válida, receta o protocolo terapéutico institucional. Esta exclusión aplicará únicamente a
+13 hospitales y no incluirá spas médicos, clínicas de bienestar, prácticas estéticas, clínicas
+14 ambulatorias comerciales, consultorios no institucionales ni establecimientos análogos,
+15 independientemente de su licenciamiento.
+16 (oo) …
+17 …
+18 (mmm) …”
+19 Sección 3. - Se añade un nuevo inciso (f) al Artículo 5.04 de la Ley 247-2004,
+20 según enmendada, conocida como “Ley de Farmacia de Puerto Rico”, para que lea
+21 como sigue:
+
+11
+1 “Artículo 5.04. — Medicamentos con requisitos especiales para su
+2 dispensación.
+3 (a) …
+4 …
+5 (e) …
+6 (f) Medicamento compuesto de alto riesgo
+7 (i) Para la composición y dispensación de medicamentos compuestos de alto
+8 riesgo, las farmacias no residentes deberán solicitar y obtener del Secretario una
+9 autorización especial para la dispensación de tales medicamentos conforme a los
+10 requisitos que se establezcan mediante reglamento. Ninguna farmacia no
+11 residente, podrá dispensar medicamentos compuestos de alto riesgo sin contar
+12 con dicha autorización especial vigente. Las farmacias no residentes que
+13 dispensen a pacientes localizados en Puerto Rico medicamentos compuestos
+14 clasificados como de alto riesgo deberán obtener la autorización especial que
+15 establezca el Secretario mediante reglamento. Ninguna farmacia no residente,
+16 podrá dispensar medicamentos compuestos de alto riesgo sin contar con dicha
+17 autorización especial vigente. La autorización especial para compuestos de alto
+18 riesgo no sustituye la autorización exigida para la preparación de medicamentos
+19 estériles de uso parenteral dispuesta en el Art. 5.04(c).
+20 (ii) Toda farmacia no residente que prepare medicamentos compuestos y los
+21 dispense a pacientes localizados en Puerto Rico presentará, al solicitar y renovar
+22 su registro, una declaración de composición farmacéutica que identifique las
+
+12
+1 categorías de preparaciones, el carácter estéril o no estéril, las unidades
+2 dispensadas a Puerto Rico, el número de pacientes atendidos, el informe de
+3 inspección disponible de su jurisdicción de origen y las acciones disciplinarias
+4 pertinentes. La información podrá presentarse una sola vez para satisfacer los
+5 requisitos de registro y autorización especial, sin perjuicio de los datos
+6 adicionales que exija el reglamento para preparaciones de alto riesgo. Toda
+7 farmacia no residente que obtenga la autorización del Secretario para la
+8 dispensación de medicamentos compuestos de alto riesgo, al momento de su
+9 solicitud inicial y en cada renovación, deberá presentar ante el Secretario, o la
+10 secretaría, división o junta que este designe, una declaración de divulgación de
+11 la actividad de composición farmacéutica (”compounding”) de medicamentos
+12 compuestos preparados y dispensados por dicha farmacia no residente a
+13 pacientes localizados en Puerto Rico que debe al menos incluir:
+14 1. Las categorías de medicamentos compuestos preparados, incluyendo
+15 si son estériles o no estériles;
+16 2. La cantidad total de unidades de medicamentos compuestos
+17 preparadas durante el período de licencia anterior, clasificadas en
+18 preparaciones estériles y no estériles;
+19 3. Una descripción de si los medicamentos compuestos se dispensan para
+20 administración en la farmacia, en un consultorio médico, dispensación
+21 directa al paciente o distribución a otras facilidades;
+
+13
+1 4. El número de pacientes atendidos con medicamentos compuestos
+2 durante el período del informe; y
+3 5. Cualquier información adicional que la normativa exija
+4 razonablemente para evaluar la escala y el perfil de riesgo de las
+5 actividades de preparación de medicamentos compuestos.
+6 6. Toda farmacia no residente deberá incluir en su declaración de
+7 divulgación de la actividad de composición farmacéutica
+8 (”compounding”) de medicamentos compuestos preparados y
+9 dispensados a pacientes localizados en Puerto Rico:
+10 a) Una copia del informe más reciente de inspección del estado
+11 donde está físicamente operando; y
+12 b) Una descripción de cualquier acción disciplinaria impuesta
+13 por cualquier organismo regulador en contra de dicha farmacia
+14 no residente.
+15 (iii) Independientemente de la obtención de una autorización especial para la
+16 dispensación de medicamentos compuestos de alto riesgo, se prohíbe:
+17 1. El envío directo a spas médicos, clínicas estéticas, centros de bienestar
+18 o establecimientos no institucionales no autorizados por la Secretaría
+19 Auxiliar para la Regulación de la Salud Pública (SARSP) del
+20 Departamento de Salud de Puerto Rico;
+21 2. La dispensación basada en protocolos estandarizados sin evaluación
+22 clínica individualizada, así como la preparación en lotes o por volumen
+
+14
+1 de medicamentos sujetos al régimen de receta individualizada bajo la
+2 Sección 503A en exceso de los límites permitidos por la normativa federal
+3 aplicable;
+4 (iv) Todo medicamento compuesto de alto riesgo deberá entregarse acompañado
+5 de:
+6 1. nombre y dirección de la farmacia preparadora;
+7 2. nombre del farmacéutico responsable;
+8 3. número de lote o identificación de preparación;
+9 4. fecha de preparación y fecha de expiración clínica límite de uso
+10 (beyond-use date o BUD);
+11 5. advertencia visible indicando que el producto es un medicamento
+12 compuesto no aprobado por la Food and Drug Administration (FDA),
+13 6. Información de contacto para reportar eventos adversos; y
+14 7. Rotulación adecuada en cumplimiento con el Artículo 5.02 (d) de esta
+15 Ley.
+16 (v) Las farmacias no residentes sujetas a la Sección 503 A solo podrán dispensar
+17 medicamentos compuestos de alto riesgo cuando los ingredientes farmacéuticos
+18 activos y la preparación cumplan con solo podrán vender, transferir o distribuir
+19 medicamentos compuestos de alto riesgo si se cumplen los siguientes requisitos:
+20 1. El ingrediente farmacéutico activo cumple con la Sección
+21 503A(b)(1)(A) de la Ley Federal de Alimentos, Medicamentos y
+22 Cosméticos (21 U.S.C. § 353a(b)(1)(A));
+
+15
+1 2. El ingrediente farmacéutico activo es un producto de grado
+2 farmacéutico para uso humano;
+3 3. El ingrediente farmacéutico activo está acompañada de una
+4 certificación válida que contenga la identidad, pureza y potencia del
+5 ingrediente farmacéutico activo, así como cualquier información
+6 adicional que requiera el Secretario;
+7 4. Todo ingrediente farmacéutico activo que no esté descrito en la
+8 Farmacopea de los Estados Unidos (United States Pharmacopeia - USP)
+9 o del Formulario Nacional (NF), deberá aparecer en una lista
+10 desarrollada por el Secretario a través de regulaciones emitidas conforme
+11 a esta Ley y la Sección 503A(b)(1)(A) de la Ley Federal de Alimentos,
+12 Medicamentos y Cosméticos (21 U.S.C. § 353a(b)(1)(A)). Todo
+13 ingrediente farmacéutico activo que no esté descrito en la Farmacopea de
+14 los Estados Unidos (United States Pharmacopeia) o del Formulario
+15 Nacional (National Formulary):
+16 a. estará acompañado de documentación de pruebas adecuadas de
+17 control de calidad realizadas por la facilidad que fabrica un
+18 ingrediente farmacéutico activo, un fabricante subsiguiente o un
+19 distribuidor al por mayor, que:
+20 i. confirmen la identidad y el contenido del ingrediente
+21 farmacéutico activo;
+
+16
+1 ii. informen, identifiquen, caractericen y cuantifiquen
+2 cada impureza y solvente residual presente en el
+3 ingrediente farmacéutico activo en una cantidad que
+4 exceda una décima de uno por ciento (0.1%); y
+5 iii. contengan cualquier información adicional que pueda
+6 requerir el Secretario; o
+7 b. antes de utilizar el ingrediente farmacéutico activo en la
+8 preparación del medicamento compuesto de alto riesgo, la
+9 persona dedicada a la preparación deberá obtener pruebas
+10 adecuadas de control de calidad que contengan la información
+11 especificada en el Artículo 5.04(f)(vi)(4)(a)(i)-(iii). La
+12 información de control de calidad requerida por este Artículo
+13 5.04(f)(vi)(5) podrá incluirse en la certificación descrita en el
+14 Artículo 5.04(f)(vi)(3).
+15 (vii) (vi)(a) Toda farmacia no residente deberá mantener documentación
+16 verificable de que el ingrediente farmacéutico activo fue fabricado en una
+17 facilidad que fabrica un ingrediente farmacéutico activo que:
+18 1. está debidamente registrado ante la Food and Drug Administration
+19 (FDA) bajo la Sección 510 del Food, Drug and Cosmetic Act (21 U.S.C.
+20 360);
+
+17
+1 2. ha sido sometido a una inspección por parte de la Food and Drug
+2 Administration (FDA) como establecimiento de medicamentos para uso
+3 humano;
+4 3. no está actualmente sujeto a una inspección no resuelta por parte de
+5 la Food and Drug Administration (FDA) que fue clasificada como
+6 “Acción Oficial Indicada”(“Official Action Indicated”);
+7 4. Actualmente no está sujeto a ninguna Alerta de Importación emitida
+8 por la Food and Drug Administration (FDA); y
+9 5. no está actualmente sujeto a una Carta de Advertencia no resuelta de
+10 la Food and Drug Administration (FDA).
+11 La documentación requerida por este párrafo también debe incluir: País de
+12 origen, dirección y número de identificación de establecimiento de la Food and
+13 Drug Administration (FDA) de la Facilidad que fabrica un ingrediente
+14 farmacéutico activo.
+15 (b) Es ilegal que cualquier fabricante o mayorista venda, transfiera o distribuya
+16 un ingrediente farmacéutico activo para su uso en la preparación de compuestos
+17 sin proporcionar al comprador la certificación requerida en el Artículo
+18 5.04(f)(vi)(3), la documentación de pruebas de control de calidad y la
+19 verificación escrita descrita en el Artículo 5.04(f)(vi)(3) al Artículo
+20 5.04(f)(vi)(4) y el Artículo 5.04(f)(viii)(a).
+
+18
+1 (viii) (vii) La preparación de medicamentos compuestos de alto riesgo deberá
+2 cumplir con el Federal Food, Drug and Cosmetic Act, incluyendo las
+3 disposiciones de la Sección 503A (21 U.S.C. 353a).
+4 (ix) (viii)(a) Las farmacias no residentes que se dedican a la venta, transferencia
+5 o distribución de medicamentos compuestos de alto riesgo deberán mantener
+6 todos los registros relacionados con la adquisición, el examen y la prueba del
+7 ingrediente farmacéutico activo durante no menos de dos (2) años después de la
+8 fecha de vencimiento del último lote de medicamento compuesto de alto riesgo
+9 que contenga el ingrediente farmacéutico activo y, a solicitud del Secretario,
+10 deberán proporcionar dichos registros dentro de un tiempo razonable según lo
+11 determine el Secretario en función de las circunstancias de la solicitud.
+12 (b) El Secretario o la secretaría, división o junta que este designe, tendrá la
+13 facultad de requerir a cualquier farmacia no residente que venda, transfiera o
+14 distribuya medicamentos compuestos de alto riesgo, así como cualquier
+15 Facilidad que fabrique un ingrediente farmacéutico activo, fabricante posterior
+16 o Distribuidor al por mayor de medicamentos que venda, transfiera o distribuya
+17 un ingrediente farmacéutico activo para su uso en la preparación de compuestos,
+18 la documentación, certificaciones, autorizaciones o licencias necesarias para
+19 verificar el cumplimiento con los requisitos del Artículo 5.04(f)(v) al Artículo
+20 5.04(f)(viii). Negarse a proveer documentación requerida por el Secretario o la
+21 secretaría, división o junta que este designe para verificar el cumplimiento con
+22 los requisitos del Artículo 5.04(f)(v) al Artículo 5.04(f)(viii) constituirá una
+
+19
+1 violación a esta Ley, las cuales deberán asegurar una supervisión integral que
+2 comprenda la totalidad del ciclo del medicamento compuesto de alto riesgo, desde
+3 la procedencia y fabricación del ingrediente farmacéutico activo hasta su
+4 preparación, distribución, transportación, recepción, almacenamiento,
+5 administración y seguimiento de posibles eventos adversos. Asimismo, la
+6 reglamentación establecerá criterios específicos de inspección, manejo y control
+7 de calidad aplicables a los establecimientos donde se administren estos
+8 productos, incluyendo spas médicos, clínicas estéticas, centros de bienestar y
+9 consultorios no institucionales, a fin de identificar oportunamente deficiencias
+10 de calidad o riesgos para los pacientes.
+11 (c) El Secretario está autorizado a promulgar las reglas que sean necesarias para
+12 implementar esta Ley.
+13 (x) (ix)(a) Las violaciones del Artículo 5.04(f)(vi), 5.04(f)(vii) y 5.04(f)(viii) darán
+14 lugar a:
+15 1. una multa de mil dólares ($1,000) por cada dosis del medicamento compuesto
+16 de alto riesgo vendida, transferida o distribuida; y
+17 2. revocación de la licencia de Distribuidor al por mayor de medicamentos o de
+18 Droguería y cualquier otra licencia, certificado, registro o autorización emitida
+19 por el Secretario de Salud.
+20 (b) Las violaciones del Artículo 5.04(f)(vii)(b) de esta Ley darán lugar a:
+21 1. una multa de mil dólares ($1,000) por cada miligramo del ingrediente
+22 farmacéutico activo distribuido ilegalmente; y
+
+20
+1 2. revocación de la licencia de Distribuidor al por mayor de medicamentos o de
+2 Droguería.
+3 (c) Las violaciones del Artículo 5.04(f)(ix) resultarán en una multa de $5,000 y
+4 darán lugar a la revocación de la licencia correspondiente.
+5 (xi) (x) Todo farmacéutico que conozca de un evento adverso asociado a un
+6 medicamento compuesto de alto riesgo dispensado o administrado a un paciente
+7 localizado en Puerto Rico deberá notificarlo al Departamento de Salud dentro de
+8 diez (10) días laborables desde que advenga en conocimiento, en caso de un evento
+9 adverso grave, deberá notificarlo al Departamento de Salud dentro de cinco (5) días
+10 laborables desde que advenga en conocimiento.” El farmacéutico responsable de la
+11 farmacia no residente que advenga en conocimiento de un evento adverso
+12 razonablemente asociado con un medicamento compuesto de alto riesgo dispensado
+13 a un paciente localizado en Puerto Rico deberá notificarlo al Departamento de Salud
+14 dentro de diez (10) días laborables; cuando sea grave, dentro de cinco (5) días
+15 laborables, sin perjuicio de las obligaciones federales aplicables. El reglamento
+16 establecerá el contenido y mecanismo de notificación.”
+17 Sección 4.- Se añade un nuevo Artículo 5.11-A a la Ley 247-2004, según
+18 enmendada, conocida como “Ley de Farmacia de Puerto Rico”, para que lea como
+19 sigue:
+20 “Artículo 5.11. — Farmacia.
+21 (a)…
+22 …
+
+21
+1 (i) …
+2 Artículo 5.11-A. – Farmacia no residente con dispensación a paciente localizado en
+3 Puerto Rico.
+4 (a) Ninguna farmacia no residente podrá dispensar, enviar, entregar, causar la entrega,
+5 facturar o de cualquier forma proveer medicamentos a pacientes localizados en Puerto Rico sin
+6 previamente registrarse ante la Secretaría Auxiliar para la Regulación de la Salud Pública
+7 (SARSP) del Departamento de Salud de Puerto Rico como farmacia no residente y recibir un
+8 certificado de registro de farmacia no residente.
+9 (b) Para configurar un registro válido y obtener un certificado de registro de farmacia
+10 no residente la farmacia no residente deberá presentar:
+11 1. Una licencia vigente y en buen estado en la jurisdicción donde ubique
+12 físicamente;
+13 2. Aprobación del National Association of Boards of Pharmacy Digital
+14 Pharmacy Accreditation Program, o cualquier otra acreditación, inspección o
+15 mecanismo equivalente de verificación reconocido por el Departamento de Salud
+16 mediante reglamentación, siempre que permita constatar el cumplimiento de los
+17 estándares aplicables y evitar requisitos duplicativos;
+18 3. Identificar un representante de cumplimiento regulatorio para pacientes
+19 localizados en Puerto Rico, quien fungirá como punto de contacto principal ante
+20 el Departamento de Salud y responderá ante cualquier evento de
+21 incumplimiento con esta Ley. Un representante no podrá ser designado
+22 responsable para más de una farmacia no residente.
+
+22
+1 4. Designar un agente representante en Puerto Rico autorizado a recibir
+2 notificaciones administrativas y judiciales;
+3 5. Presentar una declaración jurada certificando y haciendo constar que una vez
+4 registrada la farmacia no residente cumplirá con:
+5 (i) someter certificaciones de cumplimiento con estándares aplicables de
+6 preparación y manejo de medicamentos;
+7 (ii) Mantener y proveer, a requerimiento del Departamento de Salud de
+8 Puerto Rico documentación verificable relacionada con recetas,
+9 preparación, dispensación y envío de medicamentos a pacientes
+10 localizados en Puerto Rico;
+11 (iii) Notificar al Departamento de Salud de Puerto Rico cualquier evento
+12 adverso con medicamentos dispensados o administrados a pacientes
+13 localizados en Puerto Rico dentro de un término no mayor de diez (10)
+14 días laborables o en casos de evento adverso grave en cinco (5) días
+15 laborables contados en ambas instancias desde que advenga en
+16 conocimiento o razonablemente debió haber conocido de dicho evento.
+17 (iv) Cumplir con los requisitos de reporte establecidos en esta Ley.
+18 6. Sufragar los derechos establecidos en el Artículo 5.16 de esta Ley.
+19 7. Indicar expresamente si el establecimiento opera como una farmacia de
+20 composición bajo la Sección 503A o como una Instalación de Subcontratación
+21 bajo la Sección 503B de la Ley Federal de Alimentos, Medicamentos y
+22 Cosméticos, acompañando evidencia de su registro vigente
+
+23
+1 (c) Requisitos de Reporte. Toda farmacia no residente registrada ante la Secretaría
+2 Auxiliar para la Regulación de la Salud Pública (SARSP) del Departamento de Salud de Puerto
+3 Rico, que a su vez haya obtenido la autorización de medicamentos compuestos de alto riesgo,
+4 deberá al momento del registro y renovación presentar una declaración de divulgación de la
+5 actividad de composición farmacéutica (”compounding”) de medicamentos compuestos
+6 preparados y dispensados a pacientes localizados en Puerto Rico de conformidad con el Artículo
+7 5.04(f) de esta Ley.
+8 (d) Al cumplir con los parámetros de este Artículo, la Secretaría Auxiliar para la
+9 Regulación de la Salud Pública (SARSP) emitirá un Certificado de Registro de farmacia no
+10 residente. El Certificado de Registro de farmacia no residente será válido por un (1) año. El
+11 mismo debe ser renovado anualmente mediante presentación de los documentos requeridos en
+12 este Artículo al menos cuarenta y cinco (45) días antes de su vencimiento.
+13 (e) Ningún plan médico, aseguradora, administrador de beneficios de farmacia (PBM),
+14 hospital, clínica, farmacia o proveedor de salud establecido en Puerto Rico y regulado por las
+15 leyes y reglamentos del Gobierno de Puerto Rico podrá pagar, procesar, adjudicar o reembolsar
+16 reclamaciones por medicamentos dispensados a pacientes localizados en Puerto Rico por
+17 farmacias no residentes no registradas conforme a esta Ley.
+18 (f) Ningún profesional de la salud autorizado a ejercer en Puerto Rico y sujeto a las
+19 leyes y reglamentos del Gobierno de Puerto Rico podrá ordenar, coordinar la dispensación ni
+20 administrar medicamentos a través de una farmacia no residente no registrada.
+21 (g) El Secretario, en coordinación o por vía de la Secretaría Auxiliar para la Regulación
+22 de la Salud Pública (SARSP), está facultado para:
+
+24
+1 1. Emitir órdenes administrativas de cese y desista respecto a la dispensación de
+2 medicamentos hacia pacientes localizados en Puerto Rico;
+3 2. notificar a agencias regulatorias estatales o federales;
+4 3. requerir a planes médicos o PBMs la denegación de reclamaciones
+5 provenientes de farmacias no residente son registradas residentes que no
+6 constan registradas conforme a esta Ley; y
+7 4. establecer multas administrativas conforme a la Ley 38-2017, según
+8 enmendada, conocida como “Ley de Procedimiento Administrativo Uniforme
+9 del Gobierno de Puerto Rico”.
+10 (h) El Secretario, en coordinación o por vía de la Secretaría Auxiliar para la Regulación
+11 de la Salud Pública (SARSP), deberá:
+12 1. Aprobar los reglamentos que sean necesarios para hacer cumplir lo dispuesto
+13 en este Artículo.
+14 2. Publicar el registro de farmacias no residentes.
+15 (i) Nada en este Artículo autoriza a la Secretaría Auxiliar para la Regulación de la
+16 Salud Pública (SARSP) ni al Departamento de Salud de Puerto Rico a regular las operaciones
+17 internas de farmacias no residentes. La autoridad conferida se limita exclusivamente a la
+18 protección de la salud pública respecto a la dispensación y administración de medicamentos a
+19 pacientes localizados en Puerto Rico.
+20 (j) Este Artículo se interpretará como una medida de salud pública dirigida
+21 exclusivamente a regular la dispensación de medicamentos a pacientes localizados en Puerto
+
+25
+1 Rico y no como una regulación extraterritorial del ejercicio de la profesión de la farmacia fuera
+2 de Puerto Rico.”
+3 Sección 5.- Se enmienda el Artículo 5.16 de la Ley 247-2004, según enmendada,
+4 conocida como “Ley de Farmacia de Puerto Rico”, para que lea como sigue:
+5 “Artículo 5.16. — Vigencia y derechos de licencias, certificados, registros y
+6 autorizaciones.
+7 (a) Las licencias y registros requeridas en este Capítulo, salvo lo relacionado al
+8 Registro de Medicamentos y al Certificado de Registro de Farmacia No Residente, tendrán
+9 dos (2) años de vigencia desde la fecha de su expedición y se renovarán en forma
+10 escalonada, previo el cumplimiento de los requisitos y procedimientos que se
+11 establezcan por reglamento y el pago de los correspondientes derechos; con excepción
+12 de los certificados de registros de medicamentos y/o productos biológicos para
+13 oficinas médicas, dentales y podiátricas, y para ensayos clínicos en instituciones de
+14 educación superior u oficinas médicas, que tendrán tres (3) años de vigencia, y se
+15 obtendrán mediante radicación del registro según la fecha de renovación de licencia
+16 profesional del médico, dentista o podiatra, cuando corresponda. Además, será deber
+17 del Departamento de Salud, en lo posible y mientras los recursos fiscales lo permitan,
+18 el establecer los procedimientos para poder radicar y expedir mediante su página
+19 electrónica gubernamental (Internet) la solicitud para obtener las licencias requeridas
+20 en este Capítulo o el Certificado de Registro Trienal de Medicamentos y/o Productos
+21 Biológicos en Oficina Médica, y Certificado de Registro Trienal de Medicamentos y/o
+
+26
+1 Biológicos para Ensayos Clínicos en Institución de Educación Superior y el certificado
+2 de registro de farmacia no residente.
+3 (b) …
+4 (c) Toda persona que opere más de un establecimiento de los definidos en esta
+5 Ley, deberá solicitar y obtener una licencia, certificado, registro o autorización
+6 separada para cada uno de los establecimientos.
+7 (d) Las licencias, certificados, registros y autorizaciones no serán transferibles.
+8 (e) La licencia, certificado, registro o autorización se expedirá a nombre del
+9 dueño o razón comercial que la solicite y aplicará solamente al establecimiento en la
+10 localización que se indique en la faz de la misma. Además, especificará el tipo de
+11 establecimiento para el cual se otorga según definidos en esta Ley.
+12 (f) Las licencias, certificados, registros y autorizaciones que se enumeran a
+13 continuación pagarán los siguientes derechos que estarán vigentes desde la fecha de
+14 aprobación de esta Ley hasta que el Secretario, mediante reglamento, establezca otros
+15 derechos:
+16 1. …
+17 …
+18 17…
+19 18. Certificado de Registro de farmacia no residente - $500.
+20 19. Autorización Especial para la Dispensación de Medicamentos Compuestos
+21 de Alto Riesgo: $250.00
+22 (g) …
+
+27
+1 (h) Los ingresos que se recauden por estos conceptos serán depositados en el
+2 Fondo de Salud creado bajo las disposiciones del Artículo 11-A de la Ley Núm. 26 de
+3 13 de noviembre de 1975, según enmendada, para uso exclusivo de la División de
+4 Farmacia, en la fiscalización del cumplimiento de las disposiciones en el Capítulo V
+5 de esta Ley; con excepción de los fondos que se recauden del Certificado de Registro de
+6 Farmacia no residente. Los recaudos del Certificado de Registro de Farmacia no residente
+7 deberán ser transferidos al Departamento de Salud para fortalecer las capacidades de la
+8 Secretaría Auxiliar para la Regulación de la Salud Pública (SARSP).”
+9 Sección 6 .- Se añade un nuevo Artículo 5.18 a la Ley 247-2004, según
+10 enmendada, conocida como “Ley de Farmacia de Puerto Rico”, para que lea como
+11 sigue:
+12 Artículo 5.18. – Informe sobre Supervisión de la Preparación de Medicamentos
+13 Compuestos.
+14 La Secretaría Auxiliar para la Regulación de la Salud Pública (SARSP), por conducto
+15 de la Sección de Licenciamiento de Farmacias, Medicamentos y Registro de Medicamentos,
+16 junto con la Oficina de Planificación y Desarrollo, o cualquier otra secretaría, unidad, oficina
+17 o dependencia que el Secretario del Departamento de Salud determine, desarrollará y
+18 publicará un informe bianual sobre la supervisión de la preparación de medicamentos
+19 y los riesgos compuestos asociados con dichas prácticas. Dicho informe incluirá los
+20 siguientes elementos bianualmente información agregada sobre:
+21 (a) El número de certificaciones a farmacias no residentes emitidas por el Secretario,
+22 o la secretaría, división o junta que este designe, para la dispensación de
+
+28
+1 medicamentos compuestos de alto riesgo, incluyendo autorizaciones para la
+2 dispensación de medicamentos estériles para uso parenteral o cualesquiera otros
+3 medicamentos que requieran técnicas asépticas especiales.
+4 (b) El número de certificados de registro de farmacias no residentes emitidos por la
+5 Secretaría Auxiliar para la Regulación de la Salud Pública (SARSP).
+6 (c) El número de instalaciones y prácticas licenciadas, autorizadas o registradas
+7 que han sido inspeccionadas en el último año y en los últimos tres años,
+8 desglosado por tipo de licencia, autorización o registro.
+9 (d) El número de inspecciones realizadas a instalaciones y prácticas
+10 involucradas en la preparación de medicamentos compuestos de alto riesgo, o en
+11 el manejo, almacenamiento, administración, y dispensación, distribución u otro
+12 uso de medicamentos preparados en el ámbito minorista o ambulatorio,
+13 incluyendo farmacias no residentes, pero excluyendo instalaciones de salud
+14 licenciadas como hospitales o centros quirúrgicos ambulatorios.
+15 (e) Una descripción de la naturaleza y gravedad de cualquier deficiencia o
+16 posible violación observada durante las inspecciones o reportadas por
+17 farmacéuticos.
+18 (f) El número de investigaciones abiertas por el Departamento de Salud, o
+19 cualquier otra agencia estatal a la que se le haya referido una investigación,
+20 relacionadas con la preparación de medicamentos.
+
+29
+1 (g) El número y tipo de acciones disciplinarias tomadas por el Departamento de
+2 Salud, o cualquier otra agencia estatal a la que se le haya referido una investigación,
+3 relacionadas con la preparación de medicamentos compuestos.
+4 (h) Una evaluación de los recursos humanos y materiales de la Secretaría
+5 Auxiliar para la Regulación de la Salud Pública (SARSP), en relación con la escala
+6 estimada de la preparación de medicamentos compuestos de alto riesgo.
+7 (i) Un análisis de la naturaleza y gravedad de los riesgos emergentes
+8 relacionados con la preparación de medicamentos compuestos de alto riesgo, y
+9 la distribución, comercialización y venta de medicamentos compuestos.
+10 El primer informe se publicará a más tardar el 30 de septiembre de 2027, con
+11 datos correspondientes del 1 de enero de 2027 al 30 de junio de 2027. Posteriormente,
+12 los informes se publicarán dos veces al año, a más tardar el 1 de marzo y el 1 de
+13 septiembre de cada año, conteniendo datos de los seis meses anteriores,
+14 respectivamente. Los informes no contendrán información protegida por la Health Insurance
+15 Portability and Accountability Act (HIPPA) (HIPAA).
+16 Los informes bianuales serán publicados en la página electrónica oficial de la
+17 Secretaría Auxiliar para la Regulación de la Salud Pública (SARSP) o del Departamento de
+18 Salud de Puerto Rico, además de estar disponibles para consulta pública sin costo
+19 alguno. La Secretaría Auxiliar para la Regulación de la Salud Pública (SARSP) notificará al
+20 público sobre la publicación de cada informe mediante comunicados oficiales.
+
+30
+1 Se prohíbe imponer cualquier cargo monetario a los ciudadanos, profesionales
+2 de la salud o instalaciones licenciadas para el cumplimiento de la divulgación del informe
+3 bianual establecido en esta Sección.
+4 Sección 7.- Farmacias localizadas físicamente en la jurisdicción de Puerto Rico.
+5 Nada de lo dispuesto en estas enmiendas, se interpretará como una limitación,
+6 sustitución, duplicación o ampliación de los requisitos aplicables a farmacias
+7 localizadas físicamente en la jurisdicción de Puerto Rico, debidamente licenciadas bajo
+8 la Ley 247-2004. Estas farmacias, incluyendo las farmacias 503A que realicen
+9 composición farmacéutica estéril o no estéril, continuarán reguladas por la “Ley de
+10 Farmacia de Puerto Rico”, sus reglamentos, la Junta Examinadora de Farmacia, el
+11 Departamento de Salud y los estándares de USP aplicables.
+12 Sección 8.- Reglamentación.
+13 El Secretario del Departamento de Salud está autorizado y deberá, dentro de
+14 ciento ochenta (180) días de aprobada esta Ley, aprobar o enmendar los reglamentos
+15 que sean necesarios para el fiel cumplimiento de esta Ley.
+16 Sección 9.- Cláusula de separabilidad.
+17 Si alguna de las disposiciones de esta Ley o su aplicación fuere declarada
+18 inconstitucional o nula, tal dictamen de invalidez o nulidad no afectará la
+19 ejecutabilidad y vigor de las restantes disposiciones que no hayan sido objeto de
+20 dictamen adverso.
+21 Sección 10.- Vigencia.
+
+31
+1 Esta Ley comenzará a regir inmediatamente después de su aprobación. No
+2 obstante, las disposiciones relacionadas con los requisitos de registro de farmacias no residentes,
+3 autorizaciones especiales para medicamentos compuestos de alto riesgo, prohibiciones de
+4 dispensación o reembolso y penalidades entrarán en vigor a los ciento ochenta (180) días de
+5 aprobada la misma.

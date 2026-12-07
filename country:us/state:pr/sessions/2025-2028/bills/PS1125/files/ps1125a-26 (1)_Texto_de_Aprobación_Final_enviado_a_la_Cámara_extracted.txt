@@ -1,0 +1,802 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(19 DE OCTUBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 3 ra. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1125
+9 de marzo del 2026
+Presentado por el señor Rivera Schatz
+Coautores el señor Matías Rosario, la señora Pérez Soto; los señores Rosa Ramos y Toledo López
+Referido a las Comisiones de Gobierno; y de Hacienda, Presupuesto y PROMESA
+LEY
+Para establecer el Programa de Cuentas de Ahorro Individual de Puerto Rico: Puerto Rico
+Ahorra, adscrito al Departamento de Hacienda; crear el Fondo Administrativo del
+Programa de Cuentas de Ahorro Individuales de Retiro; crear la Junta del Programa;
+establecer los requisitos del Programa; enmendar el inciso (k) de la Sección 5 de la
+Ley Núm. 17 de 17 de abril de 1931, según enmendada, a los fines de incluir como
+excepción, a la prohibición general de retención de salarios, la participación en el
+Programa; añadir un subinciso xi al inciso (d) del Artículo 3 y añadir un inciso (j) al
+Artículo 7 de la Ley 42-2023, según enmendada, conocida como “Ley de
+Capacitación y Planificación para la Seguridad Financiera y el Desarrollo Económico
+de la Fuerza Laboral en Puerto Rico”, a los fines de incluir el Programa de Puerto
+Rico Ahorra en la política pública establecida por la Ley e incluir al Programa en el
+Grupo Especial de Trabajo para el desarrollo de un programa voluntario de ahorro
+para el retiro de empleados(as) del sector privado; añadir un nuevo inciso (h) a la
+Sección 1081.02 y añadir un nuevo inciso (f) a la Sección 1081.03 de la Ley 1-2011,
+según enmendada, conocida como “Código de Rentas Internas para un Nuevo
+Puerto Rico”, o “Código de Rentas Internas de Puerto Rico de 2011”, a los fines de
+armonizar las disposiciones estatutarias sobre las cuentas individuales de retiro al
+Programa de Puerto Rico Ahorra; y para otros fines relacionados.
+
+2
+EXPOSICIÓN DE MOTIVOS
+La seguridad económica durante la etapa de retiro de nuestros ciudadanos
+constituye uno de los principales desafíos sociales y fiscales de Puerto Rico. Una porción
+significativa de la fuerza laboral carece de acceso a planes de retiro patrocinados por sus
+patronos, particularmente en el caso de pequeñas y medianas empresas, autoempleados
+y otros, en modalidades laborales no tradicionales.
+En Puerto Rico, como en otras jurisdicciones, el sistema federal de seguridad social
+no es suficiente para garantizar un retiro adecuado, por lo que el propio sistema federal
+recomienda su suplementación. Sin embargo, muchos trabajadores, particularmente los
+autoempleados, los contratistas de empresas no tradicionales y los empleados de
+pequeñas empresas, carecen de la posibilidad real de hacer las inversiones necesarias
+para complementar las pensiones que recibirán del sistema federal de seguro social. Ello,
+sumado a retos particulares que enfrenta la Isla, como lo son el envejecimiento
+poblacional, la migración laboral y la sostenibilidad de los sistemas tradicionales de
+pensiones.
+Esta Ley tiene como propósito atender esta problemática, ofreciendo un mecanismo
+voluntario de suplementación de pensiones, dirigido específicamente a los
+autoempleados y a los empleados de empresas pequeñas y empresas no tradicionales.
+Con este instrumento, buscamos fomentar la participación y permanencia de los
+trabajadores en la fuerza laboral, promovemos el crecimiento económico y facilitamos
+herramientas dirigidas a que nuestra fuerza laboral tenga la oportunidad de un retiro
+digno.1
+Mediante esta Ley se crea el “Programa de Cuentas de Ahorro Individual de Puerto
+Rico: Puerto Rico Ahorra” como un mecanismo voluntario de ahorro para el retiro,
+estructurado bajo el modelo de auto-inscripción, dirigido a trabajadores que no cuentan
+con un plan de retiro patrocinado por su patrono, incluyendo empleados, contratistas
+1 Véase, Houghton, Angela. La necesidad de seguridad financiera en el retiro para una economía saludable en Puerto
+Rico. Washington, DC: AARP Research, Julio 2017. https://doi.org/10.26419/res.00162.003.
+
+3
+independientes y trabajadores por cuenta propia. El Programa se regirá por una
+gobernanza público-privada con estricta separación entre el Estado y los fondos
+aportados, los cuales serán custodiados e invertidos por entidades financieras privadas
+bajo supervisión fiduciaria independiente. De esta manera, se amplía el acceso a
+instrumentos de ahorro portables y de bajo costo, sin crear obligaciones fiscales ni pasivos
+actuariales para el Gobierno de Puerto Rico. Además, se garantiza la seguridad de las
+aportaciones de los trabajadores, pues los fondos no están en manos del Estado, sino en
+cuentas individuales a nombre de cada trabajador, invertidos en fondos regulados y
+custodiados por instituciones financieras privadas reguladas. De modo que las cuentas
+siguen teniendo vida, independientemente de la existencia del Programa.
+Además, esta Ley crea una Junta con un deber fiduciario expreso, encargada de
+establecer la política de inversión, supervisar a los proveedores privados y garantizar la
+transparencia, la rendición de cuentas y la protección de los participantes. Se establece un
+Fondo Administrativo separado, con límites claros a los gastos y un plan de
+autosuficiencia financiera, así como requisitos de auditoría externa y gestión formal de
+riesgos. Igualmente, se dispone un esquema de cumplimiento para los patronos,
+preservando el carácter voluntario para los trabajadores y asegurando que el Programa
+opere conforme al marco legal estatal y federal aplicable.
+El modelo que se establece ha sido implementado en unas 17 jurisdicciones de
+Estados Unidos continentales, el cual, sin imponer obligaciones o cargas económicas
+directas a los patronos, ha demostrado ser una herramienta eficaz para fomentar el ahorro
+a largo plazo y reducir la dependencia futura en programas de asistencia pública. En el
+resto de la Nación, la implementación de este programa, denominado “Auto-IRA”, ha
+tenido un importante impacto en la incorporación de jóvenes y adultos mayores a la
+fuerza laboral formal. El Georgetown Center for Retirement Initiatives ha estudiado
+precisamente el impacto de los Auto-IRA’s en la retención de empleo,2 y han evidenciado
+2 Bloomberg, Adam, Ngoc Dao & Manita Rao, How Do State Retirement Savings Policies Affect Labor Supply?
+(Ctr. for Ret. Initiatives, McCourt Sch of Pub. Pol’y, Georgetown Univ., Working Paper No. CRI WP 2024-
+01, rev. Mar.2025) (orig. May 2024).
+
+4
+que el empleo en el sector privado aumentó significativamente tras la implementación de
+los programas estatales de auto-IRA en 0.83 puntos porcentuales (1.46%) en general, con
+los mayores incrementos entre jóvenes de entre 18 y 25 años (5.75%) y trabajadores
+mayores de entre 55 y 65 años (3.84%).
+Manteniendo nuestro compromiso con los trabajadores, resulta necesario y
+responsable implementar y promover políticas que faciliten el ahorro, promuevan la
+estabilidad económica y la retención laboral, por lo que esta Asamblea Legislativa, al
+establecer un mecanismo accesible para el retiro vinculado al empleo, directamente
+adelanta dichos objetivos. Este Programa complementará el sistema de seguridad social
+existente y proveerá una alternativa adicional voluntaria de ahorro para el retiro
+especialmente para aquellos trabajadores que actualmente no tienen acceso a planes de
+retiro a través de sus empleadores.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título
+2 Esta Ley se conocerá como la "Ley del Programa de Cuentas de Ahorro Individual
+3 de Puerto Rico: Puerto Rico Ahorra.”
+4 Artículo 2.- Política pública
+5 Es política pública del Gobierno de Puerto Rico fomentar la autosuficiencia
+6 económica, promover el ahorro a largo plazo y facilitar el acceso a mecanismos de retiro
+7 para los trabajadores que actualmente carecen de ellos, mediante instrumentos simples,
+8 portables y administrados privadamente, sin imponer cargas fiscales ni crear
+9 obligaciones actuariales al Gobierno.
+10 Artículo 3.- Programa de ahorro individual para el retiro
+11 Se crea el Programa de Cuentas de Ahorro Individual de Puerto Rico (Programa),
+12 adscrito al Departamento de Hacienda, como un programa independiente y separado de
+
+5
+1 los activos generales y cuentas del Gobierno, bajo la supervisión y administración de la
+2 Junta del Programa de Ahorro Individual para el Retiro (Junta). El Programa tendrá el
+3 propósito exclusivo de facilitar el ahorro voluntario para el retiro para aquellos
+4 trabajadores que actualmente no tienen acceso a Programas de retiro a través de sus
+5 empleadores.
+6 El Programa está diseñado para promover la auto-inscripción de los trabajadores y
+7 cuentapropistas, en la gobernanza público-privada, pero con una separación estricta del
+8 Estado y los fondos aportados, mediante una supervisión fiduciaria independiente.
+9 Las aportaciones serán remitidas directamente al custodio o administrador
+10 fiduciario designado mediante proceso competitivo que llevará a cabo la Junta mediante
+11 la reglamentación que se promulgue a tales fines. La Junta no recibirá, custodiará ni
+12 administrará directamente fondos de los participantes.
+13 Como parte de la implementación del Programa, la Junta deberá desarrollar un
+14 Programa de retiro de contribución definida para las personas empleadas en la empresa
+15 privada en Puerto Rico, para lo cual, llevará a cabo un análisis legal y de mercado para el
+16 desarrollo del Programa, según dispuesto en el Artículo 16 de esta Ley. La Junta tendrá
+17 una función exclusivamente fiduciaria y normativa, mas no así operativa, por lo que no
+18 tendrá el poder de custodiar, ni administrar fondos de los participantes, como tampoco
+19 ejecutar directamente inversiones, ni garantizar rendimientos.
+20 Artículo 4.- Naturaleza jurídica del Programa y derecho aplicable
+21 El Programa de Ahorro Individual para el Retiro de Puerto Rico creado en esta Ley
+22 no constituirá:
+
+6
+1 1. Un plan de pensiones del Gobierno de Puerto Rico;
+2 2. un plan de retiro patrocinado por patronos; ni
+3 3. un plan de beneficios sujeto a la Ley de seguridad de los ingresos de jubilación
+4 de los empleados de 1974 (Employee Retirement Income Security Act of 1974,
+5 ERISA).
+6 Las cuentas creadas bajo el Programa serán propiedad exclusiva del trabajador
+7 participante, serán plenamente portables, y constituirán patrimonios separados de los
+8 activos del Gobierno de Puerto Rico, la Junta, los patronos y los proveedores del
+9 Programa. Estos activos estarán protegidos frente a embargo, ejecución o reclamaciones
+10 de acreedores y se regirán por esta Ley y por las disposiciones estatales y federales
+11 aplicables.
+12 El Gobierno de Puerto Rico no garantizará a los participantes del Programa
+13 rendimientos, tasas de retorno, ni beneficios específicos.
+14 Cada participante podrá designar uno o más beneficiarios. Al fallecer el participante,
+15 el saldo se distribuirá o transferirá a los beneficiarios designados conforme al derecho
+16 contributivo y sucesor al aplicable. En ausencia de una designación válida o de
+17 beneficiarios sobrevivientes, el saldo corresponderá al caudal relicto.
+18 Esta Ley y los reglamentos adoptados a su amparo regirán la operación del Programa.
+19 En ausencia de una disposición aplicable, regirán supletoriamente el Código de Rentas
+20 Internas de Puerto Rico, el Código de Rentas Internas federal en cuanto corresponda, el
+21 Código Civil de Puerto Rico y las demás leyes estatales y federales aplicables.
+
+7
+1 Artículo 5.- Creación de la Junta del Programa de Ahorro Individual para el Retiro
+2 de Puerto Rico
+3 (a) Se crea la Junta del Programa de Ahorro Individual para el Retiro de Puerto
+4 Rico, que será el organismo rector del Programa y que estará adscrito al
+5 Departamento de Hacienda.
+6 (b) La Junta estará compuesta por los siguientes nueve (9) miembros, los cuales
+7 serán designados dentro de un término de sesenta (60) días contados a partir
+8 de la aprobación de esta Ley:
+9 1. El Secretario del Departamento de Hacienda, quien será su
+10 Presidente;
+11 2. El Secretario del Departamento del Trabajo y Recursos Humanos, o
+12 su representante designado por este;
+13 3. Cinco (5) miembros, los cuales podrán ser escogidos de los miembros
+14 de la Junta de Reserva de Pensiones del Fideicomiso de Reserva de
+15 Pensiones (Pension Reserve Trust), establecido conforme al Plan de
+16 Ajuste de Deudas del Gobierno de Puerto Rico aprobado por el
+17 Tribunal de Distrito de los Estados Unidos para el Distrito de Puerto
+18 Rico en virtud del Public Law 114-187, on 6/30/2016, 130 Stat 549
+19 (Puerto Rico Oversight, Management, and Economic Stability Act or
+20 PROMESA). Estos miembros serán seleccionados por el Gobernador
+21 (a) y ocuparán sus cargos por el término de siete (7) años y ejercerán
+22 sus funciones hasta que se nombre un sucesor y éste tome posesión
+
+8
+1 del cargo. En caso de que los miembros del Fideicomiso no estén
+2 disponibles para ocupar el cargo, corresponderá al Gobernador (a)
+3 nombrar los cinco (5) miembros descritos en este inciso, con el
+4 consejo y consentimiento del Senado. En tal caso, estos miembros
+5 fungirán como tales durante un término de siete (7) años y ejercerán
+6 sus funciones hasta que se nombre un sucesor y éste tome posesión
+7 del cargo. Las personas nombradas del sector privado deberán
+8 contar con al menos quince (15) años de experiencia profesional en
+9 el manejo de inversiones, finanzas y administración de fondos;
+10 4. El Gobernador (a) nombrará, además, con el consejo y
+11 consentimiento del Senado, un (1) representante de una
+12 organización que represente el sector patronal privado; y un (1)
+13 representante de los participantes del sector privado. Los
+14 representantes del sector patronal privado y de los participantes
+15 ocuparán los cargos por un término de cinco (5) años.
+16 (c) Las personas seleccionadas para ocupar las posiciones designadas por el
+17 Gobernador deberán contar con conocimiento y experiencia suficiente en la
+18 administración y funcionamiento de sistemas financieros o en la
+19 administración de recursos humanos y deberán gozar de buena reputación.
+20 (d) Cinco (5) miembros de la Junta constituirán quorum para resolver cualquier
+21 asunto ante su consideración y toda resolución adoptada por el mismo
+22 deberá ser aprobada por mayoría de los presentes. Los miembros podrán
+
+9
+1 asistir a dichas reuniones mediante mecanismos de videoconferencias,
+2 llamadas telefónicas o métodos similares.
+3 (e) La Junta establecerá por reglamento aquellas disposiciones necesarias para
+4 su funcionamiento y cumplimiento con esta Ley, incluyendo las funciones y
+5 deberes de sus integrantes y las normas éticas necesarias para prohibir
+6 conflictos de intereses.
+7 (f) Los miembros de la Junta deberán ejercer un deber fiduciario de prudencia,
+8 lealtad y diligencia respecto a la administración del Programa y a sus
+9 participantes.
+10 (g) Ningún miembro podrá mantener relación contractual, interés financiero
+11 directo o indirecto, ni vínculo profesional con entidades que presten servicios
+12 al Programa durante su incumbencia ni durante los dos (2) años siguientes.
+13 (h) La Junta creará un comité de auditoría independiente y establecerá las reglas
+14 necesarias para prevenir la intervención indebida del Estado, funcionarios o
+15 partidos políticos con el funcionamiento de la Junta y del Programa.
+16 (i) La Junta podrá incoar cualquier acción legal para la administración de esta
+17 Ley, incluyendo la capacidad de demandar y ser demandada en su capacidad
+18 oficial. Los miembros de la Junta disfrutarán de inmunidad en lo que a
+19 responsabilidad civil se refiere, cuando actúen en el desempeño de las
+20 facultades y obligaciones que le son concedidas por esta Ley.
+21 (j) Los miembros de la Junta servirán ad honorem.
+
+10
+1 (k) Los miembros de la Junta estarán sujetos a las disposiciones de la Ley 1-2012,
+2 según enmendada, conocida como “Ley Orgánica de la Oficina de Ética
+3 Gubernamental de Puerto Rico”.
+4 Artículo 6.- Deberes, poderes y facultades de la Junta
+5 A los fines de llevar a cabo los deberes que dispone esta Ley, la Junta tendrá los
+6 siguientes deberes, poderes y facultades:
+7 (a) Establecer, implementar y mantener el Programa a ser desarrollado
+8 conforme a esta Ley;
+9 (b) adoptar reglamentos para la administración general del Programa, a tenor
+10 con lo dispuesto en el Artículo 8 de esta Ley;
+11 (c) actuar con diligencia, discreción, prudencia y con criterio razonable en la
+12 administración y supervisión del Programa, evaluando el balance entre el
+13 rendimiento esperado y el grado de riesgo asociado a las distintas
+14 modalidades de inversión de fondos, de acuerdo con las políticas
+15 establecidas y adoptadas por la propia Junta;
+16 (d) definir la política de inversión conforme a la cual el administrador
+17 fiduciario invertirá los fondos aportados a las cuentas del Programa
+18 conforme a las restricciones de inversión establecidas por la propia Junta,
+19 las cuales serán consistentes con los objetivos del Programa y conforme a
+20 los criterios establecidos en esta Ley;
+21 (e) revisión periódica de opciones de inversión, con posibilidad de reemplazo;
+22 (f) supervisar el desempeño, costos y el cumplimiento del Programa;
+
+11
+1 (g) cobrar tarifas para sufragar los costos de administración del Programa,
+2 calculadas como un porcentaje de las aportaciones al mismo, procurando
+3 que dichas tarifas se mantengan -en todo momento- lo más bajas posible;
+4 (h) celebrar, suscribir y formalizar contratos a los fines de emplear y
+5 subcontratar servicios que se consideren necesarios o deseables para
+6 cumplir los propósitos establecidos en esta Ley, incluyendo, pero sin
+7 limitarse a:
+8 1. servicios de instituciones financieras privadas y públicas, depositarios,
+9 consultores, custodios, asesores y gestores de inversión y legales,
+10 administradores de inversiones y administradores externos del
+11 Programa;
+12 2. servicios de investigación, técnicos y otros; y
+13 3. servicios de agencias del Gobierno de Puerto Rico para asistir a la Junta
+14 en el cumplimiento de sus funciones;
+15 (i) evaluar la necesidad de, y contratar según sea necesario, un seguro privado
+16 colectivo para el Programa;
+17 (j) desarrollar e implementar un programa de divulgación para obtener
+18 aportaciones y difundir información sobre el Programa y sobre el ahorro
+19 para el retiro en general;
+20 (k) promover políticas y campañas educativas que eviten el retiro temprano de
+21 los fondos o que las cuentas sean utilizadas como una cuenta de
+22 emergencia, en lugar de una de inversión para la jubilación;
+
+12
+1 (l) auditar y supervisar a los proveedores de servicio del Programa;
+2 (m) solicitar al Secretario del Trabajo que investigue a cualquier patrono
+3 conforme se autoriza en el Artículo 14 de esta Ley, para determinar si
+4 cumple con los requisitos del Programa. La Junta tendrá fundamento
+5 razonable para referir al Secretario del Trabajo el posible incumplimiento
+6 por parte de un patrono con el Programa establecido mediante esta Ley,
+7 luego de haber realizado tres (3) intentos de comunicación con dicho
+8 patrono sin que este haya respondido o atendido lo solicitado por la Junta;
+9 (n) coordinar con otras jurisdicciones que hayan establecido programas
+10 similares, a fin de compartir mejores prácticas y facilitar la portabilidad de
+11 cuentas;
+12 (o) invertir y utilizar los fondos del Fondo Administrativo aportados por el
+13 Gobierno de Puerto Rico al Programa, a los fines de cumplir con las
+14 facultades y responsabilidades conferidas, cónsono con lo dispuesto en el
+15 Artículo 9 de esta Ley;
+16 (p) determinar la asignación de los fondos del Programa entre las distintas
+17 clases de inversiones, conforme a los distintos perfiles de riesgo que se
+18 establezcan por reglamento;
+19 (q) establecer los distintos niveles de riesgo disponibles para los participantes
+20 al elegir una cuenta de ahorro y definir los parámetros aplicables a cada
+21 uno de dichos niveles, incluyendo, entre otros, opciones de inversión de
+22 mayor crecimiento o de perfil conservador;
+
+13
+1 (r) llevar a cabo procesos competitivos para la contratación de entidades
+2 privadas que estarán a cargo de la administración de las cuentas, custodia
+3 de activos, manejo de inversiones y servicios a los participantes del
+4 Programa;
+5 (s) garantizar la separación funcional entre el administrador del programa, el
+6 custodio de fondos y gestor de inversiones;
+7 (t) seleccionar y supervisar a los administradores que manejarán las
+8 inversiones;
+9 (u) adoptar un Plan de Autosuficiencia Financiera del Fondo dentro del
+10 periodo de cinco (5) años;
+11 (v) ordenar al menos la celebración de una auditoría anual de manera externa
+12 e independiente y realizar todas aquellas auditorías que estimen necesarias;
+13 (w) informar periódicamente sobre sus actividades e inversiones tanto a los
+14 participantes del Programa, como al Gobierno de Puerto Rico y al público
+15 en general;
+16 (x) aprobar reglamentación sobre aspectos éticos de la Junta y el Programa,
+17 establecer políticas para evitar los conflictos de intereses y garantizar la
+18 transparencia;
+19 (y) garantizar la celebración de reuniones públicas en aquellos casos que sea
+20 posible;
+21 (z) asegurar que el custodio mantenga cuentas separadas de las cuentas del
+22 Gobierno de Puerto Rico las aportaciones recibidas, las cuales se
+
+14
+1 considerarán como aportaciones privadas que nunca se juntarán,
+2 fusionarán o confundirán con los fondos del Gobierno de Puerto Rico;
+3 (aa) obtener asesoramiento legal respecto a la aplicabilidad al Programa de la
+4 Ley de seguridad de ingreso de jubilación para empleados de
+5 1974 (Employee Retirement Income Security Act of 1974, 29 U.S.C. 1001 y ss.) y
+6 del Código de Rentas Internas federal y estatal;
+7 (bb) evaluar si los patronos que no están obligados a participar en el Programa
+8 pueden hacerlo voluntariamente para beneficio de sus empleados, y de así
+9 serlo, autorizarlo mediante reglamentación a esos fines;
+10 (cc) permitir que personas que no son inscritas automáticamente en el
+11 Programa participen en el mismo y hagan aportaciones a una cuenta, ya sea
+12 mediante deducciones de nómina u otro método de contribución, y de así
+13 entenderlo, autorizarlo mediante reglamentación a esos fines;
+14 (dd) referir al Secretario del Trabajo para que investigue aquellos patronos que
+15 se encuentren en posible incumplimiento con las disposiciones de esta Ley,
+16 conforme al inciso (m) de este Artículo;
+17 (ee) adoptar una Política Formal de Gestión de Riesgos, incluyendo controles
+18 internos, estándares de ciberseguridad, continuidad operacional y
+19 auditorías de cumplimiento; y
+20 (ff) realizar todas aquellas acciones necesarias para el debido cumplimiento con
+21 las disposiciones de esta Ley.
+22 Artículo 7.- Requisitos del Programa
+
+15
+1 a. El Programa que desarrolle la Junta deberá:
+2 1. Permitir que individuos elegibles, incluyendo empleados, trabajadores o
+3 contratistas independientes, así como cuentapropistas en Puerto Rico
+4 contribuyan voluntariamente a una cuenta de ahorro establecida bajo el
+5 Programa mediante deducciones de nómina;
+6 2. requerir que los patronos inscriban en el Programa, mediante deducciones
+7 de nómina, a todos sus empleados elegibles que no participen en un
+8 Programa de retiro cualificado ofrecido por el patrono conforme a las
+9 Secciones 401(a), 401(k), 403(a), 403(b), 408(k), 408(p) o 457(b) del Código de
+10 Rentas Internas Federal, o a la Sección 1081.01 del Código de Rentas
+11 Internas de Puerto Rico de 2011 y en aquellos casos donde el patrono no
+12 ofrezca ningún plan de retiro cualificado a sus empleados y estos decidan
+13 acogerse voluntariamente al Programa;
+14 3. establecer que los patronos no vendrán obligados a realizar aportaciones,
+15 no seleccionarán mecanismos de inversión, ni asumirán responsabilidad
+16 fiduciaria alguna en cuanto al Programa, sin embargo, toda cantidad
+17 descontada del salario de un trabajador será, desde el momento de la
+18 deducción, propiedad exclusiva del trabajador, por lo que el patrono la
+19 mantendrá con carácter fiduciario hasta su remisión y no podrá utilizarla,
+20 gravarla ni confundirla con sus activos;
+
+16
+1 4. permitir que los empleados inscritos opten por no participar en el
+2 Programa, conforme al Reglamento establecido por la Junta, según lo
+3 dispuesto en el Artículo 8(d) de esta Ley;
+4 5. garantizar que para fines de la participación en esta legislación se permita
+5 y fomente, no tan sólo la participación de empleados o trabajadores
+6 asalariados, sino de la participación de contratistas independientes y
+7 trabajadores por cuenta propia que cualifiquen como participantes,
+8 conforme a la reglamentación que se adopte;
+9 6. ofrecer opciones de incremento automático progresivo de aportaciones o de
+10 niveles de contribución;
+11 7. disponer que las contribuciones al Programa sean depositadas
+12 directamente para beneficio del empleado aportante con el administrador
+13 de las inversiones del Programa. El patrono remitirá la cantidad al custodio
+14 o administrador dentro de los tres (3) días laborables siguientes. El
+15 incumplimiento conllevará la restitución de la cantidad, los rendimientos o
+16 intereses correspondientes y las multas aplicables;
+17 8. utilizar, cuando sea posible, la infraestructura existente del gobierno y
+18 patronos para facilitar contribuciones, mantenimiento de registros y
+19 alcance comunitario;
+20 9. garantizar que en ningún caso se requerirán, ni permitirán contribuciones
+21 patronales a las cuentas de los empleados participantes;
+
+17
+1 10. requerir el mantenimiento de registros y contabilidad separados para cada
+2 cuenta;
+3 11. proveer informes sobre el estado de las cuentas a los participantes al menos
+4 semestralmente;
+5 12. permitir que los dueños de cuentas las mantengan independientemente de
+6 que cambien su lugar de empleo y que puedan transferir fondos (“roll-
+7 overs”) a otras cuentas de retiro;
+8 13. agrupar las cuentas establecidas bajo el Programa para propósitos de
+9 inversión, pero siempre asegurando que la inversión del dueño de cada
+10 cuenta esté protegida y que las cuentas sean invertidas profesionalmente;
+11 14. disponer que el Gobierno de Puerto Rico y los patronos participantes no
+12 tengan interés propietario en las contribuciones o ganancias de las cuentas
+13 establecidas;
+14 15. disponer que el administrador de inversiones del Programa sea el fiduciario
+15 de todas las contribuciones y ganancias;
+16 16. no imponer a los patronos deberes bajo la Ley de seguridad de los ingresos
+17 de jubilación de los empleados de 1974 (Employee Retirement Income
+18 Security Act or 1974, (ERISA));
+19 17. mantener tan bajos como sea posible los costos administrativos;
+20 18. permitir el uso de alianzas con el sector privado para administrar e invertir
+21 las contribuciones bajo la supervisión de la Junta;
+
+18
+1 19. permitir que los patronos establezcan Programas de retiro alternativos para
+2 algunos o todos sus empleados;
+3 20. evaluar la posibilidad de que individuos no empleados puedan optar por
+4 participar y hacer contribuciones; y
+5 21. permitir que los participantes del Programa elijan el tipo de cuenta de
+6 ahorro a la cual aportarán, ya sea cuenta ROTH-IRA o una IRA Tradicional,
+7 así como los niveles de aportación y el perfil de inversión al cual se deseen
+8 exponer, como, por ejemplo, alto crecimiento o rendimiento fijo.
+9 b. El Programa se estructurará conforme al “Safe Harbor” aplicable a programas
+10 estatales de auto-IRA conforme a las interpretaciones federales vigentes,
+11 asegurando que los patronos no ejerzan discreción ni control fiduciario sobre
+12 inversiones o administración.
+13 c. Ni el Programa, ni la Junta, ni sus miembros, ni el Gobierno de Puerto Rico,
+14 garantizarán ninguna tasa de rendimiento o interés sobre las contribuciones.
+15 d. El Programa, la Junta, sus miembros y el Gobierno de Puerto Rico no serán
+16 responsables por pérdidas incurridas por cualquier persona como resultado de
+17 participar en el Programa.
+18 Artículo 8.- Reglamentación
+19 La Junta adoptará la reglamentación necesaria para:
+20 a. establecer el proceso para inscripción voluntaria en el Programa, incluyendo
+21 procedimientos para inscripción automática y para que los empleados
+22 elegibles opten por no participar;
+
+19
+1 b. establecer el proceso para que los participantes:
+2 1. puedan hacer contribuciones predeterminadas;
+3 2. puedan ajustar los niveles de contribuciones;
+4 3. puedan seleccionar el tipo de cuenta de ahorro al cual quisieran aportar
+5 (IRA ROTH vs. tradicional); y
+6 4. puedan elegir el perfil de riesgo al cual se deseen exponer en su cuenta
+7 de ahorro (por ejemplo, alto crecimiento o rendimiento fijo);
+8 c. establecer el proceso para que los patronos deduzcan contribuciones de los
+9 salarios y las remitan al administrador de inversiones. Los sistemas del
+10 Departamento de Hacienda ya implantados podrán ser utilizados para este
+11 proceso de deducción y envío;
+12 d. garantizar el carácter voluntario del Programa, permitiendo que el empleado
+13 opte por no participar antes de la primera deducción o suspenda
+14 prospectivamente aportaciones futuras. La terminación de la participación no
+15 conllevará por sí sola la distribución del saldo. El participante podrá mantener
+16 la cuenta, efectuar una transferencia admisible o solicitar una distribución,
+17 sujeto en todos los casos al Código de Rentas Internas de Puerto Rico y, cuando
+18 corresponda, al Código de Rentas Internas federal. Durante el término
+19 dispuesto en la Sección 1081.02(e)(4) del Código de Rentas Internas de Puerto
+20 Rico, el participante podrá retirar sus aportaciones y cerrar la cuenta conforme
+21 a dicha Sección;
+
+20
+1 e. establecer el proceso para que participantes hagan contribuciones fuera de
+2 nómina;
+3 f. establecer el proceso de retiros de las cuentas del Programa;
+4 g. determinar las tarifas a ser cobradas para financiar la administración del
+5 Programa, según el Artículo 6(g) de esta Ley;
+6 h. establecer el proceso y requisitos para obtener la certificación de exclusión
+7 aplicable a aquellos patronos que ofrecen a sus empleados un Programa de
+8 retiro cualificado, disponiéndose, que un patrono que ofrece un Programa de
+9 retiro cualificado únicamente a ciertos empleados, estará obligado a inscribir
+10 en este Programa a aquellos otros empleados no participantes a quienes no les
+11 ofrece ninguna opción de contribución a un plan de retiro;
+12 i. asegurar que la información de cada participante del Programa, incluyendo,
+13 pero no limitado a nombres, direcciones, números de teléfono, información de
+14 identificación personal, cantidades contribuidas y ganancias sobre las
+15 cantidades contribuidas, sea confidencial y se mantenga como tal, excepto en
+16 la medida que sea necesario para administrar el Programa o a menos que la
+17 persona que provea la información expresamente acuerde y autorice por
+18 escrito que la información puede ser divulgada; y
+19 j. establecer los requisitos para que una persona sea considerada empleado y/o
+20 autoempleado elegible para ser inscrito en el Programa; y
+21 k. todo aquello dispuesto en esta Ley que exija reglamentación para su
+22 cumplimiento y adelantar los propósitos de esta legislación.
+
+21
+1 Artículo 9.- Creación del Fondo Administrativo del Programa de Cuentas de Ahorro
+2 Individuales de Retiro
+3 Se crea el Fondo Administrativo del Programa de Cuentas de Ahorro Individuales
+4 de Retiro (Fondo), al cual se le asigna la cantidad, inicial y no recurrente, de diez millones
+5 de dólares ($10,000,000.00) provenientes del Fondo General de Puerto Rico, sujeto a los
+6 criterios que se establecen a continuación:
+7 a. El Fondo será uno separado y distinto del Fondo General del Gobierno de
+8 Puerto Rico.
+9 b. Los intereses generados por el Fondo se abonarán exclusivamente al propio
+10 Fondo.
+11 c. El Fondo se compondrá de:
+12 1. cualquier cantidad asignada al Fondo por la Asamblea Legislativa;
+13 2. cualquier fondo transferido al Fondo por el gobierno federal, otras
+14 agencias estatales o por gobiernos municipales;
+15 3. fondos provenientes del pago de tarifas y de otros pagos adeudados a
+16 Programa;
+17 4. donaciones o regalos hechos al Gobierno de Puerto Rico para ser
+18 depositados en el Fondo;
+19 5. rendimientos generados por los fondos del propio Fondo;
+20 6. fondos provenientes de multas administrativas conforme a esta Ley; y
+21 7. cualquier aportación inicial, que según sea necesario, determine efectuar
+22 el Gobierno de Puerto Rico al Programa para su establecimiento y
+
+22
+1 mientras el mismo comienza a ser autosuficiente, como ha sido la
+2 experiencia en otras jurisdicciones de Estados Unidos de América.
+3 d. La Junta podrá utilizar los dineros del Fondo para cubrir los costos y gastos
+4 administrativos del Programa, así como para cualquier otro propósito
+5 permitido según dispuesto en esta Ley y en los reglamentos adoptados a tenor
+6 con la misma. Los fondos del programa no podrán ser utilizados para fines
+7 ajenos a esta legislación, ni transferidos a ninguna entidad gubernamental o
+8 fondo no relacionado.
+9 e. Los gastos administrativos no podrán exceder el 1% de los activos
+10 administrados.
+11 Artículo 10.- Administración e inversión de fondos
+12 El administrador fiduciario invertirá los fondos conforme a la política de inversión
+13 aprobada por la Junta, siguiendo las políticas y procedimientos profesionales,
+14 manteniendo cuentas y registros separados para este Programa.
+15 La Junta reportará trimestralmente al Gobernador, a la Asamblea Legislativa y al
+16 público sobre el estado de las inversiones del Programa y su administración y anualmente
+17 someterá un informe detallado de su gestión. Tales publicaciones estarán disponibles en
+18 la página web y en cualquier otro medio electrónico o redes sociales de la Junta.
+19 Artículo 11.- Informes y supervisión
+20 La Junta presentará anualmente un informe dirigido a los participantes del
+21 Programa, al Gobernador, a la Junta de Supervisión Fiscal y a la Asamblea Legislativa,
+22 detallando sus actividades relacionadas al Programa, incluyendo, entre otros, el
+
+23
+1 desempeño financiero, ingresos y gastos, estructura de fondos, rendimiento comparado,
+2 investigaciones referidas, manejo de riesgos, cumplimiento fiduciario, contratos
+3 otorgados y los aspectos administrativos relevantes. Este Informe se publicará en la
+4 página web de la Junta y en cualquier otro medio electrónico o redes sociales de la Junta.
+5 Artículo 12.- Autoridad sobre programas locales
+6 Los municipios no podrán establecer programas que contravengan la política
+7 pública establecida en esta Ley.
+8 Artículo 13.- Cumplimiento y fiscalización; asistencia de agencias gubernamentales
+9 El Departamento del Trabajo y Recursos Humanos, el Departamento de Desarrollo
+10 Económico y Comercio y la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto
+11 Rico, creada en la Ley 2-2017, según enmendada, colaborarán con el Departamento de
+12 Hacienda y la Junta establecida en esta Ley para la implementación, fiscalización y
+13 cumplimiento de los deberes y responsabilidades del Programa.
+14 Artículo 14.- Cumplimiento con el Programa
+15 a. Constituirá una práctica ilícita bajo las leyes laborales de Puerto Rico que un
+16 patrono incumpla con los requisitos del Programa autorizado y desarrollado
+17 bajo esta Ley.
+18 b. Cualquier empleado podrá presentar una querella alegando una práctica ilícita
+19 bajo este Artículo, ante el Secretario del Trabajo y Recursos Humanos. Sin
+20 embargo, no podrá presentar la referida querella antes de transcurridos dos (2)
+21 años de la fecha en que el Patrono esté obligado a registrarse con el Programa,
+22 según establecido por la Junta mediante reglamento.
+
+24
+1 Al recibir una querella de un empleado o a solicitud de la Junta, el
+2 Secretario del Departamento del Trabajo y Recursos Humanos podrá realizar
+3 investigaciones conforme a sus facultades bajo la ley. Si este emite una orden
+4 final determinando que un Patrono incurrió en una práctica ilícita, podrá
+5 imponer las multas administrativas que correspondan según dispuesto en esta
+6 Ley y los reglamentos que para dichos fines promulgue el Secretario del
+7 Departamento del Trabajo y Recursos Humanos.
+8 El Secretario del Departamento del Trabajo y Recursos Humanos
+9 informará a la Junta sobre cualquier orden final emitida bajo este Artículo. La
+10 Junta, por su parte, incluirá las determinaciones de órdenes finales
+11 relacionadas al cumplimiento de patronos en los informes anuales requeridos
+12 bajo el Artículo 11 de esta Ley.
+13 Artículo 15.- Multas administrativas
+14 Además de cualquier otra multa o sanción provista por la ley o reglamentación
+15 aplicable, el Secretario del Trabajo podrá imponer al Patrono que haya incurrido en una
+16 práctica ilícita bajo el Artículo 14 de esta Ley, una multa administrativa de hasta $500 por
+17 cada empleado que sea elegible para participar en el Programa, hasta un máximo
+18 de $10,000 anuales.
+19 Los fondos recibidos por concepto del pago de las multas administrativas
+20 impuestas, conforme a lo establecido en esta Ley, serán distribuidos en un cincuenta por
+21 ciento (50%) al Departamento del Trabajo y Recursos Humanos y el otro cincuenta por
+22 ciento (50%) al Programa para cubrir los costos y gastos administrativos.
+
+25
+1 Artículo 16.- Estudio de viabilidad y análisis de mercado
+2 Previo a la implementación operacional del Programa creado en esta Ley, la Junta
+3 deberá realizar un estudio que incluirá los siguientes renglones:
+4 a. un análisis de viabilidad actuarial, financiera y administrativa; un análisis de
+5 mercado del sector de ahorro para el retiro en Puerto Rico; y, análisis del
+6 impacto fiscal y económico;
+7 b. el número estimado de trabajadores elegibles y patronos cubiertos;
+8 c. demanda potencial de participación por parte de los trabajadores;
+9 d. la capacidad del mercado financiero local para proveer servicios de
+10 administración, custodia e inversión a costos razonables;
+11 e. los costos de implementación y operación del Programa, incluyendo riesgos,
+12 costos proyectados y alternativas de financiamiento;
+13 f. análisis de la legislación estatal y federal aplicable;
+14 g. evaluación de modelos comparables en otras jurisdicciones;
+15 h. diseño preliminar del Programa, incluyendo mecanismos de inscripción,
+16 aportaciones, inversión y retiro;
+17 i. requisitos operacionales, tecnológicos y administrativos; y
+18 j. recomendaciones legislativas y reglamentarias.
+19 El Informe requerido conforme a lo establecido en este Artículo deberá ser realizado
+20 en coordinación con la Oficina de Presupuesto de la Asamblea Legislativa (OPAL).
+21 El Informe deberá ser presentado a la Gobernadora y a la Asamblea Legislativa en
+22 un término de ciento ochenta (180) días de la aprobación de esta Ley. La Junta no podrá
+
+26
+1 ordenar la inscripción de patronos ni trabajadores ni comenzar la recaudación de
+2 aportaciones, hasta tanto el estudio de viabilidad y análisis de mercado hayan sido
+3 completados y publicados.
+4 Artículo 17. – Se enmienda el inciso (k) de la Sección 5 de la Ley Núm. 17 de 17 de
+5 abril de 1931, según enmendada, para que lea como sigue:
+6 “Sección 5.-
+7 Salvo en los casos previstos en esta sección, ningún patrono podrá descontar ni
+8 retener por ningún motivo parte del salario que devengarán los obreros excepto:
+9 (a) …
+10 …
+11 (k) Cuando el obrero autorice por escrito a su patrono a descontar de su salario
+12 determinada suma para que sirva de aportación a una cuenta de retiro individual,
+13 ya sea una cuenta de retiro individual establecida por el empleado o por el patrono
+14 para beneficio exclusivo de sus empleados o de sus beneficiarios, siempre que dichas
+15 sumas retenidas por el patrono sean depositadas por este en una institución de las
+16 descritas en la Sección 1081.02 de la Ley 1-2011, según enmendada, conocida como
+17 "Código de Rentas Internas de Puerto Rico de 2011", no más tarde de tres (3) días
+18 laborables siguientes a la fecha en que se realice el descuento.
+19 Cuando el obrero o empleado participe en el Programa de Cuentas de Ahorro
+20 Individual de Puerto Rico: Puerto Rico Ahorra, mediante el mecanismo de
+21 inscripción automática dispuesto en dicho estatuto, siempre que haya recibido
+22 notificación previa sobre la deducción, el porcentaje aplicable y su derecho a
+
+27
+1 excluirse del Programa antes de que se efectúe la primera deducción. El trabajador
+2 podrá suspender o modificar prospectivamente la deducción conforme al
+3 procedimiento establecido por reglamento.”
+4 Artículo 18. – Se añade un subinciso xi al inciso (d) del Artículo 3 de la Ley 42-2023,
+5 según enmendada, conocida como “Ley de Capacitación y Planificación para la
+6 Seguridad Financiera y el Desarrollo Económico de la Fuerza Laboral en Puerto Rico”,
+7 para que lea como sigue:
+8 “Artículo 3.— Desarrollo de un proyecto de capacitación financiera para los(as)
+9 integrantes de la fuerza laboral en los sectores público y privado.
+10 Se ordena a la Oficina del Comisionado de Instituciones Financieras (OCIF) que, a
+11 través de la División de Educación Financiera, creado por el Plan de Reorganización
+12 Núm. 5 del 7 de diciembre de 2010, según enmendado, convoque un grupo de
+13 instituciones, agencias y entidades para desarrollar un plan para el proyecto de
+14 capacitación financiera, que incluya a:
+15 (a) …
+16 …
+17 (d) Entidades con reconocida experiencia y que se hayan destacado como
+18 promoventes de la seguridad financiera en el retiro de la fuerza laboral de los sectores
+19 público y privado, tales como:
+20 i. …
+21 …
+22 x. …
+
+28
+1 xi. Programa de Cuentas de Ahorro Individual de Puerto Rico: Puerto Rico
+2 Ahorra.”
+3 Artículo 19.– Se añade un inciso (j) al Artículo 7 de la Ley 42-2023, según
+4 enmendada, conocida como “Ley de Capacitación y Planificación para la Seguridad
+5 Financiera y el Desarrollo Económico de la Fuerza Laboral en Puerto Rico”, para que lea
+6 como sigue:
+7 “Artículo 7.- Creación del Grupo Especial de Trabajo para el desarrollo de un
+8 programa voluntario de ahorro para el retiro de empleados(as) del sector privado.
+9 Con el propósito de diseñar un programa para promover que los(as) empleados(as)
+10 del sector privado, particularmente aquellos(as) de empresas pequeñas y medianas y
+11 los(as) que trabajan por su cuenta, que tal vez no tienen acceso a las herramientas
+12 tradicionales de ahorro para el retiro que ofrecen las instituciones financieras, esta Ley
+13 establece un Grupo Especial de Trabajo, el cual estará a cargo de la Administración de
+14 Sistemas de Retiro y el cual estará compuesto, al menos, por los siguientes integrantes:
+15 (a) …
+16 …
+17 (i) …
+18 (j) Programa de Cuentas de Ahorro Individual de Puerto Rico: Puerto Rico Ahorra”.
+19 Artículo 20. – Se añade un inciso (h) a la Sección 1081.02 de la Ley 1-2011, según
+20 enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, o
+21 “Código de Rentas Internas de Puerto Rico de 2011”, para que lea como sigue:
+22 “Sección 1081.02. — Cuenta de Retiro Individual.
+
+29
+1 (a) …
+2 …
+3 (g) …
+4 (h) Reglas especiales para las cuentas establecidas bajo el Programa de Cuentas de
+5 Ahorro Individual de Puerto Rico: Puerto Rico Ahorra.
+6 (1) Una cuenta establecida para beneficio exclusivo de un participante bajo el
+7 Programa de Cuentas de Ahorro Individual de Puerto Rico: Puerto Rico Ahorra será
+8 tratada como una Cuenta de Retiro Individual para propósitos de esta Sección, siempre
+9 que cumpla con esta Sección y con los requisitos adicionales establecidos por el Secretario
+10 mediante reglamento. La inscripción automática y la remisión de aportaciones mediante
+11 deducción de nómina no se considerarán aportación patronal ni afectarán la propiedad
+12 exclusiva del participante sobre la cuenta.
+13 (2) Las cuentas podrán mantenerse como participaciones individualizadas en uno o
+14 más fideicomisos o fondos colectivos, siempre que se lleve contabilidad separada del
+15 principal, las aportaciones, los ingresos, las distribuciones, los gastos y el balance
+16 atribuibles a cada participante.
+17 (3) El custodio o fiduciario legal de las cuentas será una entidad descrita en el
+18 párrafo (2) del apartado (a).
+19 (4) Las aportaciones a cuentas del Programa estarán sujetas, en conjunto con todas
+20 las demás cuentas de retiro individual mantenidas para beneficio del participante, a los
+21 límites de las Secciones 1033.15(a)(7), 1081.02 y 1081.03, según corresponda. La Junta del
+
+30
+1 Programa de Ahorro Individual para el Retiro de Puerto Rico establecerá mecanismos
+2 razonables de certificación, corrección y devolución de aportaciones en exceso.
+3 (5) No obstante el párrafo (3) del apartado (a), las inversiones de las cuentas del
+4 Programa podrán efectuarse conforme a una política aprobada por la Junta y validada
+5 por el Comisionado de Instituciones Financieras, siempre que dicha política requiera
+6 diversificación prudente, liquidez adecuada, costos razonables, valoración
+7 independiente y prohibiciones de conflictos de interés. El Secretario y el Comisionado
+8 podrán establecer por reglamento límites cuantitativos y requisitos de inversión
+9 aplicables a estas cuentas.
+10 (6) El fiduciario será responsable de los informes dispuestos en el apartado (f). El
+11 administrador del Programa y los patronos facilitadores suministrarán al fiduciario la
+12 información necesaria para identificar las aportaciones, el año contributivo al cual
+13 correspondan y la elección de cuenta del participante.
+14 (7) Nada de lo dispuesto en este apartado alterará las reglas de inclusión, exclusión,
+15 retención, penalidad o transferencia aplicables a una distribución bajo esta Sección o la
+16 Sección 1081.03.”
+17 Artículo 21. – Se añade un inciso (f) a la Sección 1081.03 de la Ley 1-2011, según
+18 enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico” o
+19 “Código de Rentas Internas de Puerto Rico de 2011”, para que lea como sigue:
+20 “Sección 1081.03. — Cuenta de Retiro Individual No Deducible.
+21 (a) …
+22 …
+
+31
+1 (e) …
+2 (f) Reglas especiales para las Cuentas de Retiro Individual No Deducibles
+3 establecidas bajo el Programa de Cuentas de Ahorro Individual de Puerto Rico: Puerto
+4 Rico Ahorra.
+5 (1) Una cuenta establecida para beneficio exclusivo de un participante bajo el
+6 Programa de Cuentas de Ahorro Individual de Puerto Rico: Puerto Rico Ahorra será
+7 tratada como una Cuenta de Retiro Individual No Deducible para propósitos de esta
+8 Sección, siempre que sea designada como tal al momento de su establecimiento, cumpla
+9 con los requisitos de esta Sección y satisfaga los requisitos adicionales establecidos por el
+10 Secretario mediante reglamento. La inscripción automática y la remisión de aportaciones
+11 mediante deducción de nómina no se considerarán aportaciones patronales ni afectarán
+12 la propiedad exclusiva del participante sobre la cuenta. No se permitirá deducción alguna
+13 por las aportaciones efectuadas a dicha cuenta.
+14 (2) Las cuentas podrán mantenerse como participaciones individualizadas en uno o
+15 más fideicomisos o fondos colectivos, siempre que se lleve contabilidad separada del
+16 principal, las aportaciones, los ingresos, las distribuciones, los gastos, la base contributiva
+17 y el balance atribuibles a cada participante.
+18 (3) El custodio o fiduciario legal de las cuentas será una entidad descrita en el
+19 párrafo (2) del apartado (a) de la Sección 1081.02.
+20 (4) Las aportaciones efectuadas a cuentas del Programa estarán sujetas, en conjunto
+21 con las aportaciones realizadas a todas las demás cuentas de retiro individual mantenidas
+22 para beneficio del participante, a los límites establecidos en el párrafo (2) del apartado (c)
+
+32
+1 de esta Sección y en las Secciones 1033.15(a)(7) y 1081.02, según corresponda. La Junta del
+2 Programa de Ahorro Individual para el Retiro de Puerto Rico establecerá mecanismos
+3 razonables para la certificación, corrección y devolución de aportaciones en exceso, de
+4 conformidad con esta Sección y la reglamentación promulgada por el Secretario.
+5 (5) No obstante lo dispuesto en el párrafo (3) del apartado (a) de la Sección 1081.02,
+6 las inversiones correspondientes a las cuentas del Programa podrán efectuarse conforme
+7 a una política de inversión aprobada por la Junta y validada por el Comisionado de
+8 Instituciones Financieras, siempre que dicha política requiera diversificación prudente,
+9 liquidez adecuada, costos razonables, valoración independiente y medidas para prevenir
+10 conflictos de interés. El Secretario y el Comisionado podrán establecer mediante
+11 reglamento límites cuantitativos y requisitos de inversión aplicables a estas cuentas.
+12 (6) El fiduciario será responsable de presentar los informes dispuestos en el apartado
+13 (f) de la Sección 1081.02 y cualquier información adicional requerida por esta Sección. El
+14 administrador del Programa y los patronos suministrarán al fiduciario la información
+15 necesaria para identificar las aportaciones, el año contributivo al cual correspondan, la
+16 base contributiva, las distribuciones, las transferencias y la elección de cuenta efectuada
+17 por el participante.
+18 (7) Nada de lo dispuesto en este apartado alterará las reglas aplicables a las
+19 aportaciones, distribuciones cualificadas o no cualificadas, aportaciones por transferencia
+20 cualificada, conversiones, inclusión o exclusión del ingreso bruto, retenciones o
+21 penalidades establecidas en esta Sección o en la Sección 1081.02.”
+22 Artículo 22.- Separabilidad
+
+33
+1 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+2 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+3 fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a tal efecto
+4 dictada no afectará, perjudicará, ni invalidará el remanente de esta Ley.
+5 Artículo 23.- Vigencia
+6 Esta Ley comenzará a regir inmediatamente después de su aprobación.
+7 Disponiéndose que, una vez rendido el Informe requerido en el Artículo 16 de esta Ley,
+8 la Junta deberá establecer el Programa para que los individuos puedan comenzar a
+9 efectuar aportaciones no más tarde de doce (12) meses a partir de la presentación del
+10 Informe.

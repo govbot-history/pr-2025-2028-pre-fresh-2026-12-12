@@ -1,0 +1,281 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa O rdinaria
+SENADO DE PUERTO RICO
+P. del S. 1632
+11 de noviembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para enmendar el Artículo 9 y añadir un nuevo Artículo 9-A a la Ley 114-2007, según
+enmendada, conocida como “Ley del Programa de Medición Neta en la Autoridad
+de Energía Eléctrica”; crear el Programa de Interconexión Solar Accesible y Alivio
+Energético; establecer asistencia económica para la interconexión segura de sistemas
+existentes de generación y distribución; disponer término y procedimientos para la
+evaluación de solicitudes; requerir la publicación de información sobre
+interconexiones y sus barreras; asignar fondos para la implantación del Programa; y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La crisis energética que enfrenta Puerto Rico ha obligado a miles de familias y
+pequeños comerciantes a buscar alternativas para protegerse de las interrupciones del
+servicio eléctrico y los aumentos en el costo. Para muchos, la instalación de placas
+solares y sistemas de almacenamiento ha representado una inversión significativa,
+realizada con la esperanza de alcanzar mayor estabilidad y reducir sus gastos.
+Sin embargo, instalar un sistema de generación solar no siempre significa que este se
+encuentre interconectado a la red eléctrica o que su dueño pueda participar del
+Programa de Medición Neta. Algunas personas enfrentan dificultades para completar el
+proceso de interconexión debido a los costos de certificaciones, equipos o adecuaciones
+eléctricas. Otros desconocen los requisitos aplicables, no cuentan con información clara
+sobre el estado de su solicitud o llevan tiempo esperando una determinación.
+
+2
+También es necesario conocer cuántos sistemas ya instalados podrían
+interconectarse, cuántas solicitudes permanecen pendientes y cuáles son las razones que
+impiden o retrasan su evaluación. Puerto Rico necesita saber si la disminución en
+nuevas interconexiones responde a cambios en el mercado o si existen barreras
+públicas, regulatorias, económicas o de infraestructura que requieren atención.
+No obstante, es necesario complementar dicha política pública con herramientas
+concretas para atender a las personas que ya realizaron la inversión en un sistema solar
+y desean completar su interconexión. El acceso a un trámite claro y oportuno, junto con
+asistencia económica para gastos elegibles, puede ayudar a superar barreras que afectan
+particularmente a hogares de ingresos bajos o moderados, personas mayores, personas
+con necesidades médicas y pequeños negocios.
+La interconexión de sistemas distribuidos puede permitir que los clientes consuman
+parte de la energía que generan y, cuando exista producción excedente y se cumplan los
+requisitos aplicables, aporten energía a la red. No obstante, la aportación de cada
+sistema dependerá de su diseño, producción, consumo, capacidad de almacenamiento y
+condiciones de operación de la red. Por ello, esta Asamblea Legislativa reconoce que
+todo esfuerzo para agilizar interconexiones debe salvaguardar la seguridad de los
+trabajadores, los clientes y el sistema eléctrico.
+Esta Ley crea el Programa de Interconexión Solar Accesible y Alivio Energético para
+ofrecer asistencia económica y facilitar el trámite de interconexión de sistemas
+existentes. Asimismo, establece plazos de evaluación, mecanismos de transparencia y
+supervisión por parte del Negociado de Energía de Puerto Rico. La política pública que
+se adopta mediante esta Ley parte de un principio sencillo: si una familia o un pequeño
+negocio ya hizo el esfuerzo de invertir en energía renovable, el Gobierno debe ayudarle
+a superar barreras injustificadas para conectar su sistema de manera segura y acceder a
+los beneficios que correspondan.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1. – Se enmienda el Artículo 9 de la Ley 114-2007, según enmendada,
+2 para que lea como sigue:
+
+3
+1 “Artículo 9. -Política Pública de Interconexión
+2 Será la política pública del Gobierno de Puerto Rico el garantizar que los
+3 procedimientos de interconexión de generadores distribuidos al sistema eléctrico
+4 sean efectivos en términos de costos y tiempo de procesamiento, de manera que se
+5 promueva el desarrollo de estos tipos de proyectos y se incentive la actividad
+6 económica mediante la reducción de los costos energéticos en los sectores
+7 residenciales, comerciales e industriales. Por ende, se establece que los
+8 procedimientos de interconexión para generadores distribuidos, con capacidad
+9 generatriz de hasta 5 megavatios (MW) a participar del Programa de Medición Neta,
+10 deberán usar como modelos los “Small Generator Interconnection Procedures”
+11 (“SGIP”) y al “Small Generator Interconnection Agreement” (SGIA) contenidos en la
+12 Orden Núm. 2006 de la Federal Energy Regulatory Commission (FERC), según
+13 enmendada, y cualquier otra enmienda a estos procedimientos que sean adoptados
+14 por el Negociado de Energía. Los procedimientos de interconexión deberán ser de
+15 forma uniforme en todas las regiones.
+16 Será política pública promover la interconexión segura, accesible, transparente y
+17 oportunidad de los sistemas de generación distribuida elegibles, incluyendo los sistemas
+18 instalados con anterioridad a la aprobación de esta ley. El Negociado de Energía de Puerto
+19 Rico, la Autoridad de Energía Eléctrica y el operador de la red de transmisión y distribución,
+20 dentro de sus respectivas facultades y responsabilidades, promoverán la eliminación de
+21 barreras administrativas y económicas injustificadas, sin menoscabo de los requisitos técnicos
+22 necesarios para proteger la seguridad y confiabilidad del sistema eléctrico.
+
+4
+1 La implantación de esta política pública incluirá asistencia a los solicitantes, información
+2 clara sobre los requisitos y costos aplicables, procedimientos de evaluación oportunos y la
+3 publicación periódica de información sobre el estado de las solicitudes de interconexión.
+4 Usando como modelo lo establecido en el SGIP, la Autoridad de Energía Eléctrica
+5 o el Contratante de la red de transmisión y distribución deberá aprobar procesos
+6 expeditos para que aquellos generadores distribuidos que cuenten con una
+7 capacidad generatriz menor de un (1) megavatio (MW) puedan conectarse a la red,
+8 siempre y cuando las características técnicas del generador distribuido a
+9 interconectarse y las condiciones existentes de la red eléctrica así lo permitan.
+10 Disponiéndose, que para la interconexión de generadores de más de quinientos (500)
+11 kilovatios, pero menores de un (1) megavatio (MW), el Negociado podrá requerir los
+12 estudios de confiabilidad necesarios.
+13 …”
+14 Sección 2. – Se añade un nuevo Artículo 9-A a la Ley 114-2007, según enmendada,
+15 para que lea como sigue:
+16 “Artículo 9-A Programa de Interconexión Solar Accesible y Alivio Energético.
+17 (1) Creación y propósito.
+18 Se crea el Programa de Interconexión Solar Accesible y Alivio Energético, en adelante el
+19 ‘Programa’, con el propósito de facilitar la interconexión segura de sistemas existentes de
+20 generación distribuida mediante asistencia económica, orientación y procedimientos
+21 transparentes y oportunos. El Programa será administrado por el Departamento de
+22 Desarrollo Económico y Comercio, por conducto del Programa de Política Pública Energética
+
+5
+1 o la unidad que lo sustituya, en coordinación con el Negociado de Energía de Puerto Rico, la
+2 Autoridad de Energía Eléctrica y el operador de la red de transmisión y distribución, dentro
+3 de sus respectivas competencias.
+4 (2) Definiciones.
+5 a) “Sistema existente” significa un sistema de generación distribuida a base de energía
+6 solar instalado antes de la fecha de aprobación de esta Ley, que no haya completado su
+7 interconexión y cuyo titular solicite acogerse al Programa.
+8 b) “Solicitante” significa una persona natural o jurídica titular o usuaria autorizada de
+9 un sistema existente, incluyendo un cliente residencial o pequeño negocio elegible.
+10 c) “Operador” significa la entidad responsable de operar y administrar la red de
+11 transmisión y distribución eléctrica en Puerto Rico, o su sucesora.
+12 d) “Negociado” significa el Negociado de Energía de Puerto Rico.
+13 e) “Solicitud completa” significa aquella que contiene la información y documentación
+14 razonablemente necesarias para iniciar la evaluación, conforme a los requisitos
+15 publicados y aplicables al tipo de sistema.
+16 f) “Gastos elegibles” significa aquellos costos necesarios, razonables y documentados
+17 para completar una interconexión segura, según los criterios del Programa y la
+18 reglamentación aplicable.
+19 (3) Elegibilidad.
+20 Podrán solicitar asistencia los titulares o usuarios autorizados de sistemas existentes
+21 ubicados en Puerto Rico que interesen interconectarlos a la red y cumplan con los requisitos
+22 técnicos y de seguridad aplicables. El Programa atenderá solicitudes nuevas y solicitudes de
+
+6
+1 interconexión que se encuentren pendientes al momento de la aprobación de esta Ley. La
+2 existencia de una solicitud pendiente no impedirá que el solicitante reciba orientación o
+3 asistencia económica para completar los requisitos aplicables. La asistencia bajo este Artículo
+4 no constituirá una autorización automática para energizar, interconectar o exportar energía a
+5 la red.
+6 (a) Asistencia económica. El Programa podrá sufragar total o parcialmente los siguientes
+7 gastos elegibles:
+8 1. Evaluaciones, inspecciones y certificaciones requeridas para la interconexión.
+9 2. Adecuaciones eléctricas necesarias en el sistema o en la propiedad del solicitante
+10 para cumplir con los requisitos de seguridad aplicables.
+11 3. Equipos, componentes, adaptadores o dispositivos requeridos para
+12 completar la interconexión.
+13 4. Estudios o cargos de interconexión legalmente aplicables, siempre que su cobro no
+14 esté prohibido o ya sufragado por otra fuente.
+15 5. Otros gastos directamente relacionados con la interconexión que el Programa
+16 determine elegibles mediante reglamento o guía administrativa.
+17 El Programa establecerá límites de asistencia por solicitante, requisitos de
+18 documentación y mecanismos de pago o reembolso. No podrá duplicarse el pago de un mismo
+19 gasto mediante dos fuentes públicas de financiamiento. La elegibilidad de una mejora a la red
+20 pública y la responsabilidad por su costo se determinarán conforme a la ley y reglamentación
+21 aplicables. Nada de lo dispuesto en este Artículo se interpretará como una transferencia
+22 automática de dicha responsabilidad al solicitante o al Programa.
+
+7
+1 (b) Prioridades. Al adjudicar la asistencia económica, se dará prioridad a:
+2 1. Hogares de ingresos bajos o moderados.
+3 2. Personas de sesenta años o más.
+4 3. Hogares en los que resida una persona que dependa de equipo médico eléctrico.
+5 4. Personas con diversidad funcional.
+6 5. Pequeños negocios, conforme a los criterios que establezca el Programa.
+7 El Programa establecerá criterios públicos para atender solicitudes cuando la demanda
+8 exceda los fondos disponibles. Dichos criterios deberán incluir la fecha de presentación de una
+9 solicitud completa y la necesidad económica del solicitante.
+10 (c) Orientación y asistencia. El Programa ofrecerá información clara sobre los pasos
+11 para solicitar la interconexión y la asistencia económica disponible. Se proveerán alternativas
+12 de orientación presencial, telefónica y electrónica. El Programa establecerá un mecanismo
+13 para orientar a personas cuyo instalador original haya cesado operaciones o no esté
+14 disponible, incluyendo información sobre cómo obtener la evaluación o certificación de un
+15 profesional autorizado.
+16 (d) Vigencia del Programa. El Programa tendrá una duración inicial de cinco (5) años
+17 a partir de su implantación. Antes de finalizar ese término, el Departamento de Desarrollo
+18 Económico y Comercio presentará a la Asamblea Legislativa y al Negociado una evaluación
+19 de sus resultados y recomendaciones sobre su continuación. La expiración del Programa no
+20 afectará la evaluación de solicitudes de asistencia completas y presentadas durante su
+21 vigencia, sujeto a la disponibilidad de fondos comprometidos conforme a derecho.
+22 (3) Procedimiento y términos de evaluación de solicitudes.
+
+8
+1 El operador publicará una lista de los documentos, requisitos, técnicos, cargos y etapas
+2 aplicables a cada tipo de solicitud de interconexión. La información deberá estar disponible
+3 mediante medios electrónicos y de manera física.
+4 (a) Dentro de los cinco (5) días laborables siguientes al recibo de una solicitud, el
+5 operador notificará al solicitante si esta está completa o amerita ser
+6 completada. De no estarlo, identificará por escrito la información o
+7 documentación necesaria para completarla. El operador no podrá requerir
+8 información adicional de forma fragmentada, salvo que surja una necesidad
+9 técnica o legal que no pudiera identificarse razonablemente en la revisión
+10 inicial, la cual deberá explicar por escrito.
+11 (b) Una vez recibida una solicitud completa elegible para evaluación simplificada,
+12 el operador emitirá una determinación dentro de treinta (30) días laborables.
+13 Cuando existe una razón técnica documentada que requiera tiempo adicional,
+14 notificará al solicitante antes de vencimiento del término, explicará la razón y
+15 proveerá una fecha estimada de determinación. Toda extensión estará sujeta a
+16 la supervisión de Negociado.
+17 (c) Si se requiere un estudio adicional, una adecuación o una mejora, el operador
+18 informará por escrito: (1) la razón técnica y la norma aplicable; (2) las
+19 alternativas disponibles que hayan sido evaluadas; (3) el costo estimado y la
+20 parte responsable de sufragarlo; (4) el tiempo estimado para completar la
+21 evaluación o el trabajo y (5) el procedimiento disponible para solicitar revisión.
+
+9
+1 (d) Una vez aprobada la interconexión y satisfechos los requisitos técnicos
+2 aplicables, el operador completará las gestiones bajo su control necesarias para
+3 la activación dentro de quince (15) días laborables, salvo que exista una causa
+4 justificada y documentada. El operador notificará al solicitante la causa y la
+5 fecha estimada de cumplimiento.
+6 (e) El incumplimiento de los términos establecidos en este Artículo no constituirá,
+7 por sí solo, autorización para interconectar o exportar energía. El solicitante
+8 podrá acudir al Negociado mediante un procedimiento expedito, conforme a las
+9 reglas que este adopte.
+10 (f) El Negociado podrá ordenar los remedios que correspondan conforme a su
+11 autoridad legal, incluyendo la atención prioritaria de una solicitud, la
+12 corrección de deficiencias administrativas y la imposición de sanciones cuando
+13 procedan.
+14 (g) Los términos aquí dispuestos serán mínimos de protección para el solicitante y
+15 se aplicarán sin perjuicio de cualquier término más favorable dispuesto
+16 mediante ley, reglamento u orden aplicable.
+17 (4) Informes y transparencia.
+18 (a) El operador presentará al Negociado un informe trimestral sobre solicitudes de
+19 interconexión de sistemas de generación distribuida. El Negociado publicará el informe en
+20 su portal de internet, salvaguardando la información personal y confidencial protegida
+21 por ley.
+22 (b) El informe incluirá, como mínimo, información agregada sobre:
+
+10
+1 1. Solicitudes recibidas, aprobadas, pendientes, retiradas y denegadas.
+2 2. Tiempo promedio y mediano de evaluación y activación.
+3 3. Etapa en que se encuentran las solicitudes pendientes y razones de las demoras.
+4 4. Razones de denegación o retiro, cuando estén disponibles.
+5 5. Capacidad de generación de los sistemas incluidos en las solicitudes.
+6 6. Costos estimados de estudios, adecuaciones o mejoras requeridas, cuando estén
+7 disponibles.
+8 7. Limitaciones técnicas identificadas en circuitos o alimentadores y las alternativas
+9 propuestas para atenderlas.
+10 La información se desglosará por municipio, tipo de cliente y tamaño del sistema, cuando
+11 sea posible sin divulgar información protegida.
+12 (5) Asignación de fondos.
+13 Se asigna la cantidad de cinco millones de dólares ($5,000,000.00) con cargo al Fondo
+14 General del Gobierno de Puerto Rico al Departamento de Desarrollo Económico y Comercio
+15 para la implantación del Programa de Interconexión Solar Accesible y Alivio Energético. Los
+16 fondos se utilizarán para asistencia económica, orientación, administración y evaluación del
+17 Programa. Los gastos administrativos no excederán del diez por ciento (10 %) de la cantidad
+18 asignada, salvo que una disposición legal o requisito de una fuente de financiamiento
+19 aplicable disponga otra cosa.
+20 El Departamento podrá identificar y utilizar fondos federales, donativos u otras fuentes
+21 disponibles para los fines de esta Ley, sujeto a los requisitos de dichas fuentes y a la
+
+11
+1 legislación aplicable. No se duplicará la asistencia para un mismo gasto. La asignación y el
+2 uso de los fondos estarán sujetos a los procesos presupuestarios, fiscales y de cumplimiento
+3 aplicables.
+4 (6) Reglamentación e implementación.
+5 El Departamento de Desarrollo Económico y Comercio y el Negociado de Energía, dentro
+6 de sus respectivas competencias, adoptarán o enmendarán los reglamentos y procedimientos
+7 necesarios para implantar esta Ley dentro de los ciento ochenta (180) días siguientes a su
+8 aprobación. El Departamento establecerá los criterios de elegibilidad y asistencia económica.
+9 El Negociado establecerá los procedimientos de supervisión y revisión de controversias
+10 relacionados con la interconexión. La adopción de reglamentos se realizará conforme a la Ley
+11 38-2017, según enmendada, conocida como “Ley de Procedimiento Administrativo Uniforme
+12 del Gobierno de Puerto Rico”, y las demás disposiciones aplicables.
+13 (7) Prohibición de Cargos Adicionales en Factura del Consumidor.
+14 Nada de lo dispuesto en este Artículo se interpretará como una autorización para
+15 aumentar la tarifa, aplicación de nuevos cargos o el mecanismo de compensación aplicable a
+16 los participantes del Programa de Medición Neta.”
+17 Sección 3.- Cláusula de Separabilidad
+18 Si cualquier disposición de esta Ley fuera declarada nula o inconstitucional por
+19 un tribunal con jurisdicción competente, las demás disposiciones permanecerán en
+20 vigor.
+21 Sección 4. – Vigencia
+22 Esta Ley comenzará a regir inmediatamente después de su aprobación.

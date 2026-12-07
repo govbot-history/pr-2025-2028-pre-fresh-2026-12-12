@@ -1,0 +1,300 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1573
+19 de octubre de 2026
+Presentado por el señor Rivera Schatz
+Referido a
+LEY
+Para crear la “Ley para el Sistema Integrado sobre Establecimientos para el Cuidado de
+Personas Adultas Mayores”, a los fines de establecer un mecanismo electrónico para
+compartir entre las agencias participantes de información sobre el estatus de las
+licencias expedidas por el Departamento de la Familia y con referidos, querellas,
+quejas, denuncias, inspecciones y hallazgos relacionados con la operación de dichos
+establecimientos; facilitar la notificación y coordinación entre las agencias que ofrecen
+servicios o fiscalizan su operación; disponer las funciones del Departamento de la
+Familia como administrador del Sistema; proteger la información confidencial;
+preservar el registro público establecido por la Ley Núm. 94 de 22 de junio de 1977,
+según enmendada, y las facultades de las agencias participantes; autorizar acuerdos
+interagenciales y reglamentación; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La protección adecuada de las personas adultas mayores que residen en
+establecimientos de cuidado requiere que las entidades gubernamentales con
+responsabilidades sobre estos establecimientos puedan comunicarse de manera oportuna y
+conocer las intervenciones realizadas por otras agencias.
+El Departamento de la Familia tiene la responsabilidad de licenciar y supervisar los
+establecimientos dedicados al cuidado de personas adultas mayores. A su vez, el
+Departamento de Salud, la Oficina del Procurador de las Personas de Edad Avanzada, la
+Agencia Estatal de Servicios de Alimentos y Nutrición y otras entidades gubernamentales
+
+2
+pueden ofrecer servicios, realizar inspecciones, recibir querellas, identificar deficiencias o
+efectuar referidos relacionados con un mismo establecimiento.
+La Ley Núm. 94 de 22 de junio de 1977, según enmendada, conocida como la “Ley de
+Establecimientos para Personas de Edad Avanzada”, ya dispone que el Departamento de la
+Familia mantendrá actualizado un registro de los establecimientos licenciados. Dicho
+registro incluye, entre otra información, su ubicación, operador, facilidades, servicios,
+capacidad, canon mensual de alojamiento, clasificación como “En cumplimiento” o “Con
+riesgo” y si han enfrentado querellas, quejas o denuncias por maltrato o negligencia
+institucional. La Ley también exige su publicación en la web, su actualización trimestral y
+otras formas periódicas de divulgación pública.
+Por consiguiente, no resulta necesario crear mediante esta Ley un segundo registro
+público, una nueva clasificación general de cumplimiento ni un procedimiento adicional
+para adjudicar querellas o fiscalizar establecimientos. La necesidad que se atiende es más
+concreta: facilitar que las agencias participantes conozcan el estatus de licencia informado
+por el Departamento de la Familia y compartan entre sí información sobre referidos,
+querellas, quejas, denuncias, inspecciones o hallazgos que generen en el ejercicio de sus
+respectivas funciones.
+Actualmente, la información que recibe o produce una agencia puede permanecer en
+sus propios sistemas o expedientes, aun cuando también resulte pertinente para otra
+entidad con jurisdicción o responsabilidades sobre los servicios que se ofrecen en los
+establecimientos para el cuidado de adultos mayores. Esa separación puede retrasar un
+referido, ocasionar esfuerzos duplicados o impedir que una agencia cuente con información
+relevante al evaluar un establecimiento.
+Esta Ley crea un mecanismo sencillo de comunicación e intercambio de información
+interagencial administrado por el Departamento de la Familia. El Sistema permitirá
+identificar cada establecimiento, consultar el estatus de su licencia, registrar información
+básica sobre intervenciones de las agencias participantes, notificar a las entidades
+pertinentes y actualizar el estado general de los referidos o asuntos comunicados.
+
+3
+El Sistema no sustituirá los expedientes oficiales, procedimientos administrativos,
+facultades investigativas ni criterios técnicos de las agencias participantes. Tampoco
+adjudicará querellas, impondrá sanciones, dirigirá acciones correctivas o alterará el registro
+público requerido por la referida Ley Núm. 94. Cada agencia continuará actuando conforme
+a su ley habilitadora y mantendrá la responsabilidad sobre la exactitud, actualización y
+manejo de la información que incorpore al Sistema, conforme a las leyes y normas
+aplicables.
+De esta forma, esta Ley fortalece la comunicación, el intercambio de información y la
+coordinación entre las entidades gubernamentales que intervienen con los establecimientos
+para el cuidado de personas adultas mayores, sin duplicar los registros, procedimientos o
+facultades existentes. Con ello, se procura que las agencias cuenten oportunamente con
+información pertinente para ejercer sus respectivas responsabilidades y contribuir a la
+protección y bienestar de las personas adultas mayores que residen en estos
+establecimientos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como la “Ley para el Sistema Integrado sobre
+3 Establecimientos para el Cuidado de Personas Adultas Mayores”.
+4 Artículo 2.- Declaración de Política Pública.
+5 Será política pública del Gobierno de Puerto Rico promover la comunicación
+6 oportuna y la coordinación entre las agencias que licencian, fiscalizan, inspeccionan,
+7 ofrecen servicios o atienden querellas relacionadas con establecimientos para el cuidado
+8 de personas adultas mayores.
+9 La información pertinente sobre el estatus de licencia, los referidos y las
+10 intervenciones de las agencias deberá estar disponible a las entidades gubernamentales
+
+4
+1 que la necesiten para ejercer sus funciones, sujeto a las leyes aplicables sobre
+2 confidencialidad, privacidad y seguridad de la información.
+3 Artículo 3.- Propósitos.
+4 Esta Ley tendrá los siguientes propósitos:
+5 (a) facilitar que las agencias participantes consulten el estatus de las licencias
+6 expedidas por el Departamento de la Familia;
+7 (b) permitir que dichas agencias comuniquen y compartan información básica
+8 sobre referidos, querellas, quejas, denuncias, inspecciones y hallazgos relacionados con
+9 un establecimiento;
+10 (c) facilitar la notificación a las agencias que puedan tener jurisdicción o
+11 responsabilidades relacionadas con la información comunicada;
+12 (d) permitir el seguimiento básico del asunto referido o comunicado; y
+13 (e) reducir demoras, falta de comunicación y duplicidad innecesaria de gestiones,
+14 entre las agencias participantes.
+15 Artículo 4.- Aplicabilidad.
+16 Esta Ley aplicará a los establecimientos para el cuidado de personas adultas
+17 mayores sujetos a licenciamiento conforme a la Ley Núm. 94 de 22 de junio de 1977, según
+18 enmendada, y a las agencias participantes definidas en esta Ley.
+19 Artículo 5.- Definiciones.
+20 Para propósitos de esta Ley, los siguientes términos tendrán el significado que se
+21 expresa a continuación:
+
+5
+1 (a) “Agencia participante” — entidad gubernamental que, conforme a su ley
+2 habilitadora, licencia, inspecciona, fiscaliza, investiga, recibe querellas, efectúa referidos
+3 u ofrece servicios relacionados con establecimientos para el cuidado de personas adultas
+4 mayores, y que ha sido incorporada al Sistema mediante esta Ley, reglamento o acuerdo
+5 interagencial.
+6 (b) “Departamento” — Departamento de la Familia.
+7 (c) “Establecimiento” — establecimiento para el cuidado de personas adultas
+8 mayores sujeto a licenciamiento al amparo de la Ley Núm. 94 de 22 de junio de 1977,
+9 según enmendada.
+10 (d) “Hallazgo” — deficiencia, incumplimiento, observación o situación
+11 identificada por una agencia participante en el ejercicio de sus funciones.
+12 (e) “Información confidencial” — información protegida contra divulgación por
+13 Constitución de Puerto Rico, por leyes o reglamentos federales o estatales aplicables, o
+14 por orden de un tribunal competente, incluyendo, según corresponda, información
+15 personal, médica, social o investigativa.
+16 (f) “Referido” — comunicación mediante la cual una agencia participante remite a
+17 otra información o un asunto que pueda requerir evaluación o actuación dentro de su
+18 jurisdicción.
+19 (g) “Sistema” — Sistema Integrado sobre Establecimientos para el Cuidado de
+20 Personas Adultas Mayores creado por esta Ley.
+
+6
+1 Artículo 6.- Creación del Sistema.
+2 Se crea el Sistema Integrado sobre Establecimientos para el Cuidado de Personas
+3 Adultas Mayores, adscrito al Departamento de la Familia.
+4 El Sistema será un mecanismo electrónico de uso gubernamental dirigido a
+5 compartir información y facilitar la comunicación y la coordinación entre las agencias
+6 participantes. No constituirá un registro público adicional ni una nueva entidad
+7 administrativa o fiscalizadora.
+8 Artículo 7.- Naturaleza del Sistema.
+9 El Sistema tendrá carácter informativo y de coordinación. Su contenido no
+10 sustituirá los expedientes oficiales de las agencias participantes ni constituirá, por sí solo,
+11 una adjudicación de hechos, una determinación de responsabilidad, una sanción o una
+12 clasificación de un establecimiento.
+13 Artículo 8.- Administración del Sistema.
+14 El Departamento administrará el Sistema y será responsable de:
+15 (a) desarrollar y mantener la plataforma tecnológica en coordinación con la
+16 “Puerto Rico Innovation and Technology Service” (PRITS);
+17 (b) incorporar la información sobre el estatus de las licencias que expide;
+18 (c) establecer perfiles de acceso para las agencias participantes;
+19 (d) habilitar mecanismos de notificación y actualización;
+20 (e) adoptar medidas razonables de seguridad y continuidad operacional; y
+21 (f) ofrecer orientación sobre el uso del Sistema.
+22 Artículo 9.- Agencias Participantes.
+
+7
+1 Participarán inicialmente en el Sistema el Departamento de la Familia, el
+2 Departamento de Salud, la Policía de Puerto Rico, la Oficina del Procurador de las
+3 Personas de Edad Avanzada, y la Agencia Estatal de Servicios de Alimentos y Nutrición
+4 del Departamento de Educación.
+5 El Departamento podrá incorporar al Sistema, mediante reglamento o acuerdo
+6 interagencial, otras entidades gubernamentales que ofrezcan servicios o tengan
+7 responsabilidades de inspección, fiscalización, protección, investigación o referido
+8 relacionadas con los establecimientos para el cuidado de personas adultas mayores.
+9 Artículo 10.- Enlaces Interagenciales
+10 Cada agencia participante designará un enlace y un enlace alterno, quienes serán
+11 responsables de coordinar el acceso de su agencia al Sistema, recibir las notificaciones
+12 correspondientes y facilitar la comunicación con las unidades de su agencia que deban
+13 evaluar o atender la información compartida.
+14 Artículo 11.- Información Disponible en el Sistema.
+15 El Sistema contendrá únicamente la información necesaria para identificar el
+16 establecimiento y facilitar la comunicación interagencial. Incluirá, según corresponda:
+17 (a) nombre, dirección, municipio y operador del establecimiento;
+18 (b) número, estatus y vigencia de la licencia expedida por el Departamento de la
+19 Familia;
+20 (c) agencia que originó la comunicación y fecha de entrada;
+21 (d) tipo general de asunto comunicado, ya sea referido, querella, queja, denuncia,
+22 inspección o hallazgo;
+
+8
+1 (e) descripción breve que no incluya información personal innecesaria;
+2 (f) agencia o agencias a las que se dirige la comunicación;
+3 (g) estatus general de la comunicación dentro del Sistema, limitado a “referido”,
+4 “recibido”, “en evaluación” o “cerrado”; y
+5 (h) información de contacto del funcionario o unidad responsable de la
+6 comunicación en la agencia de origen.
+7 Artículo 12.- Información sobre Licencias.
+8 El Departamento mantendrá disponible en el Sistema el estatus vigente de las
+9 licencias que haya expedido a los establecimientos. Cualquier suspensión, revocación,
+10 denegación, vencimiento o cambio de estatus se reflejará en el Sistema dentro de un
+11 término razonable luego de que sea efectivo conforme al procedimiento aplicable.
+12 Las demás agencias participantes podrán utilizar esta información para el ejercicio
+13 de sus funciones oficiales, pero no podrán modificarla.
+14 Artículo 13.- Registro de Referidos, Querellas, Inspecciones y Hallazgos.
+15 Cuando una agencia participante reciba o genere información relacionada con un
+16 establecimiento que pueda ser pertinente para otra agencia participante, registrará en el
+17 Sistema la información básica necesaria para comunicar el asunto y remitirá el referido a
+18 la entidad correspondiente.
+19 Cada agencia determinará, conforme a sus leyes, reglamentos y procedimientos,
+20 qué información amerita ser compartida y qué actuación corresponde, si alguna.
+21 Artículo 14.- Notificación a las Agencias Pertinentes.
+
+9
+1 El Sistema notificará a los enlaces de las agencias identificadas por la agencia de
+2 origen. La agencia receptora actualizará el estatus general de la comunicación cuando la
+3 reciba, la refiera internamente y concluya su evaluación o intervención.
+4 La agencia receptora no estará obligada a incorporar al Sistema información
+5 confidencial que forme parte de su expediente oficial.
+6 Artículo 15.- Responsabilidad sobre la Información.
+7 Cada agencia participante será responsable de la exactitud, suficiencia y
+8 actualización de la información que incorpore. La agencia de origen conservará la
+9 custodia de su expediente oficial y atenderá las solicitudes de corrección relacionadas con
+10 sus datos.
+11 El Departamento no alterará información originada por otra agencia participante
+12 sin su autorización. El Departamento podrá utilizar información debidamente verificada
+13 y legalmente divulgable recibida mediante el Sistema para cumplir con sus obligaciones
+14 bajo la Ley Núm. 94 de 22 de junio de 1977, según enmendada, siempre que aplique sus
+15 criterios y procedimientos correspondientes.
+16 Artículo 16.- Coordinación Interagencial.
+17 Las agencias participantes podrán utilizar la información del Sistema para
+18 comunicarse, coordinar referidos, evitar gestiones innecesariamente duplicadas y
+19 determinar si corresponde una intervención conjunta o separada.
+20 Ninguna coordinación podrá retrasar una actuación que una agencia considere
+21 necesaria para proteger la salud, seguridad o derechos de una persona adulta mayor.
+22 Artículo 17.- Acceso y Confidencialidad.
+
+10
+1 El acceso al Sistema se limitará a funcionarios autorizados de las agencias
+2 participantes que necesiten consultar la información para el desempeño de funciones
+3 oficiales. Cada usuario estará sujeto a los deberes de confidencialidad, privacidad y
+4 seguridad de la información aplicables a su agencia y a la naturaleza de la información a
+5 la que tenga acceso.
+6 No se incorporarán al Sistema datos personales, médicos o sociales de residentes,
+7 querellantes, testigos o empleados, salvo que sean estrictamente necesarios para efectuar
+8 un referido y exista autoridad legal para compartirlos. Cuando dicha información sea
+9 necesaria, deberá mantenerse en un área de acceso restringido o transmitirse mediante
+10 un mecanismo seguro separado del contenido general del Sistema, conforme a las
+11 disposiciones de esta Ley, su reglamento y los acuerdos aplicables.
+12 Artículo 18.- Seguridad y Registro de Accesos.
+13 El Departamento establecerá controles razonables de autenticación, acceso,
+14 respaldo, continuidad y manejo de incidentes. El Sistema mantendrá un registro de los
+15 accesos realizados y de las entradas, modificaciones o actualizaciones efectuadas por los
+16 usuarios.
+17 Queda prohibido utilizar o divulgar información del Sistema para fines
+18 personales, comerciales, políticos o ajenos a las funciones oficiales.
+19 Artículo 19.- Preservación de Facultades.
+20 Cada agencia participante conservará sus facultades y responsabilidades de
+21 licenciamiento, inspección, investigación, prestación de servicios, adjudicación,
+22 imposición de medidas correctivas, sanción y referido. La inclusión o ausencia de
+
+11
+1 información en el Sistema no conferirá jurisdicción ni limitará las obligaciones impuestas
+2 por otras leyes.
+3 Artículo 20.- Reglamentación y Acuerdos Interagenciales.
+4 El Departamento, en coordinación con las agencias participantes, adoptará la
+5 reglamentación necesaria para implantar esta Ley conforme a la Ley 38-2017, según
+6 enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del
+7 Gobierno de Puerto Rico”.
+8 La reglamentación o los acuerdos interagenciales dispondrán, como mínimo,
+9 sobre los campos de información, perfiles de acceso, notificaciones, actualización,
+10 corrección de datos, confidencialidad, seguridad, conservación de registros y proceso
+11 para incorporar otras agencias.
+12 Los acuerdos podrán establecer mecanismos de interoperabilidad con sistemas
+13 existentes, siempre que se evite duplicar plataformas y se cumplan las normas aplicables
+14 de seguridad y confidencialidad.
+15 Artículo 21.- Implantación.
+16 Dentro de los noventa (90) días siguientes a la aprobación de esta Ley, el
+17 Departamento convocará a las agencias participantes para identificar la información
+18 mínima, los sistemas existentes y los protocolos necesarios para su implantación.
+19 El Departamento establecerá un plan de implantación por fases en coordinación
+20 con PRITS y procurará utilizar recursos y plataformas gubernamentales existentes. El
+21 Sistema deberá iniciar operaciones no más tarde de los doce (12) meses siguientes a la
+22 aprobación de esta Ley, sujeto a la disponibilidad de recursos.
+
+12
+1 Artículo 22.- Informes.
+2 El Departamento preparará anualmente un informe agregado sobre el uso del
+3 Sistema que incluya el número de agencias participantes, establecimientos incluidos,
+4 comunicaciones registradas, referidos efectuados y asuntos pendientes de acuse o
+5 actualización. El informe no contendrá información confidencial ni sustituirá los informes
+6 que las agencias deban rendir conforme a otras leyes.
+7 Artículo 23.- Cláusula de Separabilidad.
+8 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+9 disposición, sección, subsección, capítulo, acápite o parte de esta Ley fuera anulada o
+10 declarada inconstitucional, la resolución, dictamen o sentencia a tal efecto no afectará,
+11 perjudicará ni invalidará el remanente de esta Ley. Su efecto quedará limitado a la
+12 disposición específica o a su aplicación a la persona o circunstancia correspondiente.
+13 Artículo 24.- Vigencia.
+14 Esta Ley entrará en vigor inmediatamente después de su aprobación. Las
+15 obligaciones de intercambio mediante el Sistema comenzarán conforme al plan de
+16 implantación adoptado bajo el Artículo 23 de esta Ley, sin menoscabar las obligaciones
+17 de notificación, referido y coordinación que ya resulten aplicables.

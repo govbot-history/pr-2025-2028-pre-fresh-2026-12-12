@@ -1,0 +1,154 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1524
+14 de octubre de 2026
+Presentado por el señor González López
+Referido a la Comisión de
+LEY
+Para añadir un nuevo Artículo 4-A a la Ley 122-2019, según enmendada, conocida como
+la “Ley de Datos Abiertos del Gobierno de Puerto Rico”, a los fines de establecer
+expresamente la titularidad, custodia, control, disponibilidad y portabilidad de la
+información gubernamental; garantizar el derecho continuo de los organismos
+gubernamentales a acceder y recuperar la información generada, recopilada,
+administrada o almacenada mediante contratos con personas naturales o jurídicas;
+prohibir que contratistas, proveedores o terceros retengan, bloqueen o condicionen
+la entrega de dicha información por razón de controversias económicas o
+contractuales; establecer obligaciones de preservación, entrega e interoperabilidad;
+disponer los remedios correspondientes; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Gobierno de Puerto Rico atraviesa un proceso continuo de transformación
+digital dirigido a modernizar sus operaciones, fortalecer la prestación de servicios
+públicos y facilitar el intercambio seguro y eficiente de información entre sus distintas
+agencias y dependencias. Esta transformación ha impulsado el desarrollo y contratación
+de plataformas electrónicas, sistemas de información, bases de datos, aplicaciones
+digitales y otros mecanismos tecnológicos que permiten integrar servicios
+
+2
+gubernamentales y mejorar la capacidad de respuesta del Estado ante las necesidades de
+la ciudadanía.
+La interoperabilidad constituye uno de los componentes esenciales de este
+proceso. Mediante ella, los distintos sistemas gubernamentales pueden intercambiar
+información, interpretar los datos recibidos y utilizarlos de manera coordinada,
+permitiendo reducir procesos duplicados, mejorar la eficiencia administrativa y facilitar
+la continuidad de los servicios públicos. Sin embargo, alcanzar estos objetivos requiere
+no solamente infraestructura tecnológica moderna, sino también garantías jurídicas que
+aseguren la disponibilidad permanente de la información gubernamental.
+La Ley 122-2019, según enmendada, conocida como la Ley de Datos Abiertos del
+Gobierno de Puerto Rico, reconoce que el manejo efectivo de los datos gubernamentales
+constituye una herramienta fundamental para promover la innovación, la transparencia,
+la rendición de cuentas y el mejoramiento continuo de la administración pública.
+Particularmente, su Artículo 2 reconoce que los datos generados mediante funciones
+públicas o recursos gubernamentales pueden encontrarse en posesión de terceros,
+almacenados dentro o fuera de Puerto Rico, o administrados mediante sistemas
+electrónicos y plataformas digitales.
+Por su parte, la Ley 75-2019, según enmendada, mediante la cual se creó el Puerto
+Rico Innovation and Technology Service (PRITS), establece un marco institucional para
+coordinar y supervisar importantes componentes del desarrollo tecnológico
+gubernamental. La Ley 40-2024, conocida como la Ley de Ciberseguridad del Gobierno
+de Puerto Rico, complementa estos esfuerzos mediante disposiciones dirigidas a la
+protección de los sistemas y activos de información del Gobierno.
+Asimismo, la Ley Núm. 237 de 31 de agosto de 2004, según enmendada, y la Ley
+73-2019, según enmendada, establecen parámetros y procedimientos aplicables a
+distintas modalidades de contratación gubernamental. Estas disposiciones se
+complementan con las obligaciones de integridad y responsabilidad establecidas en la
+
+3
+Ley 2-2018, según enmendada, conocida como el Código Anticorrupción para el Nuevo
+Puerto Rico.
+Aunque estas legislaciones atienden diversos componentes de la administración
+pública, resulta necesario establecer de forma inequívoca que la información
+gubernamental no pierde su naturaleza ni deja de estar bajo el control jurídico del Estado
+por encontrarse almacenada o administrada por una persona privada.
+Actualmente, las agencias gubernamentales pueden contratar empresas para
+desarrollar sistemas, administrar expedientes, almacenar información, procesar datos y
+ofrecer aplicaciones informáticas mediante modelos de suscripción o servicios en la nube.
+En algunos casos, la información necesaria para el funcionamiento de una dependencia
+gubernamental puede quedar bajo el control tecnológico y operacional de un proveedor.
+Esta realidad plantea riesgos cuando surgen controversias contractuales,
+reclamaciones económicas, atrasos en los pagos o decisiones administrativas dirigidas a
+sustituir un sistema o proveedor. La posibilidad de que un contratista retenga
+información gubernamental, suspenda el acceso a bases de datos o condicione su entrega
+al pago de cantidades reclamadas puede afectar la continuidad de los servicios públicos
+y comprometer los esfuerzos de interoperabilidad y modernización del Estado.
+La información gubernamental no puede convertirse en una garantía económica
+del contratista ni en un mecanismo de presión para obtener pagos, renovaciones
+contractuales o condiciones comerciales adicionales.
+El derecho de un contratista a reclamar las cantidades que entienda adeudadas
+debe permanecer protegido mediante los procedimientos correspondientes. No obstante,
+ese derecho no debe confundirse con una facultad para apropiarse, retener o impedir el
+acceso del Gobierno a información necesaria para cumplir sus responsabilidades
+públicas.
+De igual manera, es necesario distinguir entre los datos generados o administrados
+en el ejercicio de funciones gubernamentales y los derechos legítimos de propiedad
+intelectual que puedan corresponder a los proveedores de tecnología. La presente
+
+4
+legislación no pretende transferir automáticamente al Estado la titularidad de programas
+comerciales o herramientas tecnológicas privadas, sino garantizar que la utilización de
+tales instrumentos no impida al Gobierno recuperar y utilizar legítimamente su
+información.
+Por consiguiente, esta Asamblea Legislativa considera necesario fortalecer la Ley
+de Datos Abiertos del Gobierno de Puerto Rico para establecer que toda información
+gubernamental estará sujeta a la titularidad, custodia y control que legalmente
+corresponda a la entidad pública responsable, independientemente del lugar donde se
+almacene, de la tecnología utilizada o de la modalidad de contratación.
+Asimismo, se establece una obligación continua e irrenunciable de los contratistas
+y proveedores de preservar, facilitar el acceso y entregar la información gubernamental
+cuando sea legítimamente requerida, sin que puedan condicionar su cumplimiento a
+controversias contractuales o reclamaciones económicas.
+Con esta medida se procura fortalecer la seguridad jurídica de la contratación
+pública, facilitar la interoperabilidad gubernamental, evitar dependencias tecnológicas
+indebidas y proteger la continuidad de los servicios que el Gobierno de Puerto Rico ofrece
+a sus ciudadanos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.— Se añade un nuevo Artículo 4-A a la Ley 122-2019, según enmendada,
+2 conocida como la “Ley de Datos Abiertos del Gobierno de Puerto Rico”, para que lea
+3 como sigue:
+4 “Artículo 4-A.— Titularidad, disponibilidad y entrega obligatoria de información
+5 gubernamental.
+6 Toda información, documento, expediente, registro o base de datos generado, recopilado,
+7 recibido, procesado, administrado o almacenado como resultado del ejercicio de funciones públicas
+8 o de la prestación de servicios mediante contratos gubernamentales permanecerá bajo la
+
+5
+1 titularidad, custodia y control jurídico del Gobierno de Puerto Rico o de la entidad pública
+2 correspondiente, conforme a las leyes aplicables, independientemente del medio tecnológico
+3 utilizado o de la persona natural o jurídica que la administre.
+4 Ningún contratista, proveedor, suplidor, subcontratista o tercero podrá retener, bloquear,
+5 restringir, eliminar, alterar o condicionar el acceso, recuperación o entrega de dicha información
+6 por razón de falta de pago, controversias contractuales, reclamaciones económicas, vencimiento,
+7 terminación o falta de renovación del contrato.
+8 La obligación de preservar y entregar la información gubernamental será continua,
+9 mandatoria e irrenunciable, y deberá cumplirse cuando sea legítimamente requerida por la entidad
+10 gubernamental correspondiente. En aquellos casos en que la información se encuentre almacenada
+11 o administrada mediante sistemas electrónicos, plataformas digitales, servicios en la nube o
+12 cualquier otra modalidad tecnológica, su entrega deberá realizarse en formatos que permitan su
+13 recuperación, utilización y transferencia a otros sistemas, de conformidad con los estándares
+14 tecnológicos y de seguridad aplicables.
+15 Toda disposición contractual contraria a lo aquí establecido será nula e inexigible. Las
+16 obligaciones dispuestas en este Artículo se entenderán incorporadas a todo contrato
+17 gubernamental sujeto a esta Ley, aun cuando no se consignen expresamente en el instrumento
+18 contractual.
+19 Lo dispuesto en este Artículo no afectará los derechos de los contratistas a reclamar las
+20 cantidades que entiendan adeudadas mediante los procedimientos administrativos o judiciales
+21 correspondientes, ni constituirá una transferencia automática de derechos legítimos de propiedad
+
+6
+1 intelectual sobre programas, aplicaciones o tecnologías privadas. Tampoco autorizará la
+2 divulgación de información confidencial o protegida por las leyes estatales o federales aplicables.”
+3 Artículo 2.— Separabilidad.
+4 Si cualquier cláusula, párrafo, artículo, disposición o parte de esta Ley fuere
+5 declarada inconstitucional o inválida por un tribunal con jurisdicción competente, dicha
+6 determinación no afectará la validez de las restantes disposiciones, las cuales continuarán
+7 en pleno vigor y efecto.
+8 Artículo 3.— Vigencia.
+9 Esta Ley comenzará a regir inmediatamente después de su aprobación.

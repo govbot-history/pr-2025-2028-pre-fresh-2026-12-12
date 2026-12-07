@@ -1,0 +1,402 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4 ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1627
+10 de noviembre de 2026
+Presentado por la señora Álvarez Conde
+Referido a
+LEY
+Para crear la “Ley de Techos para la Gente: Programa de Energía Solar y Baterías para
+Hogares de Puerto Rico”; establecer un censo del potencial solar residencial y un
+registro voluntario de hogares; crear un programa de asistencia económica para la
+instalación, ampliación y modernización de sistemas solares y baterías
+residenciales; facilitar las evaluaciones técnicas y la interconexión segura;
+promover la participación voluntaria de los hogares en programas de aportación
+de energía a la red eléctrica; establecer criterios de prioridad y protección al
+consumidor, disponer mecanismos de financiamiento y rendición de cuentas; y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La energía eléctrica es indispensable para la salud, la seguridad y la vida
+cotidiana de las familias puertorriqueñas. Sin embargo, el alto costo del servicio y las
+interrupciones frecuentes obligan a miles de hogares a buscar alternativas para
+proteger sus alimentos, conservar medicamentos, utilizar equipos médicos y mantener
+condiciones básicas de habitabilidad. Durante los pasados años, muchas familias han
+invertido recursos en placas solares y sistemas de almacenamiento. Algunas lograron
+adquirir un sistema completo. Otras, sin embargo, solo pudieron instalar una cantidad
+limitada de placas o tuvieron que posponer la compra de una batería por falta de
+
+2
+recursos económicos. También hay hogares que ya cuentan con una batería, pero
+necesitan aumentar su capacidad para responder a sus necesidades. Una persona que
+depende de un equipo médico, una familia que necesita conservar medicamentos o un
+adulto mayor que vive solo podrían requerir un sistema de respaldo adecuado a sus
+circunstancias. De igual manera, hay familias que quisieran instalar más placas para
+aprovechar el espacio disponible en sus techos, reducir su dependencia de la red o
+generar energía adicional, pero no pueden cubrir el costo de ampliar su instalación.
+Por otra parte, numerosos hogares que todavía no cuentan con placas solares
+desconocen si sus techos reúnen las condiciones para instalarlas o no tienen acceso a
+una evaluación técnica confiable. En ocasiones, la barrera principal no es la falta de
+interés, sino el costo inicial de la instalación o de las reparaciones necesarias para
+realizarla de forma segura. Los techos residenciales de Puerto Rico representan una
+oportunidad para ampliar la generación distribuida y fortalecer la resiliencia
+energética. Sin embargo, no basta con identificar un techo desde una imagen aérea.
+Es necesario evaluar su condición estructural, espacio disponible, exposición
+solar, sistema eléctrico y las necesidades particulares de la familia que reside en la
+vivienda. La combinación de placas solares y baterías puede ayudar a un hogar a
+utilizar energía renovable y mantener ciertas funciones esenciales durante una
+interrupción del servicio, siempre que el sistema haya sido diseñado e instalado para
+operar de esa manera.
+Asimismo, los sistemas debidamente interconectados pueden aportar energía
+a la red, sujetos a las disposiciones legales, reglamentarias y técnicas aplicables. La
+política pública energética debe reconocer tanto a quienes desean instalar su primer
+sistema como a quienes ya comenzaron su transición energética y necesitan apoyo
+para completarla o ampliarla. La inversión que ya ha realizado una familia no debe
+impedirle solicitar ayuda para una batería, placas adicionales o mejoras necesarias. Al
+mismo tiempo, la participación en iniciativas para aportar energía a la red debe ser
+voluntaria e informada. Los hogares deben conocer cómo se utilizaría su energía
+
+3
+almacenada, qué compensación recibirían, si alguna, y qué reserva quedaría
+disponible para sus necesidades.
+Esta Asamblea Legislativa entiende necesario crear un programa que
+identifique el potencial de los techos residenciales y convierta esa información en
+oportunidades concretas para las familias. El programa deberá incluir protecciones al
+consumidor, criterios de prioridad, supervisión y mecanismos de rendición de
+cuentas. El propósito de esta Ley es sencillo: aprovechar los techos de nuestras casas,
+apoyar a quienes desean comenzar o completar su sistema solar. De esta forma,
+contribuir a que Puerto Rico cuente con más hogares preparados y mayor generación
+de energía renovable.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título
+2 Esta ley se conocerá y podrá ser citada como la “Ley Techos para la Gente:
+3 Programa de Energía Solar y Baterías para Hogares de Puerto Rico”.
+4 Artículo 2. – Declaración de Política Pública
+5 Será política pública del Gobierno de Puerto Rico identificar y promover el
+6 aprovechamiento seguro del potencial solar de los techos residenciales, así como
+7 apoyar la instalación, ampliación y modernización de sistemas solares y baterías para:
+8 a. Ampliar el acceso de las familias a energía renovable.
+9 b. Ayudar a los hogares a reducir, cuando sea posible, la cantidad de energía
+10 que adquieren de la red.
+11 c. Promover sistemas de almacenamiento que permitan respaldar funciones
+12 esenciales durante interrupciones eléctricas.
+
+4
+1 d. Ayudar a las familias que ya tienen placas solares a instalar baterías o ampliar
+2 sus sistemas cuando exista espacio y capacidad técnica.
+3 e. Facilitar la interconexión segura y la participación voluntaria de los hogares
+4 en programas que permitan aportar energía a la red.
+5 f. Priorizar a las personas y familias que enfrentan mayores barreras económicas
+6 o riesgos durante interrupciones del servicio eléctrico.
+7 g. Promover el uso de superficies ya construidas, considerando su condición y
+8 seguridad.
+9 h. Fortalecer la estabilidad del sistema eléctrico nacional.
+10 Artículo 3. — Definiciones
+11 Para los propósitos de esta Ley los siguientes términos, frases y palabras
+12 tendrán el significado y alcance que a continuación se expresa:
+13 (a) Departamento: se refiere a el Departamento de Desarrollo Económico y
+14 Comercio de Puerto Rico.
+15 b) Programa: se referirá a el Programa Techos para la Gente creado mediante
+16 esta Ley.
+17 (c) Programa de Política Pública Energética o PPPE: es la unidad del
+18 Departamento responsable de la política pública energética, o la entidad que
+19 ejerza sus funciones.
+
+5
+1 (d) Sistema solar residencial: significará el conjunto de equipos fotovoltaicos y
+2 componentes asociados instalados para generar electricidad en beneficio de
+3 una vivienda.
+4 (e) Sistema de almacenamiento: significará la batería y equipos asociados
+5 capaces de almacenar energía eléctrica para su uso posterior.
+6 (f) Sistema existente: significará sistema de energía solar o de almacenamiento
+7 previamente instalado en una vivienda, independientemente de que cuente o
+8 no con batería o de que su capacidad sea suficiente para las necesidades del
+9 hogar.
+10 (g) Ampliación: significará la instalación de placas, baterías o componentes
+11 adicionales para aumentar la capacidad de generación o almacenamiento de un
+12 sistema existente.
+13 (h) Modernización: significará la sustitución, actualización o incorporación de
+14 equipos necesarios para mejorar la seguridad, capacidad, compatibilidad o
+15 funcionamiento de un sistema existente.
+16 (i) Potencial solar residencial: significará la estimación preliminar de la
+17 capacidad de una superficie residencial para albergar equipos solares y generar
+18 energía. El estimado no constituye una certificación de seguridad o viabilidad
+19 de instalación.
+20 (j) Evaluación técnica: significará el examen realizado por profesionales
+21 autorizados, según corresponda, para determinar la condición estructural y
+
+6
+1 eléctrica de la vivienda y la viabilidad de instalar, ampliar o modernizar un
+2 sistema.
+3 (k) Negociado: se referirá a el Negociado de Energía de Puerto Rico.
+4 (l) Operador: se referirá a la entidad responsable de operar la red de
+5 transmisión y distribución eléctrica, o su sucesora.
+6 (m) Hogar participante: será la persona o conjunto de personas residentes de
+7 una vivienda cuya participación en el Programa ha sido aprobada.
+8 Artículo 4.- Creación del Programa Techos para la Gente
+9 Se crea el Programa Techos para la Gente, adscrito al Departamento de Desarrollo
+10 Económico y Comercio, por conducto del Programa de Política Pública Energética.
+11 El Programa tendrá las siguientes modalidades:
+12 Modalidad 1: Será dirigido a hogares que no cuentan con placas solares y desean
+13 instalar un sistema, con o sin batería, conforme a sus necesidades y a la evaluación
+14 técnica.
+15 Modalidad 2: Será dirigido a hogares que ya tienen placas solares, pero no tienen
+16 batería, o que desean añadir capacidad de almacenamiento.
+17 Modalidad 3: Será dirigido a hogares que desean ampliar la cantidad de placas
+18 solares, aumentar su capacidad de almacenamiento o modernizar equipos existentes.
+19 Modalidad 4: Tendrá el propósito de orientar y asistir a los hogares que deseen
+20 completar la interconexión de sus sistemas o participar en programas autorizados para
+21 aportar energía a la red.
+
+7
+1 El Departamento coordinará la ejecución del Programa con el Negociado de
+2 Energía, la Autoridad de Energía Eléctrica, el operador de la red, el Departamento de
+3 la Vivienda, los municipios, la Universidad de Puerto Rico y otras entidades
+4 pertinentes, dentro de sus respectivas facultades institucionales.
+5 Artículo 5. – Censo del potencial solar residencial
+6 El Departamento desarrollará un Censo del Potencial Solar Residencial de Puerto
+7 Rico con el propósito de estimar, por municipio y área geográfica:
+8 a. El potencial de generación solar en techos residenciales existentes.
+9 b. Las áreas donde podría existir mayor necesidad de respaldo energético.
+10 c. Las comunidades donde las familias enfrentan barreras económicas para
+11 instalar placas o baterías.
+12 d. Las oportunidades para ampliar sistemas existentes, cuando exista
+13 información disponible.
+14 e. Las oportunidades para coordinar instalaciones solares con reparaciones de
+15 vivienda y proyectos comunitarios.
+16 f. Las limitaciones de información que requieran una evaluación adicional.
+17 Para realizar el censo, el Departamento utilizará, cuando estén disponibles y sean
+18 apropiadas, bases de datos existentes, información geoespacial, imágenes aéreas y
+19 fuentes municipales y federales. Los resultados serán estimados preliminares. La
+20 identificación de un techo con potencial no constituirá una certificación de seguridad
+21 ni una garantía de que puede instalarse o ampliarse un sistema. El censo inicial deberá
+
+8
+1 publicarse dentro de los ciento ochenta (180) días siguientes a la aprobación de esta
+2 Ley y actualizarse al menos cada dos (2) años.
+3 Artículo 6.- Registro voluntario de hogares
+4 El Departamento establecerá un registro voluntario para familias interesadas en:
+5 a. Instalar su primer sistema de placas solares.
+6 b. Añadir una batería a un sistema existente.
+7 c. Instalar placas adicionales.
+8 d. Aumentar la capacidad de almacenamiento de una batería.
+9 e. Modernizar componentes del sistema.
+10 f. Solicitar orientación sobre interconexión o participación en programas de
+11 aportación de energía.
+12 El registro estará disponible por internet, teléfono y mediante puntos de
+13 orientación presencial, incluyendo municipios y otras instituciones participantes. La
+14 inscripción será gratuita y no constituirá una obligación de instalar equipos, autorizar
+15 una inspección o participar en un programa de aportación de energía. Tampoco
+16 garantizará la adjudicación de fondos.
+17 Artículo 7. – Evaluación de los hogares y sistemas existentes
+18 El Programa ofrecerá o financiará evaluaciones técnicas para los hogares
+19 seleccionados. Cuando se trate de un sistema existente, la evaluación deberá
+20 identificar su capacidad, condición, compatibilidad y cualquier garantía o acuerdo que
+21 pueda verse afectado por una ampliación o modernización.
+
+9
+1 La evaluación considerará:
+2 a. El espacio disponible y la exposición solar.
+3 b. La condición y capacidad estructural del techo.
+4 c. El estado del sistema eléctrico de la vivienda.
+5 d. La condición de las placas, inversores y baterías existentes, cuando
+6 corresponda.
+7 e. La necesidad de reparar o reforzar el techo.
+8 f. El consumo energético y las necesidades de respaldo del hogar.
+9 g. Los equipos médicos o de conservación de medicamentos que dependan
+10 de electricidad.
+11 h. La exposición a vientos, inundaciones u otros riesgos.
+12 i. La compatibilidad de los equipos propuestos con el sistema existente.
+13 j. La viabilidad de interconexión o modificación de una interconexión
+14 existente.
+15 k. El costo estimado de instalación, ampliación o modernización.
+16 l. Cualquier otra consideración que sea indispensable para la instalación
+17 efectiva y segura de equipo.
+18 La evaluación física requerirá el consentimiento del residente y las autorizaciones
+19 de propiedad que correspondan. La determinación final sobre seguridad deberá
+20 realizarse por profesionales autorizados conforme a la ley aplicable.
+21 Artículo 8.- Asistencia para instalación, ampliación y modernización.
+
+10
+1 El Programa podrá otorgar asistencia económica para cubrir, total o parcialmente:
+2 1. Evaluaciones técnicas y certificaciones requeridas.
+3 2. Adquisición e instalación de un primer sistema solar.
+4 3. Adquisición e instalación de placas adicionales.
+5 4. Adquisición e instalación de una primera batería.
+6 5. Ampliación de la capacidad de almacenamiento mediante baterías o
+7 componentes adicionales.
+8 6. Sustitución o actualización de inversores, controles y otros equipos cuando
+9 sea necesario para instalar o ampliar un sistema de forma segura.
+10 7. Reparaciones o refuerzos indispensables del techo.
+11 8. Adecuaciones del sistema eléctrico de la vivienda.
+12 9. Gastos de interconexión o de modificación de interconexión que sean
+13 legalmente aplicables.
+14 10. Orientación sobre operación, mantenimiento y garantías.
+15 11. Otros gastos directamente relacionados con una instalación o ampliación
+16 segura, según se establezca mediante reglamento.
+17 El Departamento establecerá topes por hogar y criterios para determinar el
+18 porcentaje de asistencia. La ayuda podrá ser mayor para hogares con menores
+19 recursos o con necesidades críticas de respaldo. El hecho de que un hogar ya tenga
+20 placas solares o una batería no lo descalificará automáticamente del Programa. La
+21 asistencia se evaluará conforme a la necesidad, elegibilidad y viabilidad del proyecto
+
+11
+1 propuesto. No se otorgará asistencia duplicada para un gasto ya sufragado por otro
+2 programa.
+3 Artículo 9. -Prioridad de participación.
+4 El Programa dará prioridad a:
+5 a. Hogares con ingresos bajos o moderados
+6 b. Hogares de adultos mayores
+7 c. Hogares de personas que dependan de equipos médicos eléctricos
+8 d. Hogares de personas con diversidad funcional
+9 e. Hogares que enfrenten interrupciones prolongadas o frecuentes
+10 f. Familias con necesidades de salud que puedan agravarse ante la pérdida del
+11 servicio eléctrico
+12 g. Comunidades con acceso limitado a programas existentes de energía renovable
+13 h. Hogares que ya invirtieron en un sistema solar, pero que, por limitaciones
+14 económicas, no han podido instalar una batería o ampliar su capacidad para
+15 atender sus necesidades esenciales
+16 El Departamento publicará los criterios y el sistema de puntuación para adjudicar
+17 la ayuda. Estos deberán considerar la necesidad económica y de respaldo, la viabilidad
+18 del proyecto y la fecha de solicitud.
+19 Artículo 10. —Personas que alquilan y situaciones de titularidad.
+20 El Departamento establecerá un procedimiento para considerar solicitudes de
+21 personas que residan en viviendas alquiladas, heredadas, con titularidad compartida
+
+12
+1 o en otras situaciones en las que no sea posible presentar de inmediato un título
+2 individual de propiedad. Cuando la instalación, ampliación o modificación requiera
+3 el consentimiento del propietario, copropietarios o de una junta de condóminos, el
+4 Programa orientará al solicitante sobre las autorizaciones necesarias. El Programa
+5 podrá aceptar documentación alternativa de residencia o autorización, conforme a la
+6 ley y a los requisitos de la fuente de fondos. No se realizará una instalación sin las
+7 autorizaciones legalmente pertinentes.
+8 Artículo 11. —Interconexión y aportación voluntaria a la red
+9 Los hogares participantes podrán solicitar la interconexión de su sistema o la
+10 modificación de un acuerdo existente, conforme a la Ley 114-2007, según enmendada,
+11 y la reglamentación aplicable. El Programa ofrecerá orientación para que los hogares
+12 entiendan el proceso, los requisitos de seguridad, los cargos legalmente aplicables y
+13 sus derechos. Cuando exista un programa autorizado que permita utilizar energía
+14 almacenada en baterías residenciales para apoyar la red eléctrica, la participación del
+15 hogar será voluntaria. Antes de prestar su consentimiento, el hogar recibirá
+16 información clara sobre:
+17 a. La cantidad de energía que podría utilizarse.
+18 b. Los momentos o circunstancias en que se utilizaría.
+19 c. La compensación aplicable, si alguna.
+20 d. El impacto posible sobre la reserva de energía disponible en el hogar.
+21 e. Las opciones para mantener una reserva mínima.
+22 f. El procedimiento para retirarse del programa.
+
+13
+1 g. Las protecciones aplicables a personas que dependan de equipos médicos
+2 eléctricos.
+3 El hogar no perderá su elegibilidad para recibir asistencia por decidir no aportar
+4 energía de su batería a la red. Nada de lo dispuesto en esta Ley autorizará la
+5 interconexión o exportación de energía sin cumplir con los requisitos técnicos y de
+6 seguridad aplicables.
+7 Artículo 12.- Protección al consumidor.
+8 Antes de firmar un acuerdo relacionado con una instalación, ampliación o
+9 modernización financiada mediante el Programa, el hogar recibirá un documento que
+10 indique de manera detallada y clara:
+11 a. El costo total del proyecto y la cantidad de asistencia otorgada.
+12 b. La cantidad que el hogar deberá pagar, si alguna.
+13 c. La capacidad del sistema existente y la capacidad adicional propuesta.
+14 d. Las funciones que el sistema podría respaldar durante una interrupción y
+15 una estimación de su duración, junto con sus limitaciones.
+16 e. Quién será dueño de las placas, baterías y demás equipos.
+17 f. La duración del acuerdo y las condiciones para terminarlo.
+18 g. Las garantías de los equipos y la instalación.
+19 h. Quién será responsable del mantenimiento, reparación y sustitución.
+20 i. Cualquier gravamen, financiamiento o restricción relacionada con la
+21 vivienda.
+
+14
+1 j. Si la ampliación podría afectar una garantía o acuerdo existente.
+2 k. El procedimiento para presentar una reclamación.
+3 l. Los requisitos aplicables a la interconexión y a cualquier programa
+4 voluntario de aportación de energía.
+5 El Departamento coordinará con el Departamento de Asuntos del Consumidor
+6 la orientación y atención de reclamaciones conforme a sus respectivas facultades.
+7 Artículo 13.- Privacidad y protección de datos.
+8 La información personal recopilada mediante el registro se utilizará
+9 únicamente para administrar el Programa y para otros fines expresamente autorizados
+10 por ley. Los informes públicos presentarán información agregada. No se publicarán
+11 nombres, direcciones individuales, datos de salud ni detalles sobre la seguridad
+12 energética de una vivienda sin autorización o fundamento legal aplicable. La
+13 participación en el registro no autoriza la venta de información personal ni el contacto
+14 comercial no solicitado por terceros.
+15 Artículo 14.- Fondo Techos para la Gente.
+16 Se crea el Fondo Techos para la Gente como cuenta especial para recibir y
+17 administrar los recursos destinados a los fines de esta Ley. El Fondo podrá recibir:
+18 1. Asignaciones legislativas.
+19 2. Fondos federales disponibles que permitan estos usos.
+20 3. Donativos y aportaciones permitidas por ley.
+21 4. Otras fuentes autorizadas.
+
+15
+1 Los recursos se utilizarán para evaluaciones, instalaciones, ampliaciones, baterías,
+2 mejoras necesarias, orientación y administración del Programa.
+3 Se asignan de manera inicial diez millones de dólares ($10,000,000) del Fondo
+4 General al Fondo Techos para la Gente. Esta cantidad deberá ser evaluada mediante
+5 un estudio fiscal que considere la fuente de fondos, la cantidad estimada de hogares a
+6 beneficiar, los costos de los sistemas y las obligaciones de mantenimiento. El uso de
+7 fondos federales estará sujeto a que estos se encuentren disponibles y permitan
+8 expresamente las actividades correspondientes.
+9 Artículo 15.-Reglamentación.
+10 El Departamento, en consulta con el Negociado, el Departamento de la Vivienda,
+11 el Departamento de Asuntos del Consumidor, los municipios, organizaciones
+12 comunitarias y profesionales del sector energético, adoptará la reglamentación
+13 necesaria dentro de los ciento ochenta (180) días siguientes a la aprobación de esta Ley.
+14 La reglamentación establecerá criterios de elegibilidad y prioridad; procedimientos de
+15 solicitud; topes de asistencia; requisitos de seguridad; garantías; mantenimiento;
+16 protección al consumidor; y coordinación con otros programas. El proceso de
+17 reglamentación será acorde a las disposiciones de la Ley 38-2017, según enmendada,
+18 conocida como “Ley de Procedimiento Administrativo Uniforme del Gobierno de
+19 Puerto Rico”.
+20 Artículo 16.- Informes y transparencia.
+
+16
+1 El Departamento presentará un informe anual a la Asamblea Legislativa y lo
+2 publicará en su portal de internet. El informe incluirá:
+3 1. Estimado de techos residenciales con potencial solar y metodología
+4 utilizada.
+5 2. Número de hogares inscritos y evaluados.
+6 3. Número de primeros sistemas solares instalados.
+7 4. Número de hogares existentes que recibieron su primera batería.
+8 5. Número de sistemas que recibieron placas adicionales.
+9 6. Número de hogares que ampliaron su capacidad de almacenamiento.
+10 7. Número de sistemas modernizados.
+11 8. Capacidad solar adicional instalada, expresada en kilovatios (kW).
+12 9. Capacidad de almacenamiento adicional instalada, expresada en
+13 kilovatios-hora (kWh).
+14 10. Número de sistemas interconectados o cuya interconexión fue modificada,
+15 cuando se conozca.
+16 11. Energía generada o aportada a la red, cuando exista medición disponible.
+17 12. Fondos recibidos, comprometidos y desembolsados.
+18 13. Costos promedio de evaluación, instalación y ampliación.
+19 14. Querellas, garantías, reparaciones y acciones correctivas.
+20 15. Barreras identificadas y recomendaciones para mejorar el Programa.
+21 Artículo 17.- Cláusula de armonización.
+
+17
+1 Esta Ley se interpretará en armonía con la Ley 17-2019, según enmendada; la
+2 Ley 114-2007, según enmendada; la Ley 57-2014, según enmendada; y las normas de
+3 construcción, seguridad eléctrica, interconexión y protección al consumidor
+4 aplicables.
+5 Artículo 18.- Prohibición de Cargos Adicionales en Factura del Consumidor.
+6 Nada de lo dispuesto en esta Ley se interpretará como una autorización para
+7 aumentar la tarifa de energía a los consumidores del sistema de energía eléctrica o la
+8 aplicación de nuevos cargos a los participantes del Programa de Medición Neta.
+9 Artículo 19.-Cláusula de separabilidad
+10 Si cualquier disposición de esta Ley fuera declarada nula o inconstitucional por
+11 un tribunal con jurisdicción competente, las demás disposiciones permanecerán en
+12 vigor.
+13 Artículo 20.- Vigencia
+14 Esta Ley comenzará a regir inmediatamente después de su aprobación.

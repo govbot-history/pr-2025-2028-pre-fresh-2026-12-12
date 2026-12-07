@@ -1,0 +1,228 @@
+Title: 
+Official Title: 
+Source: versions - Texto de Aprobación Final enviado a la Cámara
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+TEXTO APROBADO EN VOTACIÓN FINAL POR EL SENADO
+(2 DE NOVIEMBRE DE 2026)
+GOBIERNO DE PUERTO RICO
+20 ma Asamblea 3 ra Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1207
+20 de abril de 2026
+Presentado por el señor Reyes Berríos
+Coautores el señor González López; las señoras Pérez Soto, Román Rodríguez; y el señor Santos
+Ortiz
+Referido a la Comisión de Seguridad Pública y Asuntos del Veterano
+LEY
+Para crear la “Ley para la Operación, Administración y Modernización del Sistema de
+Refugios de Emergencia de Puerto Rico”, a los fines de establecer un marco legal
+uniforme para la planificación, activación, operación y cierre de refugios de
+emergencia; definir responsabilidades interagenciales; establecer estándares
+mínimos de funcionamiento y un proceso de identificación e inspección anual de las
+instalaciones; disponer sobre la gestión integrada de la información de los refugios
+mediante las plataformas tecnológicas gubernamentales; armonizar su operación
+con la Ley 88-2018, conocida como “Ley de Garantía de Prestación de Servicios”; y
+para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Puerto Rico ha enfrentado eventos de emergencia que han evidenciado la
+necesidad de contar con estructuras organizadas, uniformes y resilientes para la
+protección de la vida y la seguridad de la ciudadanía. La experiencia del huracán María
+en el año 2017 puso de manifiesto deficiencias en la coordinación interagencial, en los
+sistemas de comunicación y en la administración de refugios de emergencia, incluyendo
+limitaciones en el registro de personas refugiadas, el manejo de información y la
+distribución de recursos.
+
+2
+La gestión moderna de emergencias requiere sistemas integrados que permitan la
+recopilación y análisis de información en tiempo real, así como la continuidad
+operacional aun en condiciones adversas. La ausencia de un marco legal uniforme ha
+provocado variabilidad en los procesos de administración de refugios y en la calidad de
+los servicios ofrecidos.
+Esta Ley complementa, y no sustituye, a la Ley 88-2018, conocida como “Ley de
+Garantía de Prestación de Servicios”, la cual exige que las facilidades que el
+Departamento de Educación y el Departamento de la Vivienda utilizan como refugios
+cuenten con una fuente alterna de energía, abastos de combustible y una cisterna de agua.
+Mientras la referida Ley atiende la infraestructura mínima de dichas facilidades, esta Ley
+regula la planificación, activación, operación y cierre de los refugios. Asimismo, en lugar
+de ordenar la creación de un sistema tecnológico nuevo, esta Ley dispone que la
+información se gestione mediante las plataformas gubernamentales existentes, en
+coordinación con la Puerto Rico Innovation and Technology Service (PRITS).
+Esta Asamblea Legislativa entiende necesario establecer estándares mínimos con
+fuerza de ley que rijan la operación de refugios de emergencia, fortalezcan la
+coordinación interagencial y promuevan la modernización tecnológica, garantizando la
+protección de la dignidad humana, la seguridad de las personas refugiadas y la eficiencia
+en la respuesta gubernamental.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. — Título
+2 Esta Ley se conocerá como la “Ley para la Operación, Administración y
+3 Modernización del Sistema de Refugios de Emergencia de Puerto Rico”.
+4 Artículo 2. — Política Pública
+5 Será política pública del Gobierno de Puerto Rico garantizar que el sistema de
+6 refugios de emergencia opere bajo principios de protección de la vida, dignidad humana,
+
+3
+1 accesibilidad para las personas con impedimentos, coordinación interagencial, eficiencia
+2 y continuidad operacional, transparencia administrativa, protección de información
+3 confidencial y modernización tecnológica.
+4 Artículo 3. — Definiciones
+5 Para fines de esta Ley:
+6 (a) “Refugio de emergencia” — instalación temporera designada para albergar
+7 personas desplazadas como consecuencia de un evento de emergencia o desastre.
+8 (b) “Emergencia o desastre” — situación que requiera la activación de recursos
+9 gubernamentales para proteger la vida o la seguridad pública.
+10 (c) “Persona refugiada” — toda persona alojada en un refugio de emergencia.
+11 (d) “Departamento” — el Departamento de la Vivienda de Puerto Rico.
+12 (e) “Negociado de Manejo de Emergencias” — el Negociado de Manejo de
+13 Emergencias y Administración de Desastres del Departamento de Seguridad Pública.
+14 (f) “Administrador de refugio” — persona responsable de la operación directa de
+15 un refugio.
+16 (g) “Sistema Integrado de Gestión de Refugios” — plataforma o conjunto de
+17 plataformas tecnológicas oficiales para la administración y manejo de información de
+18 refugios, conforme al Artículo 11 de esta Ley.
+19 Artículo 4. — Entidad Responsable y Coordinación
+20 El Departamento de la Vivienda será responsable de la administración del
+21 componente de cuidado en masa y la operación de los refugios de emergencia.
+
+4
+1 Dicha responsabilidad se ejercerá en coordinación con el Negociado de Manejo de
+2 Emergencias, el Departamento de Salud, el Departamento de Educación, la
+3 Administración de Servicios de Salud Mental y Contra la Adicción, la Policía de Puerto
+4 Rico, las policías municipales, los municipios y otras entidades pertinentes, incluidas las
+5 entidades sin fines de lucro que colaboren en la respuesta comunitaria.
+6 La Autoridad Escolar de Alimentos del Departamento de Educación será
+7 responsable de la administración y el manejo de los alimentos que se provean en los
+8 refugios ubicados en planteles escolares, conforme a la normativa estatal y federal
+9 aplicable.
+10 El Negociado de Manejo de Emergencias mantendrá la coordinación general de la
+11 respuesta gubernamental durante eventos de emergencia.
+12 La implantación de esta Ley se armonizará con el Plan Estatal para el Manejo de
+13 emergencias, con los planes municipales, con la Ley 88-2018, conocida como “Ley de
+14 Garantía de Prestación de Servicios”, y con las guías federales aplicables, incluido el
+15 Sistema Nacional de Manejo de Incidentes (NIMS, por sus siglas en inglés), de modo que
+16 no se dupliquen funciones ni se generen conflictos operacionales.
+17 Artículo 5. — Fases Operacionales
+18 La operación de refugios de emergencia incluirá, como mínimo, las siguientes
+19 fases:
+20 (a) Planificación y preparación, incluidas la identificación de las instalaciones, en
+21 coordinación con los municipios, y su inspección anual;
+22 (b) activación;
+
+5
+1 (c) apertura;
+2 (d) operación; y
+3 (e) cierre y desmovilización.
+4 El Departamento establecerá mediante reglamentación los procedimientos
+5 aplicables a cada fase.
+6 La inspección anual de las instalaciones identificadas como refugios estará a cargo
+7 de un comité interagencial coordinado por el Negociado de Emergencias, del cual
+8 formarán parte, como mínimo, el Departamento de Educación, el Departamento de
+9 Salud, el Negociado del Cuerpo de Bomberos de Puerto Rico, la Oficina para el
+10 mejoramiento de las Escuelas Públicas, la Autoridad de Edificios Públicos, la Defensoría
+11 de las Personas con Impedimentos y la Oficina Municipal para el Manejo de Emergencias
+12 y Administración de Desastres del municipio correspondiente. La Oficina del Procurador
+13 del Ciudadano podrá participar en las inspecciones como parte de sus funciones
+14 fiscalizadoras. La inspección verificará, además, el cumplimiento con los requisitos del
+15 Artículo 4 de la Ley 88-2018, y las deficiencias identificadas se referirán por escrito a la
+16 entidad responsable de corregirlas.
+17 Una vez cese la fase crítica de la emergencia, las personas refugiadas en planteles
+18 escolares activos serán reubicadas, en la medida en que sea necesario, a instalaciones
+19 alternas identificadas previamente por el Departamento, de manera que el Departamento
+20 de Educación pueda reanudar los servicios educativos con la mayor prontitud posible.
+21 Artículo 6. — Estándares de Operación
+22 Todo refugio deberá cumplir con estándares mínimos que incluyan:
+
+6
+1 (a) procesos de registro y admisión;
+2 (b) control de entrada y salida;
+3 (c) normas de convivencia y orden interno;
+4 (d) mantenimiento de condiciones de higiene y salubridad;
+5 (e) manejo de donativos y suministros;
+6 (f) documentación de incidentes;
+7 (g) coordinación interagencial;
+8 (h) accesibilidad física y de comunicación, y la provisión de acomodos razonables
+9 a la persona con impedimentos;
+10 (i) área de menor estímulo sensorial para personas con trastornos del espectro
+11 autista y otras condiciones del neurodesarrollo, en la medida en que la
+12 instalación lo permita;
+13 (j) áreas para animales de servicio; y
+14 (k) planes de mantenimiento preventivo de las instalaciones y de los equipos
+15 esenciales, en coordinación con las entidades responsables de las facilidades.
+16 Artículo 7. — Registro y Manejo de Información
+17 Los refugios mantendrán registros oficiales sobre las personas refugiadas,
+18 ocupación, incidentes y recursos disponibles.
+19 La información recopilada será confidencial y su uso estará limitado a fines de
+20 manejo de emergencias, prestación de servicios y planificación gubernamental, conforme
+21 a las leyes estatales y federales aplicables sobre privacidad, protección de información
+22 personal y ciberseguridad, y a la reglamentación aplicable, con especial protección de la
+
+7
+1 información de menores, adultos mayores y personas con impedimentos, y de la
+2 información médica.
+3 Artículo 8. — Seguridad y Protección
+4 El Departamento, en coordinación con las agencias correspondientes, establecerá
+5 protocolos para garantizar la seguridad en los refugios, incluyendo la protección de
+6 menores, adultos mayores, personas con discapacidad y otras poblaciones vulnerables,
+7 así como el manejo adecuado de incidentes.
+8 Artículo 9. — Servicios Esenciales
+9 Se garantizará la prestación de servicios esenciales en los refugios, incluyendo
+10 primeros auxilios, un botiquín con medicamentos básicos de venta libre, suministros
+11 esenciales y la coordinación del acceso a servicios médicos.
+12 El Departamento de Salud, por conducto de sus coordinadores interagenciales,
+13 apoyará la gestión del acceso de las personas refugiadas a servicios médicos en las
+14 facilidades de salud. Nada de lo dispuesto en este Artículo se entenderá como una
+15 obligación de presentar atención médica directa dentro de los refugios. La
+16 Administración de Servicios de Salud Mental y Contra la Adicción proveerá servicios de
+17 apoyo emocional e intervención en crisis a las personas refugiadas y al personal de los
+18 refugios, desde la apertura hasta el cierre de estos.
+19 Artículo 10. — Personal y Capacitación
+20 El Departamento establecerá los requisitos mínimos de personal y programas de
+21 capacitación necesarios para la operación adecuada de los refugios, incluidos simulacros
+
+8
+1 periódicos y adiestramientos sobre la atención de poblaciones vulnerables, el manejo de
+2 crisis sensoriales y la comunicación con personas con impedimentos.
+3 El Departamento, en coordinación con el Negociado de Manejo de Emergencias y
+4 los municipios, promoverá campañas de orientación a la comunidad sobre la preparación
+5 ante emergencias y el uso adecuado de los refugios.
+6 Artículo 11.— Sistema Integrado de Gestión de Refugios
+7 El Departamento utilizará, integrará o ampliará las plataformas tecnológicas
+8 gubernamentales existentes para la gestión de refugios, en coordinación con la Puerto
+9 Rico Innovation and Technology Service (PRITS) y conforme a los parámetros y
+10 especificaciones que esta establezca al amparo de la Ley 75-2019, según enmendada,
+11 conocida como “Ley de la Puerto Rico Innovation and Technology Service”, de modo que
+12 el Sistema Integrado de Gestión de Refugios permite, como mínimo:
+13 (a) monitoreo en tiempo real de refugios;
+14 (b) registro electrónico de personas refugiadas;
+15 (c) coordinación interagencial mediante intercambio seguro de información;
+16 (d) documentación digital de incidentes y servicios;
+17 (e) generación de informes y estadísticas; y
+18 (f) control de acceso al sistema.
+19 El sistema deberá contar con medidas de seguridad, confidencialidad,
+20 redundancia operativa y capacidad de funcionamiento bajo condiciones adversas.
+21 La Defensoría de las Personas con Impedimentos tendrá acceso a la información
+22 del sistema que resulte necesaria para anticipar, monitorear y coordinar los asuntos de
+
+9
+1 accesibilidad de las personas con impedimentos en los refugios, sujeto a las salvaguarda
+2 de confidencialidad de esta Ley.
+3 Nada de lo dispuesto en este Artículo requerirá el desarrollo de un sistema
+4 tecnológico independiente cuando las plataformas gubernamentales existentes para
+5 cumplir con sus fines.
+6 Artículo 12. — Reglamentación
+7 El Departamento, en coordinación con el Negociado de Manejo de Emergencias,
+8 adoptará la reglamentación necesaria para implantar esta Ley dentro de un término de
+9 ciento ochenta (180) días, pudiendo establecer fases de implementación conforme a la
+10 disponibilidad de recursos y a su capacidad operacional.
+11 La implantación de esta Ley se realizará con cargo a los recursos presupuestarios
+12 disponibles de las agencias concernidas, a los fondos federales que resulten elegibles y a
+13 las asignaciones que se aprueben para estos fines.
+14 Artículo 13. — Separabilidad
+15 Si cualquier disposición de esta Ley fuere declarada inconstitucional, las demás
+16 disposiciones permanecerán vigentes.
+17 Artículo 14. — Vigencia
+18 Esta Ley entrará en vigor inmediatamente después de su aprobación.

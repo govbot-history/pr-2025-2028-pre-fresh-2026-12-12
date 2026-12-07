@@ -1,0 +1,444 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+(ENTIRILLADO ELECTRÓNICO)
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1386
+3 de agosto de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a las Comisiones de Gobierno; y de Salud
+LEY
+Para crear la “Ley para la Protección Integral de las Personas con Albinismo y Síndrome
+de Hermansky‑Pudlak en Puerto Rico”; establecer la política pública del Gobierno
+de Puerto Rico; definir las obligaciones generales de las agencias de gobierno en
+materia de salud, educación, prohibición de discrimen en el empleo, recopilación de
+datos, fomento de la investigación, y campañas de información y sensibilización;
+crear un Comité Interagencial sobre Albinismo y Síndrome de Hermansky‑Pudlak;
+y derogar la Ley Núm. 109-2022.
+EXPOSICIÓN DE MOTIVOS
+La Asamblea Legislativa de Puerto Rico reconoce que el albinismo y el síndrome
+de Hermansky‑Pudlak (SHP) son trastornos genéticos congénitos que, conforme a la
+evidencia científica más reciente y a los estándares internacionales de derechos humanos,
+pueden constituir discapacidades que requieren atención diferenciada en los ámbitos de
+la salud, la educación, el empleo y la protección social.
+Esta realidad científica y social debe ser examinada a la luz de las garantías
+fundamentales consagradas en la Constitución de Puerto Rico, particularmente en su
+Artículo II, Sección 1, el cual proclama que “[l]a dignidad del ser humano es inviolable”
+
+2
+y que “[t]odos los hombres son iguales ante la Ley”. Esta cláusula impone al Estado la
+obligación no solo de abstenerse de discriminar, sino también de adoptar medidas
+positivas para que todas las personas, incluidas aquellas con condiciones genéticas como
+el albinismo y el síndrome de Hermansky‑Pudlak, puedan disfrutar de sus derechos en
+condiciones de igualdad real y efectiva.
+Asimismo, la Sección 8 del Artículo II de nuestra Carta Magna garantiza la
+protección de toda persona contra ataques abusivos a su honra, reputación, vida privada
+y familiar. Las personas con este tipo de condiciones genéticas enfrentan con frecuencia
+manifestaciones de estigma, discrimen, burlas y acosos basados en sus características
+físicas visibles, así como a la exposición no consentida de datos relativos a su condición
+de salud. Esta realidad impone al Estado a el deber de adoptar medidas afirmativas
+dirigidas a salvaguardar su dignidad, honra e integridad personal.
+De otra parte, la Sección 7 del Artículo II reconoce como derechos fundamentales
+la vida, la libertad y el disfrute de la propiedad. Estas garantías constitucionales no solo
+exigen la protección de tales derechos frente a intervenciones indebidas, sino que también
+facultan al Estado a adoptar legislación y desarrollar políticas públicas encaminadas
+asegurar que todas las personas con condiciones genéticas como el albinismo y el
+síndrome de Hermansky‑Pudlak puedan desenvolverse plena y pacíficamente en nuestra
+sociedad con dignidad, igualdad y seguridad. Esto se traduce en la necesidad de
+garantizar acceso efectivo a servicios de salud preventivos y curativos, incluyendo la
+fotoprotección adecuada, atención dermatológica y oftalmológica especializada,
+diagnóstico y manejo oportuno de la diátesis hemorrágica, la fibrosis pulmonar y otras
+complicaciones asociadas al síndrome de Hermansky‑Pudlak, a fin de proteger la vida y
+la salud de esta población.
+Nuestra Constitución, en la Sección 18 del Artículo II, reconoce el derecho de toda
+persona a una educación que desarrolle plenamente su personalidad y fortalezca el
+respeto a los derechos humanos. Esta disposición, en armonía con la legislación de
+educación especial, requiere que los niños, niñas y jóvenes con albinismo y con Síndrome
+
+3
+de Hermansky‑Pudlak reciban una educación pública gratuita y apropiada, con los
+apoyos, acomodos razonables y servicios relacionados necesarios para compensar la
+discapacidad visual, la sensibilidad a la luz y las limitaciones médicas que puedan afectar
+su rendimiento escolar y su participación plena en la vida académica.
+En ese contexto, la presente Ley persigue diseñar una política pública dirigida a la
+inclusión, salud, educación y protección social de las personas con condiciones genéticas
+como el albinismo y las raras o poco frecuentes, como el Síndrome de Hermansky‑Pudlak,
+cuya alta prevalencia en Puerto Rico ha sido ampliamente documentada en la literatura
+científica. Estudios genéticos y clínicos desarrollados por el Recinto de Ciencias Médicas
+de la Universidad de Puerto Rico y por instituciones colaboradoras en los Estados Unidos
+de América, incluyendo los Institutos Nacionales de la Salud (NIH), han demostrado que
+el Síndrome de Hermansky‑Pudlak, en particular los subtipos HPS1 y HPS3, constituyen
+una de las principales formas de albinismo sindrómico de alta prevalencia en Puerto Rico,
+concentrándose en ciertas regiones geográficas. La condición está asociada a
+complicaciones potencialmente graves como hemorragias perioperatorias,
+menstruaciones excesivas, fibrosis pulmonar intersticial con insuficiencia respiratoria
+progresiva y colitis granulomatosa con sangrado intestinal.
+En el ámbito internacional, la Organización Mundial de la Salud (OMS), a través
+de la Clasificación Internacional de Enfermedades en su 11ª revisión (CIE‑11), identifica
+el albinismo oculocutáneo bajo el código LD50 como un grupo de trastornos genéticos
+caracterizados por una producción reducida o ausente de melanina en la piel, el cabello
+y los ojos, lo que se asocia a alteraciones en el desarrollo de la retina y de las vías ópticas
+que ocasionan baja agudeza visual, nistagmo, fotofobia y otros defectos de la visión. El
+Síndrome de Hermansky‑Pudlak se reconoce internacionalmente como un trastorno
+autosómico recesivo poco frecuente que combina albinismo oculocutáneo, un defecto en
+los gránulos densos de las plaquetas que ocasiona diátesis hemorrágica, y en
+determinados subtipos, fibrosis pulmonar progresiva, enfermedad inflamatoria intestinal
+tipo colitis granulomatosa y otras manifestaciones sistémicas.
+
+4
+En Puerto Rico, la combinación de un clima tropical con alta radiación ultravioleta
+y la ausencia o reducción significativa de melanina en las personas con albinismo y SHP
+se traduce en un riesgo marcadamente elevado de cáncer de piel y otras lesiones cutáneas
+graves, lo cual afecta directamente su derecho constitucional a la vida, a la salud y al
+bienestar general. Además, las alteraciones oftalmológicas asociadas al albinismo
+conllevan una discapacidad visual que puede limitar sustancialmente actividades
+mayores de la vida tales como ver, aprender, desplazarse de forma segura, acceder a
+información escrita y digital, y desempeñarse en el ámbito laboral. Estas limitaciones, si
+no se atienden con apoyos adecuados, comprometen el derecho a la igualdad de
+oportunidades que garantiza la Constitución de Puerto Rico.
+La Asamblea General de la Organización de las Naciones Unidas ha aprobado
+resoluciones específicas sobre las personas con albinismo, tales como A/RES/69/170 y
+A/RES/72/143, en las cuales se reconoce la necesidad de proteger sus derechos
+humanos, garantizar el acceso a la salud, promover la educación inclusiva, combatir el
+estigma y la discriminación, y adoptar políticas públicas específicas. El Consejo de
+Derechos Humanos de la ONU ha creado la figura del Experto Independiente sobre el
+disfrute de los derechos humanos por las personas con albinismo, cuyas
+recomendaciones incluyen la adopción de medidas legislativas y administrativas que
+aseguren el acceso a protectores solares, servicios de salud adecuados, educación
+inclusiva y campañas de sensibilización.
+La experiencia cotidiana de las personas con albinismo y con Síndrome de
+Hermansky‑Pudlak en Puerto Rico evidencia que la protección constitucional y legal
+existente no siempre se traduce en garantías efectivas. Persisten brechas significativas en
+el acceso a servicios especializados de salud, a protectores solares como producto
+esencial, a una educación verdaderamente inclusiva con apoyos para baja visión y
+condiciones médicas complejas, y a oportunidades de empleo con ajustes razonables.
+Además, la falta de políticas específicas y coordinadas dificulta la recopilación de datos
+confiables, la investigación científica y la planificación de servicios adecuados, en
+
+5
+contradicción con el mandato constitucional de promover el bienestar general y proteger
+la dignidad humana.
+Por todo lo anterior, y en fiel cumplimiento de los mandatos de la Constitución de
+Puerto Rico, esta Asamblea Legislativa entiende que es impostergable aprobar legislación
+para la protección integral de las Personas con Albinismo y Síndrome de
+Hermansky‑Pudlak en Puerto Rico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. - Título. –
+2 Esta Ley se conocerá como “Ley para la Protección Integral de las Personas con
+3 Albinismo y Síndrome de Hermansky‑Pudlak en Puerto Rico”.
+4 Artículo 2. - Política Pública.
+5 Se declara política pública del Gobierno de Puerto Rico:
+6 (a) Reconocer que el albinismo, incluyendo variantes sindromáticas y no
+7 sindromáticas, y el Síndrome de Hermansky‑Pudlak son condiciones genéticas que
+8 puedan constituir discapacidades cuando limitan sustancialmente una o más
+9 actividades mayores de la vida, tales como la visión, la movilidad, la capacidad para
+10 trabajar o estudiar en condiciones de exposición a la luz solar, o cuando las
+11 complicaciones médicas asociadas restringen la participación plena y efectiva en la
+12 sociedad en igualdad de condiciones con las demás personas.
+13 (b) Garantizar a las personas con albinismo, incluyendo variantes sindromáticas
+14 y no sindromáticas, y con Síndrome de Hermansky‑Pudlak la ausencia de discrimen, la
+15 igualdad de oportunidades y el acceso a los recursos necesarios para el ejercicio efectivo
+
+6
+1 de sus derechos en los ámbitos de la salud, la educación, el empleo, la vivienda, el
+2 transporte, la cultura, la recreación y la participación comunitaria.
+3 (c) Adoptar medidas legislativas, administrativas y de cualquier otra índole,
+4 basadas en la evidencia científica y en las recomendaciones de los organismos
+5 internacionales de derechos humanos, para eliminar las barreras que enfrentan las
+6 personas con albinismo, incluyendo variantes sindromáticas y no sindromáticas, y con
+7 Síndrome de Hermansky‑Pudlak para así promover su plena inclusión social.
+8 Artículo 3. – Obligaciones generales de las agencias de gobierno.
+9 Ninguna agencia podrá discriminar, directa o indirectamente, contra una persona
+10 por razón de albinismo, incluyendo variantes sindromáticas y no sindromáticas, o
+11 Síndrome de Hermansky‑Pudlak, ya sea real o percibida, en el ofrecimiento de sus
+12 servicios, en la contratación, en la elegibilidad a programas o en cualquier otra acción
+13 gubernamental.
+14 Todas las agencias estarán obligadas a proveer acomodos razonables y asegurar la
+15 accesibilidad de sus programas, servicios e instalaciones a las personas con albinismo,
+16 incluyendo variantes sindromáticas y no sindromáticas, y con Síndrome de
+17 Hermansky‑Pudlak, particularmente en lo relativo a:
+18 (1) Condiciones de iluminación y protección contra la radiación ultravioleta;
+19 (2) Materiales impresos o digitales accesibles para personas con baja visión;
+20 (3) Horarios y condiciones compatibles con sus necesidades médicas, incluyendo
+21 visitas médicas y manejo de complicaciones hematológicas, pulmonares o
+22 gastrointestinales, entre otras.
+
+7
+1 Las agencias adoptarán o enmendarán sus reglamentos internos para implementar
+2 las disposiciones de esta Ley en un término no mayor de doce (12) meses a partir de su
+3 vigencia.
+4 Artículo 4. - Salud – Acceso a diagnóstico, tratamiento y seguimiento médico.
+5 El Departamento de Salud, en coordinación con la Administración de Seguros de
+6 Salud de Puerto Rico (ASES) y con las aseguradoras y/u organizaciones privadas de
+7 servicios de salud, velarán velará por que las personas con sospecha o diagnóstico de
+8 albinismo, incluyendo variantes sindromáticas y no sindromáticas, o Síndrome de
+9 Hermansky‑Pudlak tengan acceso oportuno, continuo y sin discriminación a:
+10 (a) Evaluación y seguimiento, diagnóstico, tratamiento, rehabilitación y ayudas
+11 técnicas medicamente médicamente necesarias sin necesidad de referido previo a un
+12 especialista;
+13 (b) Evaluación y seguimiento oftalmológico especializado, incluyendo acceso a
+14 servicios de baja visión y ayudas ópticas;
+15 (c) Evaluación y seguimiento dermatológico para la prevención, detección
+16 temprana y tratamiento de lesiones precancerosas y cáncer de piel;
+17 (d) En el caso del Síndrome de Hermansky‑Pudlak, evaluación y seguimiento por
+18 hematología, neumología, gastroenterología y genética médica, según sea clínicamente
+19 indicado;
+20 (e) Servicios de rehabilitación visual, consejería genética y apoyo psicosocial,
+21 según disponibilidad de recursos.
+
+8
+1 (f) En los casos de Síndrome de Hermansky-Pudlak y Chediak-Higashi, los servicios,
+2 pruebas y procedimientos médicamente necesarios ofrecidos por un hematólogo;
+3 (g) Los medicamentos médicamente necesarios prescritos por oftalmólogos y dermatólogos
+4 y, en los casos del Síndrome de Hermansky-Pudlak, aquellos prescritos por hematólogos y
+5 neumólogos para el tratamiento o prevención de complicaciones asociadas a la condición;
+6 (h) Lentes y espejuelos especialmente prescritos para protección, prevención y
+7 mejoramiento de la visión, conforme a los parámetros aplicables; y
+8 (i) Cremas o lociones de protección solar con un factor de protección solar de al menos SPF
+9 50 y protección contra rayos ultravioleta A y B (UVA y UVB), conforme a los parámetros de
+10 cubierta aplicables.
+11 La enumeración de servicios contenida en este Artículo constituirá un mínimo y no podrá
+12 interpretarse como una limitación a otros servicios, pruebas, medicamentos, tratamientos,
+13 terapias o ayudas que resulten médicamente necesarias conforme al juicio clínico del profesional
+14 de la salud.
+15 Ninguna disposición de esta Ley podrá interpretarse como una autorización para imponer
+16 requisitos administrativos adicionales que tengan el efecto de retrasar injustificadamente el
+17 acceso directo del paciente a especialistas, servicios, pruebas, medicamentos, tratamientos o
+18 terapias médicamente necesarias. Lo anterior se implantará de conformidad con las leyes y
+19 reglamentos aplicables a los procesos de utilización, autorización y revisión de los planes de
+20 salud.
+21 El Departamento de Salud establecerá un acuerdo colaborativo con el Recinto de Ciencias
+22 Médicas de la Universidad de Puerto Rico para disponer de un proceso especial de apoyo, con el
+
+9
+1 fin de lograr un acceso adecuado y oportuno a especialistas y subespecialistas, así como acceso
+2 temprano a pruebas, evaluaciones y tratamiento médico indicado. Las familias que demuestren
+3 ser médico-indigentes serán atendidas de manera preferente.
+4 El médico primario o médico especialista deberá referir a cada paciente recién nacido
+5 visiblemente con albinismo para realizarse la prueba genética de HPS tipo 1. La Administración
+6 de Seguros de Salud de Puerto Rico y las aseguradoras de salud privadas deberán incluir en su
+7 cubierta el costo de dicha prueba.
+8 Será responsabilidad del Departamento de Salud integrar al albinismo y sus
+9 variantes sindrómicas en su sistema de vigilancia, registro y planificación de servicios.
+10 Artículo 5.- Administración de Servicios Seguros de Salud de Puerto Rico (ASES) y
+11 planes de salud privados.
+12 Será responsabilidad de la Administración de Servicios Seguros de Salud de Puerto
+13 Rico (ASES), así como los planed de salud privados, incluir en su cubierta especial la
+14 evaluación, diagnóstico, tratamiento, seguimiento, rehabilitación y ayudas técnicas
+15 medicamente médicamente necesarias sin referido previo a un especialista.
+16 La cubierta especial incluirá, como mínimo, los servicios, pruebas, procedimientos,
+17 medicamentos, lentes, espejuelos y productos de protección solar dispuestos en esta Ley, sin que
+18 dicha enumeración pueda interpretarse como una limitación a otros servicios médicamente
+19 necesarios.
+20 Artículo 6.- Identificación, evaluación y servicios educativos.
+21 El Departamento de Educación garantizará que los estudiantes con albinismo,
+22 incluyendo variantes sindromáticas y no sindromáticas, o con Síndrome de
+
+10
+1 Hermansky‑Pudlak sean identificados y evaluados de manera temprana, en
+2 coordinación con los padres, madres o encargados y los proveedores de salud, para
+3 determinar su elegibilidad a servicios de Educación Especial conforme a la IDEA y las
+4 leyes y reglamentos de Puerto Rico, o a acomodos bajo la Sección 504 de la Ley de
+5 Rehabilitación de 1973 de los Estados Unidos de América.
+6 Las evaluaciones deberán atender específicamente:
+7 (1) La discapacidad visual y sus implicaciones en la lectura, el acceso a la pizarra,
+8 el uso de materiales impresos y/o digitales y la orientación y movilidad;
+9 (2) La sensibilidad a la luz (fotofobia) y la necesidad de adaptar la iluminación, la
+10 ubicación en el salón de clases y las actividades al aire libre;
+11 (3) En el caso del Síndrome de Hermansky‑Pudlak, las posibles limitaciones
+12 derivadas de la diátesis hemorrágica, la fibrosis pulmonar u otras complicaciones
+13 sistémicas.
+14 Artículo 7. – Acomodos razonables en el entorno educativo.
+15 El Departamento de Educación y las instituciones de educación superior públicas
+16 y privadas deberán proveer, entre otros, los siguientes acomodos razonables a
+17 estudiantes con albinismo, incluyendo variantes sindromáticas y no sindromáticas, o
+18 con Síndrome de Hermansky‑Pudlak, según recomendación profesional:
+19 (a) Materiales impresos en letras grandes, alto contraste u otros formatos
+20 accesibles, incluyendo equipos y tecnologías que proporcionen asistencia o apoyo, a
+21 personas con discapacidad visual;
+
+11
+1 (b) Ubicación preferente en el salón de clase que favorezca la visibilidad y
+2 minimice el deslumbramiento;
+3 (c) Ajustes en la iluminación (uso de cortinas, filtros, lámparas indirectas, etc.);
+4 (d) Adaptación de actividades al aire libre para reducir la exposición a la radiación
+5 ultravioleta, incluyendo horarios adecuados y disponibilidad de áreas sombreadas;
+6 (e) Flexibilidad razonable para atender citas médicas y períodos de recuperación
+7 relacionados con complicaciones médicas del Síndrome de Hermansky‑Pudlak.
+8 (f) Autorización para el uso de sombrero, gafas oscuras, bloqueador solar y ropa
+9 protectora cuando así lo requiera el estudiante y sea recomendado por un médico
+10 generalista.
+11 Artículo 8. – Prohibición de discrimen en el empleo.
+12 Ningún patrono público o privado podrá negarse a contratar, despedir, limitar
+13 ascensos u oportunidades de adiestramiento, o aplicar condiciones laborales desiguales
+14 por razón de que una persona tenga albinismo, incluyendo variantes sindromáticas y
+15 no sindromáticas, o Síndrome de Hermansky‑Pudlak, o se perciba que la tiene.
+16 Las disposiciones de este Artículo se interpretarán en armonía con la legislación estatal y
+17 federal aplicable en materia de discrimen por impedimento y no se entenderán como la creación
+18 de estándares distintos a los establecidos en dicho ordenamiento.
+19 El Departamento del Trabajo y Recursos Humanos incorporará expresamente, en
+20 sus materiales de educación y en sus esfuerzos de fiscalización de las leyes laborales y
+21 anti-discrimen, la protección de las personas con albinismo y con Síndrome de
+22 Hermansky‑Pudlak.
+
+12
+1 Artículo 9. – Acomodos razonables en el lugar de trabajo.
+2 Los patronos estarán obligados a proveer, cuando así se requiera y no constituya
+3 una carga indebida, acomodos razonables que permitan a las personas con albinismo y
+4 con Síndrome de Hermansky‑Pudlak desempeñar las funciones esenciales de su puesto,
+5 tales como:
+6 (a) Ajustes en la iluminación del área de trabajo y provisión de filtros, pantallas o
+7 cortinas para reducir el deslumbramiento;
+8 (b) Adaptación o redistribución razonable de tareas que impliquen exposición
+9 prolongada y directa al sol, cuando ello represente un riesgo significativo para la salud
+10 de la persona;
+11 (c) Provisión o autorización de tecnología que proporcione ayudas ópticas para
+12 personas con baja visión;
+13 (d) Flexibilidad razonable para acudir a citas médicas relacionadas con la
+14 condición y para periodos de recuperación razonables.
+15 La determinación de los acomodos razonables se realizará de manera individualizada,
+16 considerando las funciones esenciales del puesto, las necesidades particulares de la persona y la
+17 existencia de una carga indebida, conforme a la legislación estatal y federal aplicable.
+18 Artículo 10. – Recopilación de datos y vigilancia.
+19 El Sistema de Vigilancia de Defectos Congénitos, adscrito al Departamento de
+20 Salud, y respetando la confidencialidad y las leyes de privacidad de información de
+21 salud, fomentará la recopilación, análisis y publicación de datos estadísticos agregados
+
+13
+1 sobre la prevalencia de albinismo y Síndrome de Hermansky‑Pudlak en Puerto Rico,
+2 así como sobre las principales necesidades de salud asociadas.
+3 Se establecerá un sistema longitudinal de recopilación y análisis de datos sobre
+4 personas con albinismo y Síndrome de Hermansky‑Pudlak integrado con los sistemas
+5 de vigilancia epidemiológica existentes, que permita evaluar resultados de salud,
+6 acceso a servicios y efectividad de la política pública.
+7 El Registro incluirá al menos, información agregada sobre subtipo clínico o
+8 genético, municipio de residencia, edad, acceso a dermatología, acceso a oftalmología o
+9 baja visión, uso de bloqueador solar cubierto, complicaciones mayores y utilización de
+10 servicios. El Sistema de Vigilancia de Defectos Congénitos, adscrito al Departamento
+11 de Salud, presentará anualmente un informe con los resultados, el cual será remitido al
+12 Instituto de Estadísticas de Puerto Rico para su análisis estadístico y publicación
+13 correspondiente.
+14 La información recopilada se utilizará exclusivamente para la planificación de
+15 servicios, el diseño de políticas públicas, la evaluación de la efectividad de los
+16 programas y la promoción de investigación científica sobre estas condiciones.
+17 Artículo 11. – Fomento de la investigación.
+18 El Gobierno de Puerto Rico fomentará la investigación sobre albinismo y Síndrome
+19 de Hermansky‑Pudlak a través de:
+20 (a) La promoción de convenios y alianzas entre las agencias gubernamentales, la
+21 Universidad de Puerto Rico, otras instituciones académicas locales e internacionales y
+22 organizaciones de la sociedad civil;
+
+14
+1 (b) La facilitación de la participación informada y voluntaria de personas con
+2 albinismo, incluyendo variantes sindromáticas y no sindromáticas, y Síndrome de
+3 Hermansky‑Pudlak en estudios clínicos, genéticos y de salud pública, con las debidas
+4 salvaguardas éticas;
+5 (c) El apoyo, dentro de las disponibilidades presupuestarias, a proyectos de
+6 investigación que busquen mejorar los diagnósticos, tratamientos y la calidad de vida
+7 de esta población.
+8 Artículo 12.– Comité Interagencial sobre Albinismo y Síndrome de
+9 Hermansky‑Pudlak.
+10 Se crea el Comité Interagencial sobre Albinismo y Síndrome de
+11 Hermansky‑Pudlak, adscrito a la Oficina de la Defensoría de las Personas con
+12 Impedimentos al Departamento de Salud, el cual estará compuesto, como mínimo, por
+13 representantes con poder decisional de:
+14 (1) El Departamento de Salud,
+15 (1 2) El Departamento de Educación;
+16 (2 3) el Departamento del Trabajo y Recursos Humanos;
+17 (3 4) la Universidad de Puerto Rico representada por el Rector(a) del Recinto de
+18 Ciencias Médicas;
+19 (4 5) la Oficina de Protección y Defensa de las Personas con Impedimentos
+20 (OPDPI);
+21 (5 6) Procurador del Paciente;
+
+15
+1 (6 7) la Defensoría de las Personas con Impedimentos o su persona designada
+2 participará en el Comité en calidad de asesor. Este se regirá por las directrices contenidas en la
+3 Ley Núm. 158-2015, según enmendada, así como por la legislación local y federal aplicable en el
+4 desempeño de sus funciones. Además, brindará asesoría en cuanto a servicios disponibles,
+5 legislación vigente, la creación de órdenes administrativas o la reglamentación necesaria para la
+6 implantación de esta Ley. Tendrá voz, pero no voto respecto a las acciones y determinaciones del
+7 Comité; y
+8 (7 8) al menos dos personas de dos (2) organizaciones de la sociedad civil que
+9 representen a personas con albinismo y/o Síndrome de Hermansky‑Pudlak.
+10 Artículo 13. - El Comité tendrá las siguientes funciones:
+11 (1) Coordinar la implementación de esta Ley entre las distintas agencias;
+12 (2) Proponer reglamentos, protocolos y políticas adicionales;
+13 (3) Evaluar periódicamente la efectividad de las medidas adoptadas y recomendar
+14 ajustes;
+15 (4) Presentar un informe anual a la Asamblea Legislativa y a la Oficina de la
+16 Gobernadora o el Gobernador, que incluya datos, logros, retos y recomendaciones.
+17 Artículo 14. – Campañas de información y sensibilización.
+18 El Comité Interagencial sobre Albinismo y Síndrome de Hermansky‑Pudlak en
+19 coordinación con la Defensoría de las Personas con Impedimentos, el Procurador del
+20 Paciente, el Departamento de Salud, el Departamento de Educación y otras agencias
+21 pertinentes, desarrollará, dentro de las disponibilidades presupuestarias, campañas de
+22 información pública dirigidas a:
+
+16
+1 (1) Conmemorar el 13 de junio de cada año como el “Día Internacional de la
+2 Sensibilización del Albinismo”, establecido en el 2014 por la Asamblea General de las
+3 Naciones Unidas, con el propósito de difundir información sobre las iniciativas
+4 adoptadas en Puerto Rico para promover y proteger los derechos humanos de las
+5 personas con albinismo, incluidas las medidas destinadas a aumentar la conciencia y la
+6 comprensión del albinismo.
+7 (2) Para la campaña de información se incluirá consejos médicos reales sobre cómo
+8 cuidar la piel y los ojos frente al clima tropical de la Isla.
+9 (3) Se educará a la población para eliminar el acoso escolar, los mitos falsos sobre
+10 la condición del albinismo, incluyendo variantes sindromáticas y no sindromáticas, y el
+11 Síndrome de Hermansky‑Pudlak y la discriminación laboral.
+12 (4) La campaña de sensibilización deberá ser de la más alta calidad científica y con
+13 un enfoque de derechos humanos.
+14 (5) Difundir información veraz sobre la naturaleza genética y no contagiosa del
+15 albinismo, incluyendo variantes sindromáticas y no sindromáticas, y del Síndrome de
+16 Hermansky‑Pudlak;
+17 (6) Resaltar la importancia de la fotoprotección, la vigilancia dermatológica y el
+18 manejo adecuado de la discapacidad visual y de las complicaciones médicas asociadas
+19 de las personas con albinismo y el Síndrome de Hermansky‑Pudlak;
+20 (7) Promover el respeto a la diversidad física y funcional y prevenir la
+21 estigmatización, el discrimen y el acoso de las personas con albinismo, incluyendo
+22 variantes sindromáticas y no sindromáticas, y el Síndrome de Hermansky‑Pudlak.
+
+17
+1 (8) En el diseño de dicha campaña se tomarán en consideración las
+2 recomendaciones de la Organización Mundial de la Salud, de la Organización de las
+3 Naciones Unidas y, en particular, del Experto Independiente sobre el disfrute de los
+4 derechos humanos por las personas con albinismo.
+5 Artículo 15. – Reglamentación.
+6 Las agencias concernidas adoptarán o enmendarán los reglamentos necesarios,
+7 contando con la mayor participación ciudadana posible, para la cabal implementación
+8 de esta Ley en un término no mayor de doce (12) meses contados a partir de su vigencia.
+9 La Oficina del Comisionado de Seguros adoptará las medidas necesarias para hacer valer
+10 las disposiciones de esta Ley que correspondan a las aseguradoras y planes de salud bajo su
+11 jurisdicción, y fiscalizará y asegurará su cumplimiento.
+12 La Oficina del Procurador del Paciente tendrá la facultad de intervenir ante violaciones a
+13 las disposiciones de esta Ley relacionadas con los derechos y servicios de los pacientes y de
+14 imponer las sanciones que procedan, previa notificación y vista y conforme al ordenamiento
+15 jurídico aplicable.
+16 Artículo 16. - Cláusula Derogatoria.
+17 Se deroga la Ley Núm. 109-2022.
+18 Artículo 17.- Disposiciones Transitorias.
+19 Todos los reglamentos, protocolos, procedimientos administrativos, iniciativas, programas
+20 y mecanismos adoptados al amparo de la Ley Núm. 109-2022 permanecerán vigentes hasta que
+21 sean sustituidos, modificados o derogados de conformidad con esta Ley, siempre que no sean
+22 incompatibles con sus disposiciones.
+
+18
+1 La derogación de la Ley Núm. 109-2022 no se interpretará como una reducción, suspensión
+2 o eliminación de beneficios, servicios, cubiertas, derechos o mecanismos de acceso previamente
+3 reconocidos a las personas con albinismo o Síndrome de Hermansky-Pudlak mientras se completa
+4 la implantación de esta Ley.
+5 Artículo 17 18. – Separabilidad
+6 Si cualquier artículo, inciso, oración o parte de esta Ley fuere declarado
+7 inconstitucional o nulo por un tribunal con jurisdicción, el resto de las disposiciones
+8 conservará su validez y continuará en pleno vigor y efecto.
+9 Artículo 18 19. – Vigencia
+10 Esta Ley comenzará a regir inmediatamente después de su aprobación.

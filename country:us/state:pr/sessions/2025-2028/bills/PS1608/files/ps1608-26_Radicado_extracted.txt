@@ -1,0 +1,1550 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1608
+27 de octubre de 2026
+Presentado por la señora Barlucea Rodríguez
+Referido a
+LEY
+Para crear la “Ley del Sistema Integrado para la Prevención, Atención y Superación del
+Sinhogarismo en Puerto Rico”; establecer la política pública y la Carta de Derechos
+de las personas sin hogar o en riesgo de sinhogarismo; crear el Concilio
+Multisectorial para la Prevención, Atención y Superación del Sinhogarismo en
+Puerto Rico, adscrito administrativamente al Departamento de la Vivienda, y
+establecer su composición, poderes y responsabilidades; crear la Oficina del
+Concilio dentro del Departamento de la Vivienda y el cargo de Coordinador o
+Coordinadora; disponer un procedimiento accesible para la recepción,
+investigación, mediación, adjudicación y referido de querellas; requerir y fiscalizar
+Protocolos de Servicios, adiestramientos y medidas de divulgación; establecer y
+dar continuidad al Plan Integrado para la Prevención, Atención y Superación del
+Sinhogarismo, sus lineamientos mínimos y el deber de las agencias de armonizar
+sus servicios directos con dicho Plan; establecer planes municipales y fortalecer los
+Oficiales de Enlace Municipal; autorizar un Conteo de Puerto Rico sobre
+Sinhogarismo complementario a los requerimientos federales; establecer
+mecanismos uniformes de recopilación de datos, coordinación, orientación,
+referido, seguimiento y rendición de cuentas; ordenar la creación de un portal
+electrónico central y la divulgación de servicios y derechos; asignar una partida
+mínima anual de quinientos mil dólares ($500,000); disponer la transición
+administrativa desde la Administración de Servicios de Salud Mental y Contra la
+Adicción al Departamento de la Vivienda, sin transferir los programas de servicios
+directos de las agencias; derogar la Ley 130-2007, según enmendada, y la Ley 199-
+2007, según enmendada; y para otros fines relacionados.
+
+2
+EXPOSICIÓN DE MOTIVOS
+La Constitución de Puerto Rico reconoce que la dignidad del ser humano es
+inviolable y que todas las personas son iguales ante la ley. Estas garantías no dependen
+de que una persona tenga vivienda permanente, dirección física, documentos personales,
+ingresos estables o una red familiar de apoyo. El sinhogarismo es un fenómeno complejo
+en el que convergen factores habitacionales, económicos, sociales y de salud, y cuya
+atención requiere una respuesta gubernamental coordinada que proteja derechos y
+facilite el acceso efectivo a vivienda y servicios.
+La realidad socioeconómica de Puerto Rico acentúa la necesidad de una política
+pública preventiva e integrada. Según los datos más recientes del U.S. Census Bureau, la
+población de Puerto Rico se estimó en 3,184,835 personas al 1 de julio de 2025, una
+reducción de 3.1% respecto de la base poblacional de 2020. El 26.0% de la población tiene
+65 años o más; el 15.1% de las personas menores de 65 años tiene alguna discapacidad; el
+ingreso mediano de los hogares para el periodo 2020-2024 fue de $26,297; y el 37.3% de
+las personas se encontraba bajo el nivel de pobreza.1 Estos indicadores evidencian
+condiciones económicas y demográficas que pueden incrementar la vulnerabilidad
+habitacional y la demanda de servicios de vivienda, salud y apoyo social.
+El sinhogarismo continúa siendo, además, un reto significativo a nivel de los
+Estados Unidos. El 2025 Annual Homelessness Assessment Report del Departamento de
+Vivienda y Desarrollo Urbano de los Estados Unidos (HUD), publicado en mayo de 2026,
+identificó 745,652 personas sin hogar en una sola noche de enero de 2025, de las cuales
+266,320 se encontraban sin albergue. Aunque el total nacional representó una reducción
+aproximada de tres por ciento (3%) respecto de 2024, las cifras permanecen en niveles
+1 U.S. Census Bureau, QuickFacts: Puerto Rico (estimado poblacional al 1 de julio de 2025 y datos
+demográficos y socioeconómicos correspondientes al periodo 2020-2024),
+https://www.census.gov/quickfacts/fact/table/PR/PST045225.
+
+3
+históricamente elevados y confirman la necesidad de respuestas capaces de integrar
+vivienda, prevención y servicios de apoyo.2
+Los datos más recientes disponibles para Puerto Rico reflejan una realidad
+particularmente marcada por el sinhogarismo sin albergue. Los informes oficiales
+sometidos a HUD por los dos Continuums of Care con jurisdicción en Puerto Rico para el
+conteo Point-in-Time de 2025 identificaron 1,031 personas en el PR-502, Puerto Rico Balance
+of Commonwealth CoC, y 1,029 en el PR-503, South-Southeast Puerto Rico CoC, para un total
+de 2,060 personas. De estas, 1,582 fueron identificadas en situaciones sin albergue y 565
+cumplían con los criterios federales de sinhogarismo crónico.3 Estos datos revelan que la
+atención de esta población no puede limitarse a la disponibilidad de albergues, sino que
+requiere estrategias de prevención, vivienda estable, alcance comunitario y coordinación
+continua de servicios.
+El conteo Point-in-Time, sin embargo, constituye una fotografía de las personas
+identificadas en una sola noche y no una medición exhaustiva de todas las formas de
+inestabilidad habitacional que pueden ocurrir durante un año. HUD advierte, además,
+que diferencias metodológicas entre jurisdicciones o periodos pueden afectar la
+comparabilidad de los resultados.4 Por ello, la política pública de Puerto Rico no debe
+descansar exclusivamente en el PIT, sino integrar esa información con los sistemas HMIS,
+datos administrativos, estadísticas municipales y otras fuentes confiables que permitan
+conocer tendencias, evaluar resultados y orientar la utilización de recursos públicos.
+Puerto Rico cuenta desde 2007 con dos estatutos dirigidos a atender distintos
+componentes de esta realidad. La Ley 130-2007, según enmendada, creó el Concilio
+2 U.S. Department of Housing and Urban Development, The 2025 Annual Homelessness Assessment Report
+(AHAR) to Congress, Part 1: Point-in-Time Estimates of Homelessness (mayo de 2026),
+https://www.huduser.gov/portal/sites/default/files/pdf/2025-AHAR-Part-1.pdf.
+3 U.S. Department of Housing and Urban Development, 2025 Continuum of Care Homeless Assistance
+Programs, Homeless Populations and Subpopulations, PR-502, Puerto Rico Balance of Commonwealth CoC, y PR-
+503, South-Southeast Puerto Rico CoC (PIT, 29 de enero de 2025),
+https://files.hudexchange.info/reports/published/CoC_PopSub_CoC_PR-502-2025_PR_2025.pdf.
+Informe PR-503: https://files.hudexchange.info/reports/published/CoC_PopSub_CoC_PR-503-
+2025_PR_2025.pdf.
+4 U.S. Department of Housing and Urban Development, Point-in-Time Count Methodology Guide,
+https://files.hudexchange.info/resources/documents/PIT-Count-Methodology-Guide.pdf.
+
+4
+Multisectorial en Apoyo a la Población sin Hogar y estableció una política pública de
+coordinación multisectorial, una Carta de Derechos, mecanismos de participación
+municipal y disposiciones relacionadas con recopilación de información. Por su parte, la
+Ley 199-2007, según enmendada, impuso a las agencias públicas concernidas la
+obligación de desarrollar protocolos para la prestación de servicios a personas sin hogar
+y adiestrar al personal llamado a implantarlos.
+Aunque ambas leyes persiguen propósitos complementarios, resulta conveniente
+integrar en un mismo marco la política pública, los derechos, los protocolos, la
+planificación, los municipios, los datos y los mecanismos de cumplimiento. A casi dos
+décadas de su aprobación, resulta necesario consolidar y actualizar ese marco jurídico
+para establecer responsabilidades claras, reducir duplicidad y facilitar una coordinación
+efectiva entre las entidades que intervienen con esta población.
+La experiencia institucional en Puerto Rico demuestra la utilidad de protocolos
+específicos de orientación y referido. En 2023, el Poder Judicial implantó un Protocolo
+para la Atención, Orientación y Referido de las Personas sin Hogar que comparecen ante
+el Tribunal de Primera Instancia, acompañado de un acuerdo colaborativo multisectorial
+para facilitar el acceso a servicios.5 Ese modelo evidencia que el reconocimiento de
+derechos debe complementarse con procedimientos institucionales que permitan
+identificar necesidades, orientar adecuadamente y conectar a la persona con la entidad
+que pueda atenderlas.
+Esta Ley adopta, como principio rector de la política pública de Puerto Rico, el
+enfoque de Housing First o vivienda primero, reconociendo la estabilidad habitacional
+como un componente esencial de una respuesta efectiva al sinhogarismo. Este principio
+no excluye la necesidad de servicios de salud física y mental, tratamiento, recuperación,
+empleo, educación, asistencia social, documentación, seguridad, servicios legales y apoyo
+5 Poder Judicial de Puerto Rico, Protocolo para la Atención, Orientación y Referido de las Personas sin Hogar que
+se presentan en el Tribunal de Primera Instancia (2023), https://poderjudicial.pr/Documentos/Leyes-
+Reglamentos/protocolo-orientacion-y-referido-personas-sin-hogar-presentan-tpi.pdf.
+
+5
+comunitario, sino que procura coordinarlos a partir de las necesidades particulares de
+cada persona y de los programas y recursos disponibles.
+Para ello, esta Ley crea el Concilio Multisectorial para la Prevención, Atención y
+Superación del Sinhogarismo en Puerto Rico, adscrito administrativamente al
+Departamento de la Vivienda, sin menoscabar su naturaleza multisectorial. La ubicación
+del Concilio en el Departamento responde al papel central que desempeñan la prevención
+de la pérdida de vivienda, el acceso a vivienda estable y la coordinación con los
+programas federales de vivienda, mientras se mantiene la participación de ASSMCA, el
+Departamento de la Familia y de las demás entidades públicas, municipales y
+comunitarias concernidas. Asimismo, se incorpora a la Oficina para el Desarrollo
+Socioeconómico y Comunitario de Puerto Rico (ODSEC), creada por la Ley 10-2017,
+según enmendada, a fin de integrar sus competencias de desarrollo comunitario,
+fortalecimiento del Tercer Sector y asesoramiento municipal a las estrategias de
+prevención del sinhogarismo.
+La Ley también fortalece la planificación y rendición de cuentas mediante un Plan
+Integrado, protocolos uniformes, coordinación municipal y un sistema de recopilación y
+análisis de datos. Se mantiene y moderniza la figura del Oficial de Enlace Municipal de
+Ayuda a la Persona sin Hogar y se reconoce que los municipios, por su proximidad a las
+comunidades, desempeñan una función esencial en la identificación de necesidades,
+orientación, referido y coordinación local.
+El Plan Estratégico y de Acción para Atender a las Personas sin Hogar en Puerto Rico
+2025-2029, certificado el 20 de noviembre de 2024, constituye una base de diagnóstico y
+planificación para la transición al sistema creado por esta Ley. Su elaboración incorporó
+la participación de agencias, municipios, los dos Continuums of Care, entidades
+comunitarias, proveedores de servicios, academia y personas con experiencia vivida. El
+Plan organiza la respuesta pública en ocho pilares: prevención, sensibilización, servicios
+gubernamentales, vivienda, salud, empleo e ingreso económico, recopilación de datos y
+colaboración multisectorial.
+
+6
+Ese ejercicio identificó barreras sistémicas que no se resuelven mediante un solo
+programa. Entre ellas figuran la disponibilidad desigual de albergues y recursos fuera
+del área metropolitana; la dificultad para acceder y dar continuidad a servicios de salud
+física, salud mental y tratamiento; la escasez y limitada accesibilidad de vivienda;
+procesos administrativos complejos; requisitos documentales y de dirección física;
+obstáculos de transportación, empleo e ingreso; falta de integración de datos; y el estigma,
+discrimen y maltrato institucional que pueden desalentar a una persona de solicitar
+ayuda.
+Puerto Rico ya ha comenzado a remover algunas de esas barreras. La Ley 98-2025,
+conocida como “Ley de Servicios Gratuitos a las Personas Sin Hogar”, conocida como la
+“Ley de Servicios Gratuitos a las Personas Sin Hogar”, reconoció el acceso libre de costo,
+bajo sus términos, a los certificados de nacimiento y matrimonio y sus verificaciones, a
+certificaciones del Centro de Recaudación de Ingresos Municipales y a la tarjeta de
+identificación expedida por el Departamento de Transportación y Obras Públicas. Esta
+Ley integra ese adelanto al marco de protocolos y exige que las agencias revisen
+periódicamente sus requisitos para evitar que la falta de documentos, una dirección física
+o el acceso exclusivamente digital se conviertan en barreras innecesarias.
+La definición de persona sin hogar adoptada por esta Ley mantiene la armonización
+de la Ley 130-2007, según enmendada, y se atempera a las cuatro categorías reconocidas
+en la normativa federal vigente, particularmente 24 C.F.R. § 578.3, sin menoscabar
+protecciones adicionales que el ordenamiento de Puerto Rico pueda reconocer. Esta
+armonización facilita la coordinación con los programas federales y los Continuums of
+Care, pero no convierte al Concilio en administrador único de fondos federales ni altera
+las facultades que HUD o cualquier estatuto federal haya conferido a otras entidades.
+A diferencia de modelos que crean una procuraduría u organismo independiente, esta
+Ley mantiene el carácter multisectorial del Concilio y lo traslada administrativamente al
+Departamento de la Vivienda. La Oficina del Concilio será un componente
+administrativo del Departamento, sin personalidad jurídica separada y sin sustituir a las
+agencias o entidades que prestan servicios directos. Su función será coordinar política
+
+7
+pública, orientar y canalizar referidos, fiscalizar protocolos, tramitar querellas, evaluar
+resultados y dar seguimiento a las barreras que impiden el acceso efectivo a servicios.
+La Ley fortalece además el principio de “entrada por cualquier puerta”, de forma que
+una persona que acuda a una entidad cubierta no quede sin orientación por haber llegado
+al lugar equivocado. El Departamento de la Vivienda, por conducto de su Secretario y
+con apoyo de la Oficina del Concilio, podrá formalizar acuerdos con el Departamento de
+Seguridad Pública, el Sistema de Servicios de Gobierno 3-1-1, la Línea PAS y el 9-8-8 de
+ASSMCA, el Departamento de la Familia, el Departamento de la Vivienda, los municipios
+y otras líneas o sistemas de orientación para facilitar referidos y la atención de situaciones
+urgentes. Las emergencias que impliquen riesgo inmediato a la vida o la seguridad
+continuarán canalizándose por los mecanismos de emergencia correspondientes.
+Finalmente, esta Ley preserva el Plan Estratégico y de Acción 2025-2029 como base de
+transición, separa la planificación estatal de las responsabilidades municipales, fortalece
+el trámite de querellas y los Protocolos de Servicios, incorpora monitoreo periódico e
+indicadores verificables, y autoriza un conteo complementario de Puerto Rico que integre
+el PIT, HMIS, datos administrativos y fuentes municipales. El propósito es que el Concilio
+tenga capacidad real de coordinación y fiscalización, sin duplicar la prestación de
+servicios que corresponde a las agencias, municipios y organizaciones que atienden
+directamente a las personas sin hogar o en riesgo de sinhogarismo.
+En consecuencia, la Asamblea Legislativa entiende necesario sustituir el marco
+estatutario vigente por un sistema integrado que reúna en una sola ley la política pública,
+la Carta de Derechos, la coordinación institucional, los Protocolos de Servicios, la
+planificación, la función municipal, la tramitación de querellas, la recopilación de datos,
+la divulgación pública y los mecanismos de evaluación y cumplimiento. A esos fines, esta
+Ley deroga la Ley 130-2007, según enmendada, y la Ley 199-2007, según enmendada;
+preserva la continuidad administrativa necesaria durante la transición; reconoce
+expresamente la vigencia de la Ley 98-2025, conocida como “Ley de Servicios Gratuitos a
+las Personas Sin Hogar”; y moderniza los propósitos esenciales del Concilio bajo una
+
+8
+estructura dirigida a obtener resultados medibles en la prevención, atención y superación
+del sinhogarismo en Puerto Rico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. — Título.
+2 Esta Ley se conocerá como la “Ley del Sistema Integrado para la Prevención,
+3 Atención y Superación del Sinhogarismo en Puerto Rico”.
+4 Artículo 2. — Definiciones.
+5 Para fines de esta Ley, los siguientes términos tendrán el significado que se expresa
+6 a continuación:
+7 (a) Albergue o albergue de emergencia — significa una instalación cuyo propósito
+8 principal sea ofrecer alojamiento temporero a personas sin hogar, en general o a
+9 poblaciones específicas, sin requerir la suscripción de un contrato de
+10 arrendamiento u otro acuerdo de ocupación de vivienda permanente. Podrá incluir
+11 albergues congregados, modalidades de emergencia y otras modalidades
+12 temporeras reconocidas por la normativa federal o estatal aplicable. Los centros
+13 exclusivamente diurnos o de servicios no se considerarán albergues salvo que
+14 también provean alojamiento nocturno.
+15 (b) Concilio — significa el Concilio Multisectorial para la Prevención, Atención y
+16 Superación del Sinhogarismo en Puerto Rico creado por esta Ley.
+17 (c) Continuum of Care o CoC — significa el grupo organizado conforme a la normativa
+18 del Departamento de Vivienda y Desarrollo Urbano de los Estados Unidos para
+19 planificar, coordinar y proveer, según corresponda, alcance comunitario,
+
+9
+1 evaluación, albergue, realojo rápido, vivienda transitoria, vivienda permanente y
+2 estrategias de prevención en una región geográfica. Toda referencia a los CoC de
+3 Puerto Rico incluirá las entidades reconocidas por HUD con jurisdicción en Puerto
+4 Rico.
+5 (d) Entrada Coordinada — significa el proceso centralizado o coordinado utilizado
+6 por un CoC para recibir, evaluar y referir personas y familias que buscan vivienda
+7 o servicios, conforme a los requisitos federales aplicables.
+8 (e) Entidad gubernamental cubierta — significa todo departamento, agencia,
+9 administración, corporación pública, instrumentalidad, municipio u otra entidad
+10 del Gobierno de Puerto Rico que provea servicios, administre beneficios o
+11 programas, expida documentos esenciales, fiscalice o intervenga regularmente con
+12 personas sin hogar o en riesgo de sinhogarismo.
+13 (f) HMIS o “Homeless Management Information System” — significa el sistema de
+14 información designado por un CoC para cumplir con los requisitos federales de
+15 recopilación y manejo de datos sobre personas sin hogar. Los proveedores de
+16 servicios a víctimas que estén exceptuados de utilizar HMIS emplearán los
+17 sistemas comparables autorizados por la normativa federal.
+18 (g) Housing First o Vivienda Primero — significa el enfoque de intervención que
+19 procura facilitar con rapidez el acceso a vivienda permanente y estable, sin
+20 imponer condiciones previas innecesarias, tales como sobriedad, tratamiento
+21 completado o ingresos mínimos, salvo requisitos obligatorios conforme a la
+22 legislación o reglamentación aplicable o a condiciones válidas y vinculantes de la
+
+10
+1 fuente de fondos, cuya base deberá identificarse por escrito, y acompaña la
+2 vivienda con servicios voluntarios de apoyo según las necesidades y preferencias
+3 de la persona.
+4 (h) Maltrato institucional — significa cualquier acción u omisión de una entidad
+5 pública o privada, proveedor de servicios, empleado, funcionario o contratista que,
+6 en el contexto de la prestación, coordinación o denegación de servicios, cause o
+7 contribuya a causar trato degradante, humillante, discriminatorio o abusivo;
+8 represalia; exposición innecesaria a riesgo; denegación o dilación arbitraria;
+9 imposición de requisitos no autorizados; o cualquier menoscabo injustificado a la
+10 dignidad, integridad, seguridad o derechos de una persona sin hogar o en riesgo
+11 de sinhogarismo.
+12 (i) Oficial de Enlace Municipal de Ayuda a la Persona sin Hogar — significa el
+13 funcionario o empleado designado por cada municipio para coordinar y dar
+14 seguimiento a los asuntos relacionados con personas sin hogar o en riesgo de
+15 sinhogarismo, conforme a esta Ley.
+16 (j) Oficina — significa la Oficina del Concilio Multisectorial para la Prevención,
+17 Atención y Superación del Sinhogarismo, creada como componente administrativo
+18 del Departamento de la Vivienda por el Artículo 8 de esta Ley. La Oficina no tendrá
+19 personalidad jurídica separada, autonomía fiscal propia ni carácter de
+20 procuraduría independiente.
+
+11
+1 (k) Persona con experiencia vivida — significa una persona que en la actualidad se
+2 encuentre o anteriormente se haya encontrado en una situación de sinhogarismo,
+3 incluyendo sinhogarismo albergado o no albergado.
+4 (l) Persona en riesgo de sinhogarismo — significa, como mínimo, una persona o
+5 familia que cumpla con la definición federal vigente de “at risk of homelessness”
+6 en 24 C.F.R. §§ 576.2 o 578.3, según corresponda. Para fines de programas o
+7 estrategias financiados exclusivamente con fondos estatales o locales, el Plan podrá
+8 reconocer factores adicionales de riesgo, tales como desahucio o ejecución
+9 hipotecaria inminente, desplazamiento por desastre, egreso de un sistema
+10 institucional sin vivienda identificada, violencia, pérdida súbita de ingresos o
+11 cualquier otra condición documentada de inestabilidad habitacional, siempre que
+12 ello no se interprete como ampliación de la elegibilidad a programas federales.
+13 (m) Persona sin hogar o población sin hogar — significa, para fines de esta Ley,
+14 cualquier individuo o familia comprendido en una de las siguientes cuatro
+15 categorías, consistentes con 24 C.F.R. § 578.3:
+16 (1) una persona o familia que carezca de residencia nocturna fija, regular y
+17 adecuada, incluyendo quien pernocte en un lugar público o privado no
+18 diseñado o utilizado ordinariamente para habitación humana; quien resida en
+19 un albergue supervisado, vivienda transitoria u otro alojamiento temporero
+20 pagado por una entidad caritativa o programa gubernamental; o quien egrese
+21 de una institución en la que haya permanecido noventa (90) días o menos y,
+
+12
+1 inmediatamente antes de ingresar, hubiera residido en un albergue de
+2 emergencia o en un lugar no destinado a habitación humana;
+3 (2) una persona o familia que perderá su residencia nocturna principal dentro de
+4 los catorce (14) días siguientes a la fecha en que solicite asistencia para personas
+5 sin hogar, siempre que no se haya identificado una residencia subsiguiente y
+6 carezca de recursos o redes de apoyo suficientes para obtener otra vivienda
+7 permanente;
+8 (3) un joven no acompañado menor de veinticinco (25) años, o una familia con
+9 menores o jóvenes, que no cualifique bajo las categorías anteriores pero sea
+10 reconocido como persona sin hogar bajo uno o más de los estatutos federales
+11 incorporados por referencia en 24 C.F.R. § 578.3; no haya tenido contrato de
+12 arrendamiento, interés propietario o acuerdo de ocupación en vivienda
+13 permanente durante los sesenta (60) días anteriores; haya experimentado al
+14 menos dos (2) mudanzas durante ese mismo periodo; y sea razonable anticipar
+15 que continuará en inestabilidad por un periodo prolongado debido a
+16 discapacidad o condición crónica de salud física o mental, uso problemático de
+17 sustancias, historial de violencia doméstica o maltrato en la niñez, presencia de
+18 un menor con discapacidad, o dos (2) o más barreras significativas al empleo
+19 reconocidas por la normativa federal;
+20 (4) una persona o familia que huya o intente huir de violencia doméstica, violencia
+21 en una relación de pareja, agresión sexual, acecho u otra condición peligrosa o
+22 de amenaza a la vida relacionada con violencia contra la persona o un
+
+13
+1 integrante de su familia, que no tenga otra residencia disponible y carezca de
+2 recursos o redes de apoyo para obtener vivienda permanente.
+3 Para propósitos de elegibilidad a programas o fondos federales, regirá la definición
+4 federal vigente aplicable al programa correspondiente. El Concilio podrá atemperar
+5 mediante reglamento sus guías operacionales a cambios federales posteriores, pero
+6 ninguna actualización administrativa podrá reducir las protecciones sustantivas
+7 establecidas por esta Ley.
+8 (n) Plan Integrado — significa el Plan Integrado para la Prevención, Atención y
+9 Superación del Sinhogarismo en Puerto Rico preparado, implantado, monitoreado
+10 y revisado conforme al Artículo 13 de esta Ley.
+11 (o) Protocolo de Servicios — significa el documento adoptado por una entidad
+12 gubernamental cubierta para regir la atención, orientación, referido, seguimiento
+13 y coordinación de servicios a personas sin hogar o en riesgo de sinhogarismo,
+14 conforme a esta Ley y a los estándares aprobados por el Concilio.
+15 (p) Proveedor de servicios — significa una organización sin fines de lucro, entidad
+16 comunitaria o de base de fe, entidad privada, institución, contratista o sub-
+17 recipiente que preste servicios a personas sin hogar o en riesgo de sinhogarismo.
+18 Para fines de sanciones o remedios contractuales bajo esta Ley, se distinguirá entre
+19 los proveedores que reciben fondos públicos o mantienen contratos o acuerdos con
+20 el Gobierno y aquellos que operan exclusivamente con recursos privados.
+21 (q) Querella — significa una reclamación presentada por una persona sin hogar o en
+22 riesgo de sinhogarismo, su representante, familiar, proveedor, funcionario o
+
+14
+1 cualquier persona autorizada, en la que se alegue una violación a la Carta de
+2 Derechos, incumplimiento de un Protocolo de Servicios, maltrato institucional,
+3 discrimen, represalia o denegación o dilación injustificada de servicios.
+4 (r) Referido efectivo — significa una gestión de canalización que, en la medida
+5 permitida por ley y con el consentimiento de la persona cuando corresponda,
+6 identifica la entidad apropiada, facilita el contacto, transmite la información
+7 mínima necesaria, confirma la recepción y procura continuidad razonable hasta
+8 que el asunto sea atendido o se ofrezca una alternativa.
+9 (s) “Entrada por cualquier puerta” o “No Wrong Door” — significa el principio
+10 conforme al cual una persona que solicite orientación o ayuda a una entidad
+11 gubernamental cubierta no será simplemente rechazada por haber acudido a una
+12 entidad que no presta el servicio específico, sino que recibirá orientación y un
+13 referido efectivo a la entidad competente, sujeto a los límites de confidencialidad
+14 y a los recursos disponibles.
+15 Artículo 3. — Declaración de Política Pública.
+16 Será política pública del Gobierno de Puerto Rico prevenir, atender y superar el
+17 sinhogarismo mediante una respuesta integrada, coordinada, basada en datos y
+18 centrada en la dignidad de la persona. El Gobierno promoverá que el sinhogarismo se
+19 prevenga siempre que sea razonablemente posible y que, cuando ocurra, sea una
+20 experiencia poco frecuente, breve y no recurrente.
+21 El Gobierno reconoce que el sinhogarismo responde a factores habitacionales,
+22 económicos, familiares, sociales y de salud que se entrelazan. Por tanto, la respuesta
+
+15
+1 pública deberá integrar prevención de la pérdida de vivienda, acceso a vivienda
+2 estable, salud física y mental, tratamiento por uso problemático de sustancias,
+3 asistencia social, documentación, educación, empleo e ingreso, transportación,
+4 seguridad, servicios legales y apoyo comunitario.
+5 Se adopta Housing First o Vivienda Primero como principio rector de las
+6 estrategias de vivienda financiadas o coordinadas al amparo de esta Ley, con sujeción
+7 únicamente a los requisitos jurídicamente obligatorios identificados en la definición
+8 del Artículo 2. La vivienda se considerará un componente esencial para la estabilidad,
+9 sin que la participación en tratamiento o servicios de apoyo constituya una condición
+10 general para recibir orientación, protección o referido.
+11 Será igualmente política pública eliminar barreras administrativas innecesarias,
+12 implantar el principio de entrada por cualquier puerta, minimizar requisitos
+13 documentales, facilitar alternativas cuando la persona carezca de dirección física o
+14 acceso digital, promover la continuidad de servicios al egreso de instituciones y
+15 proteger a las personas contra el discrimen, el estigma, el maltrato institucional y las
+16 represalias.
+17 Las agencias, corporaciones públicas, municipios e instrumentalidades del
+18 Gobierno de Puerto Rico garantizarán que las personas sin hogar o en riesgo de
+19 sinhogarismo puedan acceder a los servicios y beneficios gubernamentales sin que se
+20 les impongan requisitos adicionales a los establecidos por ley, reglamento o por las
+21 normas aplicables al programa correspondiente. Cuando un servicio, beneficio o
+22 trámite se ofrezca mediante plataformas digitales, la entidad deberá mantener o
+
+16
+1 proveer un mecanismo presencial o asistido razonablemente accesible, de manera que
+2 la falta de acceso a Internet, dispositivos electrónicos, correo electrónico, teléfono u
+3 otros recursos tecnológicos no constituya, por sí sola, un impedimento para solicitar o
+4 recibir servicios o beneficios.
+5 El Concilio y la Oficina coordinarán política pública, fiscalizarán el cumplimiento
+6 de protocolos, tramitarán querellas, evaluarán resultados y canalizarán referidos. No
+7 proveerán servicios directos de vivienda, salud, tratamiento, seguridad, asistencia
+8 social u otros servicios que correspondan a agencias, municipios o proveedores, salvo
+9 las funciones de orientación, coordinación, asistencia técnica y seguimiento
+10 expresamente autorizadas por esta Ley.
+11 Nada de esta Ley alterará la gobernanza, autonomía, elegibilidad o
+12 responsabilidades federales de los Continuums of Care, HMIS Leads, entidades
+13 receptoras o subreceptoras de fondos federales. Tampoco se entenderá que el
+14 Departamento de la Vivienda se convierte, por ministerio de esta Ley, en receptor o
+15 administrador de fondos federales asignados a otra entidad.
+16 Artículo 4. — Carta de Derechos de las Personas sin Hogar y de las Personas en
+17 Riesgo de Sinhogarismo.
+18 Toda persona sin hogar o en riesgo de sinhogarismo conserva plenamente su
+19 dignidad, personalidad jurídica, derechos civiles y garantías constitucionales. Ningún
+20 derecho, servicio o beneficio público podrá ser denegado o condicionado de manera
+21 discriminatoria por razón de su condición de sinhogarismo, ausencia de dirección
+22 física, falta de recursos económicos o cualquier otra condición protegida por ley.
+
+17
+1 Los derechos reconocidos en este Artículo se interpretarán de conformidad con la
+2 Constitución de los Estados Unidos, la Constitución de Puerto Rico, las leyes y
+3 reglamentos aplicables y cualquier norma que provea mayor protección. Su
+4 enumeración no limitará otros derechos o remedios reconocidos por el ordenamiento
+5 jurídico.
+6 (a) Dignidad, igualdad, autonomía e integridad.
+7 Toda persona sin hogar o en riesgo de sinhogarismo tendrá derecho a:
+8 (1) recibir trato digno, respetuoso, accesible y no discriminatorio por parte de toda
+9 entidad pública o proveedor de servicios que intervenga con ella;
+10 (2) estar libre de violencia, amenazas, coacción, explotación, hostigamiento,
+11 represalias, trato degradante, abuso, maltrato institucional o intervenciones
+12 arbitrarias;
+13 (3) recibir información clara y comprensible sobre sus derechos, servicios
+14 disponibles, requisitos aplicables, decisiones que le afecten y mecanismos de
+15 querella o revisión;
+16 (4) participar, en la medida aplicable, en las decisiones relacionadas con su
+17 vivienda, salud, tratamiento, servicios, seguridad y demás asuntos que le
+18 afecten;
+19 (5) mantener la confidencialidad de su información personal, médica, social y de
+20 cualquier otra información protegida por ley;
+
+18
+1 (6) rehusar tratamiento, traslado, evaluación, medicamento o intervención
+2 involuntaria, salvo cuando proceda conforme a ley, orden judicial o una
+3 situación de emergencia reconocida por el ordenamiento jurídico.
+4 (b) Vivienda, servicios básicos y reducción de barreras.
+5 Toda persona sin hogar o en riesgo de sinhogarismo tendrá derecho a:
+6 (1) recibir orientación y referido efectivo a servicios de vivienda, albergue, salud,
+7 asistencia social, alimentación, documentación, transportación, empleo,
+8 educación, asistencia legal y demás servicios para los cuales pueda ser elegible;
+9 (2) que el acceso inicial a orientación, referidos, protección o servicios de
+10 emergencia no sea denegado exclusivamente por carecer de dirección física,
+11 identificación vigente u otro documento que no sea indispensable conforme a
+12 ley;
+13 (3) beneficiarse del principio de entrada por cualquier puerta cuando acuda a una
+14 entidad gubernamental cubierta que no sea la competente para atender su
+15 necesidad;
+16 (4) recibir asistencia razonable para obtener o sustituir los documentos necesarios
+17 para acceder a servicios, beneficios, vivienda, empleo o procedimientos
+18 administrativos o judiciales;
+19 (5) recibir, cuando cumpla con los requisitos de la Ley 98-2025, conocida como “Ley
+20 de Servicios Gratuitos a las Personas Sin Hogar”, los documentos y
+21 certificaciones que dicha Ley dispone libre de costo, sin que una entidad pueda
+22 imponer un cargo contrario a sus disposiciones;
+
+19
+1 (6) realizar personalmente cualquier solicitud, trámite o gestión administrativa
+2 ante las agencias, corporaciones públicas, municipios e instrumentalidades del
+3 Gobierno de Puerto Rico, sin que pueda exigirse, por razón de su condición de
+4 sinhogarismo, la intervención obligatoria de un trabajador social, manejador de
+5 casos, proveedor de servicios o representante, salvo cuando por ley se exija;
+6 (7) solicitar y obtener documentos oficiales, identificaciones y certificaciones
+7 públicas mediante procedimientos accesibles y expeditos, y bajo los mismos
+8 requisitos aplicables a cualquier otra persona, sin perjuicio de las exenciones de
+9 pago, procedimientos especiales o protecciones adicionales reconocidas por la
+10 Ley 98-2025, conocida como “Ley de Servicios Gratuitos a las Personas Sin
+11 Hogar” o cualquier otra ley aplicable;
+12 (8) acceder, cuando estén disponibles y conforme a los criterios de elegibilidad
+13 aplicables, a albergue y servicios básicos en condiciones compatibles con la
+14 dignidad, seguridad, salubridad, privacidad y accesibilidad; y
+15 (9) que sus pertenencias personales no sean destruidas, confiscadas o removidas
+16 arbitrariamente y que cualquier intervención con estas se realice conforme a ley
+17 y a procedimientos aplicables.
+18 (c) Salud y servicios de apoyo.
+19 Toda persona sin hogar o en riesgo de sinhogarismo tendrá derecho, conforme a
+20 los criterios de elegibilidad y recursos disponibles, a orientación y acceso no
+21 discriminatorio a servicios de salud física, salud mental, intervención en crisis y
+22 tratamiento por uso problemático de sustancias. La falta de vivienda, dirección,
+
+20
+1 identificación, recursos económicos, historial de salud mental o uso de sustancias no
+2 constituirá, por sí sola, fundamento para denegar atención médica de emergencia,
+3 orientación, referido o protección inicial.
+4 Todo tratamiento o intervención deberá realizarse con respeto a la dignidad,
+5 autonomía, consentimiento informado y confidencialidad de la persona, conforme a
+6 las leyes aplicables. Ninguna restricción física, química, aislamiento o intervención
+7 involuntaria podrá utilizarse como castigo, represalia o medida de conveniencia
+8 administrativa.
+9 (d) Beneficios, educación, empleo e ingreso.
+10 Las personas sin hogar o en riesgo de sinhogarismo tendrán derecho a recibir
+11 orientación y asistencia razonable para solicitar beneficios públicos, servicios sociales,
+12 oportunidades de empleo, capacitación, educación, rehabilitación vocacional y demás
+13 programas para los cuales puedan cualificar. La falta de dirección física o el acceso
+14 limitado a medios electrónicos no podrá utilizarse como barrera adicional cuando la
+15 entidad pueda proveer un mecanismo alterno permitido por ley.
+16 Los niños, jóvenes y familias en situación de sinhogarismo conservarán todos los
+17 derechos educativos y servicios de apoyo reconocidos por la legislación federal y
+18 estatal aplicable. Las personas adultas mayores, personas con discapacidad, veteranos,
+19 víctimas de violencia doméstica o sexual, jóvenes no acompañados, personas
+20 egresadas de instituciones y demás poblaciones con necesidades particulares tendrán
+21 derecho a servicios accesibles, no discriminatorios y adecuados a sus circunstancias,
+22 conforme a la legislación y programas aplicables.
+
+21
+1 (e) Seguridad y espacios públicos.
+2 Toda persona sin hogar tendrá derecho a:
+3 (1) recibir protección de los funcionarios del orden público en igualdad de
+4 condiciones y sin trato discriminatorio por razón de su condición de
+5 sinhogarismo;
+6 (2) que toda intervención de seguridad pública se realice de manera legal,
+7 razonable, proporcional y respetuosa de su dignidad y derechos;
+8 (3) no ser perseguida, multada, removida, desplazada o intervenida selectivamente
+9 por razón exclusiva de su condición de sinhogarismo, sin perjuicio de la
+10 aplicación neutral de leyes y reglamentos legítimos de seguridad, salubridad y
+11 uso de espacios públicos; y
+12 (4) no ser trasladada involuntariamente a otro municipio, institución o facilidad,
+13 salvo cuando ello esté autorizado por ley, orden judicial o una situación de
+14 emergencia que lo justifique.
+15 (f) Derechos en albergues y programas de servicios.
+16 Toda persona admitida o atendida en un albergue, programa residencial o
+17 proveedor de servicios tendrá derecho a:
+18 (1) conocer las reglas del programa, los servicios disponibles, criterios de admisión
+19 y permanencia, causas de suspensión o terminación y mecanismos de querella;
+20 (2) recibir servicios en un ambiente seguro, salubre, accesible y libre de discrimen,
+21 maltrato, explotación o represalias;
+
+22
+1 (3) mantener privacidad razonable sobre su persona, pertenencias, comunicaciones
+2 y expedientes, sujeto a normas legítimas de seguridad y operación del
+3 programa;
+4 (4) no ser objeto de sanciones, registros, restricciones, expulsiones o medidas
+5 disciplinarias arbitrarias o discriminatorias; conocer por escrito y en formato
+6 accesible las razones de una suspensión o terminación de asistencia; solicitar
+7 revisión ante una persona distinta de quien tomó la decisión y que no sea su
+8 subordinada; y recibir una determinación escrita, conforme a los términos y
+9 garantías de la normativa aplicable; y
+10 (5) recibir orientación o referido para la continuidad de servicios cuando sea
+11 trasladada, dada de alta o separada de un programa, sin que una emergencia
+12 que requiera actuación inmediata elimine el deber de coordinar la continuidad
+13 tan pronto cese el impedimento, ni los derechos de notificación y revisión
+14 aplicables.
+15 (g) Acceso a la justicia, querellas y protección contra represalias.
+16 Toda persona sin hogar o en riesgo de sinhogarismo tendrá derecho a:
+17 (1) recibir servicios públicos sin discriminación por razón de su condición de
+18 persona sin hogar o en riesgo de sinhogarismo y presentar querellas ante la Oficina
+19 del Concilio por violaciones a esta Carta de Derechos, conforme a los
+20 procedimientos establecidos por esta Ley;
+
+23
+1 (2) presentar querellas, reclamaciones administrativas o recursos judiciales ante los
+2 foros con jurisdicción para reclamar cualquier derecho reconocido por esta Ley
+3 o por el ordenamiento jurídico;
+4 (3) presentar una querella ante la Oficina sin costo, sin tener que acreditar una
+5 dirección física y sin que la falta de identificación impida la recepción inicial de
+6 la reclamación;
+7 (4) recibir asistencia razonable para canalizar una querella o solicitud de
+8 intervención, incluyendo acomodos razonables, asistencia lingüística y
+9 formatos accesibles cuando proceda;
+10 (5) recibir, cuando se le deniegue un servicio gubernamental, una explicación
+11 escrita y accesible de la razón de la denegación, su fundamento legal o
+12 reglamentario y los mecanismos y términos de reconsideración o revisión
+13 disponibles, sin divulgar información protegida de terceros;
+14 (6) participar, directamente o mediante representantes, en los procesos de
+15 formulación y evaluación de política pública sobre sinhogarismo conforme a
+16 los mecanismos establecidos por esta Ley; y
+17 (7) estar libre de represalias por solicitar servicios, presentar querellas, denunciar
+18 violaciones, participar en investigaciones o ejercer cualquier derecho
+19 reconocido por ley.
+
+24
+1 (h) Derechos en torno a servicios y prestaciones.
+2 Además de los derechos reconocidos en los incisos anteriores, toda persona sin
+3 hogar tendrá derecho a:
+4 (1) recibir servicios nutricionales que incluyan tres (3) comidas diarias, con dietas
+5 adecuadas a sus necesidades, así como los suplementos nutricionales o vitamínicos
+6 necesarios para proteger su salud y bienestar;
+7 (2) recibir orientación legal gratuita y tener acceso a servicios jurídicos para la
+8 protección y reclamación de sus derechos;
+9 (3) disponer de una dirección postal gratuita para recibir correspondencia,
+10 notificaciones y documentos, sin que ello requiera contar con una residencia
+11 permanente;
+12 (4) acceder a servicios complementarios, incluyendo grupos de apoyo y servicios
+13 de capellanía de carácter confesional o no confesional, según sus preferencias y
+14 mediante participación voluntaria, sin que la aceptación de asistencia religiosa
+15 constituya una condición para recibir otros servicios; y
+16 (5) acceder a actividades recreativas y culturales que favorezcan su bienestar y
+17 participación comunitaria.
+18 (i) Divulgación y cumplimiento.
+19 Toda entidad gubernamental cubierta y todo proveedor que reciba fondos públicos
+20 para prestar servicios a personas sin hogar divulgará esta Carta de Derechos de forma
+21 visible, accesible y comprensible e incorporará sus principios en los protocolos,
+
+25
+1 adiestramientos, contratos y procedimientos aplicables. El Concilio podrá adoptar
+2 guías para su divulgación e implantación.
+3 La Carta de Derechos no se interpretará como una garantía de elegibilidad a un
+4 programa específico ni como una obligación de proveer un beneficio inexistente o no
+5 financiado. Sí obligará a que los criterios vigentes se administren de manera no
+6 discriminatoria, que se eliminen barreras no autorizadas y que la persona sea
+7 orientada sobre alternativas y mecanismos de revisión. Las limitaciones
+8 presupuestarias no excusarán el trato digno, la no discriminación, la recepción de
+9 querellas, la orientación ni las gestiones de referido que esta Ley exige dentro de las
+10 competencias de cada entidad.
+11 Artículo 5. — Creación y adscripción administrativa del Concilio.
+12 Se crea el Concilio Multisectorial para la Prevención, Atención y Superación del
+13 Sinhogarismo en Puerto Rico, en adelante el “Concilio”, como organismo responsable
+14 de coordinar, integrar, evaluar y fiscalizar la implantación de la política pública
+15 establecida en esta Ley.
+16 El Concilio estará adscrito administrativamente al Departamento de la Vivienda,
+17 que fungirá como agencia líder y presidirá sus trabajos. La adscripción administrativa
+18 no menoscabará la naturaleza multisectorial del Concilio ni las facultades que esta Ley
+19 le confiere para evaluar el cumplimiento de otras entidades gubernamentales.
+20 ASSMCA fungirá como Vicepresidencia y será la entidad principal de apoyo
+21 técnico en los componentes de salud mental, uso problemático de sustancias,
+22 intervención en crisis, tratamiento y continuidad de servicios de apoyo. El
+
+26
+1 Departamento de la Vivienda y ASSMCA establecerán mecanismos de coordinación
+2 para referidos, intercambio de información permitido por ley, planificación conjunta
+3 y atención de asuntos que requieran intervención coordinada.
+4 El Concilio y su Oficina no serán proveedores directos de servicios. Podrán
+5 orientar, referir, coordinar, dar seguimiento y facilitar acceso a los sistemas existentes,
+6 pero no sustituirán las responsabilidades legales, presupuestarias o programáticas de
+7 las agencias, municipios, CoC o proveedores de servicios.
+8 Artículo 6. — Composición y organización del Concilio.
+9 (A) El Concilio estará compuesto por dieciséis (16) miembros con derecho al voto:
+10 (a) el Secretario o Secretaria del Departamento de la Vivienda, quien lo presidirá;
+11 (b) el Administrador o Administradora de ASSMCA, quien fungirá como
+12 Vicepresidente o Vicepresidenta;
+13 (c) el Secretario o Secretaria del Departamento de la Familia;
+14 (d) el Secretario o Secretaria del Departamento de Salud;
+15 (e) el Director Ejecutivo o Directora Ejecutiva de la Comisión de Derechos Civiles
+16 de Puerto Rico;
+17 (f) el Superintendente o la Superintendente de la Policía de Puerto Rico;
+18 (g) el Director Ejecutivo o Directora Ejecutiva de la Oficina para el Desarrollo
+19 Socioeconómico y Comunitario de Puerto Rico (ODSEC);
+20 (h) un (1) representante del CoC PR-502;
+21 (i) un (1) representante del CoC PR-503;
+
+27
+1 (j) tres (3) representantes municipales seleccionados conforme al procedimiento
+2 de selección municipal establecido en este Artículo;
+3 (k) dos (2) personas con experiencia vivida, una seleccionada en la región
+4 geográfica de cada CoC; y
+5 (l) dos (2) representantes de organizaciones sin fines de lucro con no menos de
+6 cinco (5) años de experiencia comprobada prestando servicios a personas sin
+7 hogar o en riesgo de sinhogarismo, una seleccionada por cada CoC.
+8 (B) Designación de representantes gubernamentales.
+9 Los miembros enumerados en los incisos (a) al (g) participarán por razón del cargo
+10 que ocupen. Podrán designar por escrito a un (1) funcionario público adscrito a su
+11 agencia que posea conocimiento sustantivo sobre los asuntos de esta Ley y autoridad
+12 suficiente para tomar decisiones y comprometer gestiones administrativas dentro de
+13 las facultades y recursos de la entidad. La delegación procurará garantizar la
+14 continuidad de la representación institucional, evitar interrupciones en los trabajos del
+15 Concilio y asegurar que quienes participen en sus reuniones, comités e iniciativas
+16 cuenten con conocimiento suficiente sobre la materia. La delegación no podrá ser
+17 subdelegada, deberá notificarse a la Oficina y permanecerá vigente hasta que sea
+18 revocada por escrito. La designación de un representante no relevará al titular de la
+19 responsabilidad institucional de cumplir con esta Ley.
+
+28
+1 (C) Selección de representantes de los CoC, organizaciones y personas con
+2 experiencia vivida.
+3 Cada representante de los CoC será seleccionado mediante voto afirmativo de la
+4 membresía del CoC correspondiente y certificado mediante resolución de su Junta de
+5 Directores u organismo rector. Cada CoC realizará, además, una convocatoria abierta
+6 y un proceso de selección para escoger a una (1) persona con experiencia vivida y a
+7 una (1) organización sin fines de lucro que cumpla con el requisito de experiencia.
+8 Estas selecciones también requerirán voto afirmativo de la membresía y certificación
+9 mediante resolución del organismo rector. Los procesos deberán procurar diversidad
+10 geográfica, de género, edad y experiencia de servicios, sin menoscabar los criterios de
+11 selección del CoC. Las convocatorias para personas con experiencia vivida y
+12 organizaciones serán públicas y accesibles, permitirán nominaciones de personas u
+13 organizaciones que no sean miembros del CoC y divulgarán criterios, calendario y
+14 resultados, con protección de la información personal de las personas nominadas.
+15 (D) Selección de los representantes municipales.
+16 La Oficina, con apoyo del Instituto de Estadísticas y en consulta con los CoC,
+17 identificará los tres (3) municipios con mayor número de personas sin hogar
+18 identificadas conforme al conteo más reciente que utilice una metodología validada y
+19 comparable. Al menos uno (1) de los tres municipios deberá pertenecer al área
+20 geográfica de cada CoC. Si los tres municipios de mayor número de personas sin hogar
+21 identificadas pertenecieran a una sola región de CoC, el tercer espacio corresponderá
+22 al municipio con mayor número de personas sin hogar identificadas de la otra región.
+
+29
+1 El alcalde o alcaldesa de cada municipio seleccionado designará a un funcionario
+2 municipal con responsabilidad decisional en servicios al ciudadano, sociales,
+3 vivienda, salud o asuntos afines. La selección municipal se revisará al concluir cada
+4 término de representación y no durante el término, salvo que el municipio renuncie o
+5 deje de participar.
+6 (E) Términos y vacantes.
+7 Los representantes comprendidos en los incisos (h) al (l) ocuparán sus cargos por
+8 un término de cinco (5) años, salvo los términos iniciales escalonados que disponga el
+9 reglamento, y podrán ser redesignados por un término consecutivo adicional.
+10 Permanecerán en sus cargos hasta que sus sucesores sean seleccionados y tomen
+11 posesión. El reglamento inicial establecerá un método de términos escalonados para
+12 evitar que una mayoría de los escaños comprendidos en los incisos (h) al (l) venza
+13 simultáneamente. Toda vacante se cubrirá por el mismo método de selección aplicable
+14 al escaño por el término restante.
+15 (F) Participación del Poder Judicial y otros sectores.
+16 En respeto a la separación de poderes y a la independencia judicial, se invitará
+17 permanentemente a la Oficina de Administración de los Tribunales a designar un
+18 representante con voz, pero sin voto, sujeto a la aceptación y normas internas del
+19 Tribunal Supremo de Puerto Rico. El Concilio podrá invitar, con voz, pero sin voto, al
+20 Departamento del Trabajo y Recursos Humanos, Departamento de Educación,
+21 Departamento de Corrección y Rehabilitación, Administración de Seguros de Salud,
+22 Departamento de Desarrollo Económico y Comercio, Administración de
+
+30
+1 Rehabilitación Vocacional, municipios, academia, entidades comunitarias, sector
+2 privado y cualquier otro sector cuya participación sea pertinente.
+3 (G) Reuniones y funcionamiento.
+4 El Concilio se reunirá por lo menos una vez cada dos (2) meses. Nueve (9)
+5 miembros con derecho al voto constituirán quórum y sus determinaciones se
+6 adoptarán por mayoría de los miembros presentes, salvo que esta Ley o su reglamento
+7 requieran una mayoría mayor. Las reuniones podrán celebrarse presencialmente, por
+8 medios electrónicos o de manera híbrida. La Oficina publicará las convocatorias,
+9 minutas aprobadas y acuerdos de política pública, sujeto a las excepciones de
+10 confidencialidad aplicables.
+11 El Concilio podrá crear comités, grupos o mesas de trabajo y, dentro de los ciento
+12 veinte (120) días siguientes a su constitución, adoptará un reglamento interno sobre
+13 reuniones, votaciones, conflictos de interés, recusaciones, participación, términos
+14 escalonados, sustituciones, procesos de selección y demás asuntos administrativos.
+15 Los miembros no recibirán compensación adicional por sus funciones. Podrán
+16 reembolsarse gastos razonables necesarios para facilitar la participación de personas
+17 con experiencia vivida y representantes comunitarios, sujeto a fondos y
+18 reglamentación aplicable. Todo miembro divulgará cualquier interés personal o
+19 económico en un asunto y se abstendrá de deliberar o votar cuando exista un conflicto
+20 de intereses. La abstención y su fundamento constarán en acta. La representación
+21 institucional, por sí sola, no constituirá un conflicto; no podrá utilizarse para intervenir
+22 en decisiones que beneficien indebidamente al miembro o a una entidad vinculada.
+
+31
+1 Artículo 7. — Responsabilidades y poderes del Concilio.
+2 El Concilio tendrá las siguientes responsabilidades y poderes:
+3 (a) formular, aprobar, monitorear, revisar y coordinar la implantación del Plan
+4 Integrado, incluyendo un plan de trabajo con metas, indicadores, entidades
+5 responsables y términos;
+6 (b) coordinar la política pública sobre sinhogarismo entre entidades gubernamentales,
+7 municipios, CoC, proveedores, organizaciones comunitarias, academia, sector
+8 privado y entidades federales, procurando continuidad, uso eficiente de recursos
+9 y reducción de duplicidad;
+10 (c) desarrollar, adoptar y mantener reglamentos, guías, estándares mínimos,
+11 formularios, instrumentos de monitoreo y protocolos uniformes de coordinación,
+12 orientación, referido y seguimiento entre las entidades gubernamentales cubiertas,
+13 municipios y demás componentes del Sistema, sin menoscabar los requisitos
+14 particulares establecidos por ley o por programas federales;
+15 (d) fiscalizar la preparación, revisión, divulgación y cumplimiento de los Protocolos
+16 de Servicios y Carta de Derechos; requerir planes de acción correctiva; y dar
+17 seguimiento a deficiencias o patrones de incumplimiento;
+18 (e) supervisar el sistema de querellas administrado por la Oficina, recibir informes
+19 periódicos sobre tendencias y patrones, y aprobar recomendaciones de política
+20 pública derivadas de dichas querellas;
+21 (f) coordinar programas de capacitación continua para los Oficiales de Enlace
+22 Municipal, los puntos de contacto o enlaces designados por las agencias, el
+
+32
+1 personal de servicio directo, supervisores y demás funcionarios que intervengan
+2 con personas sin hogar o en riesgo de sinhogarismo, sobre los derechos de esta
+3 población, los protocolos aplicables y las obligaciones establecidas en esta Ley;
+4 (g) promover la divulgación de la Carta de Derechos, la Ley 98-2025, conocida como
+5 “Ley de Servicios Gratuitos a las Personas Sin Hogar”, los servicios disponibles, el
+6 principio de entrada por cualquier puerta y los mecanismos de querella;
+7 (h) recopilar, integrar, analizar y evaluar información para medir la implantación y
+8 resultados de esta Ley, conforme a las disposiciones sobre confidencialidad y
+9 protección de datos;
+10 (i) establecer y mantener, en coordinación con las entidades gubernamentales
+11 cubiertas, municipios, Continuums of Care y proveedores participantes, un
+12 sistema uniforme para documentar y dar seguimiento a los referidos, identificar
+13 barreras administrativas y recopilar estadísticas sobre el acceso a servicios y el
+14 cumplimiento de esta Ley. Dicho sistema deberá evitar la duplicidad con HMIS y
+15 otros sistemas existentes, utilizar información agregada o no identificable siempre
+16 que sea posible y cumplir con las leyes estatales y federales sobre confidencialidad
+17 y protección de datos;
+18 (j) coordinar o autorizar el Conteo de Puerto Rico sobre Sinhogarismo dispuesto en el
+19 Artículo 17 y promover metodologías que complementen el PIT, HMIS y otras
+20 fuentes de información;
+21 (k) solicitar a las entidades gubernamentales información agregada, documentos
+22 institucionales, estadísticas, protocolos, informes de cumplimiento y cualquier otra
+
+33
+1 información razonablemente necesaria para ejercer sus funciones, sujeto a
+2 privilegios y leyes de confidencialidad;
+3 (l) identificar barreras sistémicas y formular recomendaciones administrativas,
+4 presupuestarias, reglamentarias, programáticas o legislativas para corregirlas;
+5 (m) promover acuerdos de colaboración y fuentes de financiamiento para adelantar
+6 los propósitos de esta Ley, sin sustituir las responsabilidades fiscales de las
+7 entidades correspondientes ni alterar la administración de fondos federales por
+8 ministerio de esta Ley;
+9 (n) aprobar el informe anual requerido por el Artículo 19; y
+10 (o) ejercer cualquier otra función necesaria y compatible con esta Ley para promover
+11 la coordinación efectiva de la política pública sobre sinhogarismo.
+12 Artículo 8. — Oficina del Concilio y Coordinador o Coordinadora.
+13 Se crea, dentro del Departamento de la Vivienda, la Oficina del Concilio
+14 Multisectorial para la Prevención, Atención y Superación del Sinhogarismo. La Oficina
+15 será el componente administrativo y operacional que apoyará al Concilio y ejecutará
+16 sus determinaciones.
+17 El Departamento de la Vivienda proveerá a la Oficina, sujeto a la disponibilidad
+18 de fondos, espacio, equipo, apoyo administrativo, tecnológico, legal, de
+19 comunicaciones y de planificación. El Secretario podrá destacar o asignar personal del
+20 Departamento a la Oficina y podrá solicitar, mediante acuerdos, personal enlace o
+21 asistencia técnica temporal de otras agencias, sin que ello implique la transferencia de
+22 programas de servicios directos.
+
+34
+1 La Oficina estará dirigida por un Coordinador o Coordinadora nombrado por el
+2 Secretario del Departamento de la Vivienda, previa consulta con el Concilio. La
+3 persona designada deberá poseer experiencia o peritaje comprobado en al menos dos
+4 (2) de las siguientes áreas: sinhogarismo, vivienda, servicios sociales, salud,
+5 administración pública, planificación, coordinación interagencial, fiscalización,
+6 derechos civiles, o trabajo comunitario.
+7 En caso de ausencia o vacante, el Secretario podrá designar una persona que
+8 cumpla los requisitos del Artículo 8 para dirigir interinamente la Oficina por un
+9 término no mayor de ciento ochenta (180) días, mientras completa el nombramiento
+10 regular con la consulta al Concilio requerida por este Artículo.
+11 El Coordinador o Coordinadora tendrá las siguientes funciones:
+12 (a) administrar la Oficina, supervisar su personal y preparar su plan de trabajo y
+13 presupuesto;
+14 (b) coordinar y brindar apoyo a las reuniones, comités y grupos de trabajo del Concilio
+15 y custodiar sus expedientes oficiales;
+16 (c) ejecutar y dar seguimiento a acuerdos, planes, Protocolos de Servicios,
+17 requerimientos de información y acciones correctivas del Concilio;
+18 (d) administrar el sistema de querellas conforme al Artículo 10 y coordinar con la
+19 Oficina de Asuntos Legales u otros componentes del Departamento los
+20 procedimientos adjudicativos que correspondan;
+
+35
+1 (e) servir de enlace operacional entre el Concilio, entidades gubernamentales,
+2 municipios, Oficiales de Enlace Municipal, CoC, proveedores y organizaciones
+3 comunitarias;
+4 (f) coordinar la recopilación, organización y publicación de datos e información
+5 necesarios para planificación, monitoreo e informes;
+6 (g) proveer asistencia técnica a entidades y municipios en la preparación y revisión de
+7 protocolos, planes municipales, matrices de implementación, adiestramientos y
+8 mecanismos de referido;
+9 (h) mantener el directorio de servicios;
+10 (i) coordinar campañas de orientación y sensibilización y materiales sobre derechos,
+11 servicios, querellas y prevención;
+12 (j) coordinar la capacitación de los Oficiales de Enlace Municipal y personal de las
+13 entidades cubiertas;
+14 (k) asistir al Concilio en el Conteo de Puerto Rico sobre Sinhogarismo, el informe
+15 anual, la identificación de recursos y la evaluación de barreras sistémicas; y
+16 (l) ejercer cualquier otra función administrativa u operacional compatible con esta Ley
+17 que le delegue el Concilio, dentro de sus respectivas facultades.
+18 Artículo 9. — Coordinación interagencial, orientación, referido y acuerdos de
+19 colaboración.
+20 La Oficina desarrollará, en coordinación con el Concilio, una red de orientación y
+21 referido basada en el principio de entrada por cualquier puerta. Toda entidad
+22 gubernamental cubierta designará al menos un punto de contacto responsable de
+
+36
+1 recibir y gestionar referidos, actualizar la información sobre sus servicios y mantener
+2 comunicación con la Oficina. La designación inicial se realizará dentro de sesenta (60)
+3 días de la vigencia de esta Ley; las entidades que queden cubiertas posteriormente lo
+4 harán dentro de treinta (30) días de comenzar las funciones que las hacen cubiertas.
+5 Los cambios de contacto se notificarán dentro de diez (10) días laborables.
+6 El Secretario del Departamento de la Vivienda podrá formalizar, a nombre del
+7 Departamento y con apoyo de la Oficina, acuerdos de colaboración con el
+8 Departamento de Seguridad Pública, el Sistema de Servicios de Gobierno 3-1-1,
+9 ASSMCA y su Línea PAS/9-8-8, el Departamento de la Familia y sus programas de
+10 orientación y emergencia, el Departamento de la Vivienda, los municipios, el Sistema
+11 9-1-1 para situaciones de emergencia, los CoC, proveedores de servicios y otras líneas
+12 o sistemas de información para facilitar la canalización de servicios y querellas.
+13 Ningún acuerdo podrá divulgar información protegida sin base legal o
+14 consentimiento válido.
+15 Los acuerdos establecerán, según las funciones de las entidades participantes,
+16 criterios uniformes de referido, contactos institucionales, horarios, escalamiento de
+17 situaciones urgentes, confirmación de recepción y mecanismos de seguimiento. La
+18 falta de cupo no relevará de orientar sobre alternativas, documentar las gestiones
+19 realizadas y efectuar el seguimiento razonable que corresponda a la necesidad
+20 identificada.
+21 La Oficina mantendrá un directorio público, organizado por municipio, región y
+22 tipo de necesidad, de programas y servicios gubernamentales y comunitarios
+
+37
+1 disponibles para personas sin hogar o en riesgo de sinhogarismo. Las entidades
+2 incluidas serán responsables de remitir información actualizada al menos dos (2) veces
+3 al año y cuando ocurra un cambio sustancial. No se publicarán direcciones ni datos de
+4 contacto cuya divulgación esté prohibida o comprometa la seguridad de víctimas o
+5 participantes; en esos casos se ofrecerá un canal seguro de acceso.
+6 Artículo 10. — Tramitación de querellas, investigaciones y remedios
+7 administrativos.
+8 (a) Acceso al procedimiento.
+9 La Oficina establecerá mecanismos ágiles, accesibles y libres de costo para recibir,
+10 investigar, mediar, canalizar y dar seguimiento a querellas relacionadas con la Carta
+11 de Derechos, los Protocolos de Servicios, el maltrato institucional, el discrimen, la
+12 represalia o la denegación o dilación injustificada de servicios.
+13 Una persona sin hogar o en riesgo de sinhogarismo, su representante, familiar,
+14 proveedor, funcionario o persona autorizada podrá presentar una querella de forma
+15 escrita, verbal, telefónica, electrónica o presencial. La falta de dirección física o
+16 identificación no impedirá la recepción inicial. La Oficina proveerá acomodos
+17 razonables, asistencia lingüística y mecanismos accesibles a personas con
+18 discapacidad.
+19 (b) Cernimiento y situaciones urgentes.
+20 La Oficina acusará recibo de una querella dentro de cinco (5) días laborables y
+21 realizará un cernimiento inicial para determinar jurisdicción, urgencia y mecanismo
+22 de atención. Cuando la información recibida refleje riesgo inmediato a la vida,
+
+38
+1 integridad, seguridad, ausencia de albergue ante una emergencia o crisis de salud
+2 mental, la Oficina realizará o coordinará el referido correspondiente de manera
+3 inmediata desde que advierta el riesgo, sin esperar el vencimiento del término de
+4 acuse de recibo ni el próximo día laborable. Las emergencias se referirán al 9-1-1, 9-8-
+5 8, Línea PAS u otro sistema competente, según la naturaleza del caso. La gestión
+6 urgente se documentará y tendrá seguimiento no más tarde del próximo día laborable.
+7 La falta de vivienda, por sí sola, no se presumirá una emergencia médica o psiquiátrica
+8 ni justificará una intervención involuntaria.
+9 (c) Entrada por cualquier puerta y falta de jurisdicción.
+10 Cuando la Oficina determine que otra entidad posee jurisdicción primaria, no se
+11 limitará a cerrar la querella. Deberá orientar a la persona, remitir la reclamación o
+12 facilitar el contacto con el foro competente, cuando ello sea autorizado, e informar
+13 sobre los próximos pasos. La Oficina podrá conservar información no identificable del
+14 asunto para detectar barreras o patrones sistémicos. Al orientar, la Oficina advertirá
+15 que la presentación ante ella no suspende ni interrumpe automáticamente los
+16 términos para acudir a otros foros, salvo disposición legal aplicable, e informará los
+17 términos que pueda identificar y los canales de asistencia legal disponibles.
+18 (d) Investigación y requerimientos de información.
+19 La Oficina podrá solicitar a una entidad gubernamental cubierta los documentos
+20 institucionales, protocolos, registros de gestión y explicaciones razonablemente
+21 necesarias para investigar una querella. La entidad responderá dentro de diez (10) días
+22 laborables, salvo que la Oficina conceda una extensión por justa causa. La información
+
+39
+1 personal, médica o protegida se solicitará y manejará únicamente cuando exista
+2 autoridad legal, consentimiento o una excepción aplicable. La investigación
+3 preliminar concluirá dentro de noventa (90) días desde la recepción de la querella,
+4 prorrogables una sola vez por hasta treinta (30) días mediante justificación escrita
+5 notificada a las partes. La Oficina informará su resultado, las medidas propuestas o
+6 las razones para el archivo o referido. Estos términos no ampliarán los términos
+7 adjudicativos de la Ley 38-2017 ni autorizarán la demora de medidas urgentes.
+8 En el caso de proveedores de servicios, la Oficina podrá solicitar información
+9 conforme a contratos, acuerdos de colaboración, subvenciones, licencias o
+10 consentimientos aplicables. Cuando el proveedor no reciba fondos públicos ni esté
+11 sujeto a una relación contractual o regulatoria pertinente, la Oficina podrá ofrecer
+12 mediación voluntaria y referir el asunto al organismo con jurisdicción, pero no
+13 impondrá sanciones administrativas directas bajo esta Ley.
+14 (e) Mediación, hallazgos y acción correctiva.
+15 La mediación o conciliación será una alternativa preferente cuando sea segura,
+16 voluntaria y adecuada, pero no será requisito en casos que involucren alegaciones de
+17 violencia, represalias, discrimen grave, riesgo a la salud o seguridad, incumplimiento
+18 sistémico o cuando la persona querellante no consienta. Concluida la investigación, la
+19 Oficina podrá emitir hallazgos preliminares y proponer a la entidad gubernamental
+20 cubierta un plan de acción correctiva con medidas, responsables y fechas de
+21 cumplimiento. Los hallazgos se notificarán a las partes, que tendrán quince (15) días
+22 para presentar su posición y evidencia. Si existe controversia sobre una obligación
+
+40
+1 correctiva, se tramitará mediante el procedimiento adjudicativo del inciso (f) antes de
+2 emitir una orden final. La entidad tendrá treinta (30) días desde que acepte el plan o
+3 se notifique la orden final, salvo término distinto debidamente fundamentado, para
+4 someter el plan o demostrar cumplimiento.
+5 (f) Procedimiento adjudicativo y multas.
+6 Cuando sea necesario adjudicar una controversia sobre una medida correctiva, o
+7 una entidad gubernamental cubierta incumpla reiterada o intencionalmente un
+8 Protocolo de Servicios, una orden correctiva final o una obligación expresa de esta Ley,
+9 la Oficina podrá recomendar al Departamento de la Vivienda el inicio de un
+10 procedimiento adjudicativo. El Departamento tramitará el asunto mediante sus
+11 mecanismos adjudicativos, incluyendo la designación de oficiales examinadores
+12 cuando proceda, conforme a la Ley 38-2017, según enmendada, conocida como la “Ley
+13 de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”.
+14 La persona que investigue o medie no actuará como oficial examinador en el
+15 mismo asunto. Las partes recibirán notificación adecuada, oportunidad de presentar
+16 prueba y controvertir la adversa y una resolución con determinaciones de hecho,
+17 conclusiones de derecho y advertencias sobre reconsideración y revisión judicial
+18 conforme a la Ley 38-2017. La orden podrá requerir el cese del incumplimiento y
+19 medidas concretas de acceso, orientación, referido o cumplimiento dentro de las
+20 competencias y obligaciones legales de la entidad; no autorizará alterar requisitos de
+21 elegibilidad ni conceder beneficios al margen de la ley.
+
+41
+1 En los casos de incumplimiento reiterado o intencional descritos en el inciso (f), y
+2 luego de notificación y oportunidad de ser oído, el Departamento de la Vivienda
+3 podrá imponer una multa administrativa desde cinco mil dólares ($5,000) hasta diez
+4 mil dólares ($10,000) por violación, tomando en consideración la gravedad, duración,
+5 recurrencia, daño causado, conducta correctiva y disponibilidad de medidas menos
+6 onerosas. La acción correctiva será el remedio primario cuando resulte adecuada. Los
+7 recaudos por multas ingresarán al Fondo General y no podrán utilizarse como
+8 incentivo operacional de la Oficina.
+9 (g) Proveedores que reciben fondos públicos.
+10 Todo contrato, subvención o acuerdo nuevo o renovado mediante el cual una
+11 entidad gubernamental cubierta delegue fondos públicos para servicios dirigidos a
+12 personas sin hogar deberá incluir cláusulas de cumplimiento con la Carta de Derechos,
+13 las disposiciones aplicables de esta Ley y los mecanismos de querella. Cuando la
+14 Oficina encuentre incumplimiento por parte de un proveedor financiado
+15 públicamente, remitirá sus hallazgos a la entidad otorgante, contratante o licenciadora
+16 para las medidas correctivas, contractuales, fiscales o administrativas que procedan,
+17 con el debido proceso requerido por ley.
+18 (h) Referidos a otros foros y remedios existentes.
+19 La Oficina podrá referir asuntos a la Comisión de Derechos Civiles, Departamento
+20 de Justicia, Procurador del Ciudadano, Procurador del Paciente, procuradurías
+21 especializadas, agencias licenciadoras, organismos fiscalizadores o tribunales, según
+22 corresponda. Nada de esta Ley limitará los remedios administrativos o judiciales
+
+42
+1 existentes ni creará, por sí solo, una nueva causa de acción por daños distinta de las
+2 reconocidas por el ordenamiento jurídico. La presentación de una querella ante la
+3 Oficina no será un requisito adicional creado por esta Ley para ejercer remedios
+4 existentes ante otros foros, sin alterar los requisitos de jurisdicción o agotamiento que
+5 rijan esos remedios.
+6 (i) Confidencialidad, no represalias e informes.
+7 La identidad de una persona querellante y la información sensible se protegerán
+8 conforme a ley. Queda prohibida toda represalia por presentar o participar en una
+9 querella. La Oficina publicará estadísticas agregadas sobre querellas, tiempos de
+10 trámite, tipos de barreras, entidades concernidas y acciones correctivas, sin divulgar
+11 información identificable.
+12 Artículo 11. — Protocolos de Servicios; obligatoriedad, aprobación y revisión.
+13 Toda entidad gubernamental cubierta y todo municipio adoptará, implantará y
+14 mantendrá vigente un Protocolo de Servicios para la atención, orientación, referido y
+15 seguimiento de personas sin hogar o en riesgo de sinhogarismo. Los protocolos serán
+16 compatibles con esta Ley, la Carta de Derechos, el Plan Integrado, la Ley 98-2025,
+17 conocida como “Ley de Servicios Gratuitos a las Personas Sin Hogar” y la legislación
+18 estatal y federal aplicable.
+19 Dentro de los noventa (90) días siguientes a la constitución del Concilio, la Oficina
+20 publicará un listado inicial de entidades gubernamentales cubiertas. Dicho listado
+21 incluirá, sin limitarse a, el Departamento de la Vivienda; Departamento de la Familia
+22 y la Administración de Desarrollo Socioeconómico de la Familia; Departamento de
+
+43
+1 Salud y el Registro Demográfico; ASSMCA; Administración de Seguros de Salud;
+2 Departamento de Transportación y Obras Públicas; Departamento del Trabajo y
+3 Recursos Humanos; Departamento de Corrección y Rehabilitación; Policía de Puerto
+4 Rico; Departamento de Educación y cualquier entidad que administre beneficios,
+5 documentación, vivienda, salud, empleo, seguridad, asistencia social u otros servicios
+6 esenciales utilizados por esta población. La Oficina podrá añadir entidades y corregir
+7 el listado mediante determinación motivada, conforme al reglamento. No podrá
+8 excluir entidades expresamente enumeradas en esta Ley ni aquellas que cumplan la
+9 definición del Artículo 2; la inclusión en el listado no será condición para que les
+10 apliquen sus obligaciones.
+11 Dentro de los ciento veinte (120) días siguientes a la constitución del Concilio, este
+12 adoptará un protocolo modelo y estándares mínimos. Cada entidad gubernamental
+13 cubierta y municipio adoptará o revisará su Protocolo dentro de los ciento ochenta
+14 (180) días siguientes a la publicación del modelo y lo someterá a la Oficina. La Oficina
+15 revisará el Protocolo dentro de sesenta (60) días; podrá certificar su cumplimiento,
+16 requerir enmiendas o devolverlo con recomendaciones. La entidad dispondrá de
+17 treinta (30) días para someter correcciones, salvo prórroga por justa causa.
+18 Los Protocolos de Servicios deberán incluir, como mínimo:
+19 (a) mecanismos para identificar las necesidades de la persona y ofrecer orientación
+20 clara sobre derechos, servicios disponibles, criterios de elegibilidad y requisitos
+21 aplicables;
+
+44
+1 (b) procedimientos de entrada por cualquier puerta y referido efectivo, incluyendo
+2 coordinación con CoC, Entrada Coordinada, municipios, 3-1-1, 9-8-8/Línea PAS,
+3 servicios de emergencia y proveedores, según corresponda;
+4 (c) medidas para requerir únicamente la documentación mínima autorizada por ley o
+5 necesaria para el programa y, cuando sea permitido, aceptar mecanismos alternos
+6 razonables de verificación;
+7 (d) la prohibición de exigir una certificación de persona sin hogar como condición
+8 general de orientación o acceso inicial, salvo cuando un estatuto, reglamento o
+9 programa específico requiera acreditar esa condición y establezca un método de
+10 verificación;
+11 (e) procedimientos para aplicar la Ley 98-2025, conocida como “Ley de Servicios
+12 Gratuitos a las Personas Sin Hogar” respecto a documentos o certificaciones
+13 gratuitas y orientar sobre la forma de solicitarlos;
+14 (f) alternativas razonables cuando la persona no posea dirección física, correo
+15 electrónico, teléfono, computadora o acceso estable a Internet, incluyendo
+16 mecanismos presenciales o asistidos razonablemente accesibles, así como
+17 mecanismos alternos de notificación y seguimiento permitidos por ley;
+18 (g) normas de trato digno, no discriminación, prevención de maltrato institucional,
+19 confidencialidad, consentimiento informado, acomodos razonables y protección
+20 de información;
+21 (h) procedimientos de atención de emergencias, intervención en crisis y coordinación
+22 de continuidad de servicios, incluyendo egresos de hospitales, facilidades de salud
+
+45
+1 mental, programas de tratamiento, instituciones correccionales, cuidado sustituto
+2 u otros sistemas cuando la entidad tenga responsabilidad legal sobre la transición.
+3 Para egresos previsibles, se iniciará con antelación un plan individualizado de
+4 continuidad que documente opciones de alojamiento, referidos, coordinación con
+5 la entidad receptora, documentación y acceso a medicamentos cuando
+6 corresponda. La ausencia de vivienda no autorizará por sí sola a prolongar una
+7 reclusión, tratamiento involuntario o privación de libertad;
+8 (i) procedimientos para documentar gestiones y, cuando proceda, confirmar la
+9 recepción de referidos sin crear cargas excesivas a la persona;
+10 (j) mecanismos para informar sobre el procedimiento de querellas, prohibición de
+11 represalias y recursos de revisión; y
+12 (k) la identificación de un funcionario responsable de la implantación del Protocolo y
+13 de servir como punto de contacto con la Oficina.
+14 Los Protocolos se revisarán, como mínimo, cada dos (2) años y siempre que se
+15 apruebe una ley, reglamento, revisión del Plan o hallazgo de incumplimiento que
+16 requiera su modificación. La Oficina podrá solicitar revisiones fuera del ciclo ordinario
+17 cuando identifique barreras sistémicas o cambios programáticos sustanciales.
+18 En respeto a la independencia judicial, el Poder Judicial no estará sujeto al proceso
+19 de aprobación, fiscalización o multas establecido en los Artículos 10 y 11 de esta Ley.
+20 La Oficina se pondrá a disposición de la Oficina de Administración de los Tribunales
+21 para colaborar voluntariamente en la revisión de su Protocolo para la Atención,
+
+46
+1 Orientación y Referido de las Personas sin Hogar, el desarrollo de adiestramientos y
+2 la coordinación de referidos.
+3 Artículo 12. — Protocolos; adiestramiento, educación y publicidad.
+4 Toda entidad gubernamental cubierta y municipio será responsable de notificar a
+5 su personal sobre la existencia del Protocolo de Servicios y de adiestrar a los
+6 empleados y supervisores que intervengan con esta población. El adiestramiento
+7 inicial deberá completarse dentro de ciento ochenta (180) días de la certificación del
+8 Protocolo y, posteriormente, se ofrecerá por lo menos una vez cada año al personal de
+9 servicio directo. Los empleados nuevos en puestos de servicio directo recibirán
+10 orientación dentro de los noventa (90) días de asumir sus funciones. La orientación
+11 inicial sobre derechos, trato digno y canales de emergencia se ofrecerá antes de que el
+12 empleado asuma atención sin supervisión.
+13 Los adiestramientos incluirán, como mínimo, Carta de Derechos, identificación de
+14 sinhogarismo y riesgo, entrada por cualquier puerta, referido efectivo, la Ley 98-2025,
+15 conocida como “Ley de Servicios Gratuitos a las Personas Sin Hogar”, prevención del
+16 estigma y maltrato institucional, interacción informada por trauma, intervención en
+17 crisis, confidencialidad, acomodos razonables y uso del procedimiento de querellas.
+18 El Concilio podrá desarrollar módulos uniformes y acreditar recursos de capacitación.
+19 Cada entidad gubernamental cubierta y municipio publicará su Protocolo o un
+20 resumen accesible del mismo en su portal electrónico y mantendrá aviso visible en las
+21 instalaciones de servicio al público sobre la existencia del Protocolo, la Carta de
+22 Derechos y el mecanismo de querellas. La información deberá ofrecerse en formatos
+
+47
+1 accesibles y, cuando sea viable, en los idiomas de uso frecuente de la población
+2 atendida.
+3 Artículo 13. — Plan Integrado para la Prevención, Atención y Superación del
+4 Sinhogarismo.
+5 (a) Continuidad y naturaleza del Plan.
+6 El Plan Estratégico y de Acción para Atender a las Personas sin Hogar en Puerto
+7 Rico 2025-2029 permanecerá vigente como plan de transición y base programática en
+8 todo aquello que no sea incompatible con esta Ley. Dentro de los ciento ochenta (180)
+9 días siguientes a su constitución, el Concilio aprobará una Adenda de Implantación
+10 que armonice dicho Plan con esta Ley, asigne entidades líderes y colaboradoras,
+11 establezca indicadores, identifique fuentes de información y disponga términos para
+12 las acciones prioritarias.
+13 El Plan Integrado será el instrumento rector de planificación y coordinación de la
+14 política pública sobre sinhogarismo. No sustituirá las leyes orgánicas de las agencias
+15 ni podrá alterar requisitos federales. Sus lineamientos serán obligatorios para las
+16 entidades gubernamentales cubiertas en la medida en que correspondan a sus
+17 facultades legales, programas, fondos disponibles y obligaciones federales, conforme
+18 al Artículo 14.
+19 (b) Contenido mínimo del Plan.
+20 El Plan incluirá, como mínimo, un diagnóstico actualizado; metas y resultados
+21 esperados; indicadores medibles; estrategias; actividades; entidades líderes y
+22 colaboradoras; términos; fuentes de financiamiento existentes o potenciales;
+
+48
+1 metodología de monitoreo; mecanismos de participación de personas con experiencia
+2 vivida; y recomendaciones administrativas, presupuestarias, reglamentarias o
+3 legislativas. Cada indicador identificará su línea de base, meta, periodo, fuente de
+4 información y entidad responsable. Se medirán, según disponibilidad y calidad de los
+5 datos, prevención de pérdida de vivienda, tiempo hasta el acceso a vivienda,
+6 colocación en vivienda permanente, permanencia a seis (6) y doce (12) meses y
+7 retornos al sinhogarismo; se informarán las limitaciones que impidan medir alguno
+8 de ellos.
+9 El Plan se organizará, como mínimo, en los siguientes ocho (8) pilares y deberá
+10 atender las barreras identificadas en cada uno:
+11 (1) Prevención — establecer mecanismos de detección temprana de inestabilidad
+12 habitacional; coordinar asistencia de emergencia de renta, utilidades,
+13 desahucios, ejecuciones hipotecarias y desastres cuando existan programas
+14 disponibles; promover orientación legal y financiera; fortalecer la prevención
+15 mediante fondos ESG y otras fuentes; y desarrollar planificación de egreso para
+16 personas que salgan de hospitales, facilidades de salud mental, programas de
+17 tratamiento, instituciones correccionales, cuidado sustituto u otros sistemas
+18 públicos sin una alternativa de vivienda segura.
+19 (2) Sensibilización — implantar campañas de educación pública para reducir
+20 estigma, discrimen y criminalización selectiva; promover trato digno y
+21 prevención de maltrato institucional; incorporar personas con experiencia
+22 vivida en el diseño y evaluación de políticas; y adiestrar a personal
+
+49
+1 gubernamental, municipal, policial y de proveedores sobre derechos,
+2 protocolos y atención informada por trauma.
+3 (3) Servicios gubernamentales — implantar entrada por cualquier puerta;
+4 simplificar trámites; reducir documentos al mínimo legal; cumplir con la Ley
+5 98-2025, conocida como “Ley de Servicios Gratuitos a las Personas Sin Hogar”;
+6 desarrollar alternativas a requisitos de dirección física y procesos
+7 exclusivamente digitales; mantener puntos de contacto institucionales;
+8 coordinar referidos y seguimiento; identificar barreras de transportación; y
+9 procurar que las personas conozcan los beneficios para los cuales puedan
+10 cualificar.
+11 (4) Vivienda — promover Housing First; mantener inventarios de albergues,
+12 vivienda transitoria, realojo rápido, vivienda permanente y vivienda
+13 permanente con servicios de apoyo; identificar brechas geográficas,
+14 particularmente fuera del área metropolitana; revisar requisitos de acceso que
+15 creen barreras no exigidas por ley; coordinar el uso de programas de vivienda
+16 asequible y propiedades públicas disponibles cuando proceda; e incorporar
+17 resiliencia, accesibilidad y necesidades de poblaciones particulares en la
+18 planificación. Se identificarán las unidades existentes y proyectadas, las
+19 barreras para su disponibilidad, las entidades responsables, las fuentes de
+20 fondos y los plazos de habilitación o acceso, distinguiendo recursos
+21 confirmados de propuestas sin financiamiento.
+
+50
+1 (5) Salud — promover acceso continuo a salud primaria, preventiva, mental y
+2 tratamiento por uso problemático de sustancias; fortalecer manejo de casos,
+3 planes de alta y continuidad luego de hospitalización o tratamiento; coordinar
+4 servicios móviles, comunitarios, de alcance, telemedicina y medicina de calle
+5 cuando sean legal y clínicamente apropiados; facilitar acceso a 9-8-8/Línea PAS
+6 y otros sistemas de crisis; y revisar barreras administrativas o geográficas que
+7 dificulten la continuidad de cuidado.
+8 (6) Empleo, ingreso y educación — coordinar con las agencias de empleo,
+9 desarrollo económico, educación y rehabilitación vocacional oportunidades de
+10 capacitación, credenciales, empleo competitivo, empleo comunitario,
+11 autoempleo y educación; atender barreras de transportación y documentación;
+12 orientar sobre beneficios e ingresos; y evaluar estrategias legales para reducir
+13 obstáculos innecesarios asociados a antecedentes penales, historial laboral
+14 inestable o falta de escolaridad.
+15 (7) Recopilación de datos — establecer definiciones y estándares uniformes;
+16 integrar información estadística del PIT, HMIS, sistemas comparables, agencias
+17 y municipios, conforme al Artículo 17 y sin incorporar datos identificables de
+18 víctimas en sistemas compartidos cuando esté prohibido; mejorar información
+19 sobre subpoblaciones, ruralidad, causas y uso de servicios; desarrollar
+20 indicadores de desempeño; georreferenciar, cuando sea apropiado y sin
+21 divulgar información personal, la disponibilidad de servicios y brechas; y
+
+51
+1 establecer acuerdos de intercambio de información compatibles con las leyes
+2 de privacidad.
+3 (8) Colaboración multisectorial — mantener un directorio integrado de servicios;
+4 formalizar acuerdos interagenciales y comunitarios; fortalecer coordinación
+5 con los CoC y Sistemas de Entrada Coordinada; crear procesos uniformes de
+6 referido; mejorar respuesta regional y municipal; promover participación de
+7 academia y sector privado; y asegurar participación significativa de personas
+8 con experiencia vivida en diseño, implantación y evaluación.
+9 (c) Monitoreo y evaluación.
+10 El Concilio establecerá un Subcomité de Monitoreo del Plan compuesto por entre
+11 cinco (5) y siete (7) personas, mayoritariamente miembros del Concilio e incluyendo
+12 al menos una persona con experiencia vivida y, cuando sea viable, uno o dos
+13 participantes externos con peritaje técnico. El Subcomité desarrollará métricas, listas
+14 de cotejo, métodos de seguimiento y un calendario de evaluación.
+15 El progreso del Plan se evaluará mediante reportes al menos anuales, y el Concilio
+16 podrá disponer ciclos semestrales para metas prioritarias. Los reportes identificarán
+17 la entidad responsable, métricas, evidencia de cumplimiento, atrasos, barreras y
+18 acciones correctivas y se publicarán en el portal electrónico del Concilio.
+19 (d) Revisión del Plan.
+20 El Concilio podrá realizar revisiones parciales anualmente cuando surjan cambios
+21 legales, datos nuevos, emergencias, disponibilidad de fondos o barreras sustanciales.
+22 Se realizará una revisión integral al menos cada cinco (5) años. El proceso de revisión
+
+52
+1 integral comenzará no más tarde de dieciocho (18) meses antes de culminar la vigencia
+2 del Plan, e incluirá participación pública, de entidades colaboradoras y de personas
+3 con experiencia vivida. El plan sucesor deberá aprobarse antes del vencimiento del
+4 vigente. Si al constituirse el Concilio restaran menos de dieciocho (18) meses de
+5 vigencia del Plan 2025-2029, la revisión comenzará dentro de treinta (30) días de su
+6 constitución.
+7 Artículo 14. — Obligación de las entidades que proveen servicios directos de
+8 armonizar sus programas con el Plan.
+9 Toda entidad gubernamental cubierta que preste servicios directos a personas sin
+10 hogar o en riesgo de sinhogarismo vendrá obligada a armonizar, dentro de sus
+11 facultades legales, sus políticas, programas, prácticas y Protocolos de Servicios con los
+12 lineamientos aplicables del Plan Integrado. Esta obligación no autoriza al Concilio a
+13 dirigir decisiones clínicas individuales, alterar criterios federales de elegibilidad ni
+14 obligar a una entidad a gastar fondos no apropiados o restringidos para otros fines.
+15 Dentro de los ciento veinte (120) días siguientes a la aprobación de la Adenda de
+16 Implantación, del Plan Integrado o de una revisión integral del Plan, cada entidad
+17 gubernamental cubierta someterá a la Oficina un Informe de Implantación que
+18 identifique: las acciones a su cargo; el funcionario responsable; el término proyectado;
+19 los recursos o fondos que utilizará; los indicadores de progreso; y las colaboraciones
+20 requeridas. El Informe se actualizará por lo menos una vez al año.
+21 Si una entidad determina que no puede implantar un lineamiento por una
+22 restricción legal, federal, contractual o presupuestaria, deberá explicar por escrito la
+
+53
+1 razón y, cuando sea posible, proponer una alternativa que atienda el objetivo del Plan.
+2 El Concilio podrá emitir recomendaciones, solicitar una acción correctiva o incluir el
+3 incumplimiento injustificado en su informe anual.
+4 Artículo 15. — Planes municipales y coordinación local.
+5 Cada municipio adoptará un Plan Municipal para la Prevención y Atención del
+6 Sinhogarismo o incorporará sus componentes en un plan o instrumento de trabajo
+7 municipal existente. El Plan Municipal se preparará dentro de los doce (12) meses
+8 siguientes a la publicación de las guías del Concilio y se revisará, como mínimo, cada
+9 dos (2) años. Los municipios podrán coordinar regionalmente o mediante consorcios
+10 la preparación e implantación de sus estrategias. El Concilio publicará las guías para
+11 preparar los planes municipales dentro de ciento ochenta (180) días de su constitución,
+12 con modelos simplificados y alternativas de coordinación regional.
+13 El Plan Municipal identificará necesidades y recursos; albergues y servicios
+14 disponibles; mecanismos de alcance, orientación, referido y seguimiento;
+15 coordinación con el CoC y Entrada Coordinada correspondiente; estrategias de
+16 prevención; protocolos de situaciones urgentes; participación comunitaria;
+17 necesidades de transportación; recopilación de datos agregados; y mecanismos de
+18 divulgación de derechos y querellas.
+19 Dentro de los ciento ochenta (180) días siguientes a la publicación de las guías del
+20 Concilio, todo municipio revisará sus ordenanzas, reglamentos, códigos de orden
+21 público, políticas y prácticas administrativas para asegurar su conformidad con esta
+22 Ley y evitar su aplicación discriminatoria o selectiva por razón de la condición de
+
+54
+1 sinhogarismo. Lo anterior no impedirá la aplicación neutral de normas legítimas de
+2 seguridad, salubridad, orden público y uso de espacios públicos. El municipio
+3 informará los hallazgos y el calendario de las medidas correctivas a la Oficina. Este
+4 plazo no suspenderá la obligación de cumplir los derechos y prohibiciones vigentes.
+5 En situaciones que requieran intervención inmediata para proteger la vida, salud
+6 o seguridad, el municipio coordinará los servicios correspondientes conforme a las
+7 leyes aplicables sobre emergencias médicas, salud mental, consentimiento,
+8 confidencialidad y derechos de la persona. Ninguna disposición de este Artículo
+9 obligará a un municipio a operar por sí mismo un servicio especializado fuera de su
+10 competencia legal o sin fondos disponibles, pero sí a orientar y coordinar referidos
+11 razonables.
+12 Artículo 16. — Oficial de Enlace Municipal de Ayuda a la Persona sin Hogar.
+13 Cada municipio designará, dentro de los noventa (90) días siguientes a la vigencia
+14 de esta Ley, un Oficial de Enlace Municipal de Ayuda a la Persona sin Hogar. La
+15 designación será notificada a la Oficina e incluirá información de contacto actualizada.
+16 El Oficial de Enlace deberá ser un funcionario o empleado municipal con
+17 conocimiento funcional de los servicios y recursos disponibles y acceso suficiente a las
+18 unidades municipales pertinentes. Recibirá la capacitación ofrecida o coordinada por
+19 la Oficina.
+20 Tendrá las siguientes responsabilidades:
+
+55
+1 (a) servir de enlace entre el municipio, la Oficina, el Concilio, entidades
+2 gubernamentales, CoC, Entrada Coordinada, proveedores y organizaciones
+3 comunitarias;
+4 (b) coordinar orientación, referidos efectivos y seguimiento razonable de personas sin
+5 hogar o en riesgo de sinhogarismo;
+6 (c) coordinar la preparación, implantación y revisión del Plan Municipal y del
+7 Protocolo de Servicios municipal;
+8 (d) promover la Carta de Derechos, la Ley 98-2025, conocida como “Ley de Servicios
+9 Gratuitos a las Personas Sin Hogar”, los servicios disponibles, el principio de
+10 entrada por cualquier puerta y los mecanismos de querella;
+11 (e) coordinar la recopilación y remisión de información agregada requerida por esta
+12 Ley, sujeto a confidencialidad;
+13 (f) participar, cuando sea pertinente, en los esfuerzos de conteo, alcance comunitario
+14 y planificación del CoC correspondiente;
+15 (g) identificar barreras, necesidades o deficiencias locales y formular recomendaciones
+16 al municipio y al Concilio;
+17 (h) coordinar con la Legislatura Municipal y las dependencias municipales la revisión
+18 de normas que puedan tener un efecto discriminatorio o punitivo selectivo contra
+19 personas sin hogar; y
+20 (i) ejercer cualquier otra función compatible con esta Ley que le sea asignada por el
+21 municipio, o coordinada con este a solicitud del Concilio, dentro de las facultades
+22 legales municipales.
+
+56
+1 Artículo 17. — Recopilación de datos, Instituto de Estadísticas y Conteo de Puerto
+2 Rico sobre Sinhogarismo.
+3 El Concilio, por conducto de la Oficina y en coordinación con el Instituto de
+4 Estadísticas de Puerto Rico, los CoC, las entidades administradoras de HMIS,
+5 municipios y entidades pertinentes, establecerá mecanismos uniformes para la
+6 recopilación, integración y análisis de datos relacionados con el sinhogarismo y el
+7 riesgo de sinhogarismo en Puerto Rico.
+8 El Concilio adoptará guías sobre variables, definiciones, periodicidad, formato,
+9 niveles de agregación, calidad y validación de datos. Las entidades gubernamentales
+10 cubiertas y municipios remitirán la información agregada y no identificable que
+11 razonablemente les sea requerida. El intercambio de datos identificables solo se
+12 realizará cuando exista una base jurídica aplicable, incluido el consentimiento válido
+13 cuando legalmente proceda, y resulte necesario y proporcional para una función
+14 autorizada. Se observarán las protecciones especiales aplicables a información de
+15 salud, violencia doméstica, víctimas, menores y cualquier otra información
+16 confidencial. No se incorporará información identificable de víctimas en HMIS u otras
+17 bases compartidas cuando lo prohíba la normativa aplicable; los sistemas comparables
+18 conservarán las protecciones y separaciones legalmente exigidas.
+19 Se faculta al Concilio a diseñar, coordinar, realizar o contratar un Conteo de Puerto
+20 Rico sobre Sinhogarismo que complemente, y no sustituya, el Point-in-Time Count
+21 requerido por HUD. El Conteo podrá coincidir con el PIT o utilizar periodos
+22 adicionales y deberá procurar información más completa sobre tendencias, causas,
+
+57
+1 ruralidad, subpoblaciones, sinhogarismo albergado y no albergado y factores de
+2 riesgo. En la medida de los fondos disponibles, se realizará al menos una vez cada dos
+3 (2) años.
+4 La metodología será desarrollada con apoyo del Instituto de Estadísticas, los CoC,
+5 entidades académicas u otros expertos y deberá procurar comparabilidad,
+6 transparencia y rigor científico. El Concilio publicará la metodología, limitaciones y
+7 resultados. Los resultados estadísticos del Conteo se analizarán, cuando sea apropiado
+8 y conforme a las protecciones de este Artículo, junto con los resultados de HMIS,
+9 sistemas comparables, datos administrativos y estadísticas municipales para preparar
+10 un perfil anual de tendencias, evitando el doble conteo en la medida técnicamente
+11 posible. Se distinguirán los conteos de una sola noche de las personas atendidas
+12 durante un periodo; no se sumarán universos o periodos incompatibles. Cuando no
+13 sea posible eliminar duplicados de forma segura, se publicarán por separado las
+14 estimaciones y sus limitaciones.
+15 La información recopilada al amparo de este Artículo no podrá utilizarse para
+16 discriminar, criminalizar, localizar con fines punitivos o denegar injustificadamente
+17 servicios a una persona por razón de su condición de sinhogarismo.
+18 Artículo 18. — Divulgación, orientación pública y portal electrónico.
+19 Dentro de ciento ochenta (180) días de la vigencia de esta Ley, el Departamento de
+20 la Vivienda habilitará y mantendrá en su portal electrónico una sección central,
+21 claramente identificada y accesible, dedicada al Concilio. La Oficina publicará y
+22 mantendrá actualizados, como mínimo: esta Ley y sus reglamentos; la Carta de
+
+58
+1 Derechos; composición y contactos institucionales del Concilio; convocatorias y
+2 minutas públicas; Plan Integrado y sus revisiones; Protocolos de Servicios certificados
+3 o enlaces a estos; materiales de adiestramiento; directorio de servicios; informes
+4 anuales y de monitoreo; estadísticas y resultados de conteos; formularios y canales de
+5 querella; y materiales de sensibilización. Los documentos se incorporarán a medida
+6 que se aprueben o estén disponibles conforme a sus respectivos plazos. La publicación
+7 excluirá información protegida y localizaciones cuya divulgación comprometa la
+8 seguridad de víctimas o participantes.
+9 Cada agencia gubernamental que forme parte del Concilio mantendrá en su portal
+10 electrónico un enlace visible a la sección del Concilio y publicará información sobre
+11 derechos, servicios y canales de orientación relacionados con las funciones que ofrece
+12 a esta población. Si mantiene redes sociales oficiales, divulgará periódicamente, y no
+13 menos de dos (2) veces por año, información de concienciación sobre sinhogarismo,
+14 servicios disponibles o derechos de esta población.
+15 Toda entidad gubernamental cubierta integrará, dentro de sus recursos existentes
+16 de comunicaciones, orientación o servicio al ciudadano, esfuerzos razonables para
+17 informar sobre los servicios que ofrece a personas sin hogar o en riesgo de
+18 sinhogarismo y sobre la existencia del Concilio. La Oficina desarrollará materiales
+19 uniformes que las entidades podrán reutilizar para reducir costos y asegurar
+20 consistencia.
+
+59
+1 Artículo 19. — Informe anual, transparencia y rendición de cuentas.
+2 No más tarde del 30 de abril de cada año, el Concilio publicará y remitirá al
+3 Gobernador, al Presidente del Senado y al Presidente de la Cámara de Representantes
+4 un informe sobre la implantación de esta Ley correspondiente al año natural anterior.
+5 El informe incluirá, como mínimo:
+6 (a) progreso de metas e indicadores del Plan Integrado, con líneas de base, resultados
+7 y limitaciones de los datos, incluyendo acceso y permanencia en vivienda;
+8 (b) estado de los Protocolos de Servicios, adiestramientos y matrices de implantación
+9 por entidad;
+10 (c) estadísticas agregadas de querellas, tiempos de atención, temas recurrentes,
+11 acciones correctivas y resultados;
+12 (d) datos principales del PIT, HMIS, Conteo de Puerto Rico y otras fuentes pertinentes,
+13 con sus limitaciones metodológicas;
+14 (e) cumplimiento municipal con Oficiales de Enlace y Planes Municipales;
+15 (f) barreras sistémicas identificadas y gestiones realizadas para atenderlas;
+16 (g) uso de la asignación presupuestaria de la Oficina, fondos adicionales obtenidos y
+17 necesidades fiscales;
+18 (h) acuerdos colaborativos y esfuerzos de orientación y sensibilización; y
+19 (i) recomendaciones administrativas, presupuestarias, reglamentarias o legislativas.
+20 El informe será publicado en formato accesible y contendrá un resumen ejecutivo
+21 de fácil comprensión. No divulgará información personal identificable.
+
+60
+1 Artículo 20. — Asignación presupuestaria y recursos.
+2 Para la implantación de esta Ley, se consignará anualmente en el Presupuesto
+3 General del Gobierno de Puerto Rico una partida no menor de quinientos mil dólares
+4 ($500,000) para el funcionamiento del Concilio y su Oficina, sin perjuicio de
+5 asignaciones adicionales.
+6 El Departamento de la Vivienda podrá identificar y solicitar fondos estatales,
+7 federales, filantrópicos o de otra fuente legalmente disponible para actividades de
+8 planificación, datos, capacitación, coordinación, prevención y administración
+9 autorizadas por esta Ley. La aceptación de fondos se realizará a nombre del
+10 Departamento o de la entidad legalmente elegible y conforme a los requisitos de cada
+11 fuente.
+12 Nada de esta Ley transferirá automáticamente al Departamento de la Vivienda o a
+13 la Oficina la condición de “grantee”, receptor, subreceptor o administrador de fondos
+14 federales que corresponda a ASSMCA, Departamento de la Familia, un CoC,
+15 municipio u otra entidad. Cualquier transferencia o administración de fondos
+16 requerirá autoridad legal y aprobación de la fuente de fondos cuando corresponda.
+17 Artículo 21. — Reglamentación.
+18 El Concilio y el Departamento de la Vivienda adoptarán, dentro de sus respectivas
+19 facultades y no más tarde de ciento ochenta (180) días de la vigencia de esta Ley, los
+20 reglamentos necesarios para implantar esta Ley conforme a la Ley 38-2017, según
+21 enmendada. El reglamento sobre querellas, protocolos, selección de miembros no
+22 gubernamentales, requerimientos de información, multas y demás procedimientos
+
+61
+1 que afecten derechos u obligaciones externas deberá cumplir con los requisitos de
+2 dicha Ley.
+3 Los reglamentos y guías deberán procurar procedimientos sencillos, accesibles y
+4 proporcionales, evitar duplicidad con requisitos federales y reconocer las limitaciones
+5 particulares de municipios y proveedores pequeños, sin menoscabar la protección de
+6 derechos.
+7 Artículo 22. — Transición y continuidad administrativa.
+8 A partir de la vigencia de esta Ley, el Concilio Multisectorial en Apoyo a la
+9 Población sin Hogar creado por la Ley 130-2007, según enmendada, cesará en sus
+10 funciones una vez quede constituido el Concilio creado por esta Ley. Hasta ese
+11 momento, continuará realizando las funciones necesarias para evitar una interrupción
+12 en la coordinación de política pública.
+13 Dentro de los primeros treinta (30) días, el Secretario del Departamento de la
+14 Vivienda designará un Coordinador interino que cumpla los requisitos del Artículo 8,
+15 sin requerir consulta previa al Concilio todavía no constituido, y convocará los
+16 procesos iniciales de selección. La Oficina, con apoyo del Comité de Transición,
+17 identificará los municipios correspondientes. Las designaciones y selecciones iniciales
+18 deberán completarse dentro de sesenta (60) días de la vigencia. El Secretario convocará
+19 la sesión constitutiva no más tarde de noventa (90) días de la vigencia, con el quórum
+20 de nueve (9) miembros válidamente designados o seleccionados; las vacantes no
+21 reducirán ese quórum ni dispensarán de completarlas. Las selecciones iniciales se
+22 regirán directamente por el Artículo 6 y no dependerán de la aprobación del
+
+62
+1 reglamento. El nombramiento interino no excederá ciento ochenta (180) días; una vez
+2 constituido el Concilio, se realizará la consulta para el nombramiento regular.
+3 El Departamento de la Vivienda y ASSMCA establecerán un Comité de Transición
+4 y, dentro de los noventa (90) días siguientes a la vigencia de esta Ley, coordinarán la
+5 transferencia de los expedientes, datos agregados, informes, acuerdos, protocolos,
+6 registros, equipo, materiales y demás recursos administrativos pertenecientes al
+7 Concilio anterior y a su Oficina de Enlace y Coordinación, sujeto a restricciones
+8 legales, contractuales, de confidencialidad, de fondos federales y de recursos
+9 humanos. El Comité preparará un inventario y calendario de transferencia y asegurará
+10 que el Concilio anterior conserve acceso a los recursos indispensables hasta que cese
+11 en sus funciones, sin duplicar asignaciones ni interrumpir trámites pendientes.
+12 El personal que estuviera formalmente asignado a funciones administrativas del
+13 Concilio podrá ser transferido, destacado o reasignado conforme a las leyes y
+14 reglamentos de recursos humanos, convenios colectivos y disponibilidad
+15 presupuestaria. Esta disposición no será fundamento para cesantías ni para
+16 menoscabar derechos adquiridos.
+17 No se transferirán por esta Ley los programas de servicios directos de salud
+18 mental, adicción, vivienda, asistencia social, beneficios, seguridad u otros programas
+19 operados por ASSMCA, Departamento de la Familia, Departamento de Salud,
+20 municipios u otras entidades. Tampoco se transferirán fondos federales restringidos o
+21 contratos que requieran autorización de la agencia federal o de un tercero, salvo que
+22 dicha autorización se obtenga.
+
+63
+1 Los reglamentos, Protocolos de Servicios, acuerdos, designaciones, gestiones y
+2 procedimientos válidamente adoptados o iniciados al amparo de las leyes derogadas
+3 permanecerán vigentes en cuanto no sean incompatibles con esta Ley, hasta que sean
+4 sustituidos, modificados o dejados sin efecto. El Plan Estratégico y de Acción 2025-
+5 2029 continuará según dispuesto en el Artículo 13.
+6 Toda referencia en leyes, reglamentos, órdenes, acuerdos o documentos oficiales al
+7 Concilio creado por la Ley 130-2007 se entenderá hecha al Concilio creado por esta Ley
+8 cuando corresponda por razón de sus funciones. Nada de lo dispuesto en este Artículo
+9 limitará las funciones que correspondan a ASSMCA o a cualquier otra entidad
+10 conforme a su ley orgánica.
+11 Artículo 23. — Separabilidad.
+12 Si cualquier disposición de esta Ley o su aplicación a cualquier persona o
+13 circunstancia fuere declarada nula o inconstitucional por un tribunal con jurisdicción,
+14 dicha determinación no afectará las restantes disposiciones o aplicaciones de esta Ley
+15 que puedan subsistir independientemente.
+16 Artículo 24. — Cláusula derogatoria y disposiciones preservadas.
+17 Se derogan la Ley 130-2007, según enmendada, conocida como la “Ley para Crear
+18 el Concilio Multisectorial en Apoyo a la Población sin Hogar”, y la Ley 199-2007, según
+19 enmendada, conocida como la “Ley Para la Prestación de Servicios a Personas sin
+20 Hogar”.
+21 Nada de esta cláusula derogatoria afectará la vigencia de la Ley 98-2025, conocida
+22 como “Ley de Servicios Gratuitos a las Personas Sin Hogar”, conocida como la “Ley
+
+64
+1 de Servicios Gratuitos a las Personas Sin Hogar”, ni de cualquier otra ley que
+2 reconozca derechos o servicios adicionales a esta población. En caso de conflicto, se
+3 interpretarán de manera que se maximice la protección compatible con el
+4 ordenamiento jurídico y con los requisitos federales aplicables.
+5 Artículo 25. — Vigencia.
+6 Esta Ley entrará en vigor inmediatamente después de su aprobación. Los términos
+7 específicos para constitución, reglamentación, protocolos, transición, planes y demás
+8 acciones se computarán desde el evento que expresamente establezca cada Artículo.

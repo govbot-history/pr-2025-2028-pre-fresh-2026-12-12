@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1645
+17 de noviembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a:
+LEY
+Para crear la “Ley de Seguridad en la Comercialización de Baterías y Equipos de
+Micromovilidad Eléctrica”, a los fines de establecer requisitos de certificación técnica,
+información al consumidor y trazabilidad de determinados equipos y baterías de iones de
+litio ofrecidos en Puerto Rico; establecer excepciones, fiscalización, coordinación
+interagencial, reglamentación, implantación escalonada y vigencia; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+Las bicicletas con asistencia eléctrica, las patinetas eléctricas y otros equipos personales
+de micromovilidad han ampliado las alternativas de transportación en distancias cortas.
+Su operación depende, en muchos casos, de baterías recargables de iones de litio que
+almacenan una cantidad importante de energía en espacios reducidos. Aunque la
+tecnología resulta útil y permite nuevas opciones de transporte, las baterías mal fabricadas,
+modificadas sin controles adecuados, cargadas mediante equipos incompatibles o
+expuestas a daños físicos pueden generar riesgos de sobrecalentamiento, incendio y
+liberación de gases peligrosos.
+La respuesta pública requiere distinguir dos etapas del ciclo de vida de estos
+productos. Una comprende su uso, comercialización y seguridad inicial; otra comprende
+su recolección y tratamiento cuando dejan de utilizarse. La Ley 169-2026 enmendó la Ley
+18-2012, según enmendada, para incorporar determinados equipos energéticos, baterías y
+aparatos portátiles al régimen de reciclaje y disposición de equipos electrónicos. Dicho
+marco ambiental no sustituye una obligación dirigida a que productos comercializados al
+consumidor acrediten seguridad eléctrica mediante normas técnicas pertinentes.
+Nueva York aprobó en 2024 la S154-F, con disposiciones específicas sobre baterías
+destinadas a dispositivos de micromovilidad, bicicletas eléctricas y categorías afines. La
+1
+
+experiencia incorpora certificaciones elaboradas por laboratorios reconocidos y estándares
+técnicos según el tipo de batería o equipo. Su tratamiento separado de los programas de
+reciclaje permite orientar la protección hacia el momento de la comercialización y la
+prevención de accidentes por fallas eléctricas.
+La Asamblea Legislativa reconoce que Puerto Rico participa de un mercado
+interestatal e internacional de productos eléctricos. Por ello, una ley local no debe inventar
+estándares propios incompatibles con normas federales vinculantes, obstaculizar la
+comercialización de productos regulados federalmente ni obligar a pequeños comerciantes
+a realizar pruebas de laboratorio que únicamente pueden documentar fabricantes y
+distribuidores. La intervención adecuada puede exigir evidencia razonable de certificación
+por laboratorios reconocidos y proveer vías uniformes para demostrar cumplimiento.
+Una disposición eficaz debe diferenciar entre el sistema eléctrico de una bicicleta, la
+batería reemplazable, el cargador y una unidad reacondicionada. Debe evitar que las
+etiquetas engañosas sustituyan certificados verificables; incluir información sobre
+compatibilidad y carga segura; y preservar el derecho a reparar equipos mediante
+intervenciones que no comprometan protecciones técnicas. También debe excluir los
+dispositivos médicos y de movilidad asistida sometidos a regímenes especiales, para no
+crear exigencias superpuestas.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como la «Ley de Seguridad en la Comercialización de Baterías y
+3 Equipos de Micromovilidad Eléctrica».
+4 Artículo 2.- Definiciones.
+5 Para fines de esta Ley:
+6 (a) «Batería cubierta»: batería recargable de iones de litio, nueva o reacondicionada,
+7 que se ofrezca separadamente o como parte integrante de un dispositivo de
+8 micromovilidad cubierto.
+9 (b) «Dispositivo de micromovilidad»: bicicleta con asistencia eléctrica, patineta
+2
+
+1 eléctrica u otro dispositivo individual de desplazamiento de características equivalentes
+2 que se determine conforme a criterios técnicos de reglamentación; se excluyen vehículos
+3 sujetos al régimen ordinario de inscripción de vehículos de motor y equipos médicos de
+4 movilidad asistida.
+5 (c) «Laboratorio acreditado»: entidad independiente con acreditación pertinente
+6 reconocida para evaluar el cumplimiento de normas de seguridad de productos o sistemas
+7 eléctricos.
+8 (d) «Certificación verificable»: documento o identificación accesible del producto,
+9 modelo y norma técnica que permita determinar que fue evaluado por un laboratorio
+10 acreditado.
+11 Artículo 3.- Requisito de seguridad para la comercialización.
+12 Ninguna persona dedicada al comercio podrá vender u ofrecer para venta al
+13 consumidor en Puerto Rico una batería cubierta o un dispositivo de micromovilidad
+14 cubierto cuando esté sujeto a los requisitos técnicos establecidos mediante reglamentación
+15 conforme a esta Ley, sin conservar evidencia razonable y verificable de cumplimiento con
+16 la norma de seguridad aplicable a su categoría.
+17 La obligación recaerá sobre el fabricante, importador o distribuidor que coloque el
+18 producto en el mercado, y el detallista podrá cumplir mediante documentación provista
+19 por su suplidor.
+20 Artículo 4.- Normas técnicas reconocidas.
+21 El Departamento de Asuntos del Consumidor identificará mediante reglamento,
+22 previa consulta técnica con las agencias competentes, estándares de seguridad reconocidos
+23 que correspondan a cada producto. Podrán considerarse, según aplique, UL 2271 para
+3
+
+1 baterías de vehículos eléctricos ligeros, UL 2272 para sistemas eléctricos de dispositivos
+2 personales de micromovilidad y UL 2849 para sistemas eléctricos de bicicletas con
+3 asistencia, así como estándares técnicamente equivalentes admitidos por las autoridades
+4 federales competentes. No se exigirá una misma certificación a categorías para las cuales
+5 el estándar no fue diseñado.
+6 Artículo 5.- Baterías reacondicionadas, modificaciones y compatibilidad.
+7 Las baterías reacondicionadas destinadas a venta deberán identificar su condición y
+8 contar con documentación técnica suficiente para demostrar la seguridad del producto,
+9 conforme a la reglamentación. No se permitirá anunciar como certificada una batería cuya
+10 modificación haya invalidado la certificación utilizada.
+11 El vendedor deberá facilitar información disponible sobre cargadores compatibles y
+12 advertencias razonables de uso, almacenamiento y carga. Esta Ley no prohíbe reparaciones
+13 legítimas que cumplan las normas de seguridad aplicables.
+14 Artículo 6.- Información al consumidor.
+15 Antes de la venta, el comercio pondrá a disposición del comprador la identificación del
+16 fabricante o importador responsable, modelo, norma de seguridad certificada cuando
+17 resulte aplicable, instrucciones de uso y carga y advertencias esenciales para prevenir
+18 sobrecalentamiento o incendio. La información podrá ofrecerse mediante manual impreso,
+19 medio electrónico accesible o enlace permanente, sin que ello elimine las advertencias que
+20 deban aparecer directamente en el producto por una norma vinculante.
+21 Artículo 7.- Exclusiones y compatibilidad federal.
+22 Quedan excluidos los dispositivos médicos de movilidad asistida y los vehículos
+23 sujetos a un régimen incompatible de seguridad federal. Cuando una norma federal
+4
+
+1 vinculante impida adoptar un requisito local distinto, esta prevalecerá; DACO identificará
+2 la incompatibilidad concreta y limitará el apartamiento a lo indispensable.
+3 Artículo 8.- Fiscalización y medidas correctivas.
+4 DACO fiscalizará esta Ley conforme a la Ley Núm. 5 de 23 de abril de 1973 y la Ley
+5 38-2017, según enmendadas. Podrá requerir documentos, ordenar corregir publicidad
+6 engañosa, remitir riesgos a autoridades federales e imponer remedios legalmente
+7 disponibles con debido proceso. Ante riesgo inminente documentado podrá solicitar las
+8 medidas cautelares autorizadas.
+9 Artículo 9.- Coordinación interagencial y disposición final.
+10 El Departamento de Asuntos del Consumidor coordinará orientaciones con el
+11 Negociado del Cuerpo de Bomberos de Puerto Rico y el Departamento de Recursos
+12 Naturales y Ambientales sobre manejo seguro, prevención de incendios y disposición de
+13 baterías. Las obligaciones de reciclaje y disposición final continuarán rigiéndose por la Ley
+14 18-2012, según enmendada, y demás legislación ambiental aplicable.
+15 Artículo 10.- Reglamentación e implementación.
+16 DACO reglamentará esta Ley dentro de ciento ochenta (180) días de su aprobación.
+17 Antes de adoptar certificaciones examinará normas federales vinculantes, laboratorios
+18 disponibles y efecto sobre pequeños comercios, conforme al procedimiento de la Ley 38-
+19 2017.
+20 Artículo 11.- Aplicación prospectiva y transición.
+21 La certificación se exigirá a productos incorporados al inventario comercial del
+22 vendedor a partir de los doscientos setenta (270) días de la aprobación. Los inventarios
+23 anteriores continuarán sujetos a las normas federales de seguridad y a las acciones por
+5
+
+1 productos defectuosos que procedan.
+2 Artículo 12.- Separabilidad.
+3 La invalidez judicial de una disposición o de su aplicación no afectará las restantes
+4 disposiciones que puedan subsistir independientemente.
+5 Artículo 13.- Vigencia.
+6 Esta Ley comenzará a regir a los noventa (90) días después de su aprobación, sin
+7 perjuicio de los términos específicos de reglamentación y transición establecidos en sus
+8 Artículos 10 y 11.
+6

@@ -1,0 +1,310 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1578
+19 de octubre de 2026
+Presentado por el señor Rivera Schatz
+Referido a
+LEY
+Para crear la " Ley de Derecho a la Cancelación de Suscripciones y Membresías de Puerto
+Rico"; establecer la política pública de cancelación sencilla de suscripciones y
+membresías, conocida como "click to cancel"; regular los acuerdos de consumo que
+contengan disposiciones de renovación automática o de servicios continuos;
+establecer requisitos de divulgación, consentimiento afirmativo y notificaciones
+previas; prohibir la obstrucción, el retraso o la demora de las cancelaciones; facultar
+al Departamento de Asuntos del Consumidor para su administración y
+cumplimiento; establecer penalidades; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La economía de suscripciones se ha convertido en una parte central de la vida
+cotidiana de los consumidores de Puerto Rico. Servicios de transmisión de contenido,
+membresías de gimnasios, entregas de alimentos, aplicaciones, almacenamiento en la
+nube y una variedad creciente de bienes y servicios se contratan mediante renovaciones
+automáticas y servicios continuos. Si bien estos acuerdos ofrecen conveniencia, también
+han generado un volumen significativo de reclamaciones de consumidores que
+descubren cargos recurrentes no deseados que se mantienen vigentes debido a y como
+consecuencia de procesos de cancelación confusos, complejos o innecesariamente
+difíciles.
+
+2
+Este problema ha sido reconocido en múltiples jurisdicciones de los Estados
+Unidos de América. Aproximadamente treinta estados de los Estados Unidos
+Continentales han adoptado alguna forma de legislación relacionada con las
+renovaciones automáticas o cancelación sencilla, y varias de estas leyes han entrado en
+vigor en años recientes. A nivel federal, la Comisión Federal de Comercio adoptó una
+regla federal de "click to cancel" con el propósito de exigir ciertas divulgaciones previas
+al cobro, consentimiento informado y un mecanismo de cancelación tan sencillo como la
+inscripción. Dicha regla fue posteriormente anulada en 2025 por un tribunal federal de
+apelaciones por motivos estrictamente procesales, sin que el tribunal pasara juicio sobre
+la conveniencia o validez de las protecciones al consumidor allí establecidas. La
+experiencia de los estados de California, Connecticut, Minnesota y la Ciudad de Nueva
+York demuestra que es posible proteger a los consumidores sin prohibir el modelo de
+negocios basado en suscripciones. Estas jurisdicciones exigen que cancelar un servicio sea
+tan fácil como suscribirse o contratarlo, es decir: quien puede suscribirse con un “clic”
+debe poder cancelar con un “clic”. Las empresas pueden continuar ofreciendo descuentos
+y beneficios de retención, siempre que no obstaculicen ni causen ni retrasen
+injustificadamente la decisión del consumidor de cancelar.
+Esta Asamblea considera que los consumidores de Puerto Rico merecen el mismo
+nivel de protección que se ha establecido en otras jurisdicciones de los Estados Unidos.
+La presente medida establece que todo negocio que ofrezca acuerdos de consumo con
+renovación automática o prestación continua de servicios deberá divulgar de forma clara
+y visiblemente los términos de la renovación, obtener el consentimiento afirmativo del
+consumidor, enviar avisos previos de las renovaciones y de la expiración de periodos
+pruebas gratuitos. De esta forma, y proveer mecanismos de cancelación disponibles por
+el mismo medio utilizado para la contratación o inscripción, sin imponer obstáculos,
+demoras o condiciones irrazonables.
+
+3
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá como "Ley de Derecho a la Cancelación de Suscripciones y
+3 Membresías de Puerto Rico".
+4 Artículo 2.- Política Pública.
+5 Es política pública del Gobierno de Puerto Rico que todo consumidor que pueda
+6 suscribirse, registrar o contratar un bien o servicio con renovación automática o servicios
+7 continuos mediante un medio sencillo, pueda cancelar dicha suscripción, membresía o
+8 servicio utilizando el mismo medio y mediante un proceso de igual o mayor sencillez.
+9 Ningún negocio podrá obstruir, demorar o condicionar indebidamente el proceso de
+10 cancelación. La facilidad de cancelación nunca podrá ser menor que la facilidad de
+11 inscripción, contratación o suscripción.
+12 Artículo 3.- Definiciones.
+13 Para efectos de esta Ley, se entenderá por:
+14 a) Acuerdo de consumo: todo acuerdo verbal, telefónico, escrito o electrónico,
+15 celebrado o enmendado a partir de la vigencia de esta Ley, entre un negocio y
+16 un consumidor, mediante el cual el negocio se obliga a proveer bienes o
+17 servicios al consumidor a cambio de una contraprestación.
+18 b) Consentimiento afirmativo: toda acción, declaración o conducta, mediante la
+19 cual el consumidor manifiesta de forma inequívoca su aceptación de la
+20 disposición de renovación automática o de servicios continuos. No constituye
+21 consentimiento afirmativo el uso de casillas premarcadas, la aceptación de
+
+4
+1 términos y condiciones generales que no identifiquen de forma clara, separada
+2 y destacada la renovación automática, la inacción del consumidor ni el
+3 consentimiento obtenido mediante engaño o mediante información presentada
+4 de forma que no sea razonablemente visible o comprensible.
+5 c) Disposición de renovación automática: toda disposición incluida en un
+6 acuerdo de consumo en virtud de la cual el acuerdo se renueva
+7 automáticamente o continúa vigente por un período adicional, sin que el
+8 consumidor tenga que realizar una acción para evitar dicha renovación o
+9 continuidad.
+10 d) Disposición de servicios continuos: toda disposición incluida en un acuerdo de
+11 consumo en virtud de la cual un negocio puede continuar proveyendo
+12 servicios al consumidor y efectuar los cargos correspondientes hasta que el
+13 consumidor solicite o efectúe la cancelación de dichos servicios.
+14 Artículo 4.- Alcance.
+15 Esta Ley aplicará a todo acuerdo de consumo celebrado, ofrecido, enmendado o
+16 extendido en Puerto Rico o con consumidores en Puerto Rico, que incluya una
+17 disposición de renovación automática o de servicios continuos.
+18 Esta Ley no aplicará a:
+19 a) acuerdos con entidades reguladas por la Oficina del Comisionado de Seguros
+20 de Puerto Rico o un afiliado de dicha entidad;
+
+5
+1 b) acuerdos con bancos, cooperativas de ahorro y crédito u otras instituciones
+2 financieras reguladas, o sus subsidiarias; y
+3 c) acuerdos regulados por otras leyes especiales del Gobierno de Puerto Rico que
+4 establezcan derechos de cancelación iguales o más protectores para el
+5 consumidor.
+6 Artículo 5.- Divulgación precisa y consentimiento afirmativo.
+7 Ningún negocio podrá celebrar u ofrecer celebrar, un acuerdo de consumo que
+8 incluya una disposición de renovación automática o prestación continua de servicios, a
+9 menos que:
+10 a) establezca y mantenga una dirección de correo electrónico, dirección postal, o
+11 el número telefónico o medio en línea, según requerido por esta Ley, que el
+12 consumidor pueda utilizar para prevenir la renovación automática o terminar
+13 los servicios continuos;
+14 b) si el acuerdo contiene una disposición de renovación automática, el negocio
+15 deberá divulgar de manera clara y visible al consumidor, antes de que se
+16 efectúe la renovación automática:
+17 i. que el negocio renovará automáticamente el acuerdo hasta que el
+18 consumidor tome acción para prevenirlo;
+19 ii. una descripción de las acciones que el consumidor debe tomar para
+20 cancelar;
+
+6
+1 iii. todos los cargos recurrentes que se cobrarán a la tarjeta de crédito,
+2 tarjeta de débito o cuenta de pago de terceros del consumidor y, si
+3 alguno de estos cargos está sujeto a cambio, el monto del cambio si se
+4 conoce;
+5 iv. la duración de cualquier término de renovación automática, salvo que
+6 el consumidor lo seleccione;
+7 v. cualquier disposición adicional sobre el término de renovación;
+8 vi. cualquier obligación mínima de compra; e
+9 vii. información de contacto del negocio;
+10 c) si el acuerdo contiene una disposición de servicios continuos, el negocio deberá
+11 divulgar de manera clara y visible al consumidor, antes de que éste celebre el
+12 acuerdo:
+13 i. que el negocio continuará proveyendo los servicios hasta que el
+14 consumidor tome acción para evitar o cancelar su continuidad;
+15 ii. una descripción de las acciones que el consumidor debe tomar para
+16 cancelar;
+17 iii. todos los cargos recurrentes aplicables y, si alguno de los cargos está
+18 sujeto a cambio, el monto del cambio si se conoce;
+19 iv. la duración de los servicios;
+20 v. cualquier disposición adicional;
+21 vi. cualquier obligación mínima de compra; y
+22 vii. información de contacto del negocio; y
+
+7
+1 d) si el negocio tiene la intención de efectuar cualquier cambio material en los
+2 términos de la disposición de renovación automática o de servicios continuos,
+3 deberá divulgar de forma clara y visible dicho cambio y el procedimiento para
+4 cancelar el acuerdo, antes de que dicho cambio entre en vigor.
+5 Todo negocio que incluya una prueba gratuita, precio promocional o de descuento
+6 en el acuerdo, deberá divulgar de manera clara y visible, antes de que el consumidor
+7 celebre el acuerdo, el precio que se cobrará al finalizar dicho período y cualquier cambio
+8 en el precio al concluir el acuerdo.
+9 Toda divulgación requerida bajo este Artículo deberá hacerse de forma que pueda
+10 ser retenida por el consumidor, y en el caso de acuerdos celebrados verbalmente o por
+11 teléfono, deberá comunicarse a un volumen y a una velocidad que permitan al
+12 consumidor escucharla y comprenderla fácilmente.
+13 Ningún negocio podrá efectuar cargos a la tarjeta de crédito, tarjeta de débito o
+14 cuenta de pago de terceros del consumidor por cualquier renovación automática o de la
+15 prestación de servicio continuo, independientemente de si se ofrece a precio promocional
+16 o de descuento, a menos que haya obtenido previamente el consentimiento afirmativo
+17 del consumidor para dicha renovación o prestación de servicio.
+18 Ningún negocio podrá incluir en el contrato información alguna que interfiera,
+19 reste valor, contradiga o de cualquier forma menoscabe la capacidad del consumidor de
+20 otorgar su consentimiento afirmativo a la renovación automática o a los servicios
+21 continuos.
+22 Artículo 6.- Confirmación al consumidor.
+
+8
+1 Todo negocio que celebre un acuerdo de consumo que contenga una disposición
+2 de renovación automática o de prestación servicios continuos deberá proveer al
+3 consumidor una confirmación que incluya los términos de la renovación automática o de
+4 la prestación de servicios continuos, la política de cancelación, y la información necesaria
+5 para efectuar la cancelación. La confirmación de la cancelación deberá proporcionarse
+6 de manera que pueda ser conservada por el consumidor. Si el acuerdo incluye una
+7 prueba gratuita, la confirmación deberá además incluir información del procedimiento
+8 para cancelar y permitir al consumidor cancelar antes de que se efectúe cualquier cargo
+9 por los bienes o servicios.
+10 Artículo 7.- Derecho a cancelar, cancelación con un clic ("click to cancel").
+11 Todo negocio que ofrezca la posibilidad de activar una renovación automática o
+12 un servicio continuo deberá permitir al consumidor cancelarlos por el mismo medio que
+13 utilizó para realizar la transacción que resultó en la activación de la renovación
+14 automática o de la prestación de servicio continuo; o por otro medio en el cual el
+15 consumidor acostumbra a interactuar con el negocio, incluyendo, sin que se entienda
+16 como limitación, en persona, por teléfono, por correo postal o por correo electrónico.
+17 Si la activación de la renovación automática o de la prestación de servicio continuo
+18 se realizó por teléfono, el negocio pondrá a disposición del consumidor un número
+19 telefónico que pueda ser retenido por éste para efectuar la cancelación, el cual deberá
+20 estar exhibido de manera clara y visible en el sitio web del negocio, si lo tuviera.
+21 Todo negocio que permita al consumidor aceptar una oferta de renovación
+22 automática o de prestación de servicio continuo en línea deberá permitir al consumidor
+
+9
+1 terminar la renovación o la prestación de servicio exclusivamente en línea, a su voluntad,
+2 sin requerir pasos adicionales que obstruyan o demoren la terminación inmediata. El
+3 negocio proveerá un método de terminación en línea mediante un enlace o botón directo
+4 ubicado de forma prominente, que podrá estar localizado dentro de la cuenta o perfil del
+5 consumidor, o dentro de los ajustes del dispositivo o del usuario, identificado con la
+6 leyenda "cancelar suscripción", "click to cancel", u otra de efecto equivalente; o un correo
+7 electrónico de terminación inmediatamente accesible, preparado y provisto por el
+8 negocio, que el consumidor pueda enviar al negocio sin necesidad de proveer
+9 información adicional.
+10 El negocio podrá requerir que un consumidor que mantiene una cuenta con el
+11 mismo entre su información de cuenta o autentique su identidad en línea antes de
+12 cancelar, siempre que un consumidor que no esté dispuesto o no pueda autenticarse en
+13 línea no quede impedido de autenticarse y cancelar fuera de línea mediante cualquiera
+14 de los otros métodos permitidos bajo este Artículo.
+15 Si la suscripción se celebró en persona, el negocio deberá proveer al consumidor
+16 la opción de cancelar en línea mediante su sitio web o correo electrónico, además de los
+17 medios presenciales o telefónicos.
+18 Si el negocio provee un mecanismo de cancelación por teléfono, deberá contestar
+19 las llamadas con prontitud durante el horario laboral ordinario y no podrá obstruir o
+20 demorar la capacidad del consumidor de cancelar. Si el consumidor deja un mensaje en
+21 el buzón de voz solicitando la cancelación, el negocio deberá, dentro de un (1) día
+22 laborable, procesar la cancelación solicitada o devolver la llamada al consumidor sobre
+
+10
+1 su solicitud. Si el mensaje incluye información suficiente para efectuar la cancelación, el
+2 negocio podrá devolver la llamada, pero deberá efectuar la cancelación no más tarde de
+3 un (1) día laborable, contado a partir de que se recibe el mensaje, procesar la cancelación
+4 o devolver la llamada al consumidor para atender su solicitud. Cuando el mensaje
+5 contenga información suficiente para efectuar la cancelación, el negocio podrá devolver
+6 la llamada al consumidor; no obstante, si no logra comunicarse con este, deberá efectuar
+7 la cancelación no más tarde de un (1) día laborable después de recibir el mensaje.
+8 Todo negocio que no mantenga un sitio web u otra plataforma en línea deberá
+9 proveer un número telefónico al cual el consumidor pueda llamar para cancelar la
+10 suscripción. Si el consumidor deja información suficiente en el buzón de voz, el negocio
+11 cancelará la suscripción dentro de un (1) día laborable, a partir de que reciba el mensaje.
+12 Artículo 8.- Prohibición de obstrucción; ofertas de retención.
+13 Ningún negocio podrá tomar acción alguna para obstruir o demorar los esfuerzos
+14 del consumidor de evitar una renovación automática o terminar un servicio continuo,
+15 incluyendo, sin que se entienda como limitación: ocultar las instrucciones de cancelación,
+16 imponer condiciones irrazonables, terminar llamadas de consumidores que solicitan
+17 cancelar, no atender o ignorar las solicitudes de cancelación o demorar irrazonablemente
+18 su procesamiento.
+19 El negocio podrá presentar al consumidor ofertas de descuento, beneficios de
+20 retención o información sobre los efectos de la cancelación, sujeto a lo siguiente:
+21 a) si la solicitud de cancelación se recibe por un sistema en línea, el negocio podrá
+22 presentar dicha oferta o información, siempre que simultáneamente exhiba un
+
+11
+1 enlace o botón directo, claramente visible ubicado de manera prominente,
+2 continua y adyacente a la oferta o información, identificado o titulado "click to
+3 cancel" o con una leyenda de efecto equivalente. Si el consumidor utiliza dicho
+4 enlace o botón, el negocio procesará la cancelación con prontitud y no podrá
+5 obstruir ni demorar la habilidad del consumidor de proceder con la
+6 cancelación;
+7 b) si la solicitud de cancelación se recibe por teléfono, el negocio podrá presentar
+8 dicha oferta o información, siempre que primero informe clara y visiblemente
+9 al consumidor que puede completar el proceso de cancelación en cualquier
+10 momento manifestando que desea "cancelar" o usando palabras de efecto
+11 equivalente. Si el consumidor manifiesta su intención de cancelar, el negocio
+12 procesará la cancelación con prontitud y no podrá obstruir ni demorar la
+13 habilidad del consumidor para completar la cancelación; y
+14 c) si el consumidor solicita cancelar por correo electrónico o por correo postal, el
+15 negocio podrá incluir una oferta de retención en su respuesta, siempre que la
+16 respuesta también confirme la cancelación o provea un enlace o mecanismo
+17 directo para completar la cancelación sin requerir pasos adicionales.
+18 Ningún negocio podrá condicionar la cancelación a que el consumidor complete
+19 encuestas, proporciones las razones para cancelar, converse con representantes de
+20 retención en múltiples ocasiones, o cumpla con cualquier otro requisito que no sea
+21 razonablemente necesario para procesar la cancelación.
+
+12
+1 Artículo 9.- Administración y cumplimiento; penalidades.
+2 El Departamento de Asuntos del Consumidor será el organismo responsable de la
+3 administración, interpretación y cumplimiento de esta Ley. A tales fines, tendrá amplia
+4 autoridad para investigar quejas y querellas, citar y requerir información, celebrar vistas
+5 administrativas, emitir órdenes administrativas y ordenar el cese de prácticas prohibidas
+6 por esta Ley. Toda violación a esta Ley constituirá una práctica o acto engañoso para
+7 todos los fines de ley.
+8 Todo negocio que viole esta Ley incurrirá en falta administrativa y será sancionado
+9 con una multa administrativa de no menos de quinientos (500) dólares ni más de cinco
+10 mil (5,000) dólares por violación. En la determinación de la cuantía de la multa, el
+11 Departamento deberá considerar la gravedad de la violación, el número de consumidores
+12 afectados, la capacidad económica del negocio y su historial de cumplimiento.
+13 Sin menoscabo de lo anterior, el Departamento podrá imponer como medidas
+14 reparativas: la devolución o reembolso de los cargos efectuados indebidamente, la
+15 cancelación de la suscripción del consumidor afectado, y la revocación de cualquier
+16 autorización obtenida mediante engaño.
+17 Nada de lo dispuesto en esta Ley se interpretará como limitación de las acciones o
+18 remedios disponibles para los consumidores o el Departamento conforme a otras leyes
+19 aplicables.
+20 Artículo 10.- Normas administrativas.
+21 El Departamento de Asuntos del Consumidor promulgará las reglas y
+22 reglamentos que estime necesarios para poner en vigor las disposiciones de esta Ley,
+
+13
+1 incluyendo normas sobre la forma y el contenido de las divulgaciones, la evidencia
+2 admisible de consentimiento afirmativo y los procedimientos para la imposición de
+3 multas administrativas, dentro de un término de ciento ochenta (180) días de su
+4 aprobación.
+5 Artículo 11.- Separabilidad.
+6 Si cualquier disposición de esta Ley fuera declarada nula, inválida o
+7 inconstitucional por un tribunal competente, dicha declaración no afectará las demás
+8 disposiciones de esta Ley, las cuales continuarán en pleno vigor y efecto.
+9 Artículo 12.- Vigencia.
+10 Esta Ley entrará en vigor inmediatamente después de su aprobación.

@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1646
+17 de noviembre de 2026
+Presentado por la señora Soto Aguilú
+Referido a:
+LEY
+Para añadir un nuevo Artículo 3-A a la Ley Núm. 77 de 25 de junio de 1964, según
+enmendada, conocida como «Ley Antimonopolística de Puerto Rico», a los fines de
+precisar como práctica anticompetitiva la facilitación consciente o temeraria de acuerdos
+para restringir la competencia en alquileres residenciales mediante sistemas algorítmicos
+y datos comerciales no públicos; establecer definiciones, salvaguardas para usos legítimos,
+coordinación investigativa, reglamentación y vigencia; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La determinación de alquileres residenciales responde ordinariamente a decisiones
+adoptadas de manera independiente por los propietarios y administradores, conforme al
+mercado, las características del inmueble, los costos y las obligaciones contractuales
+aplicables. La competencia efectiva exige que esas decisiones no se sustituyan por acuerdos
+entre competidores encaminados a uniformar precios, limitar descuentos o coordinar la
+oferta de unidades. Esos riesgos pueden manifestarse de forma directa o mediante
+intermediarios que recopilan información y producen recomendaciones comerciales a
+distintos operadores.
+El desarrollo de programas de análisis de datos ha transformado los métodos
+utilizados para estimar alquileres y planificar ocupación. La utilización de tecnología no
+es ilícita por sí sola y puede mejorar la administración de propiedades; sin embargo, un
+sistema que recibe información comercial estratégica no pública de múltiples
+competidores, la combina y transmite recomendaciones coordinadas para impedir que
+compitan puede servir de instrumento para ejecutar una práctica anticompetitiva. El
+mecanismo tecnológico no debe convertirse en una vía para eludir prohibiciones ya
+aplicables a acuerdos de fijación de precios.
+La Ley Núm. 77 de 25 de junio de 1964, según enmendada, conocida como «Ley
+1
+
+Antimonopolística de Puerto Rico», proscribe acuerdos que restringen irrazonablemente
+el comercio y métodos injustos de competencia. También establece funciones
+investigativas y remedios que ejercen las autoridades competentes. Por tanto, una reforma
+responsable debe precisar el supuesto particular de coordinación mediante sistemas
+algorítmicos sin crear una prohibición general de aplicaciones informáticas ni presumir
+ilegalidad de toda coincidencia de precios.
+En el estado de Nueva York, la Senate Bill 7882 fue convertida en la Ley 437 de 2025 y
+añadió la sección 340-b a la General Business Law. Esa disposición atiende la facilitación
+de acuerdos entre propietarios o administradores competidores mediante servicios de
+análisis de datos o herramientas algorítmicas. El modelo considera tanto la conducta de
+quienes facilitan una coordinación como la de los operadores que, con conocimiento o
+temerario desprecio, adoptan las recomendaciones de una plataforma que cumple esa
+función.
+En el ordenamiento local resulta pertinente distinguir entre la utilización de
+información pública, análisis histórico propio de cada empresa, servicios legítimos de
+tasación y plataformas que aprovechan datos no públicos de competidores con el propósito
+o efecto de facilitar un acuerdo para no competir. Asimismo, la evaluación administrativa
+y judicial debe atender la existencia de un mecanismo de coordinación real, el
+conocimiento de los participantes y la naturaleza de la información utilizada, en lugar de
+basarse exclusivamente en que diferentes arrendadores aumentaron precios durante un
+mismo período.
+Esta Asamblea Legislativa propone precisar un supuesto de práctica injusta de
+competencia dentro del marco vigente, conservando el procedimiento investigativo de la
+Oficina de Asuntos Monopolísticos y los remedios que ya reconoce la Ley
+Antimonopolística. La reforma no crea un delito nuevo por el solo uso de tecnología ni
+impone un control gubernamental de precios de alquiler; procura que la protección de la
+competencia se mantenga efectiva frente a técnicas de coordinación comercial que pueden
+realizarse a través de terceros.
+Una enmienda delimitada permite establecer reglas de evidencia, confidencialidad y
+compatibilidad federal, de modo que la fiscalización se concentre en acuerdos
+2
+
+anticompetitivos verdaderos y respete las herramientas ordinarias de administración y la
+innovación tecnológica legítima.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se añade un nuevo Artículo 3-A a la Ley Núm. 77 de 25 de junio de 1964,
+2 según enmendada, para que lea como sigue:
+3 «Artículo 3-A.- Coordinación algorítmica anticompetitiva en arrendamientos residenciales.
+4 (a) Definiciones.
+5 Para fines de este Artículo; «sistema algorítmico» significará un programa, servicio o proceso
+6 computacional utilizado para generar recomendaciones sobre precios, términos de renovación,
+7 disponibilidad de unidades u otras condiciones de arrendamiento. «Información comercial no
+8 pública» comprenderá datos actuales o futuros de precios previstos, descuentos no anunciados,
+9 ocupación estratégica y otras condiciones comerciales sensibles que no estén razonablemente
+10 disponibles para el público general.
+11 (b) Función coordinadora.
+12 Se entenderá que un sistema desempeña una función coordinadora cuando utiliza información
+13 comercial no pública recibida de dos o más propietarios o administradores independientes que
+14 compiten en un mismo mercado residencial, y la procesa o redistribuye con el propósito de facilitar
+15 un acuerdo o entendimiento para reducir o eliminar la competencia entre ellos.
+16 (c) Práctica prohibida.
+17 Constituirá una práctica injusta de competencia, comprendida en el Artículo 3 de esta Ley, que
+18 una persona, con conocimiento o temerario desprecio de las circunstancias, facilite un acuerdo entre
+19 propietarios o administradores competidores para no competir respecto de precios o condiciones de
+20 arrendamientos residenciales mediante un sistema que desempeñe la función coordinadora definida
+21 en el inciso (b).
+22 (d) Participación de propietarios o administradores.
+3
+
+1 También constituirá una práctica prohibida que un propietario o administrador, con
+2 conocimiento o temerario desprecio de la función coordinadora, adopte o ajuste precios, renovaciones
+3 u otras condiciones de alquiler en ejecución de un acuerdo anticompetitivo facilitado por ese sistema.
+4 La conducta se evaluará a partir de la prueba de coordinación y demás circunstancias pertinentes;
+5 no bastará por sí sola la utilización de software o la existencia de precios similares.
+6 (e) Actividades no comprendidas.
+7 No se prohíben las decisiones independientes basadas en información pública, datos internos
+8 propios, avalúos profesionales, estudios de mercado legítimos ni programas tecnológicos que no
+9 faciliten acuerdos para restringir la competencia. La sola contratación de un proveedor utilizado por
+10 varios competidores no constituirá, sin prueba adicional, una infracción.
+11 (f) Investigación y confidencialidad.
+12 La Oficina de Asuntos Monopolísticos podrá investigar las conductas comprendidas en este
+13 Artículo conforme a las facultades y procedimientos reconocidos en esta Ley. La información
+14 obtenida estará sujeta a las protecciones legales aplicables a secretos comerciales, datos personales e
+15 información competitivamente sensible; los requerimientos deberán guardar relación razonable con
+16 la investigación.
+17 (g) Remedios y límites.
+18 Las violaciones a este Artículo estarán sujetas a los remedios administrativos y judiciales que
+19 correspondan a las prácticas comprendidas en el Artículo 3 de esta Ley. Esta disposición no crea,
+20 por sí sola, un nuevo delito ni extiende automáticamente las sanciones penales de los Artículos 2, 4,
+21 7(f) u 8 a conductas que no satisfagan los elementos de aquellos preceptos.
+22 (h) Alcance.
+23 Este Artículo se aplicará a conductas vinculadas de manera sustancial con el mercado de
+24 arrendamientos residenciales en Puerto Rico, sin menoscabo de la legislación federal
+4
+
+1 antimonopolística ni de sus mecanismos de ejecución.»
+2 Sección 2.- Reglamento y orientación de cumplimiento.
+3 Dentro de ciento ochenta (180) días siguientes a la aprobación de esta Ley, el
+4 Departamento de Justicia podrá adoptar, conforme a los procedimientos y autorizaciones
+5 establecidos en la Ley Antimonopolística y la Ley 38-2017, según enmendada, normas de
+6 implementación y guías de orientación para facilitar la identificación de sistemas con
+7 función coordinadora. Ninguna guía podrá sustituir los elementos de infracción
+8 establecidos por esta Ley ni convertir el uso independiente de tecnologías comerciales en
+9 presunción automática de colusión.
+10 Sección 3.- Aplicación prospectiva.
+11 El Artículo 3-A añadido por esta Ley se aplicará a las conductas realizadas después de
+12 su vigencia, sin afectar la aplicación de disposiciones antimonopolísticas anteriores a
+13 conductas que ya estuviesen prohibidas por el ordenamiento.
+14 Sección 4.- Separabilidad.
+15 Si alguna disposición de esta Ley o su aplicación fuere declarada inválida, subsistirán
+16 las disposiciones y aplicaciones que puedan ejecutarse de manera independiente.
+17 Sección 5.- Vigencia.
+18 Esta Ley comenzará a regir a los ciento ochenta (180) días después de su aprobación.
+5

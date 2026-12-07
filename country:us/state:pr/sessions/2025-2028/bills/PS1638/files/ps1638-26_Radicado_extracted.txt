@@ -1,0 +1,388 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1638
+13 de noviembre de 2026
+Presentado por la señora Rodríguez Veve
+LEY
+Para crear la “Ley para el acceso a servicios de salud mental tras una pérdida de embarazo o
+procedimiento de terminación de embarazo”; ordenar al Departamento de Salud y a la
+Administración de Servicios de Salud Mental y Contra la Adicción (ASSMCA), en
+coordinación con la Oficina del Comisionado de Seguros, la elaboración de
+protocolos uniformes para ofrecer servicios voluntarios de apoyo psicológico a las
+mujeres tras una pérdida de embarazo, muerte fetal, muerte neonatal o
+procedimiento de terminación de embarazo voluntarios o involuntarios; establecer
+la obligación de las organizaciones de seguros de salud y aseguradores que emitan
+planes médicos en Puerto Rico de proveer cubierta para servicios de salud mental
+ambulatorios necesarios para atender los efectos emocionales y psicológicos
+asociados a estos eventos reproductivos, sujeto a los requisitos de paridad
+establecidos en la legislación federal y en el Código de Seguros de Salud de Puerto
+Rico; ordenar la inclusión de tales servicios en la Cubierta del Plan de Salud del
+Gobierno; ordenar al Departamento de Salud, en coordinación con ASSMCA, la
+realización de una campaña pública anual de orientación sobre los recursos de salud
+mental disponibles tras estos eventos; armonizar las disposiciones de esta Ley con
+la Ley 184-2016 y la Ley 6-2022; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+La pérdida de un embarazo y los procedimientos de terminación de embarazo,
+sean voluntarios o involuntarios, constituyen, para muchas mujeres puertorriqueñas,
+eventos reproductivos asociados a manifestaciones emocionales y psicológicas que, en
+una proporción significativa de casos, requieren atención clínica especializada. Esta
+
+2
+Asamblea Legislativa, al amparo del deber constitucional de velar por la salud y el
+bienestar del Pueblo de Puerto Rico, reconoce que la respuesta institucional adecuada no
+consiste en presumir resultados clínicos uniformes para toda mujer, sino en garantizar el
+acceso oportuno, voluntario y sin barreras de cubierta a servicios de salud mental cuando
+estos sean clínicamente necesarios.
+Esta Asamblea Legislativa atendió parcialmente esta realidad mediante la Ley 184-
+2016, conocida como la “Ley para el establecimiento y la elaboración del protocolo uniforme a
+ser implementado en las instituciones hospitalarias y de salud para el manejo de la pérdida de un
+embarazo en etapa temprana y, de una muerte fetal o neonatal”, así como mediante la Ley 6-
+2022, conocida como la “Ley del Día de la Concienciación sobre la Salud Mental Perinatal”. A
+su vez, la Ley 184-2016 estableció un protocolo hospitalario uniforme para el manejo
+clínico de la pérdida de un embarazo en etapa temprana, la muerte fetal y la muerte
+neonatal, y la Ley 6-2022 dispuso una conmemoración anual sobre los retos de la salud
+mental durante el periodo perinatal. Sin embargo, ninguno de estos cuerpos legales
+establece un mandato de cubierta a las organizaciones de seguros de salud para los
+servicios ambulatorios de salud mental que pueda requerir la mujer tras estos eventos, ni
+atiende de manera específica los efectos emocionales y psicológicos que pueden surgir
+tras un procedimiento de terminación de embarazo, ya sea voluntario o involuntario.
+La literatura científica publicada en los últimos dos años ha documentado,
+mediante estudios epidemiológicos de gran escala y con seguimiento longitudinal, que
+un subgrupo significativo de mujeres experimenta secuelas emocionales y psicológicas
+tras una pérdida de embarazo o un procedimiento de terminación de embarazo, y que
+estas secuelas pueden incluir depresión, ansiedad, trastorno por estrés postraumático,
+duelo prolongado, uso problemático de sustancias e ideación suicida. Un estudio de
+cohorte retrospectivo publicado en el Journal of Psychiatric Research en 2025,
+fundamentado en el análisis de aproximadamente 1.2 millones de embarazos registrados
+en Quebec, Canadá, entre 2006 y 2022, con seguimiento de hasta diecisiete (17) años,
+documentó tasas de hospitalización por trastornos psiquiátricos significativamente más
+altas tras procedimientos de terminación de embarazo en comparación con otros
+
+3
+desenlaces reproductivos, aun después de controlar por antecedentes de salud mental,
+edad y nivel socioeconómico.1 Una revisión sistemática y meta-análisis publicado en
+British Journal of Obstetricians and Gynaecologists en el 2024-2025 sobre desenlaces de salud
+mental a largo plazo tras complicaciones de embarazo encontró asociaciones
+estadísticamente significativas entre la pérdida de embarazo y un mayor riesgo de
+depresión y ansiedad.2
+Esta Asamblea Legislativa reconoce que existe debate científico legítimo en cuanto
+a la magnitud, duración y causalidad de estas asociaciones. No obstante, ese debate no
+recae sobre la existencia misma del sufrimiento clínico documentado en una proporción
+significativa de mujeres, sufrimiento que las principales organizaciones científicas
+internacionales, incluyendo la Academia Nacional de Ciencias, Ingeniería y Medicina de
+los Estados Unidos en su informe de 2018, reconocen que es real y que merece atención
+clínica adecuada.3 Lo que esta legislación atiende es, precisamente, la necesidad de que
+esa atención clínica esté disponible, sea accesible y esté cubierta por los planes médicos
+cuando la mujer la solicite voluntariamente.
+Los datos compilados por el Departamento de Salud de Puerto Rico, conforme al
+Reglamento 132-A, evidencian la magnitud poblacional del universo que esta legislación
+busca atender. Para el año 2024, las cuatro clínicas licenciadas en Puerto Rico reportaron
+cinco mil setecientos seis (5,706) procedimientos de terminación de embarazo. De estas
+pacientes, el cuarenta y dos por ciento (42%) reportó haber tenido al menos un
+procedimiento previo, y el cincuenta y tres por ciento (53%) reportó tener al menos un
+hijo nacido vivo al momento del procedimiento. A esto se suman las pérdidas de
+1 Auger, N., Healy-Profitós, J., Ayoub, A., Lewin, A., & Low, N. (2025). Induced abortion and implications for
+long-term mental health: a cohort study of 1.2 million pregnancies. Journal of Psychiatric Research, 187, 304–310.
+https://doi.org/10.1016/j.jpsychires.2025.05.031. Epub 16 de mayo de 2025. PMID: 40408979.
+2 Bodunde, E.O., Buckley, D., O'Neill, E., Al Khalaf, S., Maher, G.M., O'Connor, K., McCarthy, F.P., Kublickiene,
+K., Matvienko-Sikar, K., & Khashan, A.S. (2025). Pregnancy and birth complications and long-term maternal
+mental health outcomes: A systematic review and meta-analysis. BJOG: An International Journal of Obstetrics &
+Gynaecology, 132(2), 131–142. https://doi.org/10.1111/1471-0528.17889. Epub 18 de junio de 2024. PMID:
+38887891.
+3 National Academies of Sciences, Engineering, and Medicine. (2018). The Safety and Quality of Abortion Care in
+the United States. The National Academies Press. https://doi.org/10.17226/24950. ISBN (papel): 0-309-46818-3.
+ISBN (e-book): 0-309-46819-1. PMID Bookshelf: NBK507236. PMID: 29897702.
+
+4
+embarazo no inducidas, las muertes fetales y las muertes neonatales que se registran
+anualmente en la Isla, las cuales en conjunto configuran un universo poblacional
+considerable de mujeres que, en una proporción clínicamente significativa, pueden
+requerir servicios de salud mental ambulatorios.
+Aunque la Ley federal Patient Protection and Affordable Care Act incluye los servicios
+de salud mental y de trastornos por uso de sustancias entre los beneficios esenciales de
+salud, y aunque la Ley federal Paul Wellstone and Pete Domenici Mental Health Parity and
+Addiction Equity Act of 2008 exige paridad entre los beneficios médicos y los de salud
+mental, la práctica concreta en Puerto Rico evidencia que las mujeres que han atravesado
+una pérdida de embarazo o un procedimiento de terminación de embarazo enfrentan,
+con frecuencia, barreras de cubierta para acceder a servicios psicoterapéuticos
+ambulatorios y a evaluaciones de salud mental adecuadas. El Código de Seguros de Salud
+de Puerto Rico, Ley 194-2011, según enmendada, no contiene un mandato específico que
+obligue a las organizaciones de seguros de salud a cubrir los servicios de salud mental
+que pueda requerir la mujer tras estos procedimientos o eventos reproductivos, lo que
+resulta en disparidades de acceso que esta legislación pretende corregir.
+Distintas jurisdicciones de los Estados Unidos han adoptado, recientemente,
+legislación específica que cierra esta brecha de cubierta. El Estado de Illinois, mediante la
+Public Act 103-0716, aprobada en 2024 y vigente desde el primero (1ro) de enero de 2026,
+requirió expresamente que los planes de seguro estatales cubran servicios de salud
+mental para personas que han experimentado una pérdida de embarazo o muerte fetal,
+en adición a los beneficios ya requeridos por la legislación federal. Esta Asamblea
+Legislativa adopta como modelo de referencia la articulación legislativa de Illinois,
+ampliándola para abarcar también el periodo posterior a un procedimiento de
+terminación de embarazo, en reconocimiento de que las secuelas emocionales y
+psicológicas que pueda experimentar la mujer no se distinguen, desde el punto de vista
+de la cubierta de servicios de salud mental, según la naturaleza inducida o espontánea
+del evento reproductivo.
+
+5
+Esta Ley se fundamenta en el principio rector de que los servicios de salud mental
+que se ofrezcan al amparo de sus disposiciones son estrictamente voluntarios y se
+proveen únicamente a solicitud de la mujer. En ningún caso podrán imponerse como
+requisito previo o condición para acceder a un procedimiento legalmente disponible en
+Puerto Rico, ni podrán utilizarse para presionar, persuadir o disuadir a la mujer respecto
+de cualquier decisión con relación a su embarazo que sea conforme al ordenamiento
+jurídico en Puerto Rico.
+Por las razones antes expuestas, esta Asamblea Legislativa entiende meritorio
+establecer, mediante esta Ley, un marco normativo coherente que cierre el vacío existente
+en cuanto a la cubierta de servicios de salud mental tras una pérdida de embarazo, una
+muerte fetal o neonatal, o un procedimiento de terminación de embarazo; que ordene los
+protocolos institucionales correspondientes; que armonice las disposiciones de la Ley
+184-2016 y la Ley 6-2022 con el régimen aquí dispuesto; y que disponga la realización de
+una campaña pública anual orientada a informar a las mujeres puertorriqueñas sobre los
+recursos de salud mental disponibles. Todo ello en cumplimiento del deber constitucional
+del Estado Libre Asociado de Puerto Rico de promover el bienestar general y velar por la
+salud física y mental de sus ciudadanos.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá y podrá ser citada como la “Ley para el acceso a servicios de salud
+3 mental tras una pérdida de embarazo o procedimiento de terminación de embarazo”.
+4 Artículo 2.- Política Pública.
+5 Será política pública del Gobierno de Puerto Rico garantizar el acceso oportuno,
+6 voluntario y sin barreras indebidas de cubierta a servicios ambulatorios de salud mental
+7 para toda mujer residente en Puerto Rico que, tras una pérdida de embarazo en etapa
+
+6
+1 temprana, una muerte fetal, una muerte neonatal o un procedimiento de terminación de
+2 embarazo, ya sea inducido o espontáneo, presente o pueda presentar manifestaciones
+3 emocionales o psicológicas que justifiquen, a juicio de un profesional de la salud mental
+4 debidamente licenciado, la prestación de tales servicios. La presente política pública se
+5 implementará en estricta observancia del carácter voluntario de tales servicios y del
+6 derecho de la mujer a aceptarlos o rechazarlos en cualquier momento.
+7 Artículo 3.- Definiciones.
+8 Para los propósitos de esta Ley, los siguientes términos tendrán el significado que
+9 a continuación se expresa, salvo que del contexto surja claramente un significado distinto:
+10 (a) “ASES” significa la Administración de Seguros de Salud de Puerto Rico, creada
+11 por la Ley 72-1993, según enmendada.
+12 (b) “ASSMCA” significa la Administración de Servicios de Salud Mental y Contra
+13 la Adicción, creada por la Ley 67-1993, según enmendada.
+14 (c) “Código de Seguros de Salud” significa la Ley 194-2011, según enmendada,
+15 conocida como el “Código de Seguros de Salud de Puerto Rico”.
+16 (d) “Departamento” significa el Departamento de Salud del Gobierno de Puerto
+17 Rico.
+18 (e) “Procedimiento o evento reproductivo cubierto” significa, para los propósitos
+19 de esta Ley, cualquiera de los siguientes: (1) la pérdida de un embarazo en etapa
+20 temprana, según definida en la Ley 184-2016; (2) una muerte fetal, según definida en la
+21 Ley 184-2016; (3) una muerte neonatal, según definida en la Ley 184-2016; y (4) un
+
+7
+1 procedimiento de terminación de embarazo practicado en cumplimiento con el
+2 ordenamiento jurídico de Puerto Rico.
+3 (f) “OCS” significa la Oficina del Comisionado de Seguros de Puerto Rico.
+4 (g) “Organización de seguros de salud” y “asegurador” tienen el significado que
+5 les atribuye el Código de Seguros de Salud.
+6 (h) “Plan médico” tiene el significado que le atribuye el Código de Seguros de
+7 Salud.
+8 (i) “Profesional de la salud mental” significa todo profesional debidamente
+9 licenciado en Puerto Rico para ofrecer servicios de salud mental, incluyendo, sin limitarse
+10 a, psicólogos clínicos, psiquiatras, consejeros profesionales licenciados, trabajadores
+11 sociales clínicos y consejeros en rehabilitación, dentro del alcance de sus respectivas leyes
+12 habilitadoras.
+13 (j) “SARAFS” significa la Secretaría Auxiliar para Reglamentación y Acreditación
+14 de Facilidades de Salud del Departamento de Salud.
+15 (k) “Servicios cubiertos” significa los servicios de salud mental ambulatorios a los
+16 que se refiere el Artículo 6 de esta Ley.
+17 Artículo 4.- Obligaciones del Departamento de Salud.
+18 El Departamento de Salud, en coordinación con ASSMCA, tendrá los siguientes
+19 deberes y obligaciones:
+20 (a) Adoptar, dentro de los ciento ochenta (180) días siguientes a la vigencia de esta
+21 Ley, un protocolo uniforme de orientación e información dirigido a las instituciones
+22 hospitalarias, centros de salud y centros de terminación de embarazos licenciados en
+
+8
+1 Puerto Rico, para que estos faciliten a la mujer, al momento del alta o egreso, información
+2 clara y por escrito sobre la disponibilidad de servicios voluntarios de salud mental al
+3 amparo de esta Ley, los recursos profesionales y comunitarios disponibles, y los
+4 mecanismos de referido. Dicho protocolo no podrá imponer consejería obligatoria o
+5 evaluaciones psicológicas mandatorias.
+6 (b) Mantener, en colaboración con ASSMCA y con los colegios profesionales
+7 correspondientes, un listado actualizado de profesionales de la salud mental disponibles
+8 para atender referidos al amparo de esta Ley, el cual estará accesible al público en formato
+9 digital.
+10 (c) Establecer, dentro del término de ciento ochenta (180) días dispuesto en el
+11 inciso (a), los requisitos mínimos de capacitación continua que deberán cumplir los
+12 profesionales de la salud mental que aparezcan en el listado, en áreas que incluyan, sin
+13 limitarse a, duelo perinatal, trauma reproductivo, evaluación de riesgo suicida y manejo
+14 culturalmente competente.
+15 (d) Adoptar, enmendar o derogar, en lo que resulte necesario, la reglamentación
+16 pertinente para la implementación de esta Ley, conforme a las disposiciones de la Ley 38-
+17 2017, según enmendada, conocida como la “Ley de Procedimiento Administrativo
+18 Uniforme del Gobierno de Puerto Rico”.
+19 (e) Coordinar, junto con ASSMCA, la campaña pública anual de orientación
+20 dispuesta en el Artículo 8 de esta Ley.
+21 Artículo 5.- Obligaciones de ASSMCA.
+
+9
+1 ASSMCA, en su carácter de agencia primaria responsable de los programas de
+2 prevención, atención y tratamiento de los problemas de salud mental en Puerto Rico,
+3 tendrá las siguientes obligaciones específicas al amparo de esta Ley:
+4 (a) Colaborar con el Departamento en la elaboración del protocolo uniforme
+5 dispuesto en el Artículo 4.
+6 (b) Asegurar que los servicios de salud mental que ofrezca directamente o a través
+7 de sus proveedores contratados incluyan capacidad de atención clínicamente apropiada
+8 para atender los efectos emocionales y psicológicos asociados a los procedimiento o
+9 eventos reproductivos cubiertos.
+10 (c) Capacitar al personal clínico bajo su jurisdicción, en coordinación con los
+11 colegios profesionales correspondientes, conforme a los requisitos mínimos que se
+12 adopten al amparo del Artículo 4(c).
+13 (d) Recopilar, anualmente y de forma agregada y sin identificar a las mujeres,
+14 datos sobre la utilización de los servicios cubiertos al amparo de esta Ley, los cuales se
+15 incorporarán a su informe anual.
+16 Artículo 6.- Cubierta de servicios de salud mental por los planes médicos.
+17 (a) Toda organización de seguros de salud y todo asegurador que emita, expida,
+18 entregue o renueve un plan médico en Puerto Rico, en o después de la fecha de vigencia
+19 de esta Ley, deberá incluir en dicho plan cubierta para los servicios ambulatorios de salud
+20 mental médicamente necesarios para la evaluación, manejo y tratamiento de las
+21 manifestaciones emocionales o psicológicas asociadas a un procedimiento o evento
+22 reproductivo cubierto, según definido en el Artículo 3 de esta Ley.
+
+10
+1 (b) La cubierta requerida por este Artículo se sujetará a los requisitos de paridad
+2 establecidos en la Ley federal Paul Wellstone and Pete Domenici Mental Health Parity and
+3 Addiction Equity Act of 2008, según enmendada, y en la legislación complementaria del
+4 Código de Seguros de Salud, de manera que las limitaciones financieras, de utilización y
+5 de acceso aplicables a estos servicios no podrán ser más restrictivas que aquellas
+6 aplicables a los servicios médico-quirúrgicos generales del plan.
+7 (c) La cubierta requerida por este Artículo no estará sujeta a periodos de espera,
+8 requisitos de pre-autorización más restrictivos que los aplicables a los servicios médico-
+9 quirúrgicos generales del plan, ni a límites en el número de visitas distintos a los que
+10 apliquen al beneficio de salud mental ordinario del plan.
+11 (d) Las disposiciones de este Artículo aplicarán, además, a los planes de salud
+12 emitidos al amparo de la Ley 95-1963, según enmendada, conocida como la “Ley de
+13 Beneficios de Salud para Empleados Públicos”, y a los planes administrados o
+14 contratados por ASES.
+15 (e) La OCS adoptará, dentro del término de ciento ochenta (180) días siguientes a
+16 la vigencia de esta Ley, las cartas normativas y reglamentación necesarias para la
+17 implementación y fiscalización efectiva de las disposiciones de este Artículo, incluyendo
+18 la integración de estas al proceso anual de revisión y aprobación de pólizas.
+19 (f) Nada de lo dispuesto en este Artículo se interpretará como un mandato para
+20 que los planes médicos cubran servicios o procedimientos de terminación de embarazo o
+21 reproductivos no cubiertos previamente por la legislación aplicable, ni como una
+22 alteración del alcance del Artículo 98 del Código Penal de Puerto Rico, ni de la
+
+11
+1 jurisprudencia interpretativa vigente. Esta Ley se circunscribe estrictamente a la cubierta
+2 de servicios de salud mental.
+3 (g) Las disposiciones de este Artículo aplicarán únicamente a los planes médicos
+4 sujetos a la jurisdicción reguladora del Estado Libre Asociado de Puerto Rico. No se
+5 interpretará que esta Ley aplica a planes auto-asegurados sujetos exclusivamente a la
+6 jurisdicción de la Ley federal Employee Retirement Income Security Act of 1974, según
+7 enmendada.
+8 Artículo 7.- Plan de Salud del Gobierno.
+9 ASES incluirá, en la próxima revisión contractual de la Cubierta del Plan de Salud
+10 del Gobierno tras la vigencia de esta Ley, los servicios cubiertos dispuestos en el Artículo
+11 6, conforme a los requisitos de paridad allí establecidos. Tales servicios estarán
+12 disponibles para todo beneficiario o beneficiaria del Plan que haya atravesado un
+13 procedimiento o evento reproductivo cubierto, sin discriminación por razón de la
+14 naturaleza inducida o espontánea de dicho evento, y conforme al criterio clínico del
+15 profesional de la salud mental que ofrece el tratamiento.
+16 Artículo 8.- Campaña pública anual de orientación.
+17 (a) El Departamento de Salud, en coordinación con ASSMCA, llevará a cabo una
+18 campaña pública anual de orientación dirigida a informar a la población sobre la
+19 disponibilidad de servicios de salud mental para mujeres que hayan atravesado un
+20 procedimiento o evento reproductivo cubierto, los mecanismos de acceso a tales
+21 servicios, los recursos profesionales y comunitarios existentes y los derechos de cubierta
+22 reconocidos en esta Ley.
+
+12
+1 (b) La campaña se realizará durante el mes de octubre de cada año, en
+2 concurrencia con el Mes Internacional de Concienciación sobre la Pérdida del Embarazo
+3 y del Infante, y de manera diferenciada con la conmemoración dispuesta en la Ley 6-2022,
+4 conocida como la “Ley del Día de la Concienciación sobre la Salud Mental Perinatal”, a
+5 fin de evitar duplicidad de esfuerzos y maximizar el alcance de ambas iniciativas.
+6 Artículo 9.- Carácter voluntario de los servicios.
+7 Los servicios cubiertos al amparo de esta Ley son estrictamente voluntarios y se
+8 prestarán únicamente a solicitud de la mujer. Ninguna disposición de esta Ley se
+9 interpretará como autorización para imponer consejería, evaluación psicológica o
+10 psicoterapia como requisito previo o condición para acceder a cualquier procedimiento o
+11 servicio reproductivo legalmente disponible en Puerto Rico.
+12 Artículo 10.- Confidencialidad.
+13 Toda información obtenida en el curso de la prestación de los servicios cubiertos
+14 al amparo de esta Ley, incluyendo el hecho mismo del referido, estará protegida por las
+15 disposiciones de la Ley 408-2000, según enmendada, conocida como la “Ley de Salud
+16 Mental de Puerto Rico”, y por toda otra legislación aplicable en materia de
+17 confidencialidad de información de salud.
+18
+19 Artículo 11.- Objeción de conciencia.
+20 Ninguna disposición de esta Ley se interpretará como una obligación de un
+21 profesional individual, institución de salud o entidad religiosa de prestar, referir o
+22 facilitar servicios contrarios a sus convicciones de conciencia debidamente acreditadas,
+
+13
+1 conforme a la legislación federal y estatal aplicable, incluyendo, sin limitarse a, las
+2 disposiciones de la Sección 507(d) de la Ley federal Departments of Labor, Health and
+3 Human Services, and Education, and Related Agencies Appropriations Act, conocida como la
+4 Enmienda Weldon. En tales casos, la institución correspondiente deberá referir
+5 oportunamente a la mujer a un profesional o entidad que pueda prestar el servicio
+6 solicitado.
+7 Artículo 12.- Armonización con leyes vigentes.
+8 (a) Las disposiciones de esta Ley son adicionales y complementarias a las de la Ley
+9 184-2016 y la Ley 6-2022, y no podrán interpretarse en sentido contrario al alcance de esos
+10 cuerpos legales. En la medida en que cualquiera de las disposiciones del protocolo
+11 uniforme adoptado al amparo de la Ley 184-2016 deba ajustarse para reflejar el régimen
+12 de cubierta aquí establecido, el Departamento procederá a su revisión dentro del término
+13 dispuesto en el Artículo 4(a).
+14 (b) Nada de lo dispuesto en esta Ley se interpretará como una modificación al
+15 Artículo 98 del Código Penal de Puerto Rico, ni a las disposiciones del Reglamento 7654,
+16 según enmendado, del Departamento de Salud sobre el funcionamiento de los centros de
+17 terminación de embarazo.
+18 Artículo 13.- Reglamentación.
+19 Dentro de los ciento ochenta (180) días siguientes a la vigencia de esta Ley, el
+20 Departamento, ASSMCA y la OCS adoptarán, enmendarán, promulgarán e
+21 implementarán, en sus respectivos ámbitos de competencia, los reglamentos, normas y
+22 procedimientos necesarios para garantizar el cumplimiento de los propósitos de esta Ley.
+
+14
+1 Toda reglamentación adoptada al amparo de esta Ley estará sujeta a las disposiciones de
+2 la Ley 38-2017, según enmendada, conocida como la “Ley de Procedimiento
+3 Administrativo Uniforme del Gobierno de Puerto Rico”.
+4 Artículo 14.- Asignaciones presupuestarias.
+5 Los costos asociados a la implementación de esta Ley por parte del Departamento
+6 y de ASSMCA se sufragarán, en el primer año fiscal de vigencia, con cargo a las
+7 asignaciones existentes en sus respectivos presupuestos operacionales. En subsiguientes
+8 años fiscales, ambas agencias incluirán en sus solicitudes presupuestarias anuales las
+9 partidas necesarias para garantizar la continuidad de las funciones aquí dispuestas.
+10 Artículo 15.- Cláusula de separabilidad.
+11 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+12 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+13 fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a tal efecto
+14 dictada no afectará, perjudicará, ni invalidará el remanente de esta Ley. El efecto de dicha
+15 sentencia quedará limitado a la cláusula, párrafo, subpárrafo, oración, palabra, letra,
+16 artículo, disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de
+17 esta que así hubiere sido anulada o declarada inconstitucional.
+18 Si la aplicación a una persona o a una circunstancia de cualquier cláusula, párrafo,
+19 subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsección, título,
+20 capítulo, subcapítulo, acápite o parte de esta Ley fuera invalidada o declarada
+21 inconstitucional, la resolución, dictamen o sentencia a tal efecto dictada no afectará ni
+22 invalidará la aplicación del remanente de esta Ley a aquellas personas o circunstancias
+
+15
+1 en que se pueda aplicar válidamente. Es la voluntad expresa e inequívoca de esta
+2 Asamblea Legislativa que los tribunales hagan cumplir las disposiciones y la aplicación
+3 de esta Ley en la mayor medida posible, aunque se deje sin efecto, anule, invalide,
+4 perjudique o declare inconstitucional alguna de sus partes, o, aunque se deje sin efecto,
+5 invalide o declare inconstitucional su aplicación a alguna persona o circunstancia.
+6 Artículo 16.- Vigencia.
+7 Esta Ley comenzará a regir inmediatamente después de su aprobación. Las
+8 disposiciones del Artículo 6 de esta Ley aplicarán a los planes médicos emitidos,
+9 expedidos, entregados o renovados a partir del primero (1ro) de enero del año calendario
+10 siguiente a la fecha de aprobación, a fin de permitir el ajuste actuarial y contractual
+11 correspondiente.

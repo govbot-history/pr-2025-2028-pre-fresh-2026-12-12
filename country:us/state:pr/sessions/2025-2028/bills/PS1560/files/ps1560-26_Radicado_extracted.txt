@@ -1,0 +1,2882 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1560
+16 de octubre de 2026
+Presentado por el señor Rivera Schatz
+Referido a
+LEY
+Para crear la “Ley de Inspección y Recertificación de Edificaciones Existentes de Puerto
+Rico”, a los fines de establecer un Programa uniforme, obligatorio, periódico y
+permanente para la inspección, evaluación, certificación y recertificación de las
+condiciones estructurales y eléctricas de determinadas edificaciones existentes,
+públicas y privadas; establecer las edificaciones sujetas, exclusiones, términos,
+periodicidad y criterios de prioridad aplicables; disponer los requisitos mínimos
+para la inspección estructural, la evaluación preliminar de vulnerabilidad sísmica,
+la evaluación estructural de segunda fase, la inspección eléctrica y las evaluaciones
+adicionales; establecer las cualificaciones, responsabilidades, deberes,
+independencia y conflictos de interés de los profesionales que realicen dichas
+evaluaciones; establecer los deberes y responsabilidades de los propietarios;
+disponer las facultades, deberes y responsabilidades de la Oficina de Gerencia de
+Permisos para administrar, implantar y fiscalizar el Programa; disponer la
+participación técnica del Comité de Revisión de los Códigos de Construcción; crear
+el Registro de Inspección y Recertificación de Edificaciones Existentes; establecer
+clasificaciones uniformes para los resultados de las inspecciones; disponer
+procedimientos, términos y prioridades para la corrección de deficiencias,
+evaluaciones adicionales, reinspecciones y cierre de hallazgos; establecer un
+procedimiento particular para atender condiciones peligrosas; autorizar
+inspecciones extraordinarias luego de terremotos, huracanes, inundaciones,
+incendios, explosiones, deslizamientos y otros eventos capaces de comprometer la
+seguridad de una edificación; disponer procedimientos de auditoría, querellas y
+fiscalización; establecer obligaciones particulares para inmuebles sometidos al
+Régimen de Propiedad Horizontal, edificios públicos e instalaciones esenciales;
+establecer mecanismos de coordinación municipal e interagencial; disponer
+
+2
+medidas de cumplimiento, multas administrativas, reconsideración, revisión y
+debido proceso; establecer un calendario escalonado de implantación; disponer la
+continuación de los trabajos relacionados con el Código de Mantenimiento de
+Propiedades y el “International Property Maintenance Code”; añadir un nuevo
+inciso (ss) al Artículo 2.3 de la Ley 161-2009, según enmendada, conocida como “Ley
+para la Reforma del Proceso de Permisos de Puerto Rico”; enmendar el Artículo 18,
+el inciso (g) del Artículo 53 y el primer párrafo del Artículo 59 de la Ley 129-2020,
+según enmendada, conocida como “Ley de Condominios de Puerto Rico”; sustituir
+el mecanismo establecido mediante la Resolución Conjunta 16-2022, preservando
+los trabajos técnicos y administrativos compatibles con esta Ley; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+Puerto Rico, por razón de su localización geográfica, realidad sísmica, clima
+tropical y extensa exposición costera, se encuentra sujeto de manera recurrente a
+fenómenos naturales y ambientales que pueden afectar la condición, seguridad y vida
+útil de sus edificaciones. Terremotos, huracanes, inundaciones, deslizamientos,
+incendios, lluvias intensas, humedad, penetración de agua, salitre y ambientes altamente
+corrosivos constituyen factores que pueden afectar progresivamente los materiales,
+elementos estructurales y sistemas eléctricos de una edificación. A ello se añade que el
+inventario de estructuras existentes en Puerto Rico fue construido durante diferentes
+épocas y bajo distintas generaciones de códigos de construcción, criterios de diseño,
+tecnologías, materiales y estándares técnicos. Por consiguiente, una política pública
+dirigida a proteger la vida y seguridad de quienes ocupan nuestras edificaciones no
+puede concentrarse exclusivamente en establecer los requisitos que deben satisfacerse
+durante el diseño y construcción inicial, sino que debe contemplar también la condición
+de las estructuras durante toda su vida útil.
+Particular atención merecen las edificaciones ubicadas en zonas de exposición
+marina o costera. La cercanía al litoral puede someter de manera recurrente los
+componentes estructurales, metálicos y eléctricos a salinidad, aerosol marino, humedad,
+penetración de agua, cloruros, inundación costera, marejada y otros agentes capaces de
+acelerar procesos de corrosión y deterioro. La intensidad de esa exposición no depende
+
+3
+exclusivamente de una distancia fija desde la costa, sino también de factores como la
+orientación de la edificación, los patrones de viento, la elevación, la topografía, el contacto
+directo con agua marina y el historial de exposición del lugar. Por ello, esta Ley dispone
+un tratamiento particular para las edificaciones ubicadas en Zonas de Exposición Marina
+Acelerada, estableciendo que la primera inspección de aquellas estructuras sujetas al
+Programa deberá realizarse a los veinticinco (25) años de construidas, en lugar de los
+treinta (30) años aplicables a las demás edificaciones y requiere que sus inspecciones
+presten atención específica a las manifestaciones de deterioro asociadas al ambiente
+marino. Esta clasificación no constituirá por sí sola una determinación de inseguridad ni
+impondrá reparaciones automáticas; cualquier medida correctiva deberá responder a los
+hallazgos profesionales de la inspección correspondiente.
+El cumplimiento con el código vigente al momento de construirse constituye el
+punto de partida de la vida útil de una edificación, pero no puede interpretarse como una
+certificación perpetua sobre su condición futura. Una estructura cambia con el paso del
+tiempo y con las circunstancias a las cuales queda expuesta. El hormigón puede
+experimentar fisuras, desprendimientos y deterioro; el acero de refuerzo puede quedar
+expuesto o sufrir corrosión; pueden ocurrir asentamientos, deformaciones y filtraciones
+capaces de afectar elementos estructurales; balcones, fachadas y otros componentes
+exteriores pueden deteriorarse; y obras de remodelación, ampliación o reparación
+pueden modificar las condiciones originalmente contempladas durante el diseño. Estos
+procesos no necesariamente producen una falla inmediata, pero pueden acumularse
+durante años si no existe un mecanismo que requiera evaluar profesionalmente la
+condición de la edificación.
+Los sistemas eléctricos tampoco permanecen inalterados durante la vida útil de
+una estructura. Los componentes envejecen, se sustituyen o amplían; pueden añadirse
+cargas que originalmente no existían; pueden deteriorarse conexiones, conductores,
+paneles, sistemas de protección y puesta a tierra; y la humedad, la corrosión, las
+inundaciones o un incendio pueden afectar equipos cuya apariencia exterior no
+
+4
+necesariamente refleja la totalidad de su condición. Una edificación puede encontrarse
+estructuralmente apta para ocupación y, sin embargo, presentar condiciones eléctricas
+capaces de provocar incendios, electrocución, interrupciones o fallas de sistemas de
+emergencia. Por ello, cualquier programa serio de recertificación debe reconocer que la
+condición estructural y la condición eléctrica constituyen componentes relacionados con
+la seguridad, pero técnicamente distintos , y que requieren evaluaciones realizadas
+conforme a las competencias profesionales correspondientes.
+La antigüedad de una estructura tampoco significa, por sí sola, que esta sea
+insegura. Muchas edificaciones adecuadamente diseñadas, construidas y mantenidas
+pueden permanecer en servicio durante largos períodos. Sin embargo, el paso del tiempo
+constituye un criterio objetivo que razonablemente justifica comprobar cuál es su
+condición actual. La inspección periódica que esta Ley establece no parte de una
+presunción de peligrosidad. Parte de un principio de prevención: luego de determinado
+período, resulta razonable requerir que un profesional cualificado examine la edificación
+y determine si continúa en condiciones apropiadas para su uso, si requiere
+mantenimiento o reparación, si existen circunstancias que ameritan estudios adicionales
+o si se ha desarrollado una condición que exige intervención inmediata.
+Esta necesidad adquiere particular relevancia ante la realidad sísmica de Puerto
+Rico. Los movimientos experimentados desde finales de 2019, particularmente en la
+región sur, demostraron nuevamente que el riesgo sísmico forma parte de las condiciones
+físicas que deben ser consideradas durante toda la vida útil de nuestras edificaciones.
+Tales eventos afectaron estructuras construidas en distintas épocas y bajo diferentes
+estándares. Algunos daños fueron inmediatamente visibles, mientras otros requirieron
+evaluación profesional. A la misma vez, resulta necesario reconocer que ningún
+profesional puede garantizar responsablemente que una determinada estructura resistirá
+cualquier terremoto futuro, pues su comportamiento dependerá de múltiples factores,
+incluyendo las características, intensidad, duración y aceleración del evento, la distancia
+
+5
+a la fuente, las condiciones del terreno, el sistema estructural, su configuración y la
+condición particular de la edificación al momento de ocurrir.
+Esta Ley, por tanto, no exige garantías absolutas respecto a acontecimientos
+futuros. La evaluación estructural tendrá como objetivo determinar la condición existente
+e identificar señales de deterioro, daño, alteraciones o características que puedan afectar
+la seguridad. Como parte de dicha inspección se realizará una evaluación preliminar de
+vulnerabilidad sísmica dirigido a determinar si las características observadas justifican
+una evaluación especializada. De este modo, no se obliga indiscriminadamente a toda
+edificación a someterse a complejos y costosos análisis sísmicos, pero tampoco se permite
+ignorar señales o características que profesionalmente ameriten mayor estudio.
+La Asamblea Legislativa ya ha reconocido la necesidad de atender las edificaciones
+existentes. Mediante la Resolución Conjunta 16-2022 se ordenó a la Oficina de Gerencia
+de Permisos evaluar, adoptar y atemperar el “International Property Maintenance Code
+2021” a las condiciones físicas, ambientales y climáticas de Puerto Rico, así como
+implantar con carácter mandatorio y prospectivo un Código de Mantenimiento de
+Propiedades. Aquella Resolución contempló expresamente un proceso uniforme de
+inspección, certificación y recertificación de estructuras y edificios existentes mayores de
+dos mil (2,000) pies cuadrados y estableció un término no mayor de un (1) año para su
+cumplimiento.
+Transcurrido dicho término, Puerto Rico todavía no cuenta con el sistema
+operacional, permanente y uniforme contemplado en aquel mandato. Ante esa realidad,
+el Presidente del Senado de Puerto Rico, Hon. Thomas Rivera Schatz, requirió
+información relacionada con el cumplimiento de dicha política pública, la constitución y
+funcionamiento del Comité de Revisión de los Códigos de Construcción, los trabajos
+efectuados en torno al “International Property Maintenance Code 2021” y el estado de
+implantación del Código de Mantenimiento de Propiedades. El 17 de agosto de 2026 , el
+Senado de Puerto Rico aprobó la Petición de Información 2026-0108 ,mediante la cual se
+formalizó dicho ejercicio de fiscalización.
+
+6
+La contestación de la Oficina de Gerencia de Permisos confirmó que la agencia ha
+continuado trabajando con la revisión de los Códigos de Construcción, las ediciones
+recientes publicadas por el “International Code Council”, las enmiendas necesarias para
+atender las condiciones particulares de Puerto Rico y parámetros relacionados con diseño
+sísmico. También informó que el Comité ha revisado el contenido técnico del
+“International Property Maintenance Code 2021” y su incorporación al Puerto Rico
+Codes. Sin embargo, informó que no había preparado estudios independientes
+específicamente sobre la implantación del IPMC, pues las gestiones realizadas habían
+formado parte de los trabajos ordinarios del Comité.
+La propia agencia reconoció, además, que incorporar el texto de un Código de
+Mantenimiento de Propiedades constituye únicamente uno de los componentes
+necesarios para atender adecuadamente las edificaciones existentes. Un sistema de esta
+naturaleza supone un programa permanente de inspección, evaluación, certificación y
+seguimiento durante la vida útil de las estructuras, lo que requiere determinar el universo
+cubierto, las entidades responsables de administrar y fiscalizar, los profesionales
+autorizados, la frecuencia, los mecanismos para documentar cumplimiento, las
+consecuencias administrativas, la coordinación gubernamental y los recursos necesarios.
+Más importante aún, la Oficina concluyó que la implantación requiere un marco
+jurídico que establezca expresamente las facultades, competencias, responsabilidades,
+procedimientos y mecanismos de cumplimiento necesarios para ejecutar dicho
+programa. Por ello, no resulta suficiente aprobar una nueva resolución conjunta que
+vuelva a ordenar el estudio de un asunto ya reconocido. Corresponde ahora establecer
+mediante Ley los componentes sustantivos y operacionales del sistema.
+La Orden Administrativa OGPe 2026-03 provee parte de la infraestructura técnica
+que puede utilizarse. Mediante dicha Orden se constituyó y activó el Comité de Revisión
+de los Códigos de Construcción, compuesto por representantes gubernamentales,
+organizaciones profesionales, municipios y sectores relacionados con la industria. La
+Orden faculta al Comité a estudiar y evaluar revisiones a los códigos, analizar impactos
+
+7
+sobre vida, salud, seguridad y costos, examinar legislación y estudios técnicos,
+recomendar subcomités especializados y preparar informes. También asigna al “Deputy
+Building Official” funciones de coordinación, convocatoria, creación de subcomités y
+custodia del récord administrativo.
+Esta Ley utiliza dicha estructura en lugar de crear otra junta o comisión. La OGPe
+será la entidad responsable de administrar y fiscalizar el Programa; el Secretario Auxiliar,
+en su capacidad de “Building Official”, tendrá responsabilidad administrativa por su
+implantación; el “Deputy Building Official” coordinará los asuntos técnicos y
+operacionales correspondientes; el Comité servirá como asesor respecto a metodologías
+y estándares; y los profesionales licenciados realizarán las inspecciones individuales y
+responderán por sus certificaciones.
+A su vez, las obligaciones esenciales quedan establecidas directamente mediante
+Ley. La OGPe tendrá el deber de identificar progresivamente las edificaciones sujetas,
+desarrollar el Registro, crear expedientes individuales, establecer fechas de
+cumplimiento, habilitar formularios y sistemas electrónicos, emitir avisos, identificar
+incumplimientos, fiscalizar reparaciones, administrar prórrogas, auditar certificaciones,
+atender querellas, actuar prioritariamente ante condiciones peligrosas y coordinar con
+municipios y otras entidades. El reglamento tendrá un papel importante, pero no podrá
+utilizarse para decidir posteriormente si el Programa existirá, qué edificios estarán
+cubiertos o con qué frecuencia deberán inspeccionarse.
+La responsabilidad profesional también queda claramente delimitada. Los
+profesionales deberán actuar únicamente dentro de su competencia, inspeccionar
+físicamente los componentes correspondientes, documentar los hallazgos, identificar las
+limitaciones de su evaluación y exigir estudios adicionales cuando no exista información
+suficiente para emitir una conclusión responsable. La independencia profesional será
+fundamental: una clasificación no podrá ser alterada para reducir costos, facilitar una
+transacción, evitar una reparación o asegurar la contratación posterior del mismo
+profesional.
+
+8
+En materia estructural, el sistema operará inicialmente mediante una inspección
+visual y documental. Cuando los hallazgos lo justifiquen, procederá una segunda fase
+con pruebas o análisis especializados. La evaluación preliminar de vulnerabilidad
+sísmica permitirá identificar edificios que requieren evaluaciones adicionales sin imponer
+automáticamente una rehabilitación. En materia eléctrica, se atenderán los sistemas
+generales y comunes capaces de representar riesgos de incendio, electrocución,
+sobrecalentamiento o falla de servicios esenciales.
+La metodología técnica que sustente estas evaluaciones deberá desarrollarse
+conforme a prácticas profesionales reconocidas para la evaluación de edificaciones
+existentes. A esos fines, la “American Society of Civil Engineers” y su “Structural
+Engineering Institute” (ASCE/SEI, por sus siglas en inglés) han desarrollado guías y
+referencias técnicas especializadas, entre ellas el “Structural Condition Assessment of
+Existing Buildings: A Guideline, Manual of Practice No. 158”, dirigido a la evaluación de
+la condición estructural de edificios existentes, y el “Guideline for Condition Assessment
+of the Building Envelope”, ASCE/SEI 30-14, aplicable a la evaluación de las fachadas,
+cubiertas y demás componentes de la envolvente de las edificaciones. Estas referencias
+reconocen la importancia de una evaluación sistemática que considere el historial de la
+estructura, sus materiales, componentes y sistemas, las manifestaciones de deterioro, las
+limitaciones de la inspección, la necesidad de investigaciones adicionales y la adecuada
+documentación de los hallazgos. Asimismo, la política pública promovida por ASCE
+reconoce la importancia de programas periódicos y documentados de monitoreo,
+inspección, mantenimiento y rehabilitación de las instalaciones existentes. Esta Ley
+incorpora dichos principios sin adoptar de manera automática una publicación técnica
+particular, y encomienda a la OGPe y al Comité evaluar y mantener actualizadas las
+metodologías aplicables a las condiciones particulares de Puerto Rico.
+Los resultados serán uniformes y tendrán consecuencias igualmente claras. La
+Categoría I significará que no se identificaron condiciones que impidan razonablemente
+continuar la ocupación. La Categoría II permitirá la ocupación sujeta a correcciones. La
+
+9
+Categoría III indicará que hace falta una evaluación adicional antes de emitir una
+conclusión definitiva. La Categoría IV identificará una condición peligrosa y activará los
+mecanismos de intervención inmediata. Las reparaciones se clasificarán, además, por
+prioridad para evitar que toda deficiencia sea tratada como una emergencia y, al mismo
+tiempo, impedir que una condición seria quede indefinidamente pendiente.
+Los condominios recibirán un tratamiento particular. El Consejo de Titulares será
+responsable del cumplimiento respecto a los elementos comunes y la Junta de Directores
+tendrá el deber de gestionar las inspecciones, informar a los titulares y procurar las
+reparaciones. Cuando exista una reparación requerida por razones de seguridad, la
+obligación de hacerla no podrá ser rechazada mediante una votación. El Consejo
+conservará la autoridad para determinar la forma razonable de financiar y ejecutar los
+trabajos, pero no podrá utilizar sus procesos internos para dejar sin efecto una obligación
+legal de seguridad.
+Las estructuras gubernamentales tampoco estarán exentas. Cada entidad pública
+deberá identificar sus edificaciones sujetas, programar las inspecciones y presupuestar
+los gastos correspondientes. Las instalaciones esenciales recibirán prioridad,
+particularmente después de desastres, porque la pérdida de su funcionalidad puede
+afectar directamente la capacidad del Gobierno para proteger vidas y responder a una
+emergencia.
+Finalmente, el Programa se implantará de manera progresiva. La antigüedad y el
+riesgo determinarán el orden inicial de incorporación. Esta implantación escalonada
+permitirá al Gobierno desarrollar de manera ordenada la infraestructura administrativa
+y tecnológica necesaria, ampliar progresivamente la disponibilidad de profesionales
+cualificados y distribuir la demanda de inspecciones durante un período razonable,
+evitando que la legislación imponga, desde su entrada en vigor, una carga administrativa y
+profesional que dificulte su ejecución efectiva.
+Esta Ley no procura crear burocracia por el mero ejercicio de regula , sino
+establecer un sistema permanente de responsabilidad, prevención, información y
+
+10
+capacidad de intervención. Ninguna legislación puede impedir un terremoto o un
+huracán, ni garantizar que una estructura jamás experimentará una falla. El Gobierno, sin
+embargo, sí puede establecer mecanismos para que las condiciones razonablemente
+detectables sean identificadas y atendidas antes de que el paso del tiempo, el deterioro o
+un evento natural las conviertan en una amenaza mayor.
+El Gobierno de Puerto Rico no debe esperar a que ocurra una tragedia para
+preguntarse si una condición pudo haber sido advertida y corregida. La prevención exige
+actuar antes del desastre, mediante un sistema permanente que permita conocer la
+condición de nuestras edificaciones, identificar sus riesgos y promover las medidas
+necesarias para atenderlos. Esa es la política pública que mediante esta Ley se establece.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Título.
+2 Esta Ley se conocerá y podrá citarse como la “Ley de Inspección y Recertificación
+3 de Edificaciones Existentes de Puerto Rico”.
+4 Artículo 2.- Política Pública.
+5 Se declara política pública del Gobierno de Puerto Rico establecer y mantener un
+6 sistema obligatorio, uniforme, periódico, preventivo y técnicamente fundamentado para
+7 conocer, evaluar y documentar las condiciones estructurales y eléctricas de las
+8 edificaciones existentes sujetas a esta Ley durante su vida útil.
+9 El Programa tendrá como propósitos:
+10 (a) identificar oportunamente deterioro, daño o condiciones capaces de afectar la
+11 seguridad;
+12 (b) promover mantenimiento y corrección oportuna;
+13 (c) establecer términos uniformes de inspección y recertificación;
+
+11
+1 (d) determinar cuándo resulte necesaria una evaluación especializada;
+2 (e) establecer procedimientos proporcionales ante condiciones peligrosas;
+3 (f) definir responsabilidades para propietarios, profesionales, condominios y
+4 entidades gubernamentales;
+5 (g) desarrollar información confiable sobre cumplimiento;
+6 (h) permitir evaluaciones posteriores a eventos que puedan alterar una estructura;
+7 (i) evitar duplicidad innecesaria;
+8 (j) mantener estándares uniformes en Puerto Rico; y
+9 (k) proteger la vida, salud, seguridad y propiedad.
+10 Artículo 3.- Principios de aplicación.
+11 Esta Ley será interpretada conforme a los siguientes principios:
+12 (a) la antigüedad activa una evaluación y no constituye por sí sola una presunción
+13 de inseguridad;
+14 (b) la certificación evalúa condiciones presentes y no constituye garantía absoluta
+15 sobre eventos futuros;
+16 (c) las evaluaciones guardarán relación con la estructura y los hallazgos;
+17 (d) las pruebas invasivas o especializadas se requerirán únicamente cuando exista
+18 fundamento técnico;
+19 (e) la intervención gubernamental será proporcional a la gravedad del riesgo;
+20 (f) las condiciones peligrosas tendrán prioridad;
+21 (g) el profesional conservará independencia de juicio;
+22 (h) la OGPe administrará y fiscalizará sin sustituir la responsabilidad profesional;
+
+12
+1 (i) la reglamentación desarrollará los aspectos técnicos y operacionales sin alterar
+2 los elementos sustantivos establecidos mediante Ley; y
+3 (j) la antigüedad no impondrá automáticamente todos los requisitos
+4 correspondientes a una construcción nueva.
+5 Artículo 4.- Definiciones.
+6 Para propósitos de esta Ley:
+7 (a) “Apta para ocupación”.- Clasificación correspondiente a una edificación
+8 respecto a la cual no se identificaron condiciones que razonablemente impidan continuar
+9 su utilización.
+10 (b) “Certificación”.- Documento suscrito y sellado por el profesional cualificado
+11 que consigna el resultado de una inspección.
+12 (c) “Comité”.- Comité de Revisión de los Códigos de Construcción establecido
+13 conforme a la Ley 161-2009.
+14 (d) “Condición peligrosa”.- Condición estructural o eléctrica que representa un
+15 riesgo inmediato o sustancial para la vida, seguridad o integridad física.
+16 (e) “Deficiencia de mantenimiento”.- Condición que requiere mantenimiento o
+17 reparación, pero que no representa al momento de la evaluación un riesgo sustancial para
+18 la ocupación.
+19 (f) “Deficiencia mayor”.- Condición que puede afectar materialmente la seguridad
+20 si no se corrige oportunamente.
+
+13
+1 (g) “Edificación”.- Estructura permanente destinada total o parcialmente a
+2 cualquier uso residencial, comercial, industrial, institucional, educacional, hospitalario,
+3 gubernamental o de reunión pública.
+4 (h) “Evaluación de segunda fase”.- Evaluación detallada requerida cuando la
+5 inspección inicial no provea base suficiente para emitir responsablemente una
+6 conclusión.
+7 (i) “Instalación esencial”.- Edificación cuya pérdida de funcionalidad pueda
+8 afectar sustancialmente la protección de la vida, respuesta a emergencias o continuidad
+9 de servicios indispensables.
+10 (j) “Inspección extraordinaria”.- Evaluación requerida fuera del ciclo ordinario
+11 como consecuencia de un evento capaz de afectar una edificación.
+12 (k) “Inspección periódica”.- Evaluación estructural y eléctrica requerida conforme
+13 a esta Ley.
+14 (l) “OGPe”.- Oficina de Gerencia de Permisos o entidad gubernamental que
+15 posteriormente ejerza las funciones correspondientes al “Building Official” de Puerto
+16 Rico.
+17 (m) “Profesional cualificado”.- Ingeniero licenciado y autorizado para ejercer en
+18 Puerto Rico con competencia profesional pertinente a la disciplina y alcance de la
+19 evaluación.
+20 (n) “Programa”.- Programa de Inspección y Recertificación de Edificaciones
+21 Existentes.
+
+14
+1 (o) “Propietario”.- Persona natural o jurídica, pública o privada, titular de la
+2 edificación. Respecto a elementos comunes de un condominio, significará el Consejo de
+3 Titulares.
+4 (p) “Recertificación”.- Certificación periódica posterior a la primera inspección.
+5 (q) “Registro”.- Registro de Inspección y Recertificación de Edificaciones
+6 Existentes.
+7 (r) “Sistema estructural”.- Conjunto de elementos que soportan y transmiten las
+8 cargas principales de una edificación.
+9 (s) “Vulnerabilidad sísmica”.- Característica o condición que pueda incidir sobre
+10 el comportamiento de una edificación ante una demanda sísmica y amerite evaluación
+11 adicional.
+12 (t) “Zona de exposición ambiental acelerada”.- Área identificada mediante
+13 criterios técnicos objetivos en la cual condiciones ambientales, incluyendo exposición
+14 marina, salinidad, aerosol marino, humedad persistente, inundación recurrente,
+15 ambiente industrial corrosivo u otros agentes físicos o químicos, puedan acelerar
+16 materialmente el deterioro de los componentes estructurales, eléctricos o constructivos
+17 de una edificación. Incluye las Zonas de Exposición Marina Acelerada identificadas
+18 conforme a esta Ley.
+19 Artículo 5.- Administración del Programa; deberes, responsabilidades y facultades
+20 de la OGPe.
+
+15
+1 La OGPe será la entidad responsable de la administración, implantación,
+2 coordinación, fiscalización y cumplimiento uniforme del Programa de Inspección y
+3 Recertificación de Edificaciones Existentes establecido mediante esta Ley.
+4 El Secretario Auxiliar de la OGPe, en su capacidad de “Building Official” de Puerto
+5 Rico, tendrá la responsabilidad administrativa principal de asegurar la implantación
+6 efectiva del Programa. Podrá delegar funciones operacionales y técnicas en el Deputy
+7 “Building Official” y en personal de la OGPe, pero dicha delegación no relevará a la
+8 agencia de las responsabilidades establecidas mediante esta Ley.
+9 La OGPe utilizará prioritariamente su estructura administrativa, tecnológica y
+10 fiscalizadora existente. No se requerirá la creación de una nueva secretaría auxiliar, junta,
+11 corporación, oficina independiente o instrumentalidad para administrar este Programa.
+12 Para cumplir con los propósitos de esta Ley, la OGPe tendrá los siguientes deberes,
+13 responsabilidades y facultades:
+14 (a) Identificación e inventario de edificaciones sujetas.
+15 La OGPe deberá desarrollar, mantener y actualizar continuamente un inventario
+16 de las edificaciones que estén o puedan quedar sujetas al Programa.
+17 Para preparar dicho inventario, la OGPe deberá utilizar, en la medida en que estén
+18 disponibles, los datos contenidos en:
+19 1. el Sistema Unificado de Información;
+20 2. los expedientes de permisos de construcción y uso;
+21 3. los registros y bases de datos de la Junta de Planificación;
+
+16
+1 4. la información disponible en el Centro de Recaudación de Ingresos
+2 Municipales;
+3 5. los registros de los municipios;
+4 6. los expedientes de la Autoridad de Edificios Públicos;
+5 7. los registros del Departamento de Educación, Departamento de Salud,
+6 Departamento de la Vivienda y demás entidades con titularidad o
+7 administración de edificios públicos;
+8 8. la información disponible sobre inmuebles sometidos al Régimen de
+9 Propiedad Horizontal; y
+10 9. cualquier otra fuente gubernamental confiable que permita identificar la
+11 localización, antigüedad, uso, área o características generales de una
+12 edificación.
+13 La falta de información completa sobre una estructura no impedirá que sea
+14 incorporada al inventario cuando exista evidencia suficiente para determinar
+15 razonablemente que está sujeta a esta Ley.
+16 La OGPe establecerá mecanismos para corregir información errónea y para que
+17 los propietarios puedan presentar documentos que acrediten la edad, uso, área, número
+18 de niveles u otra característica pertinente.
+19 (b) Expediente individual.
+20 La OGPe establecerá un expediente electrónico para cada edificación identificada
+21 como sujeta al Programa.
+22 Dicho expediente deberá incluir, como mínimo:
+
+17
+1 1. dirección física;
+2 2. número de catastro, cuando esté disponible;
+3 3. titular conocido;
+4 4. uso principal;
+5 5. área bruta aproximada;
+6 6. número de niveles;
+7 7. año o fecha de construcción;
+8 8. fundamento utilizado para determinar su antigüedad;
+9 9. fecha de la primera inspección requerida;
+10 10. fecha de cada certificación presentada;
+11 11. identidad y número de licencia de los profesionales certificantes;
+12 12. clasificación resultante de cada inspección;
+13 13. evaluaciones adicionales requeridas;
+14 14. reparaciones o medidas correctivas pendientes;
+15 15. certificaciones de corrección recibidas;
+16 16. órdenes administrativas vigentes;
+17 17. multas impuestas, cuando proceda;
+18 18. fecha de cierre de los hallazgos; y
+19 19. fecha de la próxima recertificación.
+20 La ausencia de algún dato no impedirá la apertura del expediente.
+21 (c) Registro.
+
+18
+1 La OGPe establecerá y administrará el Registro de Inspección y Recertificación de
+2 Edificaciones Existentes.
+3 El Registro constituirá el repositorio oficial para documentar el cumplimiento con
+4 el Programa y deberá integrarse, en la medida técnicamente viable, con el Sistema
+5 Unificado de Información.
+6 La OGPe será responsable de asegurar que el Registro permita:
+7 1. identificar las edificaciones sujetas;
+8 2. conocer cuándo corresponde su inspección;
+9 3. recibir electrónicamente las certificaciones;
+10 4. identificar certificaciones vencidas;
+11 5. registrar deficiencias y órdenes;
+12 6. documentar el cierre de hallazgos;
+13 7. generar avisos automáticos de vencimiento;
+14 8. producir estadísticas de cumplimiento;
+15 9. facilitar auditorías; y
+16 10. permitir al público verificar el estado general de cumplimiento de una
+17 edificación, sujeto a las disposiciones de confidencialidad y seguridad
+18 establecidas mediante esta Ley.
+19 (d) Determinación de la fecha inicial de cumplimiento.
+20 La OGPe deberá asignar a cada edificación identificada una fecha de
+21 cumplimiento conforme a su antigüedad, clasificación y calendario de implantación
+22 establecido mediante esta Ley.
+
+19
+1 La determinación deberá quedar reflejada en el Registro y estar disponible para
+2 consulta del propietario.
+3 (e) Avisos preventivos.
+4 Cuando la OGPe cuente con información suficiente para identificar al propietario,
+5 deberá emitir avisos:
+6 1. no menos de ciento ochenta (180) días antes;
+7 2. no menos de noventa (90) días antes; y
+8 3. no menos de treinta (30) días antes.
+9 Los avisos indicarán la edificación, fecha límite, inspecciones requeridas,
+10 mecanismo para presentar documentos, consecuencias generales del incumplimiento y
+11 procedimiento para corregir información.
+12 La ausencia de aviso no relevará al propietario de una obligación impuesta
+13 directamente por Ley.
+14 (f) Formularios uniformes.
+15 La OGPe establecerá, como mínimo:
+16 1. formulario de certificación estructural;
+17 2. formulario de certificación eléctrica;
+18 3. formulario de evaluación preliminar de vulnerabilidad sísmica;
+19 4. formulario de condición peligrosa;
+20 5. formulario de certificación de corrección;
+21 6. solicitud de prórroga;
+22 7. solicitud de corrección de información; y
+
+20
+1 8. formulario de querella.
+2 (g) Presentación electrónica.
+3 La OGPe establecerá un procedimiento electrónico para presentar certificaciones,
+4 informes cuando sean requeridos, solicitudes, notificaciones y demás documentos.
+5 El sistema deberá emitir confirmación, identificar fecha y hora, asociar
+6 documentos al expediente, identificar al profesional y permitir consultar el estado
+7 administrativo.
+8 (h) Revisión administrativa de las certificaciones.
+9 La OGPe verificará administrativamente que cada certificación:
+10 1. corresponda a la edificación;
+11 2. sea oportuna;
+12 3. esté firmada y sellada por profesional autorizado;
+13 4. identifique el tipo de inspección;
+14 5. incluya clasificación;
+15 6. identifique correcciones o evaluaciones adicionales; y
+16 7. cumpla con los elementos administrativos requeridos.
+17 La aceptación administrativa no constituirá aprobación técnica independiente.
+18 (i) Requerimiento del informe técnico completo.
+19 La OGPe podrá requerir el informe técnico completo cuando:
+20 1. exista una condición peligrosa;
+21 2. se requiera segunda fase;
+22 3. exista una querella fundamentada;
+
+21
+1 4. existan contradicciones materiales;
+2 5. el caso sea auditado;
+3 6. exista una investigación;
+4 7. sea necesario verificar una orden; o
+5 8. exista otra circunstancia específica de seguridad.
+6 (j) Fiscalización de términos.
+7 La OGPe identificará trimestralmente:
+8 1. certificaciones próximas a vencer;
+9 2. certificaciones vencidas;
+10 3. evaluaciones de segunda fase pendientes;
+11 4. reparaciones próximas a vencer;
+12 5. reparaciones vencidas;
+13 6. certificaciones de corrección pendientes;
+14 7. órdenes incumplidas; y
+15 8. incumplimientos recurrentes.
+16 (k) Avisos de incumplimiento.
+17 El Aviso identificará obligación, vencimiento, actuaciones necesarias, término de
+18 corrección, consecuencias y derechos de revisión.
+19 Salvo condición peligrosa, concederá treinta (30) días para corregir antes de
+20 imponer la primera multa.
+21 1. Administración de correcciones.
+
+22
+1 La OGPe registrará el hallazgo, su prioridad, término y estado; mantendrá abierto
+2 el expediente hasta recibir la certificación de corrección y fiscalizará el vencimiento.
+3 (m) Prórrogas.
+4 Toda determinación considerará la naturaleza de la deficiencia, el nivel de riesgo,
+5 la complejidad de las obras requeridas, los permisos necesarios, la disponibilidad de
+6 materiales, las medidas provisionales adoptadas, la diligencia demostrada y una fecha
+7 cierta para la terminación de los trabajos.
+8 La prórroga será escrita y no podrá permitir que permanezca ocupada una
+9 estructura cuando exista una condición peligrosa incompatible con la ocupación.
+10 (n) Condiciones peligrosas.
+11 La OGPe establecerá un mecanismo de recepción y atención prioritaria para
+12 notificaciones de condiciones peligrosas.
+13 Recibida una notificación deberá:
+14 1. acusar recibo;
+15 2. abrir inmediatamente un incidente;
+16 3. evaluar la condición;
+17 4. requerir información cuando sea necesario;
+18 5. determinar si procede verificación;
+19 6. coordinar con otras entidades;
+20 7. determinar medidas provisionales;
+21 8. emitir la orden correspondiente; y
+
+23
+1 9. mantener abierto el incidente hasta que exista evidencia suficiente para
+2 cerrarlo.
+3 (o) Órdenes de seguridad.
+4 La OGPe podrá ordenar:
+5 1. corrección inmediata;
+6 2. apuntalamiento;
+7 3. estabilización;
+8 4. barreras;
+9 5. cierre de áreas;
+10 6. desconexión o aislamiento eléctrico;
+11 7. limitación de uso;
+12 8. desalojo parcial;
+13 9. desalojo total; o
+14 10. cualquier otra medida indispensable y proporcional.
+15 (p) Inspecciones extraordinarias.
+16 La OGPe administrará las inspecciones extraordinarias y establecerá naturaleza
+17 del evento, área, estructuras potencialmente expuestas, componentes, alcance, términos
+18 y procedimiento.
+19 (q) Programa de auditoría.
+20 La OGPe establecerá auditorías basadas en riesgo, reincidencia, querellas,
+21 condiciones peligrosas, patrones documentados y selección aleatoria.
+22 (r) Querellas.
+
+24
+1 La OGPe establecerá un procedimiento para recibir querellas relacionadas con
+2 cualquier posible incumplimiento.
+3 (s) Referidos profesionales.
+4 Cuando exista fundamento razonable para entender que un profesional incurrió
+5 en actuación impropia, la OGPe referirá el asunto al organismo profesional competente.
+6 (t) Coordinación interagencial.
+7 La OGPe coordinará con las entidades gubernamentales necesarias para
+8 identificar estructuras, compartir información, evitar duplicidad y responder a
+9 emergencias.
+10 (u) Coordinación municipal.
+11 La OGPe podrá formalizar acuerdos con municipios, requiriendo el uso uniforme
+12 del Registro, clasificaciones, formularios, términos y estándares.
+13 (v) Intercambio de información.
+14 Las agencias y municipios deberán suministrar información razonablemente
+15 disponible, sujeta a las leyes de confidencialidad.
+16 (w) Protección de información.
+17 La OGPe protegerá planos, cálculos, evaluaciones detalladas de vulnerabilidad,
+18 información de sistemas críticos, información de seguridad física y datos protegidos.
+19 (x) Orientación pública.
+20 La OGPe publicará y mantendrá disponible material de orientación que explique,
+21 de manera clara y accesible, quiénes estarán material de orientación quiénes estarán
+22 sujetos al Programa, los términos y fechas de cumplimiento, los profesionales autorizados
+
+25
+1 para realizar las inspecciones, el alcance de estas, las categorías de evaluación, los
+2 requisitos aplicables a las reparaciones, las condiciones y procedimientos para solicitar
+3 prórrogas, las consecuencias del incumplimiento, el funcionamiento del Registro y los
+4 mecanismos para presentar querellas.
+5 (y) Estadísticas.
+6 La OGPe mantendrá estadísticas sobre edificaciones, certificaciones, resultados,
+7 evaluaciones, condiciones peligrosas, reparaciones, auditorías, querellas, multas y
+8 tiempos de atención.
+9 (z) Plan anual de fiscalización.
+10 La OGPe preparará un plan anual que identifique vencimientos esperados,
+11 prioridades, recursos, metas de auditoría, coordinación y actividades de orientación.
+12 (aa) Continuidad operacional.
+13 La OGPe mantendrá procedimientos alternos para emergencias o interrupciones
+14 tecnológicas.
+15 (bb) Personal y recursos.
+16 La OGPe evaluará anualmente sus necesidades de personal y consignará cualquier
+17 insuficiencia en el informe a la Asamblea Legislativa, incluyendo las necesidades de
+18 recursos humanos, tecnológicos, administrativos y presupuestarios necesarias para la
+19 adecuada ejecución del Programa.
+20 La falta de recursos adicionales no constituirá, por sí sola, causa para suspender,
+21 paralizar o dejar sin efecto unilateralmente el Programa ni las obligaciones establecidas
+22 por esta Ley.
+
+26
+1 (cc) Cargos administrativos.
+2 La OGPe podrá establecer cargos razonables por determinados trámites, limitados
+3 al costo razonable del servicio.
+4 (dd) Cumplimiento con los términos.
+5 La OGPe deberá cumplir con los términos de implantación establecidos por Ley.
+6 (ee) Prohibición de alterar los elementos esenciales.
+7 La OGPe no podrá mediante reglamento, orden, guía o interpretación:
+8 1. eliminar categorías expresamente cubiertas;
+9 2. ampliar sustancialmente el universo fuera de lo autorizado;
+10 3. alterar las edades;
+11 4. extender generalmente el ciclo;
+12 5. eliminar inspecciones requeridas;
+13 6. eliminar derechos procesales;
+14 7. alterar límites de multas; ni
+15 8. suspender indefinidamente el Programa.
+16 (ff) Responsabilidad institucional.
+17 La responsabilidad de la OGPe será administrar y hacer cumplir el sistema. La
+18 responsabilidad técnica por la condición de cada edificación corresponderá al profesional
+19 que realice y suscriba la evaluación, salvo actuaciones técnicas independientes realizadas
+20 por la agencia.
+21 Artículo 6.- Comité de Revisión de los Códigos de Construcción; Subcomité
+22 Técnico.
+
+27
+1 El Comité servirá como organismo técnico asesor de la OGPe.
+2 Dentro de noventa (90) días el Deputy Building Official constituirá un Subcomité
+3 Técnico de Inspección y Mantenimiento de Edificaciones Existentes.
+4 El Subcomité contará con representación y peritaje en las áreas de ingeniería
+5 estructural, ingeniería eléctrica, arquitectura, seguridad contra incendios, infraestructura
+6 pública, vivienda, propiedad horizontal, manejo de emergencias, construcción,
+7 mantenimiento y administración municipal.
+8 Tendrá funciones de:
+9 (a) recomendar criterios técnicos mínimos;
+10 (b) recomendar metodologías de evaluación preliminar de vulnerabilidad sísmica;
+11 (c) recomendar criterios de segunda fase;
+12 (d) recomendar parámetros de exposición ambiental;
+13 (e) evaluar periódicamente las normas, guías, estándares, metodologías y mejores
+14 prácticas profesionales aplicables a la inspección, evaluación de condición y
+15 recertificación de edificaciones existentes, incluyendo aquellas desarrolladas por la
+16 “American Society of Civil Engineers y su Structural Engineering Institute” (ASCE/SEI,
+17 por sus siglas en inglés), la “Federal Emergency Management Agency” (FEMA, por sus
+18 siglas en inglés), el “International Code Council” (ICC, por sus siglas en inglés), la
+19 “National Fire Protection Association” (NFPA, por sus siglas en inglés) y cualesquiera
+20 otras organizaciones técnicas competentes;
+21 (f) recomendar ajustes a formularios y protocolos;
+22 (g) evaluar la efectividad técnica del Programa; y
+
+28
+1 (h) recomendar a la OGPe la adopción o actualización de criterios, metodologías,
+2 protocolos y referencias técnicas aplicables al Programa, incluyendo, cuando resulten
+3 pertinentes, el “Structural Condition Assessment of Existing Buildings: A Guideline,
+4 Manual of Practice No. 158”, el “Guideline for Condition Assessment of the Building
+5 Envelope”, ASCE/SEI 30-14, sus documentos sucesores y cualesquiera otras normas o
+6 guías técnicamente reconocidas que resulten apropiadas a las condiciones de Puerto Rico.
+7 La evaluación o recomendación de una norma, guía o estándar técnico no tendrá
+8 el efecto de incorporarlo automáticamente a esta Ley. Su utilización como criterio
+9 obligatorio del Programa deberá realizarse mediante la reglamentación, protocolo o
+10 mecanismo legalmente aplicable, según corresponda, y ninguna actualización podrá
+11 reducir los requisitos mínimos establecidos expresamente mediante esta Ley.
+12 El Subcomité no revisará, aprobará ni adjudicará certificaciones individuales, ni
+13 intervendrá en determinaciones relacionadas con la condición particular de una
+14 edificación.
+15 Artículo 7.- Edificaciones sujetas.
+16 Quedarán sujetas al Programa las siguientes edificaciones:
+17 (a) toda edificación pública o privada con área bruta mayor de dos mil (2,000) pies
+18 cuadrados que alcance treinta (30) años;
+19 (b) toda edificación de tres (3) niveles o más que alcance treinta (30) años;
+20 (c) todo condominio que satisfaga cualquiera de dichos criterios;
+21 (d) toda instalación esencial que alcance veinticinco (25) años;
+22 (e) todo plantel escolar público o privado que alcance veinticinco (25) años; y
+
+29
+1 (f) toda edificación que cumpla con los criterios de área, número de niveles o
+2 condición de condominio establecidos en los incisos (a), (b) o (c), y que esté ubicada en
+3 una zona de exposición ambiental acelerada, cuya primera inspección corresponderá a
+4 los veinticinco (25) años.
+5 Para determinar el área se utilizará el área total de construcción de la edificación.
+6 Cuando varias estructuras funcionalmente independientes estén ubicadas en una
+7 misma finca, cada una será evaluada separadamente.
+8 La subdivisión, segregación, arrendamiento o división jurídica no podrá utilizarse
+9 para evadir la aplicación de esta Ley cuando físicamente se trate de una sola estructura.
+10 Artículo 8.- Edificaciones ubicadas en zonas de exposición marina o costera.
+11 Para propósitos de esta Ley, las edificaciones cuya localización las exponga de
+12 manera significativa y recurrente a condiciones marinas, salinidad, aerosol marino,
+13 acción directa del agua de mar, marejada ciclónica, inundación costera u otros agentes
+14 ambientales objetivamente asociados a la exposición marina o costera, estarán sujetas a
+15 las disposiciones especiales establecidas en este Artículo.
+16 La OGPe, con el asesoramiento del Comité de Revisión de los Códigos de
+17 Construcción y del Subcomité Técnico de Inspección y Mantenimiento de Edificaciones
+18 Existentes, identificará mediante reglamento las Zonas de Exposición Marina Acelerada
+19 en Puerto Rico.
+20 La delimitación de dichas zonas deberá fundamentarse en criterios técnicos
+21 objetivos y podrá considerar, entre otros:
+22 (a) la distancia de la edificación respecto al litoral o cuerpo de agua marina;
+
+30
+1 (b) la exposición directa o indirecta al aerosol marino y al salitre;
+2 (c) los patrones predominantes de viento;
+3 (d) la orientación de la edificación respecto al litoral;
+4 (e) la elevación de la propiedad;
+5 (f) las características topográficas del área;
+6 (g) la exposición histórica a marejada ciclónica, inundación costera o acción de
+7 oleaje;
+8 (h) la presencia conocida de concentraciones de cloruros u otros agentes capaces
+9 de acelerar la corrosión;
+10 (i) el historial de deterioro asociado a condiciones marinas en la edificación o
+11 estructuras comparables del área;
+12 (j) la ubicación de la edificación sobre el agua, inmediatamente adyacente al litoral
+13 o en estructuras de soporte expuestas directa o periódicamente a agua marina; y
+14 (k) cualquier otro factor reconocido por normas o prácticas técnicas aplicables a
+15 edificaciones ubicadas en ambientes marinos.
+16 La OGPe no establecerá la aplicabilidad de este Artículo exclusivamente mediante
+17 una distancia uniforme desde la costa cuando las condiciones particulares de exposición
+18 demuestren que una edificación localizada a mayor distancia puede estar sometida a un
+19 ambiente marino significativo o que una estructura localizada a menor distancia se
+20 encuentra sustancialmente protegida por condiciones topográficas o físicas.
+21 Toda edificación sujeta al Programa conforme al Artículo 7 que esté ubicada
+22 dentro de una Zona de Exposición Marina Acelerada estará sujeta a su primera
+
+31
+1 inspección estructural y eléctrica a los veinticinco (25) años de su construcción, en lugar
+2 del término ordinario de treinta (30) años establecido en esta Ley.
+3 La inspección estructural de una edificación comprendida en este Artículo deberá
+4 prestar particular atención, según resulte aplicable, a:
+5 (a) corrosión del acero de refuerzo;
+6 (b) acero expuesto;
+7 (c) fisuración, desprendimiento o delaminación del hormigón;
+8 (d) pérdida de sección de componentes metálicos;
+9 (e) deterioro de balcones, voladizos, barandas, escaleras, elementos exteriores y
+10 elementos de soporte;
+11 (f) penetración de humedad;
+12 (g) evidencia de ingreso o acumulación de cloruros cuando los hallazgos
+13 observados justifiquen su evaluación;
+14 (h) deterioro de conexiones, anclajes y componentes metálicos;
+15 (i) daños producidos por inundación costera, oleaje o marejada;
+16 (j) socavación, erosión o pérdida de soporte cuando la localización y características
+17 de la estructura hagan tales condiciones pertinentes; y
+18 (k) cualquier otra manifestación de deterioro razonablemente asociada a la
+19 exposición marina.
+20 Cuando los hallazgos de la primera fase indiquen corrosión significativa,
+21 desprendimiento del hormigón, pérdida de sección, penetración o acumulación de
+22 cloruros en niveles que puedan afectar materialmente los componentes de la edificación,
+
+32
+1 daño en elementos críticos o cualquier otra condición cuya extensión no pueda
+2 determinarse mediante inspección visual, el profesional deberá requerir, dentro de su
+3 ámbito de competencia, la evaluación de segunda fase necesaria conforme a esta Ley. La
+4 referencia a una primera o segunda fase de inspección se refiere al nivel de evaluación
+5 requerido y no sustituye las categorías de resultado establecidas en esta Ley.
+6 La inspección eléctrica deberá prestar particular atención a la presencia de
+7 corrosión, humedad, penetración de agua, deterioro de encerramientos y gabinetes,
+8 conexiones, conductores, sistemas de puesta a tierra, paneles, equipos de emergencia y
+9 demás componentes cuya condición pueda verse materialmente afectada por el ambiente
+10 marino.
+11 La clasificación de una edificación dentro de una Zona de Exposición Marina
+12 Acelerada no constituirá por sí sola una determinación de que la estructura es insegura,
+13 ni obligará automáticamente a realizar reparaciones, rehabilitación o sustitución de
+14 componentes. Cualquier actuación correctiva deberá estar sustentada por los hallazgos
+15 de la inspección correspondiente y se regirá por las disposiciones aplicables de esta Ley.
+16 Cuando una edificación comprendida en este Artículo haya sufrido inundación
+17 costera, impacto directo significativo de oleaje, marejada ciclónica u otro evento que
+18 razonablemente pueda haber comprometido sus componentes estructurales o eléctricos,
+19 la OGPe podrá requerir, mediante determinación fundamentada, una inspección
+20 extraordinaria conforme a esta Ley sin esperar al próximo ciclo ordinario de
+21 recertificación.
+
+33
+1 La OGPe mantendrá en el Registro la identificación de las edificaciones
+2 comprendidas en este Artículo y revisará periódicamente la delimitación de las Zonas de
+3 Exposición Marina Acelerada conforme a nueva información técnica, cambios en las
+4 condiciones de exposición y la experiencia adquirida mediante el Programa.
+5 La delimitación de las Zonas de Exposición Marina Acelerada deberá constar en
+6 mapas o instrumentos técnicos accesibles al público. La OGPe establecerá mediante
+7 reglamento un procedimiento para solicitar la revisión de la clasificación de una
+8 propiedad cuando se alegue que las condiciones físicas consideradas para su inclusión
+9 en una Zona de Exposición Marina Acelerada no corresponden a las características reales
+10 del lugar.
+11 Las referencias a la primera y segunda fase de inspección establecidas en este
+12 Artículo se entenderán como niveles de evaluación técnica y no sustituirán las categorías
+13 de resultado establecidas en esta Ley.
+14 Artículo 9.- Exclusiones e inspecciones equivalentes.
+15 Quedarán excluidas:
+16 (a) residencias unifamiliares independientes;
+17 (b) residencias bifamiliares independientes;
+18 (c) estructuras accesorias residenciales;
+19 (d) estructuras temporeras autorizadas;
+20 (e) estructuras agrícolas de baja ocupación; y
+21 (f) edificaciones sujetas a programas estatales o federales sustancialmente
+22 equivalentes reconocidos por la OGPe.
+
+34
+1 Toda equivalencia deberá constar por escrito e identificar el programa alterno,
+2 autoridad legal, alcance, periodicidad y componentes de esta Ley que quedan satisfechos.
+3 Si el programa alterno cubre solamente el componente estructural o eléctrico,
+4 continuará siendo obligatorio el restante.
+5 Artículo 10.- Determinación de la antigüedad.
+6 La antigüedad se computará desde la fecha en que la edificación quedó
+7 sustancialmente terminada y disponible para su utilización.
+8 Podrá establecerse mediante:
+9 (a) permiso de uso;
+10 (b) certificado de terminación;
+11 (c) permiso de construcción y evidencia de terminación;
+12 (d) expedientes oficiales;
+13 (e) catastro;
+14 (f) constancias registrales;
+15 (g) récords municipales;
+16 (h) tasaciones históricas; o
+17 (i) cualquier otra evidencia confiable.
+18 Cuando no pueda establecerse una fecha exacta, la OGPe utilizará dos o más
+19 fuentes razonablemente confiables para determinar el año aproximado.
+20 El propietario podrá solicitar corrección de la fecha asignada.
+21 Artículo 11.- Primera inspección; fecha de cumplimiento; ciclo de recertificación.
+
+35
+1 Toda edificación sujeta a esta Ley deberá obtener su primera inspección
+2 estructural y eléctrica al alcanzar la edad que corresponda conforme a los Artículos 7 y 8,
+3 según corresponda.
+4 Para propósitos de determinar el vencimiento, la fecha de cumplimiento será
+5 aquella que resulte del año de construcción reconocido en el Registro y del calendario de
+6 implantación aplicable. Cuando solamente pueda determinarse el año y no el mes exacto
+7 de terminación de la estructura, la OGPe podrá asignar administrativamente un mes de
+8 vencimiento con el propósito de distribuir razonablemente las inspecciones durante el
+9 año.
+10 La inspección periódica podrá realizarse dentro de los ciento ochenta (180) días
+11 anteriores a la fecha de vencimiento. La presentación anticipada dentro de dicho período
+12 no adelantará el ciclo de recertificación posterior.
+13 Una vez completada la primera inspección, las recertificaciones estructural y
+14 eléctrica deberán realizarse cada diez (10) años.
+15 La fecha correspondiente al ciclo siguiente se computará a partir de la fecha
+16 estatutaria en que correspondía cumplir y no desde la fecha en que se presentó
+17 tardíamente una certificación. El incumplimiento no tendrá, por tanto, el efecto de
+18 extender el término de la próxima recertificación.
+19 Las certificaciones estructural y eléctrica correspondientes a un mismo ciclo
+20 deberán referirse sustancialmente al mismo período de evaluación. La OGPe podrá
+21 aceptar que se realicen en fechas distintas dentro de un período que no exceda de ciento
+
+36
+1 ochenta (180) días, siempre que ambas se encuentren vigentes al momento de completar
+2 la recertificación.
+3 Cuando una edificación haya sido sometida recientemente a una evaluación
+4 estructural o eléctrica como consecuencia de:
+5 (a) una rehabilitación sustancial;
+6 (b) una reparación estructural importante;
+7 (c) un evento natural;
+8 (d) una orden gubernamental;
+9 (e) una inspección exigida por otro programa; o
+10 (f) cualquier otra circunstancia técnicamente equivalente,
+11 el propietario podrá solicitar que dicha evaluación sea acreditada total o parcialmente
+12 para satisfacer el ciclo correspondiente.
+13 La OGPe podrá reconocer dicha evaluación únicamente cuando determine que:
+14 1. fue realizada por profesionales que satisfacen los requisitos de esta Ley;
+15 2. se efectuó dentro de los doce (12) meses anteriores al vencimiento;
+16 3. su alcance es sustancialmente equivalente o superior;
+17 4. contiene la información técnica mínima requerida;
+18 5. no existen acontecimientos posteriores conocidos que razonablemente puedan
+19 haber alterado la condición evaluada; y
+20 6. se presenta la certificación uniforme correspondiente.
+21 El reconocimiento de una evaluación estructural no sustituirá automáticamente la
+22 evaluación eléctrica, ni viceversa.
+
+37
+1 Cuando una edificación experimente una modificación estructural significativa,
+2 cambio de uso, daño sustancial o evento que requiera una nueva evaluación conforme a
+3 otra disposición legal, la OGPe podrá determinar que la evaluación resultante constituya
+4 el comienzo de un nuevo ciclo, siempre que su alcance satisfaga íntegramente esta Ley.
+5 Artículo 12.- Implantación inicial escalonada y transición de edificaciones
+6 existentes.
+7 La incorporación inicial de las edificaciones que ya hayan alcanzado la edad de
+8 inspección al comenzar la fase operacional del Programa se realizará progresivamente
+9 para evitar una concentración excesiva de demanda profesional y administrativa.
+10 Las edificaciones se incorporarán conforme al siguiente calendario máximo:
+11 (a) las que tengan sesenta (60) años o más, dentro de los primeros dieciocho (18)
+12 meses;
+13 (b) las que tengan entre cincuenta (50) y cincuenta y nueve (59) años, dentro de los
+14 primeros veinticuatro (24) meses;
+15 (c) las que tengan entre cuarenta (40) y cuarenta y nueve (49) años, dentro de los
+16 primeros treinta y seis (36) meses; y
+17 (d) las que tengan entre treinta (30) y treinta y nueve (39) años, dentro de los
+18 primeros cuarenta y ocho (48) meses.
+19 Las instalaciones esenciales y planteles escolares que ya hayan alcanzado la edad
+20 de veinticinco (25) años deberán quedar incorporados dentro de los primeros veinticuatro
+21 (24) meses.
+
+38
+1 Las edificaciones comprendidas en el Artículo 8 que, al comenzar la fase
+2 operacional del Programa, hayan alcanzado veinticinco (25) años o más deberán quedar
+3 incorporadas al Programa dentro de los primeros veinticuatro (24) meses, sin perjuicio
+4 de que la OGPe establezca dentro de dicho término fechas de cumplimiento escalonadas
+5 utilizando criterios objetivos de antigüedad, nivel de exposición, uso, ocupación,
+6 localización o historial documentado de deterioro.
+7 La OGPe establecerá, dentro de cada grupo, fechas específicas de vencimiento
+8 utilizando uno o más criterios objetivos, incluyendo:
+9 1. antigüedad;
+10 2. uso;
+11 3. ocupación;
+12 4. municipio o región;
+13 5. número de catastro;
+14 6. número de expediente;
+15 7. exposición ambiental; o
+16 8. cualquier otro criterio puramente administrativo que facilite distribuir las
+17 inspecciones.
+18 La utilización de dichos criterios no podrá extender el término máximo
+19 correspondiente a cada grupo.
+20 Dentro de una misma categoría se dará prioridad a:
+21 (a) instalaciones esenciales;
+22 (b) edificios de alta ocupación;
+
+39
+1 (c) escuelas;
+2 (d) estructuras de mayor antigüedad;
+3 (e) edificaciones ubicadas en zonas de exposición ambiental acelerada;
+4 (f) edificaciones respecto a las cuales existan récords oficiales de daño estructural
+5 significativo; y
+6 (g) estructuras que hayan estado sujetas a órdenes gubernamentales relacionadas
+7 con su seguridad.
+8 Los propietarios podrán realizar voluntariamente la inspección antes de la fecha
+9 asignada. Cuando ello ocurra dentro de los doce (12) meses anteriores al período en que
+10 debía corresponder su incorporación, la OGPe podrá reconocerla como cumplimiento
+11 inicial.
+12 La OGPe deberá publicar con suficiente anticipación el calendario de implantación
+13 y establecer un mecanismo mediante el cual el propietario pueda conocer la fecha
+14 asignada a su estructura.
+15 Una controversia sobre la fecha asignada no suspenderá otras obligaciones de
+16 seguridad independientes, pero no se impondrá una multa por falta de recertificación
+17 mientras esté pendiente una solicitud bona fide para corregir un error material en la
+18 antigüedad o clasificación de la estructura.
+19 Artículo 13.- Deberes y responsabilidades del propietario.
+20 El propietario será responsable del cumplimiento independientemente de que
+21 haya recibido o no aviso de la OGPe.
+22 Tendrá, como mínimo, los siguientes deberes:
+
+40
+1 (a) verificar la fecha de inspección;
+2 (b) contratar oportunamente profesionales cualificados;
+3 (c) facilitar acceso;
+4 (d) suministrar documentación disponible;
+5 (e) informar daños, reparaciones y modificaciones significativas conocidas;
+6 (f) sufragar inspecciones, estudios y reparaciones;
+7 (g) conservar informes;
+8 (h) presentar o procurar la presentación de las certificaciones;
+9 (i) completar las reparaciones;
+10 (j) solicitar oportunamente prórrogas;
+11 (k) obtener certificaciones de corrección;
+12 (l) cumplir las órdenes finales;
+13 (m) actualizar la información de titularidad; y
+14 (n) informar a un adquirente sobre órdenes finales o reparaciones de seguridad
+15 pendientes.
+16 Los contratos privados podrán distribuir económicamente costos, pero no
+17 alterarán frente a la OGPe la responsabilidad legal del propietario.
+18 Artículo 14.- Profesionales autorizados; cualificaciones y competencia profesional.
+19 Las inspecciones, evaluaciones, certificaciones y recertificaciones requeridas
+20 mediante esta Ley deberán ser realizadas y suscritas por profesionales legalmente
+21 autorizados para ejercer en Puerto Rico y con competencia profesional relacionada con la
+22 naturaleza de la evaluación correspondiente.
+
+41
+1 (a) Inspección estructural.
+2 La inspección estructural, la evaluación preliminar de vulnerabilidad sísmica, las
+3 evaluaciones estructurales de segunda fase y las certificaciones relacionadas con la
+4 condición estructural deberán ser realizadas y suscritas por un ingeniero licenciado y
+5 autorizado para ejercer en Puerto Rico con preparación, conocimiento y experiencia
+6 pertinente en:
+7 1. análisis, diseño o evaluación de estructuras;
+8 2. comportamiento de materiales y sistemas estructurales;
+9 3. identificación de deterioro y patologías de edificaciones existentes;
+10 4. evaluación de daños;
+11 5. códigos y estándares aplicables a estructuras existentes; y
+12 6. demás asuntos directamente relacionados con el alcance de la inspección.
+13 La mera posesión de una licencia profesional no relevará al ingeniero de su
+14 obligación de aceptar únicamente trabajos para los cuales posea competencia.
+15 Cuando la naturaleza, tamaño, complejidad, sistema estructural o hallazgos
+16 excedan razonablemente su experiencia, deberá limitar su actuación, informar al
+17 propietario y recomendar la participación de otro profesional con la competencia
+18 especializada necesaria.
+19 (b) Inspección eléctrica.
+20 La inspección y certificación eléctrica será realizada y suscrita por un ingeniero
+21 licenciado y autorizado para ejercer en Puerto Rico con preparación, conocimiento y
+22 experiencia pertinente en sistemas eléctricos de edificaciones.
+
+42
+1 El profesional deberá poseer competencia, según corresponda, en:
+2 1. distribución eléctrica;
+3 2. sistemas de protección;
+4 3. puesta a tierra;
+5 4. alimentadores y paneles;
+6 5. sistemas de emergencia y respaldo;
+7 6. identificación de deterioro;
+8 7. evaluación de sistemas existentes; y
+9 8. códigos y estándares aplicables.
+10 (c) Independencia de certificaciones.
+11 Las certificaciones estructural y eléctrica serán independientes.
+12 Un mismo profesional podrá emitir ambas únicamente cuando esté legalmente
+13 autorizado y posea competencia demostrable en ambas disciplinas.
+14 (d) Licencia vigente.
+15 El profesional deberá mantener vigente su licencia o autorización, identificar
+16 nombre, número de licencia, firma y sello y certificar que no existe impedimento conocido
+17 para realizar el trabajo.
+18 (e) Requisitos reglamentarios.
+19 La OGPe podrá establecer requisitos razonables de experiencia, adiestramiento y
+20 educación continua, pero no podrá crear una licencia o especialidad profesional no
+21 autorizada por ley.
+22 (f) Personal auxiliar.
+
+43
+1 Podrá utilizarse personal auxiliar bajo supervisión responsable, sin reducir la
+2 responsabilidad del profesional que suscribe.
+3 (g) Profesionales gubernamentales.
+4 Los mismos requisitos aplicarán a profesionales empleados o contratados por
+5 entidades públicas.
+6 (h) Directorio informativo.
+7 La OGPe podrá mantener un directorio de profesionales que hayan completado
+8 adiestramientos del Programa.
+9 Su inclusión no constituirá recomendación, endoso o garantía gubernamental.
+10 Artículo 15.- Deberes, responsabilidades y alcance del profesional cualificado.
+11 Todo profesional que acepte realizar una inspección, evaluación o certificación
+12 asumirá responsabilidad por la suficiencia profesional de los trabajos comprendidos
+13 dentro del alcance contratado.
+14 (a) Determinación inicial de competencia.
+15 Antes de aceptar el trabajo deberá evaluar uso, dimensiones, niveles, sistema,
+16 antigüedad, complejidad, historial y características que puedan requerir conocimiento
+17 especializado.
+18 (b) Preparación.
+19 Deberá revisar los documentos razonablemente disponibles, identificar áreas y
+20 sistemas a examinar, establecer alcance, identificar limitaciones y coordinar acceso.
+21 (c) Inspección personalmente realizada o supervisada.
+
+44
+1 No podrá suscribir una certificación basada exclusivamente en fotografías de
+2 terceros, declaraciones del propietario, informes antiguos, cuestionarios o visitas
+3 virtuales cuando corresponda realizar inspección física actual.
+4 (d) Evaluación independiente.
+5 No podrá alterar o minimizar un hallazgo por presión del propietario, costo de
+6 reparación, consecuencias económicas, compraventa, vencimiento de permisos, presión
+7 de una Junta de Directores, solicitud de contratistas o consideraciones ajenas a la
+8 evaluación técnica.
+9 (e) Áreas inspeccionadas y limitaciones.
+10 El informe identificará áreas inspeccionadas, inaccesibles, componentes ocultos y
+11 limitaciones. Cuando una limitación material impida evaluar un componente crítico, no
+12 podrá emitirse una clasificación final favorable hasta obtener información suficiente.
+13 (f) Hallazgos incidentales fuera de su disciplina.
+14 Cuando observe una condición aparentemente seria fuera de su disciplina deberá
+15 informarla, consignarla y recomendar la evaluación del profesional correspondiente. Si
+16 aparenta existir peligro inmediato para la vida, deberá realizar la notificación
+17 correspondiente.
+18 (g) Evaluación adicional.
+19 Tendrá el deber afirmativo de requerir una segunda fase cuando la información
+20 obtenida no permita una conclusión responsable.
+21 (h) Clasificación.
+22 Aplicará las categorías establecidas mediante esta Ley.
+
+45
+1 (i) Correcciones.
+2 Deberá identificar condición, ubicación, riesgo, prioridad, término, medidas
+3 provisionales, necesidad de diseño profesional, permisos y reinspección.
+4 (j) Condiciones peligrosas.
+5 Informará inmediatamente al propietario y a la OGPe conforme a los términos de
+6 esta Ley. No retrasará la notificación por financiamiento, contratación o una segunda
+7 opinión.
+8 (k) Declaración profesional.
+9 La certificación indicará que realizó o supervisó responsablemente la inspección,
+10 identificó limitaciones, actuó dentro de su competencia, divulgó conflictos y emitió la
+11 clasificación independientemente.
+12 (l) Conservación del expediente.
+13 Conservará durante diez (10) años el informe, certificación, fotografías, notas
+14 materiales, pruebas, cálculos y comunicaciones pertinentes.
+15 (m) Cooperación.
+16 Deberá cooperar con auditorías válidamente realizadas por la OGPe.
+17 (n) Prohibiciones.
+18 No podrá:
+19 1. firmar una inspección que no realizó o supervisó;
+20 2. permitir que otra persona utilice su firma o sello profesional para
+21 suscribir una inspección, informe o certificación que no haya preparado,
+22 realizado o supervisado conforme a su ámbito de competencia;
+
+46
+1 3. emitir certificaciones en blanco;
+2 4. alterar deliberadamente resultados;
+3 5. certificar condiciones no evaluadas;
+4 6. omitir hallazgos materiales;
+5 7. representar, expresa o implícitamente, que la OGPe ha aprobado,
+6 validado o certificado técnicamente el contenido de su informe cuando
+7 dicha aprobación, validación o certificación no haya sido emitida; ni
+8 8. presentar información materialmente falsa.
+9 Artículo 16.- Independencia profesional; conflictos de interés.
+10 Todo profesional deberá ejercer su juicio libre de intereses que comprometan
+11 razonablemente su independencia.
+12 (a) Conflictos prohibitivos.
+13 El profesional no podrá certificar una edificación:
+14 1. de la cual sea propietario o cotitular;
+15 2. en la cual posea interés económico directo y sustancial;
+16 3. cuando posea un interés económico directo en que se determinen obras,
+17 reparaciones o intervenciones que no estén sustentados por los hallazgos de
+18 la inspección; o
+19 4. cuando exista otro conflicto prohibido por la legislación aplicable, las
+20 normas éticas de su profesión o las disposiciones de esta Ley.
+21 (b) Relaciones que deberán divulgarse.
+
+47
+1 El profesional deberá divulgar por escrito al propietario y hacer constar en el
+2 informe o certificación correspondiente si diseñó originalmente la edificación, participó
+3 en remodelaciones materiales, presta servicios recurrentes al propietario, realizó
+4 inspecciones anteriores, mantiene trabajos simultáneos con el propietario o relacionados
+5 con la edificación, o mantiene cualquier otra relación profesional, comercial o económica
+6 que razonablemente pueda generar un conflicto de interés o afectar su independencia o
+7 imparcialidad profesional.
+8 (c) Participación posterior en reparaciones.
+9 Podrá participar posteriormente en diseño, permisos, supervisión o certificación
+10 de reparaciones siempre que se trate de contratación separada, exista divulgación previa
+11 al propietario y no haya condicionado su clasificación o certificación.
+12 (d) Prohibición de condicionamiento.
+13 No podrá condicionar informe, clasificación o certificación a ser contratado
+14 posteriormente para realizar reparaciones, trabajos adicionales o servicios relacionados
+15 con la edificación.
+16 (e) Empresas relacionadas.
+17 El profesional deberá divulgar cualquier relación económica directa o indirecta
+18 que mantenga con contratistas, suplidores o entidades que puedan beneficiarse
+19 directamente de las reparaciones recomendadas.
+20 (f) Segunda opinión.
+21 El propietario podrá obtener una segunda evaluación. Esta no suspenderá
+22 automáticamente una condición peligrosa ni dejará sin efecto las medidas de seguridad
+
+48
+1 requeridas conforme a esta Ley. Cuando existan informes materialmente incompatibles
+2 sobre seguridad, ambos deberán presentarse a la OGPe y esta podrá requerir una
+3 evaluación independiente adicional.
+4 (g) Honorarios.
+5 Los honorarios podrán acordarse libremente. Cuando sea practicable, los
+6 correspondientes a inspección se distinguirán de los de reparación. Los honorarios no
+7 podrán estar condicionados al resultado de la inspección, a la clasificación asignada ni a
+8 la determinación de que se requieren reparaciones.
+9 (h) Representaciones prohibidas.
+10 Ningún profesional podrá representar que está certificado, garantizado o
+11 endosado por la OGPe por participar en el Programa ni podrá utilizar el nombre, sello,
+12 logo o cualquier identificación oficial de la OGPe de manera que pueda inducir a error
+13 respecto a la naturaleza de su autorización o relación con la agencia.
+14 Artículo 17.- Información previa, documentos y acceso.
+15 El propietario realizará un esfuerzo razonable para recopilar los documentos de la
+16 edificación que estén bajo su posesión, custodia o control.
+17 (a) Documentación.
+18 Cuando estén disponibles suministrará:
+19 1. planos originales;
+20 2. planos estructurales;
+21 3. planos eléctricos;
+22 4. especificaciones;
+
+49
+1 5. permisos;
+2 6. certificados;
+3 7. planos y permisos de modificaciones;
+4 8. informes anteriores;
+5 9. certificaciones previas;
+6 10. estudios estructurales;
+7 11. evaluaciones sísmicas;
+8 12. estudios geotécnicos;
+9 13. informes eléctricos;
+10 14. historial de reparaciones;
+11 15. informes de daños;
+12 16. órdenes administrativas;
+13 17. documentación posterior a eventos naturales; y
+14 18. cualquier otra información material.
+15 (b) Documentos inexistentes.
+16 Su ausencia no impedirá automáticamente la inspección. El profesional
+17 identificará los documentos no disponibles, determinará su importancia y consignará
+18 cualquier limitación.
+19 (c) Prohibición de ocultar información.
+20 El propietario no podrá ocultar deliberadamente daños significativos, órdenes,
+21 reparaciones materiales, fallas eléctricas graves, informes adversos o daños por eventos
+22 naturales.
+
+50
+1 (d) Expedientes gubernamentales.
+2 La OGPe procurará facilitar acceso a documentos electrónicos legalmente
+3 divulgables.
+4 (e) Autorizaciones.
+5 El propietario facilitará las autorizaciones necesarias para consultar información
+6 directamente relacionada con la inspección.
+7 (f) Acceso físico.
+8 El propietario facilitará acceso razonable a áreas comunes, cuartos técnicos, techos,
+9 sótanos, estacionamientos, balcones, elementos accesibles y demás zonas necesarias.
+10 (g) Áreas arrendadas.
+11 El propietario coordinará el acceso conforme a los contratos y leyes aplicables.
+12 (h) Unidades privadas de condominios.
+13 La inspección ordinaria se limitará, como regla general, a los elementos comunes.
+14 Podrá requerirse acceso a una unidad privada cuando un componente relevante
+15 solamente pueda examinarse desde esta, exista evidencia de daño, un sistema común
+16 atraviese la unidad, exista una condición peligrosa o haya otra causa técnica
+17 documentada que haga necesario el acceso para completar la evaluación de la edificación.
+18 (i) Eventos posteriores.
+19 El propietario deberá informar al profesional cualquier evento material ocurrido
+20 entre la inspección y la certificación.
+21 (j) Información contradictoria.
+
+51
+1 El profesional deberá identificar y aclarar discrepancias materiales antes de emitir
+2 una conclusión cuando estas sean relevantes.
+3 (k) Expediente técnico base.
+4 La primera inspección procurará crear un expediente técnico base para futuras
+5 comparaciones.
+6 (l) Custodia.
+7 La OGPe no estará obligada a custodiar todos los documentos técnicos; estos
+8 permanecerán bajo custodia del propietario y del profesional salvo cuando deban
+9 presentarse conforme a esta Ley.
+10 Artículo 18.- Inspección estructural de primera fase; alcance y metodología
+11 mínima.
+12 La inspección estructural de primera fase constituirá la evaluación ordinaria inicial
+13 requerida en cada ciclo de recertificación y tendrá como propósito identificar condiciones
+14 visibles, accesibles o documentalmente conocidas que puedan afectar la estabilidad,
+15 integridad, durabilidad o seguridad de la edificación.
+16 La evaluación será predominantemente visual y documental. No requerirá
+17 automáticamente pruebas destructivas, extracción de muestras, modelación estructural
+18 ni cálculos detallados, salvo que los hallazgos observados hagan necesaria una
+19 evaluación de segunda fase.
+20 Antes de comenzar la inspección física, el profesional deberá revisar, cuando estén
+21 disponibles, los planos, informes previos, historial de reparaciones, modificaciones y
+22 daños documentados.
+
+52
+1 La inspección deberá comprender una observación sistemática de los
+2 componentes estructurales accesibles y, según aplique a la edificación, incluirá:
+3 (a) evidencia visible relacionada con cimentaciones y asentamientos;
+4 (b) columnas;
+5 (c) vigas;
+6 (d) losas;
+7 (e) muros estructurales;
+8 (f) sistemas de resistencia lateral;
+9 (g) elementos de transferencia;
+10 (h) escaleras estructurales;
+11 (i) balcones;
+12 (j) voladizos;
+13 (k) marquesinas;
+14 (l) elementos estructurales de techo;
+15 (m) juntas estructurales;
+16 (n) muros de contención cuando formen parte material del sistema de la
+17 edificación;
+18 (o) fachadas y componentes exteriores cuyo desprendimiento pueda representar
+19 un peligro; y
+20 (p) cualquier otro componente que el profesional determine materialmente
+21 pertinente.
+22 El profesional deberá observar y documentar, cuando existan:
+
+53
+1 1. fisuras estructuralmente significativas;
+2 2. desprendimientos;
+3 3. delaminación;
+4 4. acero expuesto;
+5 5. corrosión;
+6 6. deterioro de elementos metálicos;
+7 7. deformaciones;
+8 8. desplazamientos;
+9 9. asentamientos;
+10 10. pérdida de sección;
+11 11. filtraciones con posible efecto estructural;
+12 12. evidencia de falla o deterioro de juntas;
+13 13. daños producidos por fuego;
+14 14. impactos;
+15 15. daños por terremotos;
+16 16. daños relacionados con huracanes o inundaciones;
+17 17. modificaciones estructurales aparentes;
+18 18. eliminación, perforación o alteración de elementos;
+19 19. sobrecargas aparentes; y
+20 20. cualquier otra anomalía relevante.
+
+54
+1 La inspección deberá considerar no solamente la existencia aislada de una
+2 condición, sino también su localización, extensión, patrón, posible evolución y relación
+3 con otros hallazgos.
+4 Cuando existan informes de inspecciones anteriores, el profesional deberá
+5 comparar razonablemente los hallazgos actuales con los anteriores para identificar
+6 cambios materiales.
+7 Las áreas o componentes que no puedan ser inspeccionados serán identificados
+8 expresamente en el informe de inspección. Cuando la inaccesibilidad no afecte
+9 materialmente la evaluación de la edificación, podrá emitirse la certificación
+10 correspondiente, haciendo constar expresamente dicha limitación y su alcance. Cuando
+11 la inaccesibilidad impida evaluar adecuadamente un componente crítico de la
+12 edificación, deberá realizarse la inspección, prueba o evaluación adicional que resulte
+13 necesaria para completar la evaluación antes de emitir la certificación o conclusión final.
+14 Cuando la edificación se encuentre comprendida en el Artículo 8, la inspección
+15 estructural deberá atender, además de los componentes y condiciones requeridos en este
+16 Artículo, los factores particulares de exposición marina y deterioro costero allí
+17 establecidos. La evaluación deberá prestar atención especial a corrosión, pérdida de
+18 sección, deterioro del hormigón armado, elementos metálicos, conexiones, anclajes,
+19 humedad, daños por inundación costera, socavación u otras condiciones que
+20 razonablemente puedan estar asociadas al ambiente marino.
+21 Al desarrollar mediante reglamento los protocolos y metodologías
+22 correspondientes a este Artículo, la OGPe, con el asesoramiento del Comité y del
+
+55
+1 Subcomité Técnico, deberá considerar las prácticas y referencias técnicas reconocidas
+2 para la evaluación de la condición de edificaciones existentes, incluyendo, cuando
+3 resulten aplicables, el “Structural Condition Assessment of Existing Buildings: A
+4 Guideline, Manual of Practice No. 158” de ASCE, y el “Guideline for Condition
+5 Assessment of the Building Envelope”, ASCE/SEI 30-14. La consideración de este último
+6 se limitará, para propósitos de la inspección estructural requerida por esta Ley, a aquellas
+7 condiciones de fachadas, envolventes, revestimientos, anclajes y demás componentes
+8 exteriores que puedan afectar la integridad o durabilidad de elementos estructurales o
+9 representar un riesgo para la seguridad. La metodología adoptada podrá considerar otras
+10 normas, guías o prácticas técnicas reconocidas que resulten apropiadas al tipo, material,
+11 sistema constructivo, antigüedad, exposición y condición particular de la edificación.
+12 La ausencia de una deficiencia manifiestamente visible no relevará al profesional
+13 de requerir una evaluación de segunda fase cuando el historial de la edificación, los
+14 materiales utilizados, la exposición ambiental, daños conocidos, modificaciones,
+15 síntomas observados o cualquier otra circunstancia técnicamente relevante provean
+16 fundamento razonable para concluir que la inspección visual y documental no resulta
+17 suficiente para emitir responsablemente una determinación final.
+18 Artículo 19.- Evaluación preliminar de vulnerabilidad sísmica.
+19 Toda inspección estructural incluirá una evaluación preliminar de vulnerabilidad
+20 sísmica de la edificación.
+21 El propósito de la evaluación preliminar de vulnerabilidad sísmica será identificar
+22 características que razonablemente indiquen la necesidad de una evaluación sísmica
+
+56
+1 especializada. No constituirá una certificación de comportamiento futuro ni una garantía
+2 de resistencia frente a un terremoto.
+3 El profesional considerará, cuando resulte aplicable y la información esté
+4 disponible:
+5 (a) año aproximado de construcción;
+6 (b) código o criterios de diseño originalmente utilizados;
+7 (c) sistema principal de resistencia a cargas laterales;
+8 (d) material predominante;
+9 (e) número de niveles;
+10 (f) configuración estructural;
+11 (g) irregularidades verticales;
+12 (h) irregularidades horizontales;
+13 (i) condiciones observables compatibles con piso blando o débil;
+14 (j) discontinuidades;
+15 (k) adiciones o modificaciones;
+16 (l) eliminación o alteración de elementos;
+17 (m) historial conocido de daños sísmicos;
+18 (n) reparaciones sísmicas anteriores;
+19 (o) deterioro existente;
+20 (p) condiciones conocidas del terreno cuando sean relevantes;
+21 (q) proximidad a condiciones geológicas conocidas que sean razonablemente
+22 pertinentes; y
+
+57
+1 (r) los parámetros técnicos adicionales adoptados por la OGPe.
+2 La evaluación preliminar de vulnerabilidad sísmica concluirá bajo una de las
+3 siguientes determinaciones:
+4 1. no se identifican condiciones que requieran evaluación sísmica adicional
+5 como parte de este ciclo;
+6 2. se recomienda una evaluación sísmica adicional como medida
+7 preventiva, sin que ello impida completar la certificación ordinaria; o
+8 3. resulta necesaria una evaluación sísmica especializada antes de que
+9 pueda completarse responsablemente la certificación estructural.
+10 Cuando corresponda la tercera determinación, la certificación permanecerá bajo
+11 Categoría III — Evaluación adicional requerida hasta culminar el análisis.
+12 La metodología técnica será desarrollada mediante reglamento tomando en
+13 consideración estándares reconocidos para edificios existentes y podrá actualizarse
+14 periódicamente sin necesidad de enmendar esta Ley.
+15 La identificación de una vulnerabilidad potencial no constituirá por sí sola una
+16 orden de rehabilitación. Cualquier reparación, refuerzo o intervención deberá estar
+17 sustentada en la evaluación especializada correspondiente.
+18 Artículo 20.- Evaluación estructural de segunda fase.
+19 La evaluación estructural de segunda fase procederá cuando la primera fase
+20 identifique una condición o limitación que impida emitir responsablemente una
+21 conclusión final sobre la condición estructural de la edificación o de un componente
+22 material.
+
+58
+1 Se requerirá, entre otras circunstancias, cuando:
+2 (a) exista deterioro estructural significativo;
+3 (b) se observen deformaciones o desplazamientos anormales;
+4 (c) la corrosión pueda haber provocado pérdida relevante de sección;
+5 (d) existan daños sustanciales;
+6 (e) se identifiquen alteraciones capaces de afectar el sistema resistente;
+7 (f) la evaluación preliminar de vulnerabilidad sísmica lo requiera;
+8 (g) exista evidencia de falla progresiva;
+9 (h) un elemento crítico no pueda evaluarse suficientemente mediante observación
+10 visual;
+11 (i) existan contradicciones significativas entre los planos y las condiciones
+12 observadas;
+13 (j) se desconozca información esencial sobre un componente cuya capacidad
+14 resulte material a la seguridad; o
+15 (k) el profesional determine, mediante justificación técnica, que resulta necesaria.
+16 La segunda fase no tendrá un contenido idéntico para todas las estructuras. Su
+17 alcance será diseñado conforme al hallazgo que la motiva.
+18 Podrá incluir, según resulte técnicamente pertinente:
+19 1. pruebas no destructivas;
+20 2. extracción de núcleos o muestras;
+21 3. análisis de materiales;
+22 4. evaluación de corrosión;
+
+59
+1 5. localización de acero de refuerzo;
+2 6. medición de espesores;
+3 7. levantamientos geométricos;
+4 8. monitoreo de fisuras;
+5 9. medición de desplazamientos;
+6 10. cálculos estructurales;
+7 11. modelación;
+8 12. análisis de capacidad;
+9 13. evaluación sísmica detallada;
+10 14. estudios geotécnicos; y
+11 15. cualquier otro estudio razonablemente necesario.
+12 El informe de segunda fase deberá identificar:
+13 (a) las razones que motivaron la evaluación;
+14 (b) pruebas y metodología;
+15 (c) resultados;
+16 (d) interpretación de los resultados;
+17 (e) conclusiones;
+18 (f) reparaciones o acciones recomendadas;
+19 (g) necesidad de monitoreo posterior; y
+20 (h) clasificación final.
+
+60
+1 La segunda fase se limitará razonablemente a los componentes y asuntos
+2 necesarios para resolver las condiciones identificadas, salvo que durante el estudio surjan
+3 otros hallazgos materialmente relacionados con la seguridad.
+4 Artículo 21.- Inspección eléctrica; alcance mínimo.
+5 La inspección eléctrica se realizará de manera independiente a la inspección
+6 estructural y tendrá como finalidad identificar condiciones existentes capaces de
+7 producir riesgo de incendio, electrocución, sobrecalentamiento, pérdida de servicios
+8 esenciales o falla de sistemas de emergencia.
+9 La inspección incluirá una revisión visual y técnica de los sistemas generales y
+10 comunes de la edificación y, según resulte aplicable, comprenderá:
+11 (a) acometida;
+12 (b) servicio eléctrico;
+13 (c) equipo principal de desconexión;
+14 (d) tableros;
+15 (e) paneles;
+16 (f) alimentadores;
+17 (g) dispositivos de protección;
+18 (h) puesta a tierra;
+19 (i) equipotencialidad;
+20 (j) conductores y conexiones accesibles;
+21 (k) canalizaciones visibles;
+22 (l) cuartos eléctricos;
+
+61
+1 (m) equipos eléctricos comunes;
+2 (n) sistemas de emergencia;
+3 (o) alumbrado de emergencia cuando forme parte del sistema común;
+4 (p) generadores;
+5 (q) interruptores de transferencia;
+6 (r) sistemas de respaldo;
+7 (s) equipo asociado a bombas o sistemas esenciales cuando su alimentación forme
+8 parte del alcance inspeccionado; y
+9 (t) cualquier otro componente cuyo estado resulte material a la seguridad.
+10 El profesional deberá evaluar particularmente evidencia de:
+11 1. sobrecalentamiento;
+12 2. corrosión;
+13 3. humedad;
+14 4. penetración de agua;
+15 5. exposición a inundación;
+16 6. daños por fuego;
+17 7. aislamiento deteriorado;
+18 8. conexiones visiblemente impropias;
+19 9. alteraciones aparentes;
+20 10. protecciones inadecuadas;
+21 11. equipos en condiciones físicas deficientes;
+22 12. signos de sobrecarga; y
+
+62
+1 13. cualquier condición que razonablemente amerite evaluación adicional.
+2 La inspección ordinaria no tendrá como propósito certificar cada equipo eléctrico
+3 individual perteneciente a ocupantes particulares, salvo cuando esté conectado de
+4 manera que afecte materialmente el sistema general.
+5 En condominios, el alcance ordinario se concentrará en los elementos y sistemas
+6 eléctricos comunes. El acceso a una unidad privada procederá únicamente cuando exista
+7 una justificación técnica documentada.
+8 Cuando la edificación se encuentre comprendida en el Artículo 8, la inspección
+9 eléctrica deberá considerar específicamente los efectos de la exposición marina sobre
+10 gabinetes, paneles, conductores, conexiones, equipos, sistemas de puesta a tierra,
+11 sistemas de emergencia y demás componentes pertinentes, incluyendo corrosión,
+12 humedad, penetración de agua, salinidad y deterioro de materiales o encerramientos.
+13 Artículo 22.- Evaluación eléctrica adicional y pruebas especializadas.
+14 Cuando la inspección ordinaria no permita determinar responsablemente la
+15 condición de un componente eléctrico material, el profesional deberá requerir las pruebas
+16 o evaluaciones adicionales que resulten necesarias.
+17 Podrán justificar una evaluación adicional:
+18 (a) evidencia de sobrecalentamiento;
+19 (b) humedad o inundación;
+20 (c) corrosión significativa;
+21 (d) deterioro de conductores o aislamiento;
+
+63
+1 (e) equipos cuya condición interna no pueda evaluarse razonablemente mediante
+2 inspección visual;
+3 (f) protecciones aparentemente incompatibles con las características del sistema;
+4 (g) evidencia de sobrecarga;
+5 (h) alteraciones no documentadas;
+6 (i) falla aparente de puesta a tierra;
+7 (j) daños por fuego;
+8 (k) señales de arco eléctrico;
+9 (l) fallas repetidas documentadas; o
+10 (m) cualquier otra condición identificada por el profesional.
+11 Según el caso, podrán utilizarse métodos de evaluación reconocidos que incluyan
+12 mediciones, pruebas de continuidad, resistencia de aislamiento, puesta a tierra,
+13 verificación de protecciones, termografía u otras técnicas técnicamente apropiadas.
+14 Las pruebas deberán limitarse al alcance razonablemente necesario para resolver
+15 el hallazgo.
+16 Cuando el resultado identifique un peligro inmediato, se aplicarán las
+17 disposiciones sobre condiciones peligrosas sin esperar al vencimiento del ciclo ordinario.
+18 Artículo 23.- Contenido mínimo y estructura de los informes de inspección.
+19 Todo informe deberá ser suficientemente completo para que un profesional
+20 competente que posteriormente revise el expediente pueda comprender qué se
+21 inspeccionó, cuáles fueron las condiciones observadas, las limitaciones existentes y el
+22 fundamento de la clasificación emitida.
+
+64
+1 El informe contendrá, como mínimo:
+2 (a) identificación de la propiedad;
+3 (b) dirección;
+4 (c) número de catastro, cuando esté disponible;
+5 (d) uso;
+6 (e) número de niveles;
+7 (f) área aproximada;
+8 (g) antigüedad;
+9 (h) fecha o fechas de inspección;
+10 (i) nombre, número de licencia, firma y sello del profesional;
+11 (j) disciplina correspondiente;
+12 (k) documentos revisados;
+13 (l) metodología utilizada;
+14 (m) descripción del alcance;
+15 (n) áreas inspeccionadas;
+16 (o) áreas no inspeccionadas;
+17 (p) limitaciones;
+18 (q) hallazgos materiales;
+19 (r) localización de los hallazgos;
+20 (s) documentación fotográfica representativa cuando resulte pertinente;
+21 (t) pruebas realizadas;
+22 (u) estudios adicionales requeridos;
+
+65
+1 (v) clasificación;
+2 (w) reparaciones o medidas recomendadas;
+3 (x) prioridad;
+4 (y) término recomendado para cumplir;
+5 (z) medidas provisionales, cuando correspondan; y
+6 (aa) declaración profesional.
+7 La declaración profesional deberá indicar que:
+8 1. la evaluación fue realizada o supervisada responsablemente;
+9 2. el informe refleja razonablemente las condiciones observadas dentro del
+10 alcance inspeccionado;
+11 3. las limitaciones materiales han sido divulgadas;
+12 4. la clasificación responde al juicio profesional independiente; y
+13 5. no se ofrece garantía absoluta sobre eventos futuros.
+14 El informe deberá distinguir claramente entre:
+15 (a) mantenimiento preventivo recomendado;
+16 (b) reparación requerida;
+17 (c) evaluación adicional; y
+18 (d) condición peligrosa.
+19 Las recomendaciones que no constituyan una obligación de seguridad deberán
+20 identificarse expresamente como tales para evitar que sean interpretadas
+21 automáticamente como incumplimientos.
+22 Artículo 24.- Clasificación uniforme de resultados y efectos de cada categoría.
+
+66
+1 La certificación estructural y la eléctrica serán clasificadas separadamente
+2 conforme a las siguientes categorías:
+3 (a) Categoría I — Apta para ocupación.
+4 Se utilizará cuando no se hayan identificado condiciones dentro del alcance
+5 inspeccionado que razonablemente impidan continuar el uso de la edificación.
+6 La Categoría I podrá contener recomendaciones de mantenimiento preventivo.
+7 No podrá utilizarse cuando una limitación material impida evaluar un
+8 componente crítico.
+9 (b) Categoría II — Apta para ocupación sujeta a correcciones.
+10 Se utilizará cuando la edificación pueda continuar siendo utilizada, pero existan
+11 deficiencias que requieran corrección dentro de un término determinado.
+12 La certificación deberá identificar cada deficiencia, su prioridad y término.
+13 (c) Categoría III — Evaluación adicional requerida.
+14 Se utilizará cuando no exista información suficiente para emitir una conclusión
+15 definitiva.
+16 La certificación deberá identificar:
+17 1. el asunto pendiente;
+18 2. la evaluación requerida;
+19 3. el profesional o disciplina necesaria;
+20 4. las medidas provisionales, si alguna; y
+21 5. el término para iniciar o completar la evaluación.
+
+67
+1 Mientras permanezca bajo Categoría III, la edificación podrá continuar ocupada
+2 únicamente si el profesional no ha identificado una condición que requiera restricción.
+3 (d) Categoría IV — Condición peligrosa.
+4 Se utilizará cuando exista una condición que requiera actuación inmediata para
+5 proteger la vida o seguridad.
+6 Se activarán automáticamente los deberes de notificación dispuestos mediante
+7 esta Ley.
+8 Cuando la clasificación estructural y eléctrica sean distintas, la condición general
+9 del inmueble corresponderá a la categoría de mayor riesgo hasta que el hallazgo
+10 correspondiente haya sido resuelto.
+11 La OGPe no podrá modificar administrativamente una clasificación profesional
+12 sin contar con evidencia técnica suficiente que sustente dicha intervención.
+13 Artículo 25.- Prioridad, términos y tratamiento de las reparaciones.
+14 Las reparaciones requeridas serán clasificadas conforme a su urgencia:
+15 (a) Prioridad Inmediata.
+16 Corresponderá a condiciones peligrosas que requieren intervención sin demora
+17 indebida.
+18 El profesional establecerá las medidas provisionales necesarias mientras se diseña
+19 o ejecuta la reparación definitiva.
+20 (b) Prioridad Alta.
+
+68
+1 Corresponderá a una deficiencia material que, aunque no impida inmediatamente
+2 la ocupación, pueda deteriorarse, aumentar el riesgo o afectar materialmente la
+3 seguridad.
+4 Deberá corregirse dentro de un término no mayor de ciento ochenta (180) días,
+5 salvo un término menor establecido profesionalmente.
+6 (c) Prioridad Ordinaria.
+7 Corresponderá a una deficiencia que requiera corrección, pero que permita
+8 razonablemente un plazo mayor.
+9 Deberá corregirse dentro de un término no mayor de doce (12) meses.
+10 La clasificación de prioridad deberá considerar:
+11 1. gravedad;
+12 2. probabilidad de deterioro progresivo;
+13 3. consecuencias potenciales;
+14 4. exposición a elementos;
+15 5. uso y ocupación;
+16 6. posibilidad de implementar medidas provisionales; y
+17 7. cualquier otra consideración técnicamente pertinente.
+18 Cuando una misma reparación atienda varios hallazgos, aplicará el término
+19 correspondiente al hallazgo de mayor prioridad.
+20 Artículo 26.- Plan de Corrección; contenido, presentación y seguimiento.
+21 Cuando una reparación de Prioridad Alta no pueda completarse dentro de los
+22 primeros noventa (90) días, el propietario deberá preparar un plan de corrección.
+
+69
+1 El plan incluirá:
+2 (a) identificación de la edificación;
+3 (b) número de expediente;
+4 (c) hallazgos que serán atendidos;
+5 (d) descripción general de los trabajos;
+6 (e) profesional responsable del diseño o supervisión, cuando sea requerido;
+7 (f) permisos necesarios;
+8 (g) contrataciones pendientes;
+9 (h) medidas provisionales existentes;
+10 (i) fases del trabajo;
+11 (j) calendario;
+12 (k) fecha estimada de terminación; y
+13 (l) explicación de cualquier circunstancia que pueda afectar el cumplimiento.
+14 El Plan no sustituirá los permisos, diseños o certificaciones requeridos por otras
+15 leyes.
+16 La OGPe podrá requerir actualizaciones periódicas cuando:
+17 1. el trabajo sea complejo;
+18 2. exista una prórroga;
+19 3. se trate de una estructura de alta ocupación;
+20 4. exista una instalación esencial; o
+21 5. haya ocurrido un atraso material.
+
+70
+1 La presentación del Plan no suspenderá automáticamente el término para
+2 completar las reparaciones.
+3 Artículo 27.- Prórrogas.
+4 La OGPe podrá conceder una prórroga únicamente cuando:
+5 (a) la solicitud se presente antes del vencimiento;
+6 (b) el propietario demuestre diligencia;
+7 (c) exista un plan de corrección;
+8 (d) las medidas provisionales sean adecuadas;
+9 (e) la extensión no represente un riesgo indebido; y
+10 (f) exista una fecha cierta y razonable de terminación.
+11 Para reparaciones de Prioridad Alta, la prórroga no excederá de ciento ochenta
+12 (180) días adicionales.
+13 Para reparaciones de Prioridad Ordinaria, no excederá de doce (12) meses
+14 adicionales.
+15 La OGPe expresará por escrito los fundamentos y condiciones de toda prórroga.
+16 No procederá una prórroga que permita mantener una condición peligrosa
+17 incompatible con la ocupación.
+18 Artículo 28.- Reinspección; certificación de corrección y cierre de hallazgos.
+19 Toda reparación necesaria para subsanar un hallazgo material deberá ser
+20 verificada por un profesional cualificado en la disciplina correspondiente.
+21 La certificación de corrección deberá incluir:
+22 (a) identificación del hallazgo original;
+
+71
+1 (b) referencia al informe que lo originó;
+2 (c) descripción de los trabajos realizados;
+3 (d) fecha de terminación;
+4 (e) permisos relacionados, cuando correspondan;
+5 (f) inspecciones realizadas;
+6 (g) pruebas efectuadas;
+7 (h) documentos revisados;
+8 (i) fotografías u otra evidencia cuando resulte útil;
+9 (j) cualquier limitación; y
+10 (k) conclusión profesional sobre si el hallazgo ha sido corregido.
+11 Cuando una reparación haya corregido solamente parte de una deficiencia, el
+12 profesional deberá identificar expresamente qué componente permanece pendiente.
+13 La OGPe podrá cerrar parcialmente un hallazgo cuando existan componentes
+14 independientes y resulte técnicamente apropiado.
+15 El simple hecho de contratar a un profesional, emitir una orden de compra, firmar
+16 un contrato, adquirir materiales o presentar una factura no constituirá por sí solo
+17 evidencia de corrección.
+18 Cuando durante la reinspección se identifique una nueva condición material no
+19 relacionada con la reparación original, esta deberá documentarse y, cuando corresponda,
+20 notificarse mediante el procedimiento aplicable.
+21 Artículo 29.- Notificación y actuación inicial ante una condición peligrosa.
+
+72
+1 Cuando un profesional determine que existe una condición peligrosa deberá
+2 actuar sin demora indebida.
+3 Deberá:
+4 (a) informar inmediatamente al propietario, administrador o persona responsable
+5 presente;
+6 (b) identificar la localización y naturaleza de la condición;
+7 (c) explicar, dentro de su competencia, el riesgo identificado;
+8 (d) recomendar las medidas inmediatas razonablemente necesarias;
+9 (e) indicar las áreas que no deben utilizarse cuando corresponda;
+10 (f) notificar a la OGPe dentro de las veinticuatro (24) horas siguientes; y
+11 (g) presentar un informe escrito dentro de cinco (5) días laborables, salvo que la
+12 gravedad amerite un término menor.
+13 La notificación inicial deberá contener, en la medida disponible:
+14 1. dirección;
+15 2. número de expediente;
+16 3. profesional notificante;
+17 4. disciplina;
+18 5. descripción del peligro;
+19 6. área afectada;
+20 7. medidas provisionales recomendadas;
+21 8. estado aparente de ocupación; y
+22 9. necesidad de intervención inmediata.
+
+73
+1 El profesional no podrá retrasar la notificación para permitir que el propietario
+2 obtenga una segunda opinión, procure financiamiento o realice una reparación antes de
+3 informar.
+4 Artículo 30.- Evaluación y órdenes de la OGPe ante una condición peligrosa.
+5 Recibida una notificación de condición peligrosa, la OGPe deberá abrir
+6 inmediatamente un incidente administrativo y darle carácter prioritario.
+7 La agencia podrá:
+8 (a) requerir información;
+9 (b) solicitar fotografías, pruebas o documentos;
+10 (c) requerir informe suplementario;
+11 (d) realizar o disponer una inspección de verificación;
+12 (e) consultar a otro profesional;
+13 (f) coordinar con el municipio;
+14 (g) coordinar con el Negociado del Cuerpo de Bomberos;
+15 (h) coordinar con NMEAD;
+16 (i) coordinar con la Policía u otra entidad cuando sea necesario; y
+17 (j) adoptar cualquier medida autorizada mediante esta Ley.
+18 Luego de evaluar la información disponible, podrá ordenar:
+19 1. instalación de barreras;
+20 2. control de acceso;
+21 3. apuntalamiento;
+22 4. estabilización;
+
+74
+1 5. reparación inmediata;
+2 6. aislamiento o desconexión de componentes eléctricos;
+3 7. cierre de una habitación o área;
+4 8. cierre de un nivel;
+5 9. limitación de ocupación;
+6 10. desalojo parcial;
+7 11. desalojo total; o
+8 12. cualquier otra medida razonablemente necesaria.
+9 La orden deberá guardar proporción con la naturaleza y extensión del riesgo.
+10 Cuando sea técnicamente posible proteger adecuadamente la vida mediante el
+11 cierre de una parte de la edificación, se procurará evitar un desalojo total innecesario.
+12 Artículo 31.- Orden sumaria y revisión expedita.
+13 Cuando exista peligro grave, inmediato e inminente, la OGPe podrá emitir una
+14 orden sumaria sin celebrar previamente una vista administrativa.
+15 La orden deberá expresar:
+16 (a) condición identificada;
+17 (b) fundamento;
+18 (c) áreas afectadas;
+19 (d) medidas requeridas; y
+20 (e) derecho a revisión.
+
+75
+1 La persona afectada podrá solicitar una vista administrativa expedita que deberá
+2 celebrarse dentro de diez (10) días laborables desde la solicitud, salvo justa causa o
+3 acuerdo de las partes.
+4 Artículo 32.- Restablecimiento parcial o total del uso después de una orden de
+5 seguridad.
+6 Una restricción de uso continuará vigente mientras subsistan las condiciones que
+7 la justificaron.
+8 Para solicitar el restablecimiento, el propietario deberá presentar:
+9 (a) certificación de corrección;
+10 (b) informes relacionados;
+11 (c) evidencia de reparaciones;
+12 (d) pruebas requeridas;
+13 (e) permisos, cuando correspondan; y
+14 (f) cualquier otro documento específicamente requerido por la orden.
+15 La OGPe podrá:
+16 1. levantar totalmente la restricción;
+17 2. levantarla parcialmente;
+18 3. modificar sus términos;
+19 4. mantenerla; o
+20 5. requerir evaluación adicional.
+
+76
+1 Cuando el hallazgo original haya sido clasificado como peligro grave o haya
+2 requerido desalojo, la OGPe podrá realizar una inspección de verificación antes de
+3 levantar la orden.
+4 La agencia deberá actuar sobre una solicitud completa de levantamiento con la
+5 prioridad que razonablemente exija la naturaleza de la restricción.
+6 El levantamiento administrativo no sustituirá las responsabilidades profesionales
+7 correspondientes a los trabajos realizados.
+8 Artículo 33.- Inspecciones extraordinarias posteriores a eventos o emergencias.
+9 La OGPe podrá ordenar inspecciones extraordinarias cuando exista información
+10 oficial o técnica que indique razonablemente que un evento pudo haber comprometido
+11 la seguridad de determinadas edificaciones.
+12 Podrán motivar una orden:
+13 (a) terremoto;
+14 (b) huracán;
+15 (c) inundación;
+16 (d) incendio;
+17 (e) explosión;
+18 (f) deslizamiento;
+19 (g) falla del terreno;
+20 (h) impacto significativo;
+21 (i) evento de viento extremo;
+22 (j) exposición extraordinaria al agua; o
+
+77
+1 (k) cualquier otro acontecimiento capaz de provocar daño.
+2 La orden deberá indicar:
+3 1. evento y fecha;
+4 2. fundamento;
+5 3. zona geográfica;
+6 4. categorías de edificios;
+7 5. antigüedad o características cubiertas, cuando proceda;
+8 6. componentes que deberán evaluarse;
+9 7. profundidad de la evaluación;
+10 8. profesionales requeridos;
+11 9. término para cumplir;
+12 10. forma de presentar resultados; y
+13 11. condiciones que requerirán evaluación adicional.
+14 La OGPe deberá evitar órdenes excesivamente amplias que incluyan edificaciones
+15 sin relación razonable con el evento.
+16 La agencia publicará y divulgará la orden utilizando los medios razonablemente
+17 disponibles y coordinará con los municipios cuando resulte necesario.
+18 Artículo 34.- Evaluación escalonada de edificaciones después de una emergencia.
+19 Cuando la magnitud de un evento produzca un volumen extraordinario de
+20 estructuras potencialmente afectadas, la OGPe podrá establecer un proceso escalonado.
+21 Primera etapa.
+22 Podrá utilizarse una evaluación rápida de seguridad dirigida a:
+
+78
+1 (a) identificar daños evidentes;
+2 (b) detectar posibles riesgos inmediatos;
+3 (c) recomendar restricciones temporeras;
+4 (d) determinar si puede continuarse la ocupación provisional; y
+5 (e) identificar estructuras que requieran una evaluación profesional detallada.
+6 Segunda etapa.
+7 Las estructuras que presenten daños o dudas razonables serán sometidas a una
+8 evaluación detallada por el profesional correspondiente.
+9 Tercera etapa.
+10 Cuando la evaluación detallada revele deterioro o daño que no pueda resolverse
+11 mediante inspección visual, procederá la segunda fase o estudio especializado
+12 correspondiente.
+13 La evaluación rápida tendrá carácter preliminar y no se considerará
+14 automáticamente equivalente a la recertificación periódica.
+15 La OGPe podrá reconocerla como parte del cumplimiento únicamente cuando sea
+16 complementada con los componentes necesarios para satisfacer íntegramente esta Ley.
+17 Artículo 35.- Registro de Inspección y Recertificación de Edificaciones Existentes;
+18 contenido y actualización.
+19 Se crea en la OGPe el Registro de Inspección y Recertificación de Edificaciones
+20 Existentes, que constituirá el sistema oficial para documentar el cumplimiento
+21 administrativo del Programa.
+22 El Registro contendrá, en la medida en que la información esté disponible:
+
+79
+1 (a) dirección;
+2 (b) número catastral;
+3 (c) identificación del propietario;
+4 (d) uso;
+5 (e) área aproximada;
+6 (f) número de niveles;
+7 (g) antigüedad;
+8 (h) clasificación como instalación esencial;
+9 (i) zona de exposición ambiental acelerada;
+10 (j) fecha inicial de cumplimiento;
+11 (k) fecha de inspección estructural;
+12 (l) fecha de inspección eléctrica;
+13 (m) profesionales certificantes;
+14 (n) números de licencia;
+15 (o) clasificación estructural;
+16 (p) clasificación eléctrica;
+17 (q) evaluaciones adicionales requeridas;
+18 (r) reparaciones pendientes;
+19 (s) prioridades;
+20 (t) prórrogas;
+21 (u) órdenes;
+22 (v) certificaciones de corrección;
+
+80
+1 (w) multas administrativas finales;
+2 (x) cierre de hallazgos; y
+3 (y) próxima fecha de recertificación.
+4 La OGPe establecerá mecanismos para identificar la fuente de los datos relevantes
+5 y corregir errores.
+6 El Registro conservará el historial de certificaciones aun cuando los hallazgos
+7 hayan sido cerrados, para permitir seguimiento longitudinal.
+8 Artículo 36.- Información pública y protegida.
+9 Será de acceso público:
+10 (a) si la edificación está sujeta;
+11 (b) si se encuentra al día;
+12 (c) fecha de última certificación;
+13 (d) clasificación general;
+14 (e) próxima fecha; y
+15 (f) existencia de una orden final que limite la ocupación.
+16 No serán públicos planos, cálculos, estudios detallados de vulnerabilidad,
+17 fotografías de componentes sensibles, información sobre sistemas de seguridad, sistemas
+18 críticos o datos protegidos.
+19 Artículo 37.- Presentación y custodia de informes.
+20 La certificación uniforme será presentada electrónicamente a la OGPe.
+21 El informe técnico completo será custodiado por el propietario y el profesional por
+22 no menos de diez (10) años.
+
+81
+1 La OGPe podrá requerirlo cuando exista condición peligrosa, segunda fase,
+2 querella fundamentada, auditoría, inconsistencias materiales o investigación.
+3 Artículo 38.- Programa de Auditorías; alcance y resultados.
+4 La OGPe establecerá un programa permanente de auditoría dirigido a verificar la
+5 integridad del Programa sin requerir revisión técnica previa de cada certificación.
+6 La selección combinará:
+7 (a) criterios de riesgo;
+8 (b) selección aleatoria;
+9 (c) condiciones peligrosas;
+10 (d) expedientes contradictorios;
+11 (e) querellas específicas;
+12 (f) incumplimientos recurrentes;
+13 (g) instalaciones esenciales;
+14 (h) edificaciones de alta ocupación;
+15 (i) profesionales asociados a patrones documentados de irregularidades; y
+16 (j) cualquier otro criterio objetivo aprobado por reglamento.
+17 Una auditoría podrá incluir:
+18 1. revisión de la certificación;
+19 2. revisión del informe completo;
+20 3. solicitud de notas o evidencia de respaldo;
+21 4. consulta con el profesional;
+22 5. requerimiento de información al propietario;
+
+82
+1 6. verificación de licencia;
+2 7. inspección administrativa de verificación cuando legalmente proceda; y
+3 8. consulta técnica independiente.
+4 Concluida la auditoría, la OGPe podrá:
+5 (a) cerrar el expediente sin señalamientos;
+6 (b) requerir aclaraciones;
+7 (c) requerir corrección administrativa;
+8 (d) ordenar reinspección;
+9 (e) requerir evaluación adicional;
+10 (f) comenzar procedimiento de incumplimiento;
+11 (g) referir al profesional; o
+12 (h) adoptar una medida de seguridad.
+13 La selección para auditoría no implicará presunción de irregularidad.
+14 Artículo 39.- Querellas.
+15 Cualquier persona podrá presentar una querella relacionada con una posible
+16 violación de esta Ley.
+17 La querella deberá identificar, en la medida posible:
+18 (a) propiedad;
+19 (b) conducta alegada;
+20 (c) hechos específicos; y
+21 (d) evidencia disponible.
+22 La mera presentación de una querella no constituirá prueba de incumplimiento.
+
+83
+1 La OGPe realizará una evaluación inicial y determinará si procede investigar,
+2 requerir documentos o adoptar otra actuación.
+3 Artículo 40.- Responsabilidad en inmuebles sometidos al Régimen de Propiedad
+4 Horizontal.
+5 Cuando un inmueble sometido al Régimen de Propiedad Horizontal esté sujeto al
+6 Programa, el Consejo de Titulares será responsable del cumplimiento de las obligaciones
+7 establecidas por esta Ley respecto a los elementos y sistemas comunes.
+8 La Junta de Directores, como órgano ejecutivo, tendrá el deber de:
+9 (a) verificar la fecha de recertificación;
+10 (b) incluir el asunto en la planificación administrativa;
+11 (c) solicitar propuestas profesionales con anticipación razonable;
+12 (d) contratar los profesionales requeridos;
+13 (e) recopilar los documentos disponibles y necesarios para la inspección;
+14 (f) coordinar los accesos necesarios;
+15 (g) facilitar la realización de la inspección;
+16 (h) recibir los informes correspondientes;
+17 (i) presentar o procurar la presentación de las certificaciones requeridas;
+18 (j) notificar los resultados al Consejo de Titulares y a los titulares, según
+19 corresponda;
+20 (k) gestionar las evaluaciones adicionales que sean requeridas;
+21 (l) preparar los planes de corrección;
+
+84
+1 (m) convocar al Consejo de Titulares cuando sea necesario obtener autorización o
+2 fondos para cumplir con las obligaciones del Programa;
+3 (n) gestionar la ejecución de las reparaciones requeridas;
+4 (o) obtener las certificaciones de corrección correspondientes; y
+5 (p) mantener actualizado el expediente del condominio relacionado con el
+6 cumplimiento del Programa.
+7 Los costos relacionados con inspecciones, certificaciones, recertificaciones,
+8 evaluaciones de segunda fase, estudios especializados, reinspecciones, medidas
+9 provisionales y reparaciones obligatorias de elementos comunes constituirán gastos
+10 comunes, conforme a la legislación aplicable.
+11 La inspección de elementos comunes no convertirá automáticamente los
+12 componentes privativos en responsabilidad del Consejo de Titulares.
+13 Artículo 41.- Deber de información a los titulares.
+14 La Junta de Directores deberá informar a los titulares sobre los resultados de cada
+15 ciclo de inspección.
+16 Dentro de treinta (30) días contados a partir de la fecha en que reciba el informe
+17 final deberá comunicar:
+18 (a) clasificación estructural;
+19 (b) clasificación eléctrica;
+20 (c) resumen de hallazgos materiales;
+21 (d) reparaciones requeridas;
+22 (e) prioridad;
+
+85
+1 (f) términos para su cumplimiento;
+2 (g) necesidad de evaluaciones adicionales;
+3 (h) medidas provisionales; e
+4 (i) impacto económico conocido o estimado, cuando esté disponible.
+5 Cuando exista una condición peligrosa, la notificación deberá realizarse tan pronto
+6 como resulte razonablemente posible y no estará sujeta al término ordinario de treinta
+7 (30) días.
+8 La Junta mantendrá los informes disponibles para los titulares, sujeto a las
+9 medidas razonables para proteger información sensible.
+10 La comunicación no omitirá un hallazgo material por razón de que todavía no se
+11 haya determinado el costo de su reparación.
+12 Artículo 42.- Reparaciones obligatorias; facultades del Consejo y de la Junta.
+13 Cuando una evaluación o determinación final establezca que una reparación de
+14 un elemento común es necesaria por razones de seguridad, la obligación de realizarla no
+15 estará sujeta a aprobación o rechazo mediante votación del Consejo de Titulares.
+16 El Consejo conservará autoridad para decidir, dentro del término disponible:
+17 (a) mecanismo de financiamiento;
+18 (b) selección entre alternativas técnicamente equivalentes;
+19 (c) contratación;
+20 (d) fases de ejecución;
+21 (e) utilización de fondos disponibles conforme a la Ley de Condominios;
+22 (f) negociación y obtención de financiamiento adicional; y
+
+86
+1 (g) demás asuntos que no contradigan la determinación de seguridad ni los
+2 términos establecidos para su cumplimiento.
+3 La Junta deberá convocar al Consejo dentro de treinta (30) días cuando resulte
+4 necesario adoptar un mecanismo extraordinario de financiamiento.
+5 Cuando exista una condición peligrosa, la Junta podrá adoptar sin autorización
+6 previa aquellas medidas provisionales estrictamente indispensables para proteger la vida
+7 o evitar agravamiento inmediato, sujeto a la obligación de informar y rendir cuentas
+8 posteriormente al Consejo de Titulares.
+9 Ningún acuerdo del Consejo podrá dejar sin efecto, suspender ni posponer más
+10 allá del término autorizado por la OGPe una obligación de inspección, evaluación,
+11 reparación o medida de seguridad requerida por ley o mediante una determinación final.
+12 Artículo 43.- Planificación económica y presupuestaria de la recertificación en
+13 condominios.
+14 La Junta de Directores deberá incorporar la futura recertificación dentro de la
+15 planificación financiera ordinaria del condominio.
+16 Cuando la fecha de la próxima inspección sea conocida, deberá comenzar a
+17 considerar sus costos previsibles con no menos de dos (2) años de anticipación, cuando
+18 razonablemente sea posible.
+19 La planificación podrá considerar:
+20 (a) costo estimado de inspección estructural;
+21 (b) costo estimado de inspección eléctrica;
+22 (c) acceso, equipo o recursos técnicos razonablemente previsible;
+
+87
+1 (d) estudios rutinarios que por las características de la edificación, sea razonable
+2 anticipar; y
+3 (e) cualquier otro costo administrativo razonablemente relacionado con el proceso
+4 de recertificación.
+5 No se requerirá presupuestar anticipadamente reparaciones cuya existencia
+6 todavía no haya sido determinada.
+7 Nada de este Artículo limitará las disposiciones de la Ley de Condominios
+8 relacionadas con presupuestos, fondos de reserva, derramas o financiamiento.
+9 Artículo 44.- Divulgación en transferencias de unidades.
+10 Cuando se solicite al Consejo de Titulares o a la Junta de Directores documentación
+11 relacionada con una transferencia de una unidad, deberá informarse:
+12 (a) si el condominio está sujeto al Programa;
+13 (b) si se encuentra al día con las obligaciones aplicables bajo el Programa;
+14 (c) fecha de última inspección;
+15 (d) próxima fecha de inspección o recertificación, según corresponda;
+16 (e) existencia de una orden final de la OGPe relacionada con el Programa;
+17 (f) reparaciones obligatorias pendientes; y
+18 (g) derramas aprobadas relacionadas con las obligaciones del Programa.
+19 La omisión de la información requerida por este Artículo no producirá
+20 automáticamente nulidad de la transferencia, sin perjuicio de cualquier otra
+21 responsabilidad legal que pueda corresponder.
+
+88
+1 Artículo 45.- Edificaciones gubernamentales; responsabilidad de la entidad
+2 administradora.
+3 Toda agencia, departamento, municipio, corporación pública o instrumentalidad
+4 que posea, administre o controle una edificación sujeta al Programa deberá cumplir con
+5 esta Ley.
+6 Cada entidad deberá:
+7 (a) preparar un inventario;
+8 (b) identificar las estructuras sujetas;
+9 (c) designar un funcionario o unidad responsable;
+10 (d) verificar su inclusión en el Registro;
+11 (e) programar las inspecciones;
+12 (f) incluir los costos previsibles de cumplimiento dentro de su planificación
+13 presupuestaria;
+14 (g) contratar o asignar profesionales cualificados;
+15 (h) proporcionar acceso y la documentación necesaria;
+16 (i) presentar las certificaciones requeridas;
+17 (j) atender las evaluaciones adicionales que sean requeridas;
+18 (k) ejecutar o procurar la corrección de las deficiencias que sean requeridas;
+19 (l) cumplir con las órdenes emitidas; y
+20 (m) conservar los expedientes.
+21 La falta de una asignación presupuestaria específica no eximirá a una entidad
+22 pública de cumplir con una medida de seguridad inmediata.
+
+89
+1 Cuando exista un programa equivalente de inspección gubernamental, la entidad
+2 podrá solicitar a la OGPe su reconocimiento a los fines de evitar duplicidad de
+3 inspecciones o requisitos, conforme al procedimiento que se establezca mediante
+4 reglamento.
+5 Artículo 46.- Instalaciones esenciales; prioridad y continuidad operacional.
+6 Las instalaciones esenciales recibirán tratamiento prioritario en la implantación y
+7 administración del Programa, debido a la importancia de su funcionamiento durante
+8 emergencias.
+9 La OGPe mantendrá un inventario separado e identificará:
+10 (a) entidad responsable;
+11 (b) función;
+12 (c) antigüedad;
+13 (d) fecha de última inspección;
+14 (e) próxima fecha;
+15 (f) órdenes pendientes; y
+16 (g) reparaciones relevantes.
+17 Las instalaciones esenciales tendrán prioridad, conforme a los criterios que
+18 establezca la OGPe mediante reglamento, en:
+19 1. implantación inicial;
+20 2. avisos;
+21 3. fiscalización;
+22 4. auditorías;
+
+90
+1 5. inspecciones extraordinarias; y
+2 6. atención posterior a un desastre.
+3 Cuando una reparación pueda afectar la continuidad operacional, la entidad
+4 responsable deberá coordinar un plan que procure mantener o sustituir temporalmente
+5 el servicio, sin menoscabar las medidas de seguridad necesarias.
+6 La continuidad del servicio no constituirá fundamento para mantener ocupada
+7 una instalación cuando exista una condición peligrosa incompatible con su uso.
+8 Artículo 47.- Coordinación municipal; uniformidad del Programa.
+9 La OGPe podrá celebrar acuerdos de colaboración con los municipios para facilitar
+10 la implantación y administración del Programa.
+11 Los municipios podrán colaborar en:
+12 (a) identificación de edificios;
+13 (b) actualización de información;
+14 (c) orientación;
+15 (d) distribución de avisos;
+16 (e) seguimiento de incumplimientos;
+17 (f) fiscalización local;
+18 (g) coordinación durante emergencias; y
+19 (h) otras tareas compatibles con los propósitos y disposiciones de esta Ley.
+20 Toda participación municipal deberá utilizar:
+21 1. el Registro central;
+22 2. formularios uniformes;
+
+91
+1 3. clasificaciones uniformes;
+2 4. términos establecidos por Ley;
+3 5. requisitos profesionales uniformes; y
+4 6. estándares técnicos adoptados por la OGPe.
+5 Ningún municipio podrá crear mediante ordenanza un régimen de recertificación
+6 incompatible con el Programa o duplicativo de este para las mismas materias cubiertas,
+7 sin perjuicio de facultades más específicas que le confiera otra ley para atender
+8 condiciones peligrosas.
+9 Artículo 48.- Coordinación interagencial e intercambio de información.
+10 La OGPe coordinará con las agencias e instrumentalidades cuya información o
+11 competencia resulte necesaria para la implantación y administración del Programa.
+12 La coordinación tendrá como objetivos:
+13 (a) identificar edificaciones;
+14 (b) evitar duplicidad;
+15 (c) compartir información;
+16 (d) coordinar la respuesta durante emergencias;
+17 (e) atender instalaciones esenciales;
+18 (f) verificar programas equivalentes; y
+19 (g) facilitar fiscalización.
+20 Podrá incluir acuerdos con:
+21 1. Junta de Planificación;
+22 2. CRIM;
+
+92
+1 3. Negociado del Cuerpo de Bomberos;
+2 4. NMEAD;
+3 5. Departamento de la Vivienda;
+4 6. Departamento de Educación;
+5 7. Departamento de Salud;
+6 8. Autoridad de Edificios Públicos;
+7 9. DTOP;
+8 10. AAA;
+9 11. entidades del sistema eléctrico;
+10 12. municipios; y
+11 13. otras entidades pertinentes.
+12 Las entidades deberán suministrar la información razonablemente disponible y
+13 necesaria para los fines del Programa, sujeta a las leyes de confidencialidad, privacidad,
+14 seguridad de la información y cualquier otra restricción legal aplicable.
+15 La OGPe procurará utilizar mecanismos de intercambio electrónico de
+16 información para evitar requerir al ciudadano información que ya obre en poder del
+17 Gobierno.
+18 Artículo 49.- Incumplimiento con la obligación de inspeccionar, presentar o
+19 corregir.
+20 Existirá incumplimiento cuando el propietario:
+21 (a) no obtenga la inspección dentro del término establecido;
+22 (b) no presente la certificación requerida;
+
+93
+1 (c) no complete una evaluación adicional requerida;
+2 (d) no complete una reparación dentro del término autorizado;
+3 (e) no presente una certificación de corrección;
+4 (f) incumpla una orden final; o
+5 (g) incumpla cualquier otra obligación material expresamente establecida por esta
+6 Ley o su reglamento.
+7 La OGPe emitirá un Aviso de Incumplimiento que deberá identificar:
+8 1. obligación incumplida;
+9 2. fundamento legal o reglamentario;
+10 3. fecha de vencimiento;
+11 4. actuación necesaria para subsanar el incumplimiento;
+12 5. término de corrección;
+13 6. posibles sanciones; y
+14 7. derechos de revisión.
+15 Salvo cuando exista una condición peligrosa o una orden de seguridad que
+16 requiera atención inmediata, el propietario tendrá treinta (30) días para corregir,
+17 demostrar cumplimiento, acreditar error o demostrar justa causa.
+18 La aceptación de una explicación de justa causa no extinguirá la obligación
+19 principal, salvo que se determine que la estructura no estaba sujeta al Programa.
+20 Artículo 50.- Multas administrativas; progresividad y reincidencia.
+21 Luego del procedimiento correspondiente, la OGPe podrá imponer:
+
+94
+1 (a) una multa de hasta quinientos dólares ($500) por una primera infracción
+2 relacionada con la falta de obtener una inspección o presentar una certificación;
+3 (b) una multa de hasta dos mil quinientos dólares ($2,500) cuando el
+4 incumplimiento continúe por más de sesenta (60) días después de la notificación del
+5 Aviso de Incumplimiento;
+6 (c) una multa de hasta cinco mil dólares ($5,000) cuando el incumplimiento
+7 continúe por más de ciento veinte (120) días después de la notificación del Aviso de
+8 Incumplimiento;
+9 (d) una multa de hasta diez mil dólares ($10,000) por incumplimiento deliberado
+10 de una orden final relacionada con condición peligrosa; y
+11 (e) una multa de hasta diez mil dólares ($10,000) por presentar a sabiendas
+12 información materialmente falsa.
+13 Cuando, luego de una resolución final, el incumplimiento persista por períodos
+14 adicionales de treinta (30) días, la OGPe podrá considerar cada período como una
+15 violación adicional, tomando en cuenta la proporcionalidad y gravedad del
+16 incumplimiento.
+17 La multa no sustituirá la inspección, reparación, evaluación, certificación ni el
+18 cumplimiento con una orden.
+19 Artículo 51.- Criterios para determinar la cuantía de una multa.
+20 La OGPe no impondrá automáticamente la cuantía máxima de la multa aplicable.
+21 Para determinar la cuantía, deberá considerar las circunstancias particulares del
+22 caso, incluyendo:
+
+95
+1 (a) gravedad del incumplimiento;
+2 (b) duración del incumplimiento;
+3 (c) naturaleza del riesgo;
+4 (d) número de personas potencialmente expuestas;
+5 (e) uso del edificio;
+6 (f) reincidencia;
+7 (g) conducta del propietario;
+8 (h) diligencia demostrada para corregir el incumplimiento;
+9 (i) beneficio económico obtenido mediante el incumplimiento;
+10 (j) medidas provisionales adoptadas;
+11 (k) historial de cumplimiento;
+12 (l) circunstancias fuera del control razonable del propietario; y
+13 (m) cualquier factor agravante o atenuante pertinente.
+14 La resolución deberá expresar los principales factores considerados y la forma en
+15 que estos incidieron en la cuantía impuesta.
+16 La imposición de una multa administrativa deberá cumplir con el debido proceso
+17 de ley y con los procedimientos aplicables.
+18 Artículo 52.- Actuaciones profesionales impropias; referidos y efectos
+19 administrativos.
+20 Cuando la OGPe tenga fundamento razonable para entender que un profesional:
+21 (a) certificó sin realizar o supervisar responsablemente la inspección;
+22 (b) presentó información materialmente falsa;
+
+96
+1 (c) actuó fuera de su competencia;
+2 (d) omitió deliberadamente una condición peligrosa;
+3 (e) permitir que otra persona utilice su firma o sello profesional para suscribir una
+4 inspección, informe o certificación que no haya preparado, realizado o
+5 supervisado conforme a su ámbito de competencia;
+6 (f) alteró documentos;
+7 (g) incurrió en un patrón de certificaciones materialmente deficientes;
+8 (h) certificó una edificación existiendo un conflicto de interés prohibido por el
+9 Artículo 16 de esta Ley;
+10 (i) omitió deliberadamente divulgar una relación, interés económico o
+11 circunstancia cuya divulgación sea requerida por el Artículo 16 de esta Ley; o
+12 (j) realizó una conducta que pueda constituir negligencia profesional grave,
+13 la OGPe deberá documentar el asunto y referirlo a la Junta Examinadora de
+14 Ingenieros y Agrimensores de Puerto Rico para la acción que corresponda
+15 conforme a la Ley 173-1988, según enmendada, y los reglamentos aplicables.
+16 Cuando corresponda, la OGPe podrá además referir los hechos al Departamento
+17 de Justicia, la Oficina del Inspector General, la Oficina del Contralor, la agencia
+18 contratante, el Colegio de Ingenieros y Agrimensores de Puerto Rico, para cualquier
+19 procedimiento ético o disciplinario que corresponda conforme a las leyes y reglamentos
+20 aplicables, o a cualquier otra autoridad competente.
+21 El referido no constituirá por sí solo una determinación disciplinaria ni implicará
+22 un prejuzgamiento sobre responsabilidad profesional. Cualquier procedimiento dirigido
+
+97
+1 a suspender, revocar o cancelar una licencia profesional se regirá por la Ley 173-1988,
+2 según enmendada, y por el debido proceso aplicable.
+3 Sin menoscabo de la jurisdicción disciplinaria correspondiente, la OGPe podrá
+4 tomar medidas administrativas limitadas al Programa respecto a las certificaciones
+5 afectadas, incluyendo determinar que una certificación no satisface los requisitos del
+6 Programa, requerir reinspección por otro profesional cualificado, ordenar una evaluación
+7 independiente o realizar auditorías adicionales cuando existan fundamentos técnicos o
+8 administrativos suficientes.
+9 Nada de lo dispuesto en este Artículo limitará cualquier responsabilidad ética,
+10 disciplinaria, administrativa, civil o penal que pueda proceder conforme a otras leyes o
+11 reglamentos aplicables.
+12 Artículo 53.- Relación con el Permiso Único.
+13 Cuando una edificación sujeta solicite o tramite renovación de un Permiso Único
+14 y la recertificación esté vencida, la OGPe notificará el incumplimiento y requerirá la
+15 presentación de la certificación correspondiente.
+16 Si no existe una condición peligrosa ni orden que prohíba el uso, la falta de
+17 recertificación no producirá automáticamente el cierre de la actividad ni la suspensión o
+18 revocación del Permiso Único.
+19 La OGPe podrá conceder un término no mayor de noventa (90) días para presentar
+20 la certificación, sin perjuicio de las multas y demás medidas administrativas que
+21 correspondan conforme a esta Ley.
+
+98
+1 Cuando exista una orden final que limite la ocupación o el uso de la edificación,
+2 cualquier determinación sobre el Permiso Único será consistente con dicha orden.
+3 Artículo 54.- Reconsideración, revisión y efecto de las impugnaciones.
+4 Toda multa, orden correctiva, denegatoria de prórroga, restricción de uso u otra
+5 determinación final emitida al amparo de esta Ley estará sujeta a reconsideración y
+6 revisión conforme a la Ley 38-2017, la Ley 161-2009 y las disposiciones reglamentarias
+7 aplicables.
+8 La notificación de la determinación deberá identificar:
+9 (a) fundamentos;
+10 (b) hechos esenciales;
+11 (c) disposición legal o reglamentaria aplicada;
+12 (d) actuación requerida;
+13 (e) término para cumplir; y
+14 (f) mecanismos de reconsideración o revisión.
+15 La presentación de una solicitud de reconsideración o revisión no suspenderá
+16 automáticamente una orden relacionada con una condición de peligro inmediato.
+17 La autoridad revisora podrá ordenar la suspensión cuando determine que ello no
+18 compromete la vida o la seguridad.
+19 Las órdenes sumarias estarán sujetas al procedimiento expedito establecido en esta
+20 Ley.
+21 Artículo 55.- Código de Mantenimiento de Propiedades; continuidad del mandato
+22 y relación con el Programa.
+
+99
+1 La OGPe dará continuidad y culminará el proceso dirigido a incorporar a los
+2 Códigos de Construcción de Puerto Rico un Código de Mantenimiento de Propiedades
+3 adaptado a las condiciones de Puerto Rico.
+4 Dicho proceso deberá utilizar y considerar, entre otras fuentes técnicas
+5 pertinentes:
+6 (a) los trabajos realizados bajo la Resolución Conjunta 16-2022;
+7 (b) el “International Property Maintenance Code 2021”;
+8 (c) las ediciones posteriores disponibles;
+9 (d) las condiciones climáticas y ambientales de Puerto Rico;
+10 (e) la experiencia acumulada por el Programa; y
+11 (f) las recomendaciones del Comité.
+12 La OGPe deberá determinar técnicamente cuál edición del IPMC resulta más
+13 adecuada al momento de la adopción y documentar las modificaciones necesarias para
+14 su adaptación a las condiciones y al marco regulatorio de Puerto Rico.
+15 El Código deberá atender, entre otros:
+16 1. mantenimiento general;
+17 2. condiciones exteriores;
+18 3. elementos estructurales existentes;
+19 4. seguridad de medios de egreso cuando corresponda;
+20 5. sistemas mecánicos;
+21 6. sistemas eléctricos;
+22 7. condiciones sanitarias;
+
+100
+1 8. elementos exteriores peligrosos;
+2 9. mantenimiento preventivo; y
+3 10. procedimientos técnicos relacionados con edificaciones existentes.
+4 El Código servirá como instrumento complementario de esta Ley.
+5 No podrá:
+6 (a) eliminar la obligación estatutaria de recertificación;
+7 (b) alterar las edades establecidas en esta Ley;
+8 (c) modificar el ciclo de recertificación establecido por esta Ley;
+9 (d) ampliar sustancialmente el universo cubierto fuera de la delegación legislativa;
+10 (e) eliminar o menoscabar derechos procesales; ni
+11 (f) modificar o aumentar sanciones establecidas mediante Ley.
+12 Artículo 56.- Relación con los Códigos de Construcción y edificaciones legalmente
+13 existentes.
+14 La inspección periódica estará dirigida a evaluar la condición actual y la seguridad
+15 de una edificación existente.
+16 La inclusión de una estructura dentro del Programa no significará que esta deba
+17 ser reconstruida para satisfacer íntegramente todos los requisitos aplicables a una
+18 edificación nueva.
+19 Cuando una estructura haya sido legalmente construida conforme a códigos
+20 anteriores, su antigüedad no constituirá por sí sola una violación ni dará lugar a la
+21 exigencia retroactiva de los requisitos aplicables a construcciones nuevas.
+22 No obstante, cuando la inspección identifique:
+
+101
+1 (a) deterioro;
+2 (b) daño;
+3 (c) condición peligrosa;
+4 (d) alteración no autorizada;
+5 (e) cambio de uso;
+6 (f) reparación sustancial; o
+7 (g) cualquier circunstancia que active requisitos de códigos vigentes, los trabajos
+8 necesarios deberán cumplir con las disposiciones legalmente aplicables a la
+9 naturaleza y alcance de la intervención.
+10 La OGPe deberá procurar distinguir claramente entre:
+11 1. una deficiencia de mantenimiento;
+12 2. una condición peligrosa;
+13 3. un requisito aplicable a una reparación;
+14 4. un requisito aplicable por cambio de uso; y
+15 5. una obligación correspondiente exclusivamente a construcciones nuevas.
+16 Artículo 57.- Reglamentación; contenido obligatorio.
+17 La OGPe deberá adoptar la reglamentación necesaria dentro de los ciento veinte
+18 (120) días siguientes a la fecha de vigencia de esta Ley.
+19 La reglamentación deberá desarrollar, como mínimo:
+20 (a) procedimiento de registro;
+21 (b) identificación de edificios;
+22 (c) mecanismos para establecer antigüedad;
+
+102
+1 (d) formularios;
+2 (e) radicación electrónica;
+3 (f) requisitos administrativos para profesionales;
+4 (g) metodología mínima de inspección estructural;
+5 (h) metodología mínima de inspección eléctrica;
+6 (i) evaluación preliminar de vulnerabilidad sísmica;
+7 (j) criterios de segunda fase;
+8 (k) las Zonas de Exposición Marina Acelerada, incluyendo los criterios técnicos,
+9 metodología de clasificación, delimitación, actualización y publicación de dichas
+10 Zonas;
+11 (l) contenido de informes;
+12 (m) clasificación;
+13 (n) prioridades;
+14 (o) Planes de Corrección;
+15 (p) prórrogas;
+16 (q) certificaciones de corrección;
+17 (r) condiciones peligrosas;
+18 (s) inspecciones extraordinarias;
+19 (t) auditorías;
+20 (u) querellas;
+21 (v) programas equivalentes;
+22 (w) coordinación municipal;
+
+103
+1 (x) intercambio de información;
+2 (y) procedimientos adjudicativos;
+3 (z) protección de información;
+4 (aa) cualquier otro asunto estrictamente técnico u operacional; y
+5 (bb) los criterios para la evaluación, selección, adopción y actualización de normas,
+6 guías, estándares, metodologías y mejores prácticas técnicas reconocidas aplicables a las
+7 inspecciones y evaluaciones requeridas por esta Ley, incluyendo las referencias
+8 pertinentes de ASCE/SEI, FEMA, ICC, NFPA y otras organizaciones técnicas
+9 competentes.
+10 Al desarrollar las metodologías de inspección estructural, evaluación de segunda
+11 fase y contenido de los informes, la OGPe deberá considerar, según resulten aplicables,
+12 el “Structural Condition Assessment of Existing Buildings: A Guideline, Manual of
+13 Practice No. 158”, y el “Guideline for Condition Assessment of the Building Envelope”,
+14 ASCE/SEI 30-14. La referencia a una publicación técnica no constituirá la incorporación
+15 automática de sus revisiones futuras. La OGPe podrá adoptar ediciones posteriores,
+16 documentos sucesores u otras referencias técnicamente reconocidas mediante el
+17 procedimiento aplicable, siempre que resulten compatibles con esta Ley y con los códigos
+18 vigentes en Puerto Rico y no tengan el efecto de reducir los requisitos mínimos
+19 establecidos mediante Ley.
+20 La reglamentación deberá procurar que los requisitos administrativos no sean
+21 innecesariamente onerosos y que sean proporcionales a la naturaleza y alcance de las
+22 obligaciones establecidas por esta Ley.
+
+104
+1 Artículo 58.- Límites de la facultad reglamentaria.
+2 La OGPe no podrá utilizar reglamentos, órdenes administrativas, guías,
+3 memorandos, cartas circulares o interpretaciones para modificar elementos esenciales
+4 que la Asamblea Legislativa haya establecido expresamente.
+5 No podrá:
+6 (a) eliminar categorías cubiertas;
+7 (b) ampliar sustancialmente el universo cubierto fuera de lo autorizado;
+8 (c) alterar las edades de primera inspección;
+9 (d) extender generalmente el ciclo de diez (10) años;
+10 (e) eliminar la inspección estructural;
+11 (f) eliminar la inspección eléctrica;
+12 (g) sustituir las categorías de resultados por un sistema incompatible con el
+13 establecido por esta Ley;
+14 (h) eliminar o menoscabar derechos de revisión;
+15 (i) aumentar los límites máximos de multas;
+16 (j) eliminar o menoscabar deberes estatutarios del propietario;
+17 (k) eliminar o menoscabar deberes profesionales; ni
+18 (l) suspender indefinidamente el Programa.
+19 Nada impedirá adoptar estándares técnicos más actualizados cuando ello no
+20 modifique las obligaciones sustantivas ni los derechos establecidos por esta Ley.
+21 Artículo 59.- Términos de implantación y obligaciones iniciales de la OGPe.
+
+105
+1 La implantación administrativa del Programa se realizará conforme al siguiente
+2 calendario:
+3 Dentro de noventa (90) días:
+4 (a) designar el componente administrativo responsable;
+5 (b) constituir el Subcomité Técnico;
+6 (c) designar responsables internos; y
+7 (d) iniciar la coordinación con las agencias y municipios.
+8 Dentro de ciento veinte (120) días:
+9 (a) iniciar formalmente el inventario;
+10 (b) publicar el Plan de Implantación;
+11 (c) desarrollar formularios preliminares;
+12 (d) definir la arquitectura tecnológica del Registro; y
+13 (e) iniciar la orientación pública.
+14 (f) culminar la reglamentación inicial;
+15 (g) establecer los procedimientos administrativos; y
+16 (h) aprobar los formularios definitivos.
+17 Dentro de doce (12) meses:
+18 (a) tener disponible el Registro para carga inicial y pruebas;
+19 (b) comenzar la incorporación de datos; y
+20 (c) iniciar las pruebas de intercambio interagencial.
+21 Dentro de quince (15) meses:
+22 (a) habilitar la presentación electrónica;
+
+106
+1 (b) publicar el calendario inicial; y
+2 (c) comenzar los avisos a los primeros grupos.
+3 A los dieciocho (18) meses de la fecha de vigencia de esta Ley:
+4 Comenzará la fase operacional obligatoria del Programa.
+5 La OGPe no podrá extender unilateralmente el término establecido en este
+6 Artículo para el inicio de la fase operacional obligatoria. El incumplimiento de cualquiera
+7 de las obligaciones de implantación establecidas en este Artículo no constituirá
+8 fundamento para posponer el inicio de la fase operacional obligatoria.
+9 Artículo 60.- Plan de Implantación; contenido mínimo y actualización.
+10 La OGPe deberá publicar dentro de ciento ochenta (180) días de la fecha de
+11 vigencia de esta Ley un Plan de Implantación.
+12 El Plan contendrá:
+13 (a) estructura administrativa;
+14 (b) funcionarios responsables;
+15 (c) estimado preliminar de edificaciones sujetas al Programa;
+16 (d) metodología de identificación;
+17 (e) calendario de grupos para la incorporación progresiva al Programa;
+18 (f) estrategia tecnológica;
+19 (g) diseño del Registro;
+20 (h) formularios;
+21 (i) coordinación municipal;
+22 (j) coordinación interagencial;
+
+107
+1 (k) orientación y educación pública;
+2 (l) estrategia de auditoría;
+3 (m) tratamiento de instalaciones esenciales;
+4 (n) estimación de recursos humanos;
+5 (o) necesidades fiscales;
+6 (p) mecanismos de continuidad operacional;
+7 (q) estrategia de protección de información; y
+8 (r) riesgos de implantación y medidas de mitigación.
+9 El Plan será un documento administrativo y podrá actualizarse según la
+10 experiencia adquirida y las necesidades identificadas durante la implantación del
+11 Programa.
+12 Ninguna actualización podrá alterar términos o requisitos sustantivos establecidos
+13 mediante Ley ni podrá utilizarse para posponer o suspender las obligaciones y fechas de
+14 cumplimiento establecidas por esta Ley.
+15 Artículo 61.- Informe anual.
+16 No más tarde del 31 de marzo de cada año, la OGPe remitirá al Gobernador y a la
+17 Asamblea Legislativa un informe que incluya resultados y el estado de implantación del
+18 Programa correspondientes al año natural anterior, desglosados en los siguientes
+19 renglones:
+20 (a) número de edificaciones identificadas;
+21 (b) número de edificaciones sujetas durante el período;
+22 (c) certificaciones estructurales;
+
+108
+1 (d) certificaciones eléctricas;
+2 (e) resultados por categoría;
+3 (f) evaluaciones de segunda fase;
+4 (g) condiciones peligrosas;
+5 (h) reparaciones pendientes;
+6 (i) reparaciones cerradas;
+7 (j) incumplimientos;
+8 (k) multas;
+9 (l) auditorías;
+10 (m) querellas;
+11 (n) inspecciones extraordinarias;
+12 (o) instalaciones esenciales;
+13 (p) recursos utilizados;
+14 (q) tiempos promedio de atención;
+15 (r) dificultades operacionales; y
+16 (s) recomendaciones.
+17 Artículo 62.- Evaluación quinquenal del Programa.
+18 Cada cinco (5) años, la OGPe realizará una evaluación integral del funcionamiento
+19 del Programa con el asesoramiento del Comité.
+20 La evaluación considerará:
+21 (a) nivel de cumplimiento;
+22 (b) cantidad de edificaciones sujetas;
+
+109
+1 (c) distribución por antigüedad;
+2 (d) resultados de las inspecciones;
+3 (e) frecuencia de condiciones peligrosas;
+4 (f) incidencia de segundas fases;
+5 (g) tipos de deficiencias recurrentes;
+6 (h) efectividad de términos de corrección;
+7 (i) capacidad profesional disponible;
+8 (j) costo administrativo;
+9 (k) carga para propietarios;
+10 (l) desempeño del Registro;
+11 (m) auditorías;
+12 (n) coordinación municipal;
+13 (o) funcionamiento luego de desastres;
+14 (p) experiencia con instalaciones esenciales;
+15 (q) efectividad de las multas; y
+16 (r) cualquier otro indicador pertinente.
+17 La OGPe remitirá los resultados de la evaluación y sus recomendaciones a la
+18 Asamblea Legislativa.
+19 Cuando recomiende modificar las edades de las edificaciones sujetas a inspección,
+20 la frecuencia de las inspecciones, el universo sustantivo de edificios sujetas al Programa,
+21 los límites de las multas u otras obligaciones esenciales establecidas por esta Ley, deberá
+
+110
+1 presentar la recomendación para consideración legislativa y no podrá implantarla
+2 unilateralmente.
+3 Artículo 63.- Recursos administrativos, fiscales y tecnológicos.
+4 La OGPe utilizará prioritariamente las estructuras, el personal y los sistemas
+5 existentes que resulten adecuados y disponibles para reducir los costos de implantación.
+6 A estos efectos, podrá utilizar:
+7 (a) asignaciones estatales;
+8 (b) fondos federales;
+9 (c) fondos de recuperación;
+10 (d) fondos de mitigación;
+11 (e) cargos administrativos legalmente establecidos;
+12 (f) acuerdos interagenciales; y
+13 (g) cualquier otra fuente legal compatible.
+14 La agencia deberá evaluar anualmente:
+15 1. personal necesario;
+16 2. personal existente;
+17 3. capacidad tecnológica;
+18 4. volumen esperado de certificaciones;
+19 5. recursos para auditorías;
+20 6. recursos para condiciones peligrosas;
+21 7. necesidades de orientación; y
+22 8. necesidades fiscales.
+
+111
+1 Cuando identifique una insuficiencia deberá incluir en su informe anual:
+2 (a) descripción;
+3 (b) impacto;
+4 (c) cantidad o recurso necesario;
+5 (d) alternativas evaluadas;
+6 (e) efecto de no atenderla; y
+7 (f) recomendación presupuestaria.
+8 La insuficiencia de recursos no facultará a la OGPe suspender unilateralmente el
+9 Programa, aunque podrá justificar que la OGPe solicite legislación o asignaciones
+10 adicionales.
+11 Artículo 64.- Cargos administrativos.
+12 La OGPe podrá establecer cargos razonables relacionados con la radicación y
+13 administración de certificaciones y otros trámites directamente relacionados con el
+14 Programa.
+15 Los cargos deberán:
+16 (a) guardar relación con el costo razonablemente atribuible al servicio;
+17 (b) ser uniformes para trámites equivalentes;
+18 (c) establecerse y publicarse previamente;
+19 (d) no funcionar como penalidad encubierta; y
+20 (e) utilizarse conforme a las normas fiscales aplicables.
+21 Los cargos establecidos al amparo de este Artículo no podrán utilizarse para
+22 sustituir, aumentar o complementar las multas administrativas establecidas por esta Ley.
+
+112
+1 Artículo 65.- Alcance de la actuación gubernamental; no creación de garantía.
+2 La recepción, registro, aceptación administrativa, auditoría o fiscalización de una
+3 certificación por parte de la OGPe no constituirá una garantía gubernamental de que:
+4 (a) la estructura permanecerá segura indefinidamente;
+5 (b) no sufrirá daños futuros;
+6 (c) resistirá cualquier evento natural;
+7 (d) no existen condiciones ocultas imposibles de detectar razonablemente; o
+8 (e) el profesional no haya cometido un error.
+9 La actuación administrativa de la OGPe tampoco:
+10 1. sustituirá la responsabilidad del propietario;
+11 2. sustituirá la responsabilidad profesional;
+12 3. convertirá a la agencia en diseñadora de las reparaciones;
+13 4. transferirá a la agencia la obligación de mantener la estructura; ni
+14 5. constituirá una aprobación técnica independiente de cada conclusión
+15 profesional.
+16 Nada de este Artículo se interpretará como una inmunidad adicional no
+17 reconocida por las leyes vigentes ni como una limitación de cualquier responsabilidad
+18 gubernamental que pueda surgir por actuaciones independientes de la propia agencia
+19 conforme al ordenamiento aplicable.
+20 Artículo 66.- Relación con otras obligaciones, leyes y facultades de seguridad.
+21 Las obligaciones establecidas mediante esta Ley serán adicionales y
+22 complementarias a aquellas que correspondan bajo otras disposiciones legales.
+
+113
+1 Nada limitará:
+2 (a) el deber ordinario de conservación de un propietario;
+3 (b) las obligaciones de un Consejo de Titulares;
+4 (c) las obligaciones de una Junta de Directores;
+5 (d) las responsabilidades contractuales válidamente asumidas;
+6 (e) las responsabilidades profesionales;
+7 (f) las facultades del Negociado del Cuerpo de Bomberos;
+8 (g) las facultades de manejo de emergencias;
+9 (h) las facultades municipales válidamente conferidas;
+10 (i) las disposiciones de seguridad ocupacional;
+11 (j) los Códigos de Construcción;
+12 (k) el Código de Mantenimiento de Propiedades;
+13 (l) las disposiciones aplicables a instalaciones esenciales; ni
+14 (m) cualquier responsabilidad civil, administrativa o penal establecida mediante
+15 otra ley.
+16 Cuando otra disposición legal o reglamentaria imponga a una categoría particular
+17 de edificio un estándar de inspección más riguroso y compatible, prevalecerá el requisito
+18 más protector en cuanto resulte aplicable y no exista duplicidad innecesaria.
+19 La OGPe deberá procurar armonizar los distintos requisitos y reconocer
+20 equivalencias razonables cuando el mismo componente ya haya sido evaluado con igual
+21 o mayor rigor, sin menoscabar las obligaciones, estándares mínimos ni derechos
+22 establecidos por esta Ley u otra disposición legal aplicable.”
+
+114
+1 Artículo 67.- Se añade un nuevo inciso (ss) al Artículo 2.3 de la Ley 161-2009, según
+2 enmendada, para que lea como sigue:
+3 “Artículo 2.3.- Facultades, deberes y funciones del Secretario Auxiliar.
+4 (a) …
+5 (b) …
+6 (ss) Implantar, administrar y fiscalizar el Programa establecido mediante la “Ley
+7 de Inspección y Recertificación de Edificaciones Existentes de Puerto Rico”; establecer,
+8 administrar y mantener el Registro de Inspección y Recertificación de Edificaciones
+9 Existentes; identificar progresivamente las edificaciones sujetas al Programa; establecer
+10 sus fechas de cumplimiento conforme a las disposiciones de dicha Ley; recibir y registrar
+11 las certificaciones estructurales y eléctricas; administrar los procedimientos de
+12 seguimiento, auditoría, corrección y fiscalización; emitir órdenes correctivas, preventivas
+13 y de seguridad dentro de las facultades conferidas por dicha Ley; ordenar inspecciones
+14 extraordinarias; imponer las multas administrativas autorizadas por dicha Ley; coordinar
+15 la implantación del Programa con los municipios, agencias, instrumentalidades y demás
+16 entidades concernidas; utilizar el Comité de Revisión de los Códigos de Construcción
+17 para los asuntos técnicos relacionados con el Programa; recopilar y mantener la
+18 información necesaria para evaluar su funcionamiento; y cumplir con los demás deberes
+19 y responsabilidades expresamente establecidos mediante dicha Ley.”
+20 Artículo 68.- Se enmienda el Artículo 18 de la Ley 129-2020, según enmendada,
+21 para que lea como sigue:
+22 “Artículo 18.- Acuerdos para Conservación y Uso de Elementos Comunes
+
+115
+1 Las obras necesarias para la conservación o seguridad del inmueble y para el uso
+2 eficaz de los elementos comunes serán acordadas por la mayoría de los titulares. Si las de
+3 uso eficaz menoscabasen el disfrute de algún titular en particular, éstas no podrán
+4 realizarse sin el consentimiento del titular afectado. La objeción del titular afectado
+5 deberá estar fundamentada.
+6 Para toda otra obra que afecte en forma adversa los elementos comunes del
+7 inmueble se requerirá el consentimiento de dos terceras partes (2/3) de los titulares, que,
+8 a su vez, reúnan dos terceras partes (2/3) de las participaciones en las áreas comunes. No
+9 se podrá realizar obra alguna que afecte la solidez y estructura del edificio.
+10 Cuando una inspección, evaluación, reparación o medida de seguridad
+11 relacionada con los elementos comunes sea requerida conforme a la “Ley de Inspección
+12 y Recertificación de Edificaciones Existentes de Puerto Rico” o mediante una
+13 determinación final emitida al amparo de esta, la obligación de realizarla no estará sujeta
+14 a aprobación del Consejo de Titulares. El Consejo conservará la facultad para determinar,
+15 dentro del término establecido, el mecanismo razonable de financiamiento y aquellos
+16 aspectos de ejecución que no sean incompatibles con la determinación técnica o
+17 administrativa de seguridad. Ningún acuerdo del Consejo tendrá el efecto de dejar sin
+18 efecto, suspender o posponer más allá del término autorizado una obligación de
+19 inspección, evaluación, reparación o medida de seguridad requerida por ley o mediante
+20 una determinación final.”
+21 Artículo 69.- Se enmienda el inciso (g) del Artículo 53 de la Ley 129-2020, según
+22 enmendada, para que lea como sigue:
+
+116
+1 “Artículo 53.- Poderes y Deberes del Director o Junta de Directores.
+2 a) …
+3 b) ...
+4 g) Atender a la conservación del inmueble y disponer las reparaciones ordinarias,
+5 conforme dispone el presupuesto anual aprobado por el Consejo de Titulares y, en cuanto
+6 a las extraordinarias, adoptar las medidas necesarias previa aprobación del Consejo de
+7 Titulares. No obstante, cuando una inspección, certificación, recertificación, evaluación
+8 adicional, reparación o medida correctiva relacionada con los elementos comunes sea
+9 requerida conforme a la “Ley de Inspección y Recertificación de Edificaciones Existentes
+10 de Puerto Rico”, o mediante una determinación final emitida al amparo de esta, el
+11 Director o la Junta de Directores tendrá el deber de gestionar oportunamente su
+12 cumplimiento. A tales efectos, deberá contratar los profesionales correspondientes;
+13 facilitar el acceso a los elementos comunes; recopilar y suministrar los documentos
+14 disponibles; conservar los informes; presentar o procurar la presentación de las
+15 certificaciones requeridas; informar sus resultados a los titulares; gestionar las
+16 reparaciones y certificaciones de corrección; e incluir en la planificación presupuestaria
+17 aquellas inspecciones futuras que sean razonablemente previsibles. Cuando resulte
+18 necesario obtener fondos extraordinarios, convocará al Consejo de Titulares dentro de un
+19 término no mayor de treinta (30) días para considerar y determinar el mecanismo de
+20 financiamiento correspondiente. La falta de aprobación de dicho mecanismo no podrá
+21 dejar sin efecto, suspender ni posponer más allá del término autorizado una obligación
+22 de inspección, evaluación, reparación o medida de seguridad requerida por ley o
+
+117
+1 mediante una determinación final. Cuando exista una condición peligrosa, el Director o
+2 la Junta de Directores podrá adoptar inmediatamente las medidas provisionales
+3 indispensables para proteger la vida, la seguridad y la propiedad, con sujeción al deber
+4 de informar y rendir cuentas posteriormente al Consejo de Titulares.
+5 o) …”
+6 Artículo 70.- Se enmienda el primer párrafo del Artículo 59 de la Ley 129-2020,
+7 según enmendada, para que lea como sigue:
+8 “Artículo 59.- Obligación de contribuir para cubrir los gastos de administración y
+9 conservación.
+10 Los titulares de los apartamentos están obligados a contribuir proporcionalmente
+11 a los gastos para la administración, conservación y reparación de los elementos comunes
+12 generales del inmueble y, en su caso, de los elementos comunes limitados, así como a
+13 cuantos más fueren legítimamente acordados. Se considerarán igualmente gastos
+14 comunes, a los fines de esta Ley, los costos razonables correspondientes a las inspecciones
+15 estructurales y eléctricas, certificaciones, recertificaciones, evaluaciones de segunda fase,
+16 estudios técnicos, reinspecciones, certificaciones de corrección, medidas provisionales y
+17 reparaciones de elementos comunes que sean requeridas conforme a la “Ley de
+18 Inspección y Recertificación de Edificaciones Existentes de Puerto Rico”.
+19 …”
+20 Artículo 71.- Se deroga la Resolución Conjunta 16-2022 a partir de la fecha de
+21 vigencia de esta Ley y se sustituye el mecanismo allí contemplado por el Programa
+22 establecido mediante esta Ley.
+
+118
+1 La derogación no se interpretará como:
+2 (a) abandono de la política pública sobre mantenimiento de edificaciones
+3 existentes;
+4 (b) eliminación del mandato de adoptar y mantener un Código de Mantenimiento
+5 de Propiedades;
+6 (c) invalidación de las actuaciones administrativas realizadas por la OGPe al
+7 amparo de dicha Resolución;
+8 (d) invalidación de los trabajos técnicos y recomendaciones del Comité realizados
+9 o formulados al amparo de dicha Resolución; ni
+10 (e) eliminación de estudios, borradores, recomendaciones, documentos o
+11 expedientes desarrollados conforme a dicha Resolución.
+12 Todo trabajo técnico o administrativo compatible con las disposiciones de esta Ley
+13 podrá utilizarse para la implantación del Programa, sujeto a la evaluación y validación
+14 que corresponda conforme a esta Ley y su reglamentación.
+15 Artículo 72.- Interpretación y relación con otras leyes.
+16 Las disposiciones de esta Ley se interpretarán de manera armónica con la Ley 161-
+17 2009, según enmendada; la Ley 129-2020, según enmendada; la Ley 38-2017, según
+18 enmendada; los Códigos de Construcción de Puerto Rico; el Código de Mantenimiento
+19 de Propiedades; y demás disposiciones aplicables a la seguridad de edificaciones.
+20 Cuando otra disposición legal o reglamentaria establezca un requisito de
+21 inspección más riguroso y sustancialmente equivalente, la OGPe procurará armonizar
+
+119
+1 ambos regímenes y evitar duplicidad innecesaria, sin reducir el nivel de protección ni
+2 menoscabar las obligaciones sustantivas establecidas por esta Ley.
+3 Nada limitará las facultades de otras entidades gubernamentales para atender
+4 inmediatamente emergencias o condiciones peligrosas conforme a sus respectivas leyes.
+5 Artículo 73.- Separabilidad.
+6 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, inciso, artículo,
+7 disposición, sección, subsección o parte de esta Ley fuere anulada o declarada
+8 inconstitucional por un tribunal con jurisdicción y competencia, dicha determinación no
+9 afectará las restantes disposiciones, que continuarán en pleno vigor y efecto.
+10 Artículo 74.- Vigencia.
+11 Esta Ley comenzará a regir inmediatamente después de su aprobación.
+12 No obstante, las obligaciones de inspección, certificación y recertificación serán
+13 exigibles conforme al calendario y los términos de implantación establecidos en los
+14 Artículos 12 y 59 de la “Ley de Inspección y Recertificación de Edificaciones Existentes
+15 de Puerto Rico”, sin que la entrada en vigor de esta Ley, por sí sola, adelante la fecha de
+16 exigibilidad de dichas obligaciones.

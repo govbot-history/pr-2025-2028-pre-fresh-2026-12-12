@@ -1,0 +1,372 @@
+Title: 
+Official Title: 
+Source: versions - Entirillado del Informe
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENTIRILLADO ELECTRÓNICO
+GOBIERNO DE PUERTO RICO
+20 ma Asamblea 4 ta Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+R. C. del S. 209
+1 de septiembre de 2026
+Presentada por el señor Reyes Berríos
+Referida a la Comisión de Desarrollo Económico, Pequeños Negocios, Banca, Comercio, Seguros
+y Cooperativismo
+RESOLUCIÓN CONJUNTA
+Para ordenar al Departamento de Desarrollo Económico y Comercio del Gobierno de
+Puerto Rico, en coordinación con Invest Puerto Rico, Inc., desarrollar e implementar
+la iniciativa “Do Business in Puerto Rico”, dirigida a utilizar los principales puntos
+de entrada de pasajeros a Puerto Rico como espacios estratégicos para promover la
+inversión, el establecimiento y expansión de empresas y el desarrollo económico en
+la Isla; disponer para el uso de rotulación, códigos de respuesta rápida y
+herramientas digitales que faciliten el acceso a información sobre incentivos,
+oportunidades de inversión, municipios, infraestructura, sectores económicos,
+talento, instituciones de educación superior y permisos; establecer mecanismos para
+la captación y atención de potenciales inversionistas; disponer para la medición de
+resultados; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Cada año, millones de personas entran y salen de Puerto Rico a través de sus
+aeropuertos, terminales marítimos y muelles de cruceros. Entre estas se encuentran
+empresarios, ejecutivos, desarrolladores, inversionistas, profesionales, científicos,
+académicos, emprendedores y otras personas con capacidad para establecer empresas,
+desarrollar proyectos, invertir capital y generar actividad económica en la Isla.
+
+2
+Los puntos de entrada a Puerto Rico representan, por tanto, una oportunidad para
+promover activamente a la Isla como destino de inversión y negocios. La experiencia de
+un visitante con Puerto Rico comienza desde su llegada y puede aprovecharse para
+presentar, de manera sencilla y accesible, las ventajas competitivas, oportunidades
+económicas y recursos disponibles para quienes interesen invertir o establecer
+operaciones en nuestra jurisdicción.
+Puerto Rico cuenta con herramientas importantes para promover la inversión. La
+Ley 60-2019, según enmendada, conocida como el “Código de Incentivos de Puerto Rico”,
+agrupa diversos programas dirigidos a fomentar actividades económicas y promover
+inversión y creación de empleos. Asimismo, el Departamento de Desarrollo Económico
+y Comercio e Invest Puerto Rico, Inc., realizan realiza funciones dirigidas a promover a
+Puerto Rico como destino de inversión y facilitar el establecimiento y expansión de
+empresas.
+No obstante, la información que un potencial inversionista necesita para evaluar a
+Puerto Rico se encuentra distribuida entre distintas agencias, entidades, municipios,
+instituciones y plataformas. Un inversionista interesado en la Isla puede necesitar
+información sobre incentivos, propiedades, infraestructura, permisos, talento,
+instituciones académicas, sectores económicos y contactos gubernamentales. El acceso
+inicial a esa información debe ser sencillo y servir como punto de entrada hacia los
+recursos y sistemas oficiales correspondientes.
+A esos fines, esta Resolución Conjunta establece la iniciativa “Do Business in Puerto
+Rico”, mediante la cual el Departamento de Desarrollo Económico y Comercio, en
+coordinación con Invest Puerto Rico, Inc., utilizará estratégicamente los principales
+puntos de entrada de pasajeros para promover oportunidades de inversión en Puerto
+Rico y facilitar el contacto entre potenciales inversionistas y las entidades responsables
+de atenderlos.
+La iniciativa deberá utilizar, entre otros mecanismos, rotulación y códigos de
+respuesta rápida, conocidos como “QR Codes”, que permitan acceder mediante
+
+3
+dispositivos móviles a una experiencia digital diseñada para presentar información
+relevante para un potencial inversionista. Para evitar duplicidad de esfuerzos y recursos,
+la iniciativa deberá aprovechar prioritariamente las plataformas digitales, sistemas e
+infraestructura tecnológica existentes, realizando las modificaciones o integraciones que
+resulten necesarias.
+La información deberá permitir que un potencial inversionista pueda identificar, de
+manera sencilla, las ventajas de invertir en Puerto Rico, los sectores económicos
+estratégicos, los incentivos que pudieran resultar aplicables, oportunidades de inversión
+y desarrollo, infraestructura disponible, información general sobre permisos y los
+mecanismos para establecer contacto con las entidades correspondientes. Los resúmenes
+sobre incentivos serán exclusivamente informativos y no sustituirán el texto de las leyes
+y reglamentos aplicables ni el asesoramiento legal, contributivo, financiero o profesional.
+La iniciativa deberá procurar, además, que las oportunidades de inversión puedan
+identificarse en todo Puerto Rico. Los setenta y ocho municipios poseen activos,
+infraestructura, propiedades, talento y oportunidades particulares que pueden resultar
+atractivos para distintas actividades económicas. Por ello, la plataforma deberá permitir
+progresivamente la presentación de información por municipio, región y sector
+económico, utilizando información suministrada o validada por las entidades
+correspondientes.
+El talento constituye igualmente un elemento fundamental en cualquier decisión de
+inversión. Las instituciones de educación superior de Puerto Rico representan una parte
+esencial de la infraestructura económica de la Isla, tanto por la preparación de
+profesionales como por su capacidad de investigación, innovación y colaboración con la
+industria. La iniciativa deberá permitir que potenciales inversionistas puedan identificar
+instituciones, programas académicos, áreas de investigación y otros recursos educativos
+relacionados con las necesidades de talento de los sectores económicos promovidos.
+Más importante aún, la iniciativa no deberá limitarse a presentar información.
+Deberá permitir que una persona interesada en invertir pueda manifestar ese interés y
+
+4
+establecer contacto con el DDEC, Invest Puerto Rico, Inc., un municipio u otra entidad
+pertinente. De esta forma, una interacción originada en un aeropuerto, terminal
+marítimo, muelle de cruceros u otro punto estratégico podrá convertirse en un prospecto
+de inversión susceptible de seguimiento.
+La efectividad de la iniciativa deberá medirse por sus resultados. Además de las
+visitas y utilización de sus herramientas digitales, deberán establecerse indicadores que
+permitan conocer la cantidad de prospectos generados, reuniones coordinadas, proyectos
+bajo evaluación, inversiones realizadas y empleos generados como resultado de los
+contactos originados mediante la iniciativa.
+Puerto Rico debe aprovechar cada oportunidad razonable para presentar ante
+quienes nos visitan las ventajas de invertir, establecer empresas y desarrollar proyectos
+en la Isla. El visitante de hoy puede convertirse en el inversionista de mañana, y
+corresponde al Gobierno facilitar que esa posibilidad pueda transformarse en una
+oportunidad concreta de desarrollo económico.
+RESUÉLVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.— Creación de “Do Business in Puerto Rico”.
+2 Se ordena al Departamento de Desarrollo Económico y Comercio del Gobierno de
+3 Puerto Rico, en adelante “DDEC”, en coordinación con Invest Puerto Rico, Inc.,
+4 desarrollar e implementar la iniciativa denominada “Do Business in Puerto Rico”. La
+5 iniciativa tendrá como objetivo utilizar estratégicamente los principales puntos de
+6 entrada de pasajeros a Puerto Rico para promover la Isla como destino de inversión,
+7 establecimiento y expansión de empresas y desarrollo económico, y facilitar la
+8 identificación y captación de potenciales inversionistas.
+9 Sección 2.— Política pública.
+
+5
+1 Se declara política pública del Gobierno de Puerto Rico aprovechar
+2 estratégicamente el flujo de visitantes que recibe la Isla como una oportunidad adicional
+3 para promover la inversión, el establecimiento y expansión de empresas, la creación de
+4 empleos y el desarrollo económico.
+5 A esos fines, el DDEC, en coordinación con Invest Puerto Rico, Inc., procurará
+6 integrar los principales puntos de entrada de pasajeros a las estrategias de promoción y
+7 captación de inversiones de Puerto Rico.
+8 Sección 3.— Puntos de entrada y promoción.
+9 El DDEC, en coordinación con Invest Puerto Rico, Inc., gestionará con las agencias,
+10 autoridades, concesionarios, operadores y demás entidades con jurisdicción o control
+11 sobre los espacios correspondientes la instalación o utilización de mecanismos de
+12 promoción de la iniciativa en lugares de alto tránsito de pasajeros.
+13 Estos podrán incluir aeropuertos, terminales de cruceros, muelles de pasajeros,
+14 terminales marítimos, áreas de llegadas y salidas, áreas de recogido de equipaje, centros
+15 de información turística y otros puntos estratégicos.
+16 La utilización de dichos espacios estará sujeta a las leyes, reglamentos, contratos,
+17 autorizaciones y demás disposiciones aplicables.
+18 Disponiéndose que la instalación o utilización de cualquier mecanismo de promoción en
+19 aeropuertos, terminales marítimos, muelles de pasajeros y demás instalaciones bajo la titularidad,
+20 custodia o jurisdicción de la Autoridad de los Puertos de Puerto Rico requerirá la coordinación y
+21 autorización previa y por escrito de la Autoridad y, cuando la instalación esté arrendada, cedida o
+22 concesionada a un tercero, del operador correspondiente, conforme a los términos del contrato
+
+6
+1 aplicable. Nada de lo dispuesto en esta Resolución Conjunta se interpretará como una autorización,
+2 licencia, servidumbre, derecho exclusivo o derecho de uso sobre propiedad de la Autoridad de los
+3 Puertos de Puerto Rico, ni como una obligación de otorgarla.
+4 Sección 4.— Rotulación y códigos de respuesta rápida.
+5 La iniciativa utilizará rotulación y otros mecanismos de promoción diseñados para
+6 presentar a Puerto Rico como destino de inversión y negocios.
+7 La rotulación principal deberá incorporar códigos de respuesta rápida, conocidos
+8 como “QR Codes”, u otra tecnología equivalente, que permita al usuario acceder
+9 directamente mediante un dispositivo móvil a la plataforma digital de la iniciativa.
+10 Los mecanismos utilizados deberán permitir, cuando sea técnicamente viable,
+11 identificar de forma agregada el punto de entrada, ubicación o campaña desde la cual se
+12 originó la interacción para fines de evaluación y medición de resultados.
+13 Toda rotulación, dispositivo digital, mobiliario o actividad promocional deberá cumplir con
+14 los requisitos de seguridad y operación aplicables a la instalación, incluyendo los establecidos por
+15 la Administración Federal de Aviación, la Administración de Seguridad en el Transporte, el
+16 Servicio de Aduanas y Protección Fronteriza de los Estados Unidos y la Guardia Costanera de los
+17 Estados Unidos, así como con los reglamentos, normas de diseño y procedimientos de la entidad
+18 con jurisdicción sobre la instalación, y no podrá obstruir la señalización operacional, las rutas de
+19 circulación y evacuación, ni los requisitos de accesibilidad aplicables.
+20 Sección 5.— Plataforma digital.
+21 El DDEC, en coordinación con Invest Puerto Rico, Inc., desarrollará la experiencia
+22 digital necesaria para implementar “Do Business in Puerto Rico”, utilizando
+
+7
+1 prioritariamente portales, plataformas, sistemas e infraestructura tecnológica existentes
+2 y realizando las modificaciones, integraciones o desarrollos adicionales que resulten
+3 necesarios.
+4 La plataforma deberá estar diseñada prioritariamente para dispositivos móviles,
+5 estar disponible, como mínimo, en español e inglés, cumplir con los requisitos de
+6 accesibilidad digital aplicables y permitir acceso a sus funciones esenciales sin requerir la
+7 descarga de una aplicación móvil.
+8 Sección 6.— Contenido mínimo.
+9 La plataforma deberá permitir que un potencial inversionista pueda acceder de
+10 manera sencilla a información relacionada con:
+11 (a) las ventajas de invertir y establecer operaciones en Puerto Rico;
+12 (b) sectores económicos estratégicos;
+13 (c) programas de incentivos;
+14 (d) oportunidades de inversión y desarrollo;
+15 (e) municipios y regiones;
+16 (f) propiedades o instalaciones identificadas como disponibles o potencialmente
+17 disponibles para desarrollo;
+18 (g) infraestructura económica;
+19 (h) talento e instituciones de educación superior;
+20 (i) orientación general sobre permisos y establecimiento de negocios;
+21 (j) información sobre activos e instalaciones aeroportuarias y portuarias susceptibles de
+22 desarrollo económico -incluyendo carga aérea, aviación general, mantenimiento y
+
+8
+1 reparación de aeronaves, carga marítima, transbordo y almacenaje, operaciones de cruceros
+2 y de transportación marítima de pasajeros, servicios y reparación de embarcaciones,
+3 actividades logísticas y de valor añadido, según sea suministrada o validada por la
+4 Autoridad de los Puertos de Puerto Rico;
+5 (j) (k) programas de financiamiento y otros recursos económicos, cuando
+6 corresponda; y
+7 (k) (l) información de contacto con el DDEC, Invest Puerto Rico, Inc., municipios
+8 y demás entidades pertinentes.
+9 La plataforma procurará dirigir al usuario a las fuentes y sistemas oficiales
+10 correspondientes cuando la información o trámite sea administrado por otra entidad.
+11 Sección 7.— Código de Incentivos de Puerto Rico.
+12 La plataforma incluirá información general y accesible sobre los principales
+13 programas e incentivos establecidos mediante la Ley 60-2019, según enmendada,
+14 conocida como el “Código de Incentivos de Puerto Rico”.
+15 Sección 8.— Oportunidades de inversión y municipios.
+16 El DDEC e Invest Puerto Rico, Inc., en coordinación con los municipios y entidades
+17 públicas pertinentes, procurarán desarrollar progresivamente herramientas que
+18 permitan identificar oportunidades potenciales de inversión por municipio, región y
+19 sector económico.
+20 La información podrá incluir propiedades industriales, terrenos, zonas
+21 comerciales, centros urbanos, áreas turísticas, instalaciones susceptibles de redesarrollo,
+22 infraestructura logística, activos públicos disponibles mediante los mecanismos
+
+9
+1 autorizados por ley y otras oportunidades identificadas por las entidades
+2 correspondientes.
+3 La plataforma procurará incluir información económica pertinente sobre los
+4 setenta y ocho municipios de Puerto Rico y mecanismos de contacto con las dependencias
+5 municipales responsables de asuntos relacionados con desarrollo económico.
+6 La inclusión de cualquier propiedad, instalación o activo en la plataforma no
+7 constituirá adjudicación, reserva, derecho preferente, autorización para su desarrollo ni
+8 compromiso contractual por parte del Gobierno de Puerto Rico, un municipio o la
+9 entidad propietaria.
+10 Sección 9.— Talento e instituciones de educación superior.
+11 La plataforma incluirá información dirigida a facilitar que potenciales
+12 inversionistas puedan identificar instituciones de educación superior y recursos
+13 académicos relacionados con las necesidades de talento, investigación e innovación de
+14 los sectores económicos promovidos.
+15 La información podrá incluir instituciones y recintos, programas académicos
+16 relevantes, áreas de especialización, centros de investigación, laboratorios, programas de
+17 capacitación y mecanismos de contacto para promover colaboraciones entre la industria
+18 y la academia.
+19 La información deberá obtenerse de fuentes oficiales o ser suministrada o validada
+20 por las instituciones correspondientes.
+21 Sección 10.— Infraestructura y establecimiento de operaciones.
+
+10
+1 La plataforma incluirá información general sobre infraestructura económica
+2 relevante para potenciales inversionistas, incluyendo, según corresponda, puertos,
+3 aeropuertos, instalaciones aeroportuarias y portuarias susceptibles de desarrollo económico -
+4 incluyendo carga aérea, aviación general, mantenimiento y reparación de aeronaves, carga
+5 marítima, transbordo y almacenaje, operaciones de cruceros y de transportación marítima de
+6 pasajeros, servicios y reparación de embarcaciones, actividades logísticas y de valor añadido,
+7 carreteras, zonas industriales, telecomunicaciones, conectividad, infraestructura logística
+8 y otros activos pertinentes.
+9 Asimismo, incluirá orientación general y enlaces oficiales relacionados con
+10 permisos, organización de empresas y aquellos otros trámites que puedan resultar
+11 pertinentes para el establecimiento o expansión de operaciones en Puerto Rico.
+12 La iniciativa no sustituirá los sistemas, procedimientos ni determinaciones de las
+13 agencias o entidades con jurisdicción sobre dichas materias.
+14 Sección 11.— Captación y atención de potenciales inversionistas.
+15 La plataforma deberá incluir un mecanismo visible y de fácil acceso mediante el
+16 cual una persona o empresa interesada pueda solicitar información, orientación o una
+17 reunión relacionada con oportunidades de inversión en Puerto Rico.
+18 El mecanismo podrá solicitar voluntariamente aquella información
+19 razonablemente necesaria para evaluar y canalizar el prospecto, incluyendo información
+20 sobre la empresa, sector económico, naturaleza del proyecto, inversión aproximada,
+21 empleos proyectados, región o municipio de interés y necesidades de instalaciones o
+22 talento.
+
+11
+1 Los prospectos serán canalizados al DDEC, Invest Puerto Rico, Inc., municipios u
+2 otras entidades correspondientes, de conformidad con sus respectivas facultades y
+3 responsabilidades.
+4 Sección 12.— Seguimiento y métricas.
+5 El DDEC, en coordinación con Invest Puerto Rico, Inc., establecerá mecanismos de
+6 seguimiento e indicadores para evaluar la efectividad de “Do Business in Puerto Rico”.
+7 Las métricas deberán incluir, cuando sea posible:
+8 (a) interacciones con los códigos QR u otros mecanismos utilizados;
+9 (b) visitas a la plataforma;
+10 (c) solicitudes de información recibidas;
+11 (d) prospectos de inversión generados;
+12 (e) prospectos cualificados;
+13 (f) reuniones coordinadas;
+14 (g) proyectos bajo evaluación;
+15 (h) sectores, regiones y municipios de interés;
+16 (i) inversiones anunciadas o realizadas relacionadas con prospectos originados
+17 mediante la iniciativa;
+18 (j) capital de inversión identificado o comprometido; y
+19 (k) empleos proyectados y empleos creados.
+20 La información personal suministrada por los usuarios será manejada conforme a
+21 las leyes y políticas aplicables. Los datos utilizados para fines estadísticos o informes
+22 públicos deberán presentarse de forma agregada cuando corresponda.
+
+12
+1 Sección 13.— Coordinación y acuerdos de colaboración.
+2 Para la implementación de esta Resolución Conjunta, el DDEC e Invest Puerto
+3 Rico, Inc. podrán podrá suscribir celebrar, conforme a derecho, acuerdos de colaboración,
+4 Memorandos de Entendimiento, contratos u otros instrumentos autorizados con
+5 municipios, universidades, entidades públicas, operadores aeroportuarios y portuarios,
+6 líneas aéreas, líneas de cruceros, organizaciones empresariales y otras entidades públicas
+7 o privadas pertinentes, incluyendo con Invest Puerto Rico, Inc., conforme a los propósitos y
+8 facultades que le fueran conferidas por la Ley 13-2017, según enmendada, específicamente sobre lo
+9 dispuesto en su Artículo 4.
+10 La iniciativa podrá extender sus esfuerzos de promoción a convenciones,
+11 congresos, reuniones empresariales y otros eventos que representen oportunidades para
+12 la captación de potenciales inversionistas.
+13 Sección 14.— Plan de Implementación.
+14 Dentro de los ciento ochenta (180) días siguientes a la aprobación de esta
+15 Resolución Conjunta, el DDEC, en consulta con la Autoridad de los Puertos, y con los
+16 operadores de las instalaciones aeroportuarias y portuarias que se propongan utilizar en su primera
+17 fase en coordinación con Invest Puerto Rico, Inc., preparará un Plan de Implementación
+18 de “Do Business in Puerto Rico”.
+19 El Plan deberá incluir, sin limitarse:
+20 (a) la estrategia de promoción y rotulación;
+21 (b) los puntos de entrada propuestos para la primera fase;
+22 (c) la infraestructura digital que será utilizada o modificada;
+
+13
+1 (d) el contenido inicial de la plataforma;
+2 (e) la metodología para incorporar información de municipios, oportunidades de
+3 inversión e instituciones de educación superior;
+4 (f) los mecanismos para captar, canalizar y dar seguimiento a potenciales
+5 inversionistas;
+6 (g) las métricas para evaluar resultados;
+7 (h) los costos estimados;
+8 (i) las fuentes de financiamiento legalmente disponibles; y
+9 (j) un calendario de implementación.
+10 Sección 15.— Primera fase.
+11 En la La primera fase del plan deberá procurar incluir los principales aeropuertos
+12 comerciales y terminales de cruceros de Puerto Rico, sujeto a la obtención de las
+13 autorizaciones correspondientes y a la disponibilidad de fondos. Para la inclusión de las
+14 instalaciones arrendadas, cedidas o concesionadas a operadores privados, se requerirá la anuencia
+15 del operador y la intervención de la entidad titular, conforme a lo contratos vigentes.
+16 El DDEC e Invest Puerto Rico, Inc. podrán podrá ampliar posteriormente la
+17 iniciativa a otros aeropuertos, terminales marítimos, centros de convenciones y lugares
+18 estratégicos atendiendo a los resultados obtenidos y a los recursos legalmente
+19 disponibles.
+20 Sección 16. — Informe a la Asamblea Legislativa.
+21 El DDEC, en coordinación con Invest Puerto Rico, Inc., presentará a la Secretaría
+22 del Senado de Puerto Rico y a la Secretaría de la Cámara de Representantes un informe
+
+14
+1 sobre la implementación y resultados de la iniciativa al cumplirse un (1) año de su puesta
+2 en funcionamiento y, posteriormente, de forma anual.
+3 El informe deberá incluir información sobre los puntos de entrada participantes,
+4 utilización de las herramientas digitales, prospectos generados, reuniones realizadas,
+5 proyectos bajo evaluación, sectores y regiones de interés, inversiones relacionadas con
+6 prospectos originados mediante la iniciativa, empleos proyectados y creados, así como
+7 recomendaciones para mejorar o ampliar el programa.
+8 Sección 17.— Fondos.
+9 La implementación de esta Resolución Conjunta se realizará utilizando fondos
+10 disponibles para promoción de inversión, desarrollo económico, mercadeo,
+11 transformación digital u otros propósitos compatibles con la iniciativa.
+12 El DDEC e Invest Puerto Rico, Inc. podrán podrá identificar y utilizar, conforme a
+13 derecho, fondos federales y otras fuentes de financiamiento legalmente disponibles.
+14 Los costos de diseño, fabricación, instalación, energía, conectividad, mantenimiento,
+15 sustitución, retiro y restauración de los mecanismos de promoción, serán sufragados por el
+16 Departamento de Desarrollo Económico y Comercio o por la entidad que este designe. Esta
+17 Resolución Conjunta no impondrá obligación económica alguna a la Autoridad de los Puertos de
+18 Puerto Rico ni a las demás entidades con jurisdicción sobre las instalaciones utilizadas, ni se
+19 interpretará de forma que resulte incompatible con las restricciones federales aplicables al uso de
+20 los ingresos aeroportuarios y al requisito de autosuficiencia financiera de los aeropuertos.
+21 Sección 18.— Normas y procedimientos.
+
+15
+1 El DDEC podrá establecer aquellas normas, reglamentos y procedimientos
+2 administrativos que resulten necesarios para implementar esta Resolución Conjunta, de
+3 conformidad con las leyes y reglamentos aplicables.
+4 Sección 19.— Separabilidad.
+5 Si cualquier cláusula, párrafo, subpárrafo, sección o parte de esta Resolución
+6 Conjunta fuere declarada nula o inconstitucional por un tribunal con jurisdicción
+7 competente, dicha determinación no afectará las restantes disposiciones.
+8 Sección 20.— Vigencia.
+9 Esta Resolución Conjunta comenzará a regir inmediatamente después de su
+10 aprobación.

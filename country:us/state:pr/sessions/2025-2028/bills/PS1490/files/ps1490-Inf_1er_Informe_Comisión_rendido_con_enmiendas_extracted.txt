@@ -1,0 +1,698 @@
+Title: 
+Official Title: 
+Source: versions - 1er Informe Comisión rendido con enmiendas
+Media Type: application/pdf
+
+================================================================================
+
+ORIGINAI
+k"
+@BIERNO DE PUERTO RICO
+20ma Asamblea
+4ta Sesi6n
+Legislativa
+Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1490
+INFORME POSTTIVO
+./::f de noviembre de 2026
+AL SENADO DE PUERTO RICO:
+la
+Comisi6n de Famili4 Mujer, personas de la Tercera Edad y poblaci6n
+con
+Diversidad Funcional e Impedimentos del senado de puerto Rico, previo estudio del p.
+del s. 1490, Ios memoriales explicativos y el marco juridico aplicable, presenta este
+Informe Positivo y recomienda la aprobaci6n de Ia medida con las enmiendas
+consignadas en el entirillado electr6nico que se acompaia.
+ALCANCE DE LA MEDIDA
+El P. del s. 1490 propone establecer un portal digitar especializado que permita a las
+personas con impedimentos o discapacidad a sus familiares y cuidadores identificar en
+un nrismo Iugar los programas, beneficiog servicios y recursos que ofrecen las agencias
+ptblicas y las entidades participantes. A esos fines, propone afradir er Ar{curo 5-A a la
+Ley 29-2N3, segrln enmendad4 conocida como <Ley para Garantizar el Acceso de
+lnformaci6n a las Personas con Impedimentos>, y urilizar. la infraeskuctura tecnol6gica
+existente para reunir informaci6n pdblica, organizar brisquedas por categoria y
+localidad y enlazar alos canales oficiales de las entidades prestadoras.
+La propuesta distingue la consurta de informaci6n der tremite individual de una
+solicitud' No crea expedientes de participantes ni autoriza el intercambio
+de
+informaci6n m6dica, educativa o social confidencial. Asigru a la Defensorla de
+ras
+Personas con Impedimentos
+ra coordinaci6n del contenido y a puerto Rico Innovation
+h
+
+and rechnology service (PRITS) la colaboraci6n t€cnica; incorpora reglas sobre
+colaboraci6n de organismos y municipios, accesibilidad, seguridad, planificaci6n e
+informes de implantaci6n.
+ANALISIS DE LA MEDIDA
+El punto de partida de la evaluaci6n es la dispersi6n de la informaci6n que derribe
+la Exposici6n de Motivos. El acceso a un servicio no depende rlnicamente de su
+existencia legal o presupuestaria, sino de que sus posibles beneficiarios puedan
+conocerlo, identificar la entidad competente y comprender sus requisitos. Un directorio
+temdtico, verificable y accesible puede facilitar esa gesti6n y reducir llamadas, visitas y
+referidos innecesarios. No obstante, la utilidad real del portal depender6 de la calidad y
+vigencia del contenido, no solamente de la disponibilidad de un sitio electr6nico.
+l-a,l-ey 157-2N4, segdn enmendada, conocida como "ky de Gobiemo Eleck6nico>,
+ya obliga a las agencias comprendidas en su 6mbito a divulgar informaci6n sobre sus
+servicios y dispone la vinculaci6n de las pdgirus institucionales con el portal principal
+del Gobiemo. A su vez, la l ey 229-2w exige mecanismos de acceso a informaci6n
+electr6nica para personas con impedimentos. PRITS seflal6 que existen pR.gov, su
+cat6logo de servicios y Ios portales de las agencias; por ello entendi6 innecesaria una
+nueva ley. [a Comisi6n reconoce esa objeci6n: el proyecto no debe interpretarse como
+autorizaci6n para crear indiscriminadamente otra plataforma, sino como una
+especializaci6n accesible, dentro de los recursos existentes, de informaci6n que ya est6
+sujeta a deberes de divulgaci6n.
+la t y 75-2079, segfn enmendada, confiere a PRITS responsabilidades sobre
+ky
+gobernanza, estdndares e integraci6n tecnol6gica. De igual modo, la 4G2024, segdirt
+enmendada, impone controles y deberes de ciberseguridad en el Ambito gubernamental.
+Una implementaci6n resporuable debe comenzat con un inventario de portales,
+licencias y herramientas ya disponibles, identificar costos recurrentes y adoptar
+conholes de acceso, registros de cambios, revisi6n de enlaces y protocolos de
+continuidad. El aprovechamiento de tecnologla existente puede reducir costos, pero no
+permite presumir que todo el desarrollo y mantenimiento ser6 gratuito.
+2
+
+Tambi6n debe distinguirse esta iniciativa del Expediente Digital tlnico para
+Persorras con Diversidad Funcional establecido por la Ley G2az5, *gnn enmendada
+por la Ley 3u2025. Ese expediente rerine datos individualizados sobre servicios; el
+portal del P. del s. 1490, en cambiq se limita a contenidos p(blicos y enlaces oficiales.
+Ia compatibilidad tecnol6gica no autoriza el traslado de expedientes, historiales de
+salud ni registros individuales aI directorio de acceso prlblico.
+la comisi6n considere adem6s, er p. del s. 72fi sobre el programa piloto
+CENTRA' iniciativa pendiente que atiende la orientaci6n y coordinaci6n de gestiones
+interagenciales' su objeto no es iddntico: CENTRA contempra atenci6n y gesti6n de
+servicios, mientras que el p. der s. 1490 estabrece un directorio informativo. r,a relaci6n
+aconseja que, de implantarse ambos mecanismos, se comparhn enlaces y estandares
+tecnol6gicos sin confundir procedimientos de elegibilidad, atenci6n de casos y
+publicaci6n de informaci6n.
+En cuanto a la identidad institucionar, er {tulo y algunas referencias der proyecto
+mencionan a la oficina de protecci6n y Defensa de las personas con Impedimentos,
+mientras el articulado asigna la administraci6n de contenido a la Defensoria de Ias
+Personas con Impedimentos. la ky 15&201t segrin enmend ada, y la l*y 64-2021
+reconocen organismos distintos. r.a propia DpI identific6 esta inconsistencia y solicit6
+gue se estableciera con precisi6n la titularidad del portal. r.a Comisi6n acoge d.icha
+observaci6n y conserva a la DpI como coordinadora del contenido, sin asignar a Ia
+OPDPI funciones por inferencia ni menoscabar sus facultades propias.
+['as obligaciones de accesibilidad deben ser verificabres. La reglamentaci6n federal
+der rituIo II de Ia Americans with Disab,ities Act (ADA) exige, en las circurutancias
+a
+Ias que aplica, er cumplimimto de Ias pautas de Accesibilidad para el Contenido web
+0vcAG) 2"r', nivel AA, conforme a los t6rminos vigentes; una regra federar de abril de
+2026 extendi6 determinados plazos de cumplimiento.
+La medida debe armonizarse con
+esa reglamentaci6n y con las guias de PRITS, incluyendo pruebas reales con usuarios de
+I lectores de panta'4 navegaci6n por tecrado y otras tecnorogias de apoyq y no limitarse
+a una aspiraci6n de accesibilidad.
+J
+
+El proyecto permite incorporar servicios municipales y de entidades sin fines de
+lucro. Los enlaces interagenciales ya establecidos en el ArUcuIo 16 de la l*y ?j8-2ffi4,
+segrln enmendada por la l*y 48-208, ofreen un cauce para validat y actualizar
+informaci6n sin crear nuevas oficinas. La Comisi6n estima pertinente precisar que la
+responsabilidad del contenido corresponde a cada entidad que presta el servicio, que el
+Portal no garantrza elegibilidad ni cupos, y que la colaboraci6n municipal no implica
+financiar, desarrollar o mantener Ia plataforma.
+Finalmente, el t€rmino de ciento ochenta (180) dlas que propone la medida
+corresponde a la elaboraci6n de un plan, no a la puesta en producci6n del portal. por
+ello conviene exigir que dicho plan incluya un cronogr.rma verificable, una estimaci6n
+de costos y una primera fase funcional definida, asl como un informe inicial de progreso
+aunque la plataforma todavla no opere. Esto permite fis.alizzr la gesti6n sin establecer
+un plazo tecnol6gico rigido carente de sustento presupuestario.
+POSTI'RAS DE LOS ORGANISMOS Y ENTIDADES CONSI,JLTADAS
+Puerto Rico Innovation and Technology Senrice (PRITS).
+PRITS no recomend6 la aprobaci6n de legislaci6n adicional. Fundament6 su postura
+m las obligaciones ya establecidas por la L,ey 151-2004, los portales PR.gov y DPI, y las
+facultades t€cnicas que le reconoce la l,ey 75-2079. Consider6 que un directorio
+especializado puede organizarse mediante herramientas y acuerdos existentes, sin que
+sea necesario crear una encomienda legislativa adicional. Identilic6 la necesidad de
+inventariar plataformas, personal, licencias, contratos y datos de las entidades antes de
+determinar la arquitectura tecnol6gica o afirmar que no habr6 costos.
+Ia agencia tambi€n recomend6 autenticaci6n multilactorial para las cuentas de
+edici6ru conholes por funci6ru historial de modificaciones, revisi6n de enlaces y
+cumplimiento con la L,ey &2024. Advirti6 que el mantenimiento inlormativo y la
+seguridad generan obligaciones recurrentes aun cuando el contenido del directorio sea
+prlblico. I^a comisi6n consigna expresamente su oposici6n y recoge sus
+recomendaciones t€cnicas para evitar duplicidad tecnol6gica y gastos no justificados.
+v
+^l
+
+Ddensoria de lae Personas con Inrpedimentoe @pI).
+La DPI endos6 condicionalmente la medida y acogi6 su prop6sito de reducir las
+barreras para localizar servicios. sefr.lo, no obstante, que el Htulo confunde a Ia
+Defensorla con la oficina de protecci6n y Deferua de las personas con Impedimentos
+(OPDPI), organismos legalmente distintos, por lo que recomend6 ahibuir expresamente
+la administraci6n del contenido a la DPL Tambi6n solicit6 aclarar la responsabilidad
+econ6mica del mantenimiento y asegurar que la interoperabilidad sea coordinada por
+PRITS, con salvaguardas de datos personales.
+Departamento de la Familia.
+El Departamento de ra Familia favoreci6 la aprobaci6n, sujeta a correcciones y
+recomendaciones. Reconoci6 que un directorio orientado a necesidades reares puede
+disminuir gestiones repetidas, pero pidi6 evitar dupricar directorios y kemites
+existentes. Destac6 la necesidad de identificar claramente la entidad que presta cada
+servicio, publicar requisitos generales de elegibilidad sin prometer beneficios, actuarizar
+Ios datos de contacto, proteger las ubicaciones y datos de programas sensibres y
+garantizar que no se eliminen las vras presenciales o teref6nicas de orientaci6n.
+Familia propuso ut izar enraces existentes para validar contenido, incluir pruebas
+con personas con impedimentos y mejorar el seguimiento de Ia
+implantaci6n.
+Asimismo, distingui6 entre informaci6n p(blica y expedientes de personas usuarias de
+prograrnas sujetos a confidencialidad. Estas observaciones se atienden mediante reglas
+Puntuales de validaci6Il lfmites a la divulgaci6n, coruervaci6n de los canales de
+servicio y participaci6n
+de usuarios.
+Adminigtraci6n de Rehabilitaci6n Vocacional (ARV).
+la ARv respald6 la iniciativa por su potencial para facilitar el acceso a inrormaci6n
+sobre rehabilitaci6ry servicios de transici6ry capacitaci6n y empleo.
+Recomend6
+preservar los criterios de elegibilidad y las competencias de cada agencia, utilizar
+recursos existentes, validar Ia informaci6n por su entidad de origen, realizar pruebas de
+accesibilidad con persoruu usuarias y mantener alterru
+utilizar medios digitares. Acrar6 que muchas de sus rec.#":il"ffi;:"J:
+A
+5
+
+mediante la planificaci6n administrativa y no necesariamente exigen una enmienda
+legislativa.
+Administraci6n de Senriciog de Salud Mental y Conka la Adicci6n (ASSMCA).
+I-a ASSMCA apoy6 el proyecto, con especial atenci6n a la divulgaci6n de servicios
+de salud mental, prevenci6n del suicidio, tratamiento de trastomos por uso de
+sustancias y recursos dirigidos a distintas poblaciones. Recomend6 distinguir los
+servicios ordinarios de los de crisis o emergencia y permifu enlaces oficiales a la llnea
+PAS y al 988, sin convertir el directorio en un mecanismo de intervenci6n inmediata.
+Propuso inlormaci6n achralizada, criterios de accesibilidad universal, validaci6n de
+cada entidad y separaci6n estricta entre enlaces informativos y expedientes cllnicos.
+La entidad no suministr6 un costo definido y explic6 que las cargas administrativas
+depender6n del disefio tecnol6gico, de Ia frecuencia de actualizaci6n y del personal
+disponible. EI informe recoge esa reserva sin atribuirle una certificaci6n de ausencia de
+impacto fiscal.
+Movimiento para el Alcance de Vida Independiente (MAVI).
+MAVI apoy6 la intenci6n de la medida e identific6 como barreras prdcticas la
+dispersi6n de la informaci6ry los requisitos poco claros, los enlaces desactualizados y
+las p6ginas que no son accesibles para personas con impedimentos sensoriales,
+cognitivos o de comunicaci6n. Recomend6 permitir brlsquedas por necesidades, regr6o
+municipio, modalidad de servicios y elegibilidad, asl como incorporar organizaciones
+comunitarias y cenhos de vida independiente.
+Tambi€n propuso que con diversos tipos de impedimentos participen
+Personas
+desde el diseio hasta las pruebas de usabilidad y evaluaci6n continua; que existan
+medios accesibles pata reportar informaci6n incorrecta y que se midan resultados de
+uso y satisfacci6n. Ia Comisi6n recoge esas ProPuestas dentro de la fase de
+implantaci6n y la responsabilidad de actualizaci6n, sin crear necesariamente una nueva
+eskuctura administrativa permanente.
+!^
+6
+
+ENMIENDAS TRABAIADAS pOR LA COMISToN
+Luego de examinar el texto de la medida y los seffalamientos recibidos, la Comisi6n
+rncorpora enmiendas de precisi6n dirigidas. en primer t6rmino, a idmtificar
+correctamente a la Defensoria de las personas con Impedimentos como responsable del
+contenido del Portal y a uniformar las referencias institucionales del dhrlo y la
+Exposici6n de Motivos. se mantiene la participaci6n t6cnica de pRITS dentro de su
+competencia y se evita asignar obligaciones a la oficina de protecci6n y Defensa de las
+Personas con Impedimentos, entidad distinta de la DpI.
+L,as enmiendas aclaran que el portar aprovechard, en cuanto resulte viabre, Ia
+y
+infraestructura los enlaces gubemamentales existentes y que tendr6 naturaleza
+eskictamente informativa. Ia coordinaci6n del directorio no sustifuir6
+ros
+procedimimtos propios de las agencias para recibir solicitudes, determinar elegibilidad
+o prestar servicios, ni permitira incorporar expedientes individuales del sistema
+establecido por la Ley G2025, segrim enmendada. se delimita, ademas, el cardcter
+complementario de las disposiciones operacionares de ra medida respecto del nuevo
+Arffculo 5-A.
+En materia operacional se estabrece que ras entidades participantes identificar6n
+mecanismos de validaci6n der contenido mediante sus enlaces disponibles y
+comunicar6n cambios relevantes. se incorpora un mecanismo accesibre para corregir
+informaci6n inexacta y mostrar cudndo fue actuarizada. ra colaboraci6n municipal
+se
+sujeta a las estructuras existentes sin imponer conkataci6ry adquisici6n tecnol6gica ni
+financiamiento adicional a los municipios.
+se refuerza Ia accesibilidad conforme a ros estdndares apricabres, con participaci6n
+de personas con impedimentos en las pruebas de utilizaci6n del portal. Tambi.n
+se
+requiere que la planificaci6n
+contempre costos, recursos, integraci6n con servicios
+existentes y una fase inicial de funcionamiento definida. para evitar que la obligaci6n de
+inrormar quede condicionada indefinidamente
+a la puesta en operaci6ry se afrade un
+informe iniciar de progreso desde Ia vigencia, sin sustifuir er informe sobre resurtados
+de la etapa operacional.
+/,t
+7
+
+Por rlltimo, se corrigen errores puntuales de enumeraci6n y de denominaci6n
+legislativa. La comisi6n ha evitado inhoducir obligaciones ajenas al objeto del proyecto
+o reemplazar p6rrafos que pueden coru;ervarse; las modificaciones constan en el
+entirillado electr6nico que acompafla este informe.
+IMPACTO FISCAL MI,JMCIPAL
+De conformidad con el Ardculo 1.0041) de Ia Ley 107-2020, segrin enmendada,
+conocida g6rne ..C6digo Municipal de Puerto Rico>, esta comisi6n determina que el p.
+del S. 1490, segrln enmendado, no conlleva impacto fiscal sobre los gobiemos
+municipales. [,a medida no les asigna la creaci6ry administraci6n, financiaci6n ni
+mantenimiento tecnol6gico del Portal, no exige crear plazas o contratar personal y no
+dispone reducciones de ingresos municipales. La participaci6n de los municipios se
+Iimita al suministro y validaci6n de informaci6n de caracter prlblico mediante las
+estructuras y enlaces institucionales ya existentes, conforme a las facultades que les
+reconoce el ordenamiento vigente.
+la anterior determinaci6n se circunscribe al 6mbito municipal. No representa una
+conclusi6n de ausencia de costos para PRITS, la DPI ni las agencias estatales
+participantes. Los organismos consultados no ofrecieron una cuantificaci6n integral del
+gasto inicial o recurrente del Portal; esos extremos deber6n precisarse mediante la
+evaluaci6n t€cnica y presupuestaria contemplada en el plan de implantaci6n.
+CONCLUSI6N
+La inlormaci6n recopilada permite reconocer una necesidad especifica de
+orientaci6n accesible y confiable Para PersoruB con impedimentos y sus familias, a la
+vez que confirma la existencia de obligaciones de divulgaci6n y plataformas
+es que no deben duplicarse' las Postuas institucionales no son
+unanimes: PRIIS entiende imecesaria una nueva legislaci6o mientras que DPI,
+Familia, ARv ASSMCA y MAVI respaldan la iniciativa con observaciones y
+condiciones. Ia comisi6n ha ponderado ambas perspectivas y entiende que una nomul
+acotada al directorio especializado, con adminishaci6n y resPonsabilidades definidas,
+h
+8
+
+puede complementar los reculsos existentes sin establecer un sistema paralelo de
+expedientes o ts6mites.
+PoR ToDo Lo ANTES ExPLJEsro, la comisi6n de Familia, Mujer, personas de la
+Tercera Edad y Poblaci6n con Diversidad Funcional e Impedimentos del senado de
+Puerto Rico recomienda la aprobaci6n del p. del s. 1490 con las enmiendas que constan
+en el entirillado electr6nico que se acompafia.
+RESPETUOSAMENTE SOMETIDO,
+Horu Wanda "I and/' Soto Tolentino
+Presidenta
+Cornisi6rr de Familia, Mujer, personas de la Tercera Edad y
+Poblaci6n con Diversidad Funcional e Impedimentos
+9
+
+(ENTTRTLLADO ELECTRONTCO)
+GOBIERNO DE PUERTO RICO
+20rn Asamblea
+4ta Sesi6n
+Legislativa
+Ordinaria
+SENADO DE PUERTO RICO
+P. del S. L490
+24 de septiembre de 2026
+Presentado por el sefior Rioera Schatz
+fuferido a la ctmision de Familia, Mujer, per*,.,s de b Tercera Eirad y pobracion an
+Diwrciilail Funcional e lmpedimentos
+LEY
+Para establecer la "l*y del Portal Integrado de Servicios para Personas con
+Impedimentos y Personas con Discapacidad de puerto Rico,,; afradir un nuevo ArUculo
+5A! ^t!a la +Izy :229 -20U3, seg(n enmendada, conocida como "Ley para Garantizar el
+Acceso de Informaci6n a las personas con Impedimentos", a los fines de establecer el
+Portal Integrado de Servicios Personas con Impedimentos y personas
+Para con
+Drapacidad de Puerto Rico; disponer su integraci6n a la p6gina cibem6tica oficial de la
+de
+Personas con Imoedimentos: disponer la colaboraci6n de las agencias e irutrumentalidades
+gubemamentales, municipios y entidades participantes; establecer las responsabilidades
+de Ia
+las Personas an Imoeilimentos lt de la ,,puerto Rico Innovation and Technology Service,,; d y c
+para otros fines relacionados.
+ilPOSICI6NDEMOTryOS
+[-a secci6n 1 der Aruculo II de la Constituci6n de puerto Rico reconoce que Ia
+dignidad del ser humano es inviorable y que todas las personas son igu.ales ante la rey.
+En cumplimiento con este principiq el Gobierno de puerto Rico ha adoptado diversas
+0h medidas dirigidas a garantizar que ras person.s con impedimentos puedan ejercer
+u plenarnente sus dere<hos y tengan acceso efectivo a los servicios, programas y beneficios
+disponibles.
+k
+porltica pfblica dirigida a ras personas con impedimentos no se limita
+a
+reconocer derechos, sino que requiere que los servicios gubernamentales y comunitarios
+
+2 destinados a esta poblaci6n sean accesibles y que Ia informaci6n necesaria para
+obtenerlos pueda ser localizada de manera sencilla, clara y efectiva.
+En Puerto Rico existen mrlltiples agencias, instrumentalidades p(blicas, municipios
+y entidades privadas y sin fines de lucro que ofrecen servicios dirigidos a personas con
+impedimentos o discapacidad. Estos servicios comprendery enke otros, programas de
+salud, rehabilitaci6o educaci6rL ernpleo, vivienda traruportaci6n, asistencia econ6mica,
+asistencia tecnol6gica servicios legales, orientaci6ru protecci6n de derechos, apoyo a
+familiares y cuidadores, mtre otros servicios.
+sin embargo, la existencia de mriltiples programas y proveedores puede dificultar
+que una persona conozca qu€ servicios estdn disponibles, qu6 entidad los ofiece, cu6les
+son los requisitos para recibirlos y d6nde debe acudir para solicitarlos. Esta situaci6n
+puede ser particularmente onerosa p.ua una persona con impedimentos, sus familiares,
+cuidadores o cualquier persona que procure asistencia para un miembro de su familia.
+Actualmente, la informaci6n sobre estos servicios se encuentra rlispersa entre
+diferentes paginas electr6nicas y platafornras gubernamentales. como resultado, una
+persona puede verse obligada a identificar primero qu6 agencia administra un
+determinado programa antes de poder localizar la informaci6n necesaria para
+solicitarlo. l,a fragmentaci6n de la informaci6n puede constituir una barrera adicional
+para las penionas con impedimentos, sus familiares, representantes y cuidadores. El
+acceso efectivo a un servicio no depende dnicammte de que este exista, sino tambi6n de
+que la persona pueda conocer su existencia identificar la entidad que lo oftece y
+determinar c6mo puede acceder al mismo.
+I-a l*y 229-2N3, segrln enmendada, conocida como "ley para Garantizar el Acceso
+de Inlormaci6n a las Personas con Impedimentos", reconoce la importancia de
+garantizar que las penlonas con impedimentos puedan tener acceso a la inlormaci6n y a
+los servicios que ofrece el Gobierno mediante medios elech6nicos accesibles.
+Ia lzu 151.-20U1, * n mmmdtda, establece oblisaciones qenerale s de dktulsaci6n
+electrinica de seruicios wbemameatales. El Portal orovuesto estecializa la identificaci6n de
+informacidn o blica oara oersnas con i moeilimentos o discapaadad u aorooechard, sea
+oiabb. olataformas u losenlaces oficiabs eistmtes para anitat esfuerms licados
+2
+
+lal*y
+Por su parte, 75-2079, sr.grln enmendada, cre6 la 'puerto Rico Innovation and
+Technology service", conocida como PRlrs, y le asign6 responsabilidades relacionadas
+con la politica p(rblica, coordinaci6n e infraeskuctura tecnol6gica e informdtica del
+Gobierno de Puerto Rico. [a utilizaci6n de la infraestructura y los
+estdndares
+tecnol6gicos existentes permite desarrollar mecanismos digitales que faciliten el acceso a
+Ia informaci6n sin que las eskucturas tecnol6gicas gubemamentales est6n duplicadas.
+La Asamblea Legislativa reconoce que la traruformaci6n digital del Gobierno
+constituye una herramienta para reducir las barreras de informaci6n que enfrentan Ias
+personas con impedimentos. por ello, mediante esta Ley se establece el "portal
+lntegrado de servicios para personas con Impedimentos y personas con Discapacidad
+de Puerto Rico", como un componente digital de la pAgina cibern6tica oficial de la
+de las
+Personas con I .El Portal permitird identificar servicios segrln la categorla,
+ubicaci6n y Ia poblaci6n a la que se dirigen, entre otros.
+DECR TASE POR LA. ASAMBLEA LEGISLATTVA DE PUERTO RICO:
+1 Secci6n 1. - T{tuIo.
+2
+Esta [ey se conocer6 y podr6 citarse como "ky del portal Integrado de servicios
+3
+para Personas con Impedimentos y personas con Discapacidad de puerto Rico,,.
+4
+2.-
+secci6n se afiade un nuevo Ardculo s.A a Ia r*y 229-2*3,segrln enmendad4
+5
+conocida como "[.ey para Garantizar er Acceso de Informaci6n a ras personas con
+6
+lmpedimentos,,, para que lea como sigue:
+7
+" Articab s-A. - portar rntegrado de serticios para pernnas con Impedimentos y per*nas
+8
+con Discapaciilad dc puerto Rico.
+9
+se estabbe er " portar Integraito .e seroicios para personas con Impedimentos y personas
+l0 an Disctpaadad de puerto Rico", en a,ebnte eI ,,portar,,,
+como un amponente digital
+7l
+espcialiado
+l/ de informacilin y rcferencia, integrado a Ia infracstrucfura y ras prtares digrtales
+72
+eristentes ibl Cnbierno de pucrta Riry..
+3
+
+7
+El Portal tendni amo pra@to ficilitar la ideftifcacifin y localizncian de informacion *bre
+2 y
+progranas, sruicios, btuficbs, arydas recurws dispoaibbs Wa las Wfinas con
+3
+impeilinuntos o iliscrpaciilail, sus familiarcs, rcprexfltantcs y aniiladoru.
+4
+El Portal esturi dtsrynibb meiliante la pd$na ebchdnica oficial de la Defensoria de las
+5
+Per*nas an lmpeilimentos, sin perjuicio dc que pucila integrarx o enlaztrx an otrcs portales y
+5 platnformas digitales gubrnamentalcs, anlorme a las politicas, estindares V @ie
+7
+estdnilares tccnol6icos establccidos pr la " Puerto Rirn lnnooation anil Techrclogy Sentie" .
+t h
+oeaci6n, confguracidn, integraci1n, dixfio, progranuciin, mantenimicnto y ibmds
+9
+aspectos teool6gicos ilcl Portal x realimrdn utilimnilo la inftaestrucfura, platafonnas, sistemas,
+70
+estinilares y @rflponeflbs teotoldgios del Gobierno ile Puerto Ria."
+11
+Izs disoosiciones de las Secciorus 3 a 13 ile esta Lzu comolcmentardn la operaa1n ilel Portal
+12 ssbbleqlb et el Articulo 5-A dc b lru 229-2N3, *sin enmendaila.
+13
+Secci6n 3. - Contenido del Portal.
+1,4 El Portal contar6 con un directorio de informaci6n pibhca acfulizada sobre
+15 programas, servicios, beneficios, ayudas y recursos disponibles para las personas con
+15
+impedimentos o discapacidad.
+17 la informaci6n podrA organizarse y localizarse, como mlnimo, mediante los
+18
+siguientescriterios:
+79
+(a) tipo o categorla de servicio;
+20
+(b) regt6n;
+Tl
+(c) municipio;
+22 (d) poblaci6n o grupo al que se dirige el servicio; y
+23(e)agencia,instrummtalidad,municipiooentidadqueofreceelservicio;
+/ 4
+
+1
+cada regrstro po&e incluir, cuando la informaci6n est6 disponible y resulte
+2
+aplicable:
+3
+(1) nombre del programa o servicio;
+4
+(2) descripci6n del servicio;
+5
+(3) mtidad responsable de ofrecerlo;
+6
+(4) direcci6nftsica;
+7
+(5) municipio y regi6n;
+E
+(6) nrlmero de telEfono;
+9
+(7) correo electr6nico;
+10
+(8) horario de servicio;
+11
+(9) enlace a la pdgina electr6nica oficial del programa;
+72
+(10) enlace directo al formulario, solicitud, sistema de citas o trdmite elech6nico,
+t3
+cuando exista; y
+14
+(l5fflllcualquier
+otra informaci6n de car6cter ptblico que Ia Defensorla detemrine
+15
+necesaria para facilitar la identificaci6n y locarizaci6n del servicio.
+1'6
+La informaci6n contenida en el Portal deberd identificar claramente Ia entidad
+17
+responsable de cada programa o servicio.
+18
+Secci6n 4. - Enlaces a servicios.
+19
+Cuando una agencia, instrumentaridad, municipio o entidad participante disponga
+20
+de un formulario, solicifud, sistema de citas, tr'mite erech6nicq plataforma o cualquier
+2l
+oho mecanismo digital relacionado con un servicio incluido en er portal, se incorporar.
+22
+un enlace aI serviciq solicitud o h6mite identificado.
+l)
+5
+
+7 Ia
+ilisooaibilidad ile estos mlaces no sustituird bs orocediminttos wwios ile lasmtidsdcs
+2 coflcerfa oara solicitar efectuar eoaluaciones o rur elc sibilirlad. El Portal
+3 utilizard, anando resultc ticrtica u iuidicamentc oiable las v los enhces ua
+4 disoonible en los oortabs o s del Gobierno de Puerto Rico.
+5
+secci6n 5. - Responsabilidad de la Defensoria de las personas con Impedimentos.
+6 la
+Defensorfa de las Personas con Impedimentos tendr6 a su crugo la coordinaci6n
+7
+del contenido informativo del Portal.
+8
+A tales finet la Defensorfa:
+9
+(") establecer6 criterios para la inclusi6n de informaci6n sobre servicios;
+10
+(b) coordinar6 con las agencias, instrumentalidades y municipios la recopilaci6n de
+11
+informaci6n prlblica relacionada con los servicios que administran o proveen;
+12
+(c) identificar6 la entidad responsable de cada servicio incluido; y
+13
+(d) procurarA que la inlormaci6n se presente de manera clara, sencilla y accesible.
+L4
+Ias funciones de la Defensorla bajo este Ar{culo estardn limitadas a la coordinaci6n
+15
+v adminishaci6n del contenido informativo del Portal.
+16 la Defennia estabbcerd ut mecanismo accesible oara notificar informacidn inexacta,
+17
+enlaces inactiaos o barreras ile acaso. Cada resistro idcntificard. cuanih sea afuble, su fecha de
+18 iltina actualimci6n u la entidail respansabb ile oalidar su conteniilo.
+19
+Secci6n 6. - Colaboraci6n de las entidades prlblicas.
+20 las entidades p(blicas que adminisben o provean servicios dirigidos, total o
+2l parcialmente, a persorurs con impedimentos o discapacidad colaborar6n con la
+22 Defensorfa en la idmtificaci6n y actualizaci6n de la informaci6n ptblica relacionada con
+23
+dichos servicios.
+lY 6
+
+7
+l-a informacion ile ctda entidad serd oaliilaila wr oersonal desicrrado de esta. utilizando
+2
+wcftren los tn tes alaIw 238-2004, xnin
+3
+eamcndada. I,os cambios si stlifi catioos en los seruicios, requisitos o datos de contacto se
+4
+comunicardn a la Defensia an ramnabb orontifud.
+5 las agencias de la Rama Ejecutiva coordinardn los aspectos tecnol6gicos
+6 relacionados con el Portal conforme a las disposiciones de la I*y zs-2019, seBin
+7 enmendada, conocida como "L,ey de la puerto Rico Innovation and rechnology service,,
+8 y a las polfticas, estAndares y directrices establecidas por la pRITS.
+9 secci6n 7. - Participaci6n de municipios y entidades no gubernamentales.
+10 La Defensoria pofu6 incorporar al portal informaci6n de cardcter prlblico sobre
+11 servicios ofrecidos por los municipios, organizaciones sin fines de lucro y obas
+12 entidades que presten servicios a personas con impedimentos o discapacidad.
+13 [a incorporaci6n de la informaci6n sobre una entidad privada o sin fines de lucro a]
+t4 Portal no constituir6 un endoso gubernammtar de dicha entidad ni garantizar, la
+15 disponibilidad, elegibilidad calidad o continuidad del servicio ofrecido.
+76 [,a Defensorra podr6 establecer criterios objetivos para la incrusi6n de informaci6n
+77 sobre entidades no gubernammtales y podr6 requerir informaci6n razonablemente
+18 necesaria para verificar la existencia y naturaleza del servicio ofrecido.
+79
+mum se tmra te las di
+20 no conlboard la obli dc antratar
+creaf nr
+tn strucfura
+21, nifi
+el desanollo o mantenimiento del Portal.
+I
+
+1
+Secci6n 8. - Participaci6n de PNTS.
+2
+ra "Puerto Rico Innovation and rechnology senrice" colaborara con la Defensoria
+3
+en los aspectos tecnol6gicos relacionados con el Portal, conforme a las facultades y
+4
+responsabilidades que le confiere Ia Ley 75-N79, seg(rn enmendada.
+5 PRI?S luard, como de su las olataformas, bs catdlosos u los enLaces
+6 tabs eristentes antcs de recomendar un desarrollo o ailquisici1n
+7 adiciona de conformidad an sus facultade s v las normas ile ciberxsuidad aplicables.
+8 I^a participaci6n de PRITS podr6 incluir, enhe otros asuntos:
+9 (a) arquitectura tecnol6gica;
+10 (b) integraci6n con la infraestructura digital gubernamental existente;
+11 (c) cumplimiento ee*de las polldcas, est6ndares y directrices tecnol6gicas aplicables;
+12 (d) accesibilidad digital;
+13 (e) seguridad de la infornraci6n; y
+74 (6f([mecanismos tecnol6gicos que faciliten la actualizaci6n de Ia informaci6n.
+15 Secci6n 9. - Accesibilidad digital.
+76 El Portal deber6 disefiarse, desarollarse, implemmtarse y mantenerse de
+77 conlormidad con las disposiciones de esta ky, las Culas de Accesibilidad y los
+18 est6ndares, pollticas y directrices tecnol6gicas establecidos por la "Puerto Rico
+79 kurovation and Technology Service".
+20 Adzfids, el Portal an los requisitos feilerales de accesibilidad diqital aolicabbs.
+A incluidas las Pautas de Accesibilidad oara el Contenido Web |VCAG) conforme a la
+22 reslamcntacidn oisente.
+lv
+8
+
+1
+El Portal deberd ry*qnanti?rr que Ia infomraci6n pueda ser utilizada por
+2
+personas que empleen lectores de pantalla, dispositivos de asistencia tecnol6gica u otras
+3
+herramientas de acceso.
+4 Antes de la tuesta en ieilto de tux. la funsoia u PRITS flafan
+5 ile acasibi v usabilidad on particioaciin dc persnas cofl distintos tiws
+6 de imoeilimentos uusuaios ile tecnolosias de asi tencia.
+Secci6n 10. - Informaci6n personal y confidencialidad.
+8 El Portal tendrd cardcter informativo y no constituirA un expediente individual de
+9 servlcl0s.
+10
+Nada de lo dispuesto en esta r.ey autorizard la recopilaci6ry acceso, interrambio o
+11
+integraci6n de expedientes individuales, historiales m6dicos, informaci6n protegida o
+12
+informaci6n confidencial de las personas con impedimentos mediante el portal.
+13 El Portal no sustituird ni duolicari el Exlediente Disital Unico Per*nas
+con
+1.4 F tabbcido la 6-2 n iti
+75
+datos imdos dc sus tes. Tamwco se publlcaran de ins nes
+76 ot
+di st Ia dad dc
+'17
+atendidas.
+18 Secci6n 11. - Implementaci6n.
+t9 Denko de ros ciento ochenta (1g0) dlas siguientes a la aprobaci6n de esta Ley, Ia
+20 Defensorfa, en coordinaci6n con pRlTS, desarrollard un pran para la imprementaci6n del
+21 Portal
+22 El plan deberd coruiderar, como mftdmo:
+23 (a) la estructura y organizaci6n del portal;
+t,
+9
+
+1
+O) las categorlas iniciales de servicios;
+2
+(c) los mecanismos para recopilar, validar y actualizar informaci6n;
+3
+(d) las agencias e instrumentalidades que ser6n incorporadas inicialmente;
+4
+(") los criterios para la incorporaci6n de municipios y entidades no gubernamentales;
+5
+($ los mecanismos de accesibilidad digital;
+6
+(g) las medidas de seguridad aplicables;
+7
+(h) los recursos administrativos y tecnol6gicos disponibles; y
+E
+(i) un calendario proyectado para la puesta en funcionamiento del portal.
+9 la implementaci6n se realizar6 de manera progresiva y estar6 sujeta a la
+10
+disponibilidad de recursos y a Ia infraestrucfura tecnol6gica existmte del Gobiemo de
+11
+Puerto Rico.
+12 El plan identifictrd bs recanss u cgstos ifliciabs v rectrrentes, los sisbmas
+73 gberyanncntales existe dc utrlizarx, la fonna de de personas con
+1.4 imoedimentos en el disra u las orwbas. u una fecha vrovectada v oeificabb oala actioar una
+1.5 winerafas funcional ilel Portal. sujeta a la disponibiliilnd bgal ile recursos.
+76
+Secci6n 12. - Informes.
+17
+Dentro dc los doa 0.D mcxs sisuientes a la aprobacidn de esta Lea, la Defensoia
+18
+wesentari a la Seoetaria dc cada Cuerpo de la Asamblea bpislatioa un informc inicial sobre el
+19 estado rle la planifiuciin u la implantacion dcl Portal, los astos estimados, las sestiones
+20
+rcalimdas u los obstdcalas ideatificados, aun anndo el Portal no hava comenzado a funcionar.
+2l Denho de los doce (12) meses siguientes a la puesta en funcionamiento del Portal, la
+22 Deferuoria pres€ntal6 a la Secretaria de cada Cuerpo de la Asamblea Legislativa un
+23 informe sobre su implementaci6n.
+It
+1.0
+
+1 El informe podr6 incluir, enke otros:
+2 (a) la cantidad de servicios incorporados;
+3 (b) las agencias, instrumentalidades, municipios y entidades participantes;
+4 (c) las regiones y municipios cubiertos;
+5 (d) Ias actualizaciones realizadas;
+6 (e) problemas de accesibilidad identificados y atendidos; y
+7 (f) recomendaciones para mejorar el acceso a la informaci6n.
+8 Posteriormente, la Defensorla podr6 incluir informaci6n relacionada con el portal en
+9 los informes que rinda conforme a las leyes aplicables, sin que se requiera la preparaci6n
+10 de un informe separado cuando dicha informaci6n ya forme parte de otro informe
+11 requerido por ley.
+12 Secci6n L3. - Reglamentaci6n y normas intemas.
+13 [a Defensorfa podr6 adoptar las normas y reglamentos necesarios para implementar
+74 Ias disposiciones relacionadas con el portal.
+I+s
+15 disposiciones de car6cter tecnor6gico se desarrolardn en coordinaci6n con
+76 PRITS
+17 Secci6n 14. -Separabilidad.
+18 si cualquier cl6usul4 p6rrafo, arficulo o disposici6n de esta Ley fuere declarada
+nula o
+79 inconstitucional por ,n tribunal con jurisdicci6n
+competente,
+dicha
+n
+determinaci6n no afectare hs demds disposiciones de esta Ley.
+2t
+Secci6n 15. -Vigencia.
+22 Esta Ley comenzard a regir inmediatamente
+despu6s de su aprobaci6n.
+lt
+11

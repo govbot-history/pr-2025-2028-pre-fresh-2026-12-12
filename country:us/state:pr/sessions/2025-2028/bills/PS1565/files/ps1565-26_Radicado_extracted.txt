@@ -1,0 +1,784 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1565
+16 de octubre de 2026
+Presentado por el señor Rivera Schatz
+Referido a
+LEY
+Para crear la “Ley de Estudios Sistemáticos para la Transición, Análisis, Desarrollo y
+Organización hacia la Estadidad”, conocida como “Ley ESTADO”, a los fines de
+establecer la política pública dirigida a estudiar, planificar y preparar los cambios
+gubernamentales, económicos, fiscales, contributivos, jurídicos y administrativos
+necesarios para la transición de Puerto Rico hacia la estadidad; crear el Comité de
+Estudios y Planificación para la Transición hacia la Estadidad y encomendarle la
+preparación de un estudio comprensivo y comparativo sobre el impacto
+económico, fiscal y contributivo de las alternativas de estatus político de Puerto
+Rico, así como la formulación de recomendaciones y propuestas legislativas para
+preparar al Gobierno para dicha transición; establecer las facultades, organización,
+financiamiento, mecanismos de investigación, transparencia y colaboración
+necesarios para el cumplimiento de sus funciones; disponer para la asistencia
+técnica de la Oficina de Presupuesto de la Asamblea Legislativa; y para otros fines
+relacionados.
+EXPOSICIÓN DE MOTIVOS
+El poder político emana del Pueblo. Cuando el Pueblo se expresa mediante las
+urnas sobre su futuro político, corresponde a sus funcionarios electos reconocer los
+resultados certificados de las consultas y, dentro de sus respectivas facultades
+constitucionales y legales, evaluar y promover las gestiones que correspondan.
+
+2
+Durante más de una década, el Pueblo de Puerto Rico se ha expresado
+reiteradamente sobre su estatus político. Las consultas celebradas en los años 2012, 2017,
+2020 y 2024 reflejan dos hechos fundamentales: Puerto Rico ha rechazado la continuación
+de su condición territorial y la estadidad ha resultado favorecida de manera reiterada y
+consecutiva.
+Estas expresiones no pueden considerarse aisladamente. En conjunto, representan
+un mandato electoral continuo a favor de cambiar la condición territorial y encaminar a
+Puerto Rico hacia la estadidad.
+Nuestro ordenamiento ya ha reconocido las consecuencias de ese mandato. La Ley
+165-2020 declaró que el resultado electoral a favor de la estadidad constituye un mandato
+del Pueblo a su Gobierno y un fin público de la más alta prioridad. Asimismo, en Aponte
+Rosario et al. v. Pres. CEE II, 205 DPR 407 (2020), el Tribunal Supremo reconoció la
+facultad de la Asamblea Legislativa para adoptar mecanismos legítimos dirigidos a
+adelantar los objetivos autorizados por el electorado.
+La admisión de Puerto Rico como estado de la unión requiere la actuación del
+Congreso de los Estados Unidos. Sin embargo, esa realidad no exige que Puerto Rico
+permanezca inactivo mientras se produce dicha actuación. Por el contrario, impone la
+responsabilidad de comenzar a prepararnos para una eventual transición.
+Durante largos años, Puerto Rico ha desarrollado su estructura gubernamental,
+jurídica, económica, fiscal y contributiva bajo una condición territorial. Una transición
+hacia la estadidad necesariamente tendrá consecuencias sobre ese andamiaje. Algunas
+leyes deberán modificarse, determinadas funciones gubernamentales tendrán que
+ajustarse y la interacción entre los sistemas contributivos federal y estatal deberá
+examinarse. También será necesario conocer sus efectos sobre los programas federales,
+los recaudos públicos, los municipios, las empresas, los trabajadores y las familias
+puertorriqueñas.
+En dicho contexto, resulta necesario estudiar de manera profunda y comparativa
+las consecuencias económicas, fiscales, contributivas y sociales de las distintas
+alternativas de estatus. Puerto Rico debe contar con información veraz, precisa y
+
+3
+actualizada que permita conocer el impacto que cada fórmula puede significar sobre la
+economía, el desarrollo económico y social, la ciudadanía en general y las instituciones
+gubernamentales.
+Con ese propósito, esta Ley crea el Comité de Estudios y Planificación para la
+Transición hacia la Estadidad y le encomienda preparar el “Informe sobre el Impacto
+Económico, Fiscal y Contributivo de las Alternativas de Estatus de Puerto Rico”.
+El Informe examinará comparativamente la Estadidad, la Independencia y la
+condición territorial actual del Estado Libre Asociado. Evaluará sus efectos sobre los
+programas y fondos federales, la tributación, los recaudos y gastos públicos, el desarrollo
+económico, la inversión, el empleo, las empresas, los municipios y las familias.
+Ahora bien, por constituir la estadidad el mandato reiterado del electorado en
+Puerto Rico, el estudio prestará particular atención a los cambios que la Isla debe
+considerar para prepararse para esa transición. El Comité identificará reformas
+gubernamentales, económicas, fiscales, contributivas y legislativas y formulará
+recomendaciones concretas para la consideración de las ramas políticas.
+El electorado puertorriqueño ha sido reiterado en su mandato a favor de la
+estadidad. Ante ello, esta Asamblea Legislativa tiene la responsabilidad de atender ese
+reclamo y encaminar los esfuerzos necesarios para preparar a Puerto Rico para una
+transición ordenada hacia la estadidad.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. Título.
+2 Esta Ley se conocerá y podrá ser citada como la “Ley de Estudios Sistemáticos para
+3 la Transición, Análisis, Desarrollo y Organización hacia la Estadidad” o “Ley ESTADO”.
+4 Artículo 2. Política pública.
+5 Es política pública del Gobierno de Puerto Rico reconocer que los resultados
+6 oficialmente certificados de las consultas sobre estatus celebradas en los años 2012, 2017,
+7 2020 y 2024, considerados en conjunto y en su secuencia histórica, constituyen una
+
+4
+1 expresión electoral sobre el futuro político de Puerto Rico y un mandato electoral
+2 reiterado a favor de la estadidad y requieren que las ramas políticas, dentro de sus
+3 respectivas facultades constitucionales y legales, realicen gestiones afirmativas de
+4 preparación para una eventual transición hacia la estadidad, dentro de las facultades
+5 constitucionales y legales de cada rama de Gobierno.
+6 En cumplimiento de esa política pública, el Gobierno de Puerto Rico desarrollará
+7 un proceso continuo y sistemático de investigación y planificación dirigido a examinar
+8 su andamiaje jurídico, gubernamental, administrativo, económico, fiscal y contributivo e
+9 identificar las leyes, instituciones, programas, estructuras y políticas públicas que deban
+10 ser modificadas, reorganizadas, sustituidas, armonizadas o fortalecidas como
+11 consecuencia de una transición hacia la estadidad.
+12 Ese proceso incluirá el estudio anticipado de la interacción entre las leyes y
+13 estructuras existentes en Puerto Rico y las disposiciones constitucionales, legales, fiscales,
+14 contributivas, presupuestarias y programáticas del Gobierno de los Estados Unidos cuya
+15 aplicación pudiera modificarse como consecuencia de la admisión de Puerto Rico como
+16 estado de la Unión. Los estudios procurarán identificar oportunidades y riesgos, reducir
+17 dislocaciones económicas y fiscales, evitar duplicidades o cargas contributivas
+18 innecesarias y fortalecer la capacidad institucional del Gobierno.
+19 Los resultados de estas investigaciones se utilizarán para formular
+20 recomendaciones de reforma gubernamental, económica, fiscal, contributiva,
+21 administrativa y legislativa, así como anteproyectos de ley y propuestas de política
+22 pública para la consideración del Ejecutivo, la Asamblea Legislativa y, cuando
+
+5
+1 corresponda, el Gobierno de los Estados Unidos. Tales investigaciones y
+2 recomendaciones no sustituirán las facultades constitucionales de las ramas políticas ni
+3 tendrán por sí mismas carácter vinculante.
+4 El hecho de que la admisión formal de Puerto Rico como estado requiera acción
+5 del Congreso de los Estados Unidos no suspende la facultad ni la responsabilidad del
+6 Gobierno de Puerto Rico de estudiar sus consecuencias y prepararse anticipadamente
+7 para esa transición dentro del marco de sus competencias.
+8 Artículo 3. Creación y naturaleza del Comité.
+9 Se crea el Comité de Estudios y Planificación para la Transición hacia la Estadidad,
+10 en adelante denominado el “Comité”, como un organismo de investigación, estudio,
+11 análisis, planificación y recomendación, adscrito administrativamente a la Asamblea
+12 Legislativa de Puerto Rico.
+13 El Comité tendrá autonomía de criterio en el ejercicio de las funciones que le
+14 confiere esta Ley. Su adscripción a la Asamblea Legislativa será exclusivamente para
+15 propósitos administrativos, fiscales y operacionales y no menoscabará la independencia
+16 de criterio que deberá regir sus investigaciones, estudios, informes y recomendaciones.
+17 El Comité no formará parte de la Rama Ejecutiva, ni se considerará para propósito
+18 alguno un departamento, agencia, oficina, instrumentalidad o componente de dicha
+19 Rama.
+20 La función del Comité será estudiar y evaluar las materias relacionadas con la
+21 preparación de Puerto Rico para una transición hacia la estadidad y ejercer las funciones
+
+6
+1 y facultades de investigación, análisis, planificación, consulta y recomendación que esta
+2 Ley le confiere.
+3 El Comité tendrá carácter exclusivamente asesor y de investigación. No ejercerá
+4 funciones ejecutivas, reglamentarias ni adjudicativas. En consecuencia, no tendrá
+5 autoridad para administrar programas gubernamentales; dirigir, supervisar o impartir
+6 órdenes a departamentos, agencias, instrumentalidades, corporaciones públicas o
+7 municipios; modificar por sí mismo la estructura o las funciones de organismo
+8 gubernamental alguno; promulgar reglamentos con fuerza de ley; adjudicar derechos u
+9 obligaciones; imponer sanciones administrativas; ni implantar directamente las
+10 recomendaciones que formule.
+11 Corresponderá a la Gobernadora y a la Asamblea Legislativa, en el ejercicio de sus
+12 prerrogativas constitucionales y legales, evaluar las recomendaciones formuladas por el
+13 Comité y determinar su viabilidad mediante legislación, acción administrativa, política
+14 pública, gestiones ante el Gobierno de los Estados Unidos o a través de cualquier otro
+15 mecanismo permitido por el ordenamiento jurídico.
+16 Artículo 4. Composición y nombramiento.
+17 El Comité estará compuesto por cinco (5) miembros nombrados por la
+18 Gobernadora con el consejo y consentimiento del Senado y de la Cámara de
+19 Representantes de Puerto Rico. Para procurar la continuidad institucional, los
+20 nombramientos iniciales se realizarán por términos escalonados de tres (3), cuatro (4),
+21 cinco (5), seis (6) y siete (7) años, respectivamente; los nombramientos posteriores serán
+22 por términos de cinco (5) años.
+
+7
+1 Los miembros deberán ser personas de reconocida capacidad, integridad y
+2 probidad moral, comprometidas con el cumplimiento de los propósitos y encomiendas
+3 establecidos en esta Ley.
+4 El Comité elegirá de entre sus miembros un Presidente y un Vicepresidente,
+5 quienes ejercerán las funciones que el Comité les asigne conforme a esta Ley y a las
+6 normas internas que adopte para regir sus trabajos.
+7 Artículo 5. Término de los miembros y vacantes.
+8 Luego de los términos iniciales escalonados dispuestos en el Artículo 4, cada
+9 miembro del Comité será nombrado por un término de cinco (5) años, contado a partir
+10 de la fecha en que tome posesión de su cargo.
+11 Al vencimiento de su término, los miembros continuarán desempeñando sus
+12 funciones hasta que sus respectivos sucesores sean nombrados y tomen posesión de sus
+13 cargos.
+14 Toda vacante que ocurra antes de la expiración del término para el cual fue
+15 nombrado un miembro del Comité será cubierta conforme al procedimiento de
+16 nombramiento antes dispuesto. La persona nombrada para cubrir la vacante ejercerá el
+17 cargo únicamente por el término restante de su predecesor.
+18 Los miembros podrán ser nombrados para términos sucesivos.
+19 Artículo 6. Remuneración.
+20 Los miembros del Comité desempeñarán sus funciones sin remuneración, salario,
+21 dieta o compensación alguna por razón de los servicios que presten como integrantes del
+22 Comité.
+
+8
+1 Ello no impedirá el reembolso de gastos previamente autorizados y debidamente
+2 documentados que resulten indispensables para el cumplimiento de una encomienda
+3 oficial, sujeto a las normas fiscales aplicables.
+4 Artículo 7. Organización y funcionamiento.
+5 El Comité se reunirá con la frecuencia que estime necesaria para cumplir
+6 adecuadamente con sus responsabilidades y encomiendas, pero no menos de una (1) vez
+7 al mes. La primera reunión se celebrará dentro de los treinta (30) días siguientes a la
+8 confirmación de la mayoría de sus miembros. En ella, el Comité elegirá a su Presidente
+9 y Vicepresidente y aprobará un calendario inicial de trabajo.
+10 Tres (3) miembros constituirán quórum para la celebración de sus reuniones y la
+11 realización de sus trabajos.
+12 Toda determinación oficial del Comité requerirá el voto afirmativo de la mayoría
+13 de los miembros presentes, siempre que exista quórum, excepto en aquellos asuntos para
+14 los cuales esta Ley requiera expresamente una votación distinta.
+15 El Comité tendrá amplia autonomía para organizar y dirigir sus trabajos y podrá
+16 adoptar las normas, procedimientos y mecanismos que estime necesarios; establecer su
+17 estructura interna; distribuir responsabilidades y encomiendas; fijar calendarios y
+18 prioridades; crear subcomités y grupos de trabajo; establecer procedimientos de
+19 investigación y evaluación de información; y organizar la preparación y aprobación de
+20 sus estudios, informes y recomendaciones.
+21 El Comité podrá delegar en su Presidente, Vicepresidente, miembros, subcomités
+22 o grupos de trabajo aquellas funciones internas, ministeriales o de coordinación que
+
+9
+1 estime convenientes, excepto aquellas que esta Ley reserve expresamente al pleno del
+2 Comité.
+3 Asimismo, podrá solicitar asesoramiento técnico, jurídico, económico, fiscal,
+4 contributivo, administrativo o de cualquier otra naturaleza que estime necesario para el
+5 desempeño de sus funciones.
+6 Las normas y procedimientos internos adoptados por el Comité tendrán como
+7 único propósito regular su organización y funcionamiento y no tendrán fuerza
+8 reglamentaria sobre terceras personas.
+9 Artículo 8. Informe sobre el impacto económico, fiscal y contributivo de las
+10 alternativas de estatus de Puerto Rico.
+11 Se establece como encomienda principal, prioritaria e inmediata del Comité la
+12 preparación de un estudio integral sobre las consecuencias económicas, fiscales,
+13 presupuestarias y contributivas de las distintas alternativas de estatus político de Puerto
+14 Rico.
+15 Dentro de un término máximo de un (1) año a partir de la fecha en que el Comité
+16 esté debidamente constituido, preparará, aprobará, publicará y divulgará un informe
+17 final denominado “Informe sobre el Impacto Económico, Fiscal y Contributivo de las
+18 Alternativas de Estatus de Puerto Rico”.
+19 El Informe deberá evaluar y comparar las siguientes alternativas:
+20 a. Estadidad;
+21 b. Independencia; y
+
+10
+1 c. Estado Libre Asociado, tomando como punto de partida el marco jurídico,
+2 económico y fiscal vigente.
+3 Artículo 9. Programas federales y tratamiento contributivo federal.
+4 Como parte del informe dispuesto en el Artículo 8 de esta Ley, el Comité evaluará,
+5 para cada una de las alternativas de estatus, los cambios previsibles en el acceso de Puerto
+6 Rico a programas, beneficios y transferencias federales. Considerará, entre otros, los
+7 programas de salud, asistencia económica y nutricional, educación, vivienda,
+8 infraestructura, veteranos y recuperación ante emergencias. Identificará los cambios en
+9 elegibilidad, financiamiento y requisitos de pareo, así como su efecto fiscal neto estimado.
+10 El Comité examinará, además, cómo cada alternativa afectaría la aplicación de las
+11 contribuciones, arbitrios, derechos aduaneros y créditos contributivos federales a los
+12 residentes y entidades que operan en Puerto Rico. Procurará estimar sus efectos sobre los
+13 contribuyentes y los recaudos del Gobierno de los Estados Unidos.
+14 Para cada programa relevante, el Informe procurará identificar:
+15 a. el tratamiento vigente de Puerto Rico;
+16 b. el tratamiento que recibiría bajo cada alternativa;
+17 c. los cambios previsibles en elegibilidad, fórmulas de distribución, límites de
+18 financiamiento o requisitos de pareo;
+19 d. los recursos federales adicionales que pudieran recibirse o aquellos que
+20 pudieran reducirse o eliminarse;
+21 e. las obligaciones financieras que pudieran corresponder al Gobierno de Puerto
+22 Rico; y
+
+11
+1 f. el efecto fiscal neto estimado de dichos cambios.
+2 Artículo 10. Sistema contributivo de Puerto Rico e impacto sobre individuos y
+3 familias.
+4 El Comité evaluará cómo cada alternativa afectaría las fuentes de ingresos y la
+5 capacidad fiscal del Gobierno de Puerto Rico, sus municipios y corporaciones públicas,
+6 incluidos los recaudos contributivos, los incentivos y otros ingresos materiales.
+7 Asimismo, examinará sus efectos sobre los individuos y familias, tomando en
+8 cuenta la carga contributiva federal y local combinada, los créditos y beneficios
+9 disponibles, las transferencias gubernamentales, el ingreso disponible, el costo de vida y
+10 las posibles consecuencias para la pobreza, el consumo, la participación laboral y la
+11 población.
+12 Para el desarrollo de la encomienda establecida, en lo que concierne al sistema
+13 contributivo de Puerto Rico, el análisis deberá abarcar, para cada una de las opciones, las
+14 siguientes áreas:
+15 a. contribuciones sobre ingresos de individuos y corporaciones;
+16 b. impuesto sobre Ventas y Uso;
+17 c. arbitrios;
+18 d. contribuciones sobre la propiedad;
+19 e. patentes y contribuciones municipales;
+20 f. incentivos contributivos;
+21 g. recaudos del Fondo General;
+22 h. ingresos municipales;
+
+12
+1 i. ingresos de corporaciones públicas; y
+2 j. cualquier otra fuente material de ingresos públicos.
+3 Artículo 11. Impacto sobre empresas, inversión y finanzas públicas.
+4 El Comité evaluará los efectos de cada alternativa de estatus sobre las empresas,
+5 la inversión y la competitividad de los sectores económicos principales de Puerto Rico.
+6 Considerará, entre otros factores, el costo de hacer negocios, el acceso a mercados y los
+7 posibles cambios en el establecimiento, expansión o permanencia de empresas.
+8 En dicho renglón, el análisis deberá considerar, entre otros sectores:
+9 a. pequeñas y medianas empresas; manufactura;
+10 b. industria farmacéutica y de dispositivos médicos;
+11 c. turismo;
+12 d. comercio;
+13 e. servicios profesionales;
+14 f. banca y servicios financieros;
+15 g. cooperativas; y
+16 h. aquellas otras industrias que representen una aportación significativa a la
+17 economía de Puerto Rico.
+18 También examinará los efectos en cuanto al presupuesto, la deuda pública, los
+19 sistemas de retiro, los municipios y las corporaciones públicas, incluyendo para cada
+20 alternativa, su posible impacto sobre:
+
+13
+1 a. el presupuesto del Gobierno de Puerto Rico;
+2 b. ingresos y gastos del Gobierno Central;
+3 c. municipios;
+4 d. corporaciones públicas;
+5 e. deuda pública;
+6 f. sistemas de retiro;
+7 g. obligaciones presupuestarias;
+8 h. programas actualmente financiados total o parcialmente con recursos propios;
+9 i. requisitos de pareo de programas federales; y
+10 j. capacidad de inversión pública.
+11 La evaluación deberá identificar los nuevos gastos y obligaciones que pudieran
+12 surgir, así como aquellos que pudieran reducirse, modificarse o sufragarse mediante
+13 recursos federales.
+14 Artículo 12. Proyecciones macroeconómico y comparación de alternativas.
+15 Según la disponibilidad de datos y modelos, el Comité estimará los posibles
+16 efectos de cada alternativa sobre el crecimiento económico, la producción, el empleo, los
+17 salarios, la productividad, los precios, la migración y cualquier otro indicador económico
+18 que el Comité determine pertinente.
+
+14
+1 El Informe integrará e identificará de forma comparativa los costos, etapas y
+2 medidas necesarios para la transición hacia cada alternativa, incluidos los cambios al
+3 ordenamiento jurídico, contributivos, administrativos y presupuestarios, la coordinación
+4 con el Gobierno de los Estados Unidos y los mecanismos para reducir posibles
+5 dislocaciones.
+6 En dicho renglón, el Informe deberá examinar:
+7 a. duración y etapas razonables de transición;
+8 b. cambios en sistemas contributivos;
+9 c. modificaciones administrativas y tecnológicas;
+10 d. necesidad de legislación local o federal;
+11 e. coordinación con agencias del Gobierno de los Estados Unidos;
+12 f. costos de implantación y cumplimiento;
+13 g. ajustes presupuestarios; y
+14 h. reorganización o modificación de programas y estructuras gubernamentales
+15 Finalmente, presentará una comparación clara de las tres alternativas que integre
+16 sus efectos económicos, contributivos y fiscales sobre las personas, las empresas y el
+17 Gobierno de Puerto Rico. El Comité podrá utilizar tablas, proyecciones y otras
+18 herramientas para facilitar su comprensión, así como examinar otros asuntos pertinentes
+19 a la encomienda del Artículo 8. La comparación deberá incluir:
+20 a. programas y transferencias federales;
+21 b. contribuciones y recaudos federales;
+22 c. recaudos del Gobierno de Puerto Rico;
+
+15
+1 d. gastos y obligaciones gubernamentales;
+2 e. efecto fiscal neto sobre el Gobierno de Puerto Rico;
+3 f. carga contributiva sobre individuos y familias;
+4 g. carga contributiva y competitividad empresarial;
+5 h. municipios;
+6 i. inversión;
+7 j. empleo;
+8 k. crecimiento económico; y
+9 l. cualquier otra variable que el Comité determine esencial para realizar una
+10 comparación adecuada.
+11 La comparación distinguirá los efectos estimados de aquellos que dependan de
+12 decisiones gubernamentales futuras, conforme a los criterios metodológicos establecidos
+13 en el Artículo 14 de esta Ley.
+14 El alcance establecido en los Artículos 9 al 12 de esta Ley no limitará la facultad
+15 del Comité para evaluar cualquier otro asunto económico, fiscal, presupuestario,
+16 contributivo o financiero que estime necesario para cumplir adecuadamente con la
+17 encomienda establecida en el Artículo 8.
+18 Artículo 13. Análisis particular de la transición hacia la Estadidad.
+19 De conformidad al propósito medular de esta Ley, además del análisis
+20 comparativo establecido en los Artículos 9 al 12, el Informe identificará con especial
+21 particularidad, las medidas que el Gobierno de Puerto Rico podría adoptar antes y
+22 durante una eventual transición hacia la estadidad. Dicho examen deberá comprender:
+
+16
+1 a. ajustes necesarios al sistema contributivo para coordinarlo con el federal y
+2 evitar cargas innecesarias;
+3 b. las reformas administrativas, fiscales, presupuestarias y tecnológicas que
+4 pudieran resultar necesarias para administrar programas y fondos federales;
+5 c. las medidas para atender sus efectos sobre los incentivos económicos, los
+6 municipios y las corporaciones públicas y para preservar y fortalecer la
+7 competitividad de Puerto Rico durante la transición;
+8 d. las medidas legislativas, reglamentarias, administrativas o de reorganización
+9 gubernamental que Puerto Rico pueda adoptar, dentro de sus facultades, para
+10 prepararse antes de la admisión;
+11 e. la coordinación necesaria con el Gobierno de los Estados Unidos y la
+12 conveniencia de establecer periodos de implantación gradual (phase-in).
+13 El Comité distinguirá entre los cambios que resultarían de la admisión como
+14 estado y aquellos que requerirían legislación especial u otras decisiones del Congreso de
+15 los Estados Unidos.
+16 A partir de los hallazgos, el Comité recomendará las reformas que estime
+17 necesarias para facilitar y planificar la transición de Puerto Rico hacia la estadidad.
+18 Dichas recomendaciones podrán incluir anteproyectos de ley, propuestas de
+19 reorganización gubernamental, medidas administrativas y propuestas de legislación
+20 federal o de disposiciones transitorias.
+
+17
+1 Artículo 14. Metodología, supuestos y transparencia.
+2 El Informe se preparará utilizando una metodología rigurosa, transparente,
+3 verificable y susceptible de reproducción, en la medida en que la naturaleza de los datos
+4 y modelos utilizados lo permita.
+5 El Comité identificará y documentará las condiciones económicas, fiscales,
+6 presupuestarias y contributivas de Puerto Rico al momento de realizar el estudio. Esta
+7 información servirá como punto de referencia para analizar y comparar las tres
+8 alternativas.
+9 El Informe identificará expresamente:
+10 a. las fuentes de información utilizadas;
+11 b. el período comprendido;
+12 c. los datos económicos, fiscales, presupuestarios y estadísticos empleados;
+13 d. los supuestos jurídicos correspondientes a cada alternativa;
+14 e. los supuestos económicos y demográficos utilizados;
+15 f. los modelos, métodos y criterios utilizados para formular estimados y
+16 proyecciones; y
+17 g. los escenarios alternos considerados, si alguno.
+18 El Comité utilizará principalmente información oficial del Gobierno de Puerto
+19 Rico y del Gobierno de los Estados Unidos.
+20 Podrá utilizar, además, investigaciones académicas, estudios independientes,
+21 información del sector privado y otras fuentes cuando determine que su metodología y
+22 confiabilidad son adecuadas para los propósitos del Informe.
+
+18
+1 Cuando existan diferencias materiales entre fuentes oficiales o estimados
+2 razonables, el Informe deberá identificar dichas diferencias y explicar el criterio utilizado
+3 para seleccionar o utilizar determinada información.
+4 Las proyecciones deberán diferenciar:
+5 a. efectos fiscales directos;
+6 b. efectos económicos indirectos;
+7 c. efectos inducidos;
+8 d. cambios de comportamiento de individuos o empresas; y
+9 e. efectos que dependan de decisiones futuras gubernamentales.
+10 El Informe deberá identificar claramente qué información constituye un estimado,
+11 una proyección o un dato corroborado. Asimismo, evitará presentar como definitivas las
+12 consecuencias que dependan de supuestos, decisiones futuras o variables que no puedan
+13 determinarse razonablemente al momento de su preparación.
+14 Los principales datos, supuestos, métodos de cálculo y modelos utilizados
+15 deberán divulgarse juntamente con el Informe, sujeto a las limitaciones legales aplicables
+16 en materia de confidencialidad, de manera que terceros puedan examinar y evaluar los
+17 resultados y, cuando sea técnicamente viable, reproducir los análisis realizados.
+18 Artículo 15. Asistencia técnica de la Oficina de Presupuesto de la Asamblea
+19 Legislativa.
+20 La Oficina de Presupuesto de la Asamblea Legislativa (OPAL), brindará asistencia
+21 técnica y de investigación al Comité durante la preparación del Informe.
+
+19
+1 Dentro de los sesenta (60) días siguientes a la constitución del Comité, ambas
+2 entidades acordarán un plan para coordinar sus trabajos.
+3 Para cumplir esta encomienda, OPAL podrá ejercer las facultades de recopilación
+4 de información, investigación, análisis y contratación que le reconoce su ley habilitadora.
+5 La asistencia de OPAL será exclusivamente técnica. Corresponderá al Comité
+6 determinar el contenido final del Informe y aprobar sus hallazgos, conclusiones y
+7 recomendaciones.
+8 Artículo 16. Presentación oficial y discusión gubernamental del Informe.
+9 Una vez aprobado, el Informe será presentado a:
+10 a. la Gobernadora de Puerto Rico;
+11 b. al Presidente del Senado de Puerto Rico;
+12 c. al Presidente de la Cámara de Representantes de Puerto Rico;
+13 d. al Comisionado Residente de Puerto Rico en Washington;
+14 e. al Presidente de los Estados Unidos de América;
+15 f. al Vicepresidente de los Estados Unidos de América;
+16 g. al Presidente de la Cámara de Representantes de los Estados Unidos;
+17 h. al Líder de la mayoría del Senado de los Estados Unidos;
+18 i. al Líder de la minoría del Senado de los Estados Unidos;
+19 j. al Líder de la mayoría de la Cámara de Representantes de los Estados Unidos;
+20 k. al Líder de la minoría de la Cámara de Representantes de los Estados Unidos;
+
+20
+1 l. los Presidentes y miembros de las comisiones del Senado y de la Cámara de
+2 Representantes de los Estados Unidos con jurisdicción sobre Puerto Rico,
+3 territorios, contribuciones, presupuesto, finanzas, programas federales, desarrollo
+4 económico o cualquier otra materia relacionada con los hallazgos del Informe.
+5 El Comité remitirá además el Informe a aquellas agencias, oficinas y organismos
+6 del Gobierno de los Estados Unidos cuya jurisdicción o conocimiento técnico resulte
+7 pertinente a sus hallazgos.
+8 El Comité procurará presentar y discutir formalmente los resultados del Informe
+9 con las ramas políticas del Gobierno de Puerto Rico y con los funcionarios, comisiones y
+10 organismos pertinentes del Gobierno de los Estados Unidos.
+11 A esos fines, el Comité podrá comparecer ante comisiones legislativas, participar
+12 en reuniones de trabajo, ofrecer presentaciones técnicas y realizar cualquier otra gestión
+13 de divulgación gubernamental compatible con las funciones establecidas mediante esta
+14 Ley.
+15 Artículo 17. Publicación, divulgación académica y acceso público.
+16 El Comité tendrá el deber de procurar la más amplia publicación, divulgación,
+17 estudio y discusión del Informe, tanto en Puerto Rico como en los Estados Unidos.
+18 El Informe se publicará íntegramente en el portal de internet del Comité y estará
+19 disponible gratuitamente y de forma accesible al público en general. El Comité preparará
+20 el Informe y su resumen ejecutivo en los idiomas español e inglés.
+21 Asimismo, remitirá el Informe a universidades, escuelas de derecho, escuelas de
+22 administración pública, departamentos de economía, centros de investigación, centros de
+
+21
+1 política pública y demás instituciones académicas de Puerto Rico y de los Estados Unidos
+2 que estime pertinentes.
+3 Procurará su divulgación entre instituciones dedicadas al estudio de economía,
+4 finanzas públicas, política contributiva, federalismo, asuntos territoriales, administración
+5 pública, relaciones intergubernamentales, derecho constitucional, desarrollo económico
+6 y política pública.
+7 El Comité promoverá, además, la discusión académica y pública de sus hallazgos
+8 y podrá organizar, auspiciar o participar en conferencias, simposios, foros, mesas
+9 redondas, seminarios, presentaciones y otras actividades dirigidas al análisis y la
+10 discusión del Informe y sus hallazgos.
+11 La divulgación del Informe tendrá como propósito que sus datos, análisis,
+12 conclusiones y recomendaciones puedan ser examinados y discutidos ampliamente por
+13 el Gobierno de Puerto Rico, el Gobierno de los Estados Unidos, la academia, los sectores
+14 económicos y la ciudadanía en general.
+15 Artículo 18. Facultades generales de estudio y formulación de recomendaciones.
+16 El Comité tendrá todas aquellas facultades razonablemente necesarias para
+17 cumplir los propósitos de esta Ley. Sin constituir una lista taxativa, el Comité podrá:
+18 a. examinar y estudiar la organización, estructura, funcionamiento y operación del
+19 Gobierno de Puerto Rico, sus departamentos, agencias, oficinas, instrumentalidades,
+20 corporaciones públicas y municipios;
+
+22
+1 b. identificar leyes, reglamentos, programas, estructuras, organismos o funciones
+2 gubernamentales que deban ser modificados y formular recomendaciones sobre su
+3 reorganización, consolidación, transformación o eliminación;
+4 c. examinar y estudiar la interacción entre el ordenamiento jurídico de Puerto Rico
+5 y el ordenamiento federal;
+6 d. estudiar la estructura contributiva de Puerto Rico, los programas, beneficios,
+7 legislación y fuentes de fondos federales, así como los efectos fiscales, económicos y
+8 presupuestarios de las reformas propuestas;
+9 e. preparar propuestas de legislación y redactar anteproyectos de ley, resoluciones
+10 conjuntas, y resoluciones concurrentes, entre otras medidas legislativas; y
+11 f. formular recomendaciones de política pública y propuestas relacionadas con
+12 períodos y mecanismos de transición.
+13 Artículo 19. Facultades de investigación, consulta y relaciones
+14 intergubernamentales.
+15 Para desarrollar sus estudios, el Comité podrá utilizar los mecanismos de
+16 investigación, consulta y coordinación que resulten necesarios para ejercer las facultades
+17 conferidas mediante esta Ley y, entre otros, podrá:
+18 a. realizar investigaciones;
+19 b. celebrar vistas, reuniones, mesas de trabajo, consultas técnicas, conferencias y
+20 otras actividades dirigidas a obtener información;
+21 c. solicitar la participación voluntaria de funcionarios y exfuncionarios públicos,
+22 profesionales, académicos, asociaciones y representantes del sector privado;
+
+23
+1 d. examinar estudios preparados por organismos públicos, instituciones
+2 académicas y organizaciones privadas; y
+3 e. ejercer cualquier otra función de investigación, consulta, análisis o coordinación
+4 intergubernamental compatible con los propósitos de esta Ley.
+5 El Comité podrá presentar sus hallazgos y recomendaciones a la Gobernadora, a
+6 la Asamblea Legislativa y a los organismos pertinentes del Gobierno de los Estados
+7 Unidos. Toda gestión de coordinación o consulta se realizará de conformidad con las
+8 facultades legales del Comité y sin menoscabar las competencias de otras entidades
+9 gubernamentales.
+10 Artículo 20. Facultad para solicitar información y colaboración.
+11 Para el cumplimiento de sus funciones, el Comité estará facultado para solicitar de
+12 cualquier departamento, agencia, oficina, instrumentalidad, corporación pública,
+13 municipio u otra entidad del Gobierno de Puerto Rico la información, los documentos,
+14 datos, estadísticas, estudios, informes, análisis o cualquier otro material que resulte
+15 pertinente a sus trabajos.
+16 Las entidades gubernamentales deberán prestar al Comité la colaboración
+17 necesaria y suministrar la información solicitada con razonable diligencia, salvo aquella
+18 cuya divulgación esté expresamente prohibida por la Constitución de Puerto Rico, la
+19 Constitución de los Estados Unidos, alguna ley aplicable, un privilegio reconocido en
+20 derecho o alguna otra norma que impida su divulgación.
+
+24
+1 Cuando la información suministrada esté protegida por alguna norma de
+2 confidencialidad, el Comité adoptará las medidas necesarias para preservar dicho
+3 carácter.
+4 Artículo 21. Facultad para expedir citaciones, requerir documentos y exigir su
+5 cumplimiento.
+6 Con el propósito de cumplir las funciones y responsabilidades establecidas en esta
+7 Ley, el Comité tendrá facultad para expedir citaciones, requerimientos de información y
+8 subpoenas dirigidos a cualquier persona natural o jurídica, funcionario, empleado,
+9 departamento, agencia, oficina, instrumentalidad, corporación pública, municipio,
+10 entidad gubernamental o entidad privada que posea información, documentos o
+11 conocimiento pertinente a los estudios, investigaciones y trabajos del Comité.
+12 El Comité podrá:
+13 a. requerir la comparecencia de testigos;
+14 b. tomar juramentos y recibir testimonios;
+15 c. requerir la producción, entrega o examen de libros, expedientes, contratos,
+16 informes, estudios, estadísticas, bases de datos, comunicaciones, registros y documentos
+17 electrónicos o impresos;
+18 d. requerir información relacionada con la organización, estructura,
+19 administración, operación, presupuesto, ingresos, gastos, programas, funciones y
+20 responsabilidades de organismos gubernamentales;
+21 e. requerir información económica, financiera, presupuestaria, fiscal o
+22 contributiva; y
+
+25
+1 f. realizar cualquier otro requerimiento razonablemente relacionado con las
+2 investigaciones o estudios autorizados mediante esta Ley.
+3 La expedición de toda citación requerirá la aprobación de la mayoría del número
+4 total de miembros del Comité y será suscrita por su Presidente o por el miembro que este
+5 autorice por escrito.
+6 Toda citación identificará con razonable precisión la información, los documentos,
+7 el testimonio o la comparecencia requerida y concederá un término razonable para su
+8 cumplimiento, que nunca excederá de veinte (20) días calendario, contados a partir de la
+9 notificación de la citación.
+10 Cualquier persona natural o jurídica afectada por una citación podrá solicitar al
+11 Comité su modificación o revocación cuando alegue que el requerimiento es irrazonable,
+12 excesivamente oneroso, impertinente a las funciones conferidas mediante esta Ley o
+13 contrario a algún derecho o privilegio reconocido por el ordenamiento jurídico.
+14 Cuando una persona o entidad se negare, sin justa causa, a comparecer, prestar
+15 testimonio, producir documentos, suministrar información o cumplir con una citación o
+16 requerimiento válidamente expedido, el Comité podrá acudir, por conducto de su
+17 representación legal, al Tribunal de Primera Instancia, Sala Superior de San Juan,
+18 mediante una petición para exigir su cumplimiento.
+19 El Tribunal de Primera Instancia, Sala Superior de San Juan, tendrá jurisdicción
+20 para conocer de toda petición presentada al amparo de este Artículo.
+
+26
+1 Presentada la petición, el Tribunal expedirá una orden dirigida a la persona o
+2 entidad requerida para que comparezca y demuestre causa por la cual no debe ordenarse
+3 el cumplimiento.
+4 Luego de conceder a las partes oportunidad razonable para ser oídas, el Tribunal
+5 resolverá el asunto con carácter sumario y prioritario.
+6 Si el Tribunal determina que la citación o el requerimiento se expidió conforme a
+7 las facultades conferidas por esta Ley, guarda relación razonable con los estudios, las
+8 investigaciones o las funciones del Comité y no viola un derecho, privilegio o prohibición
+9 legal aplicable, emitirá una orden disponiendo el cumplimiento de la citación o
+10 requerimiento dentro de un término que no excederá de diez (10) días.
+11 El incumplimiento voluntario de una orden del Tribunal expedida conforme a este
+12 Artículo constituirá desacato al Tribunal conforme al ordenamiento jurídico aplicable.
+13 Toda sentencia final dictada por el Tribunal de Primera Instancia, Sala Superior de
+14 San Juan, en un procedimiento incoado al amparo de este Artículo será apelable, como
+15 cuestión de derecho, directamente ante el Tribunal Supremo de Puerto Rico mediante el
+16 correspondiente recurso de apelación.
+17 El recurso de apelación deberá presentarse ante el Tribunal Supremo dentro del
+18 término jurisdiccional de treinta (30) días, contados a partir del archivo en autos de copia
+19 de la notificación de la sentencia.
+20 Artículo 22. Subcomités y grupos de trabajo.
+
+27
+1 El Comité queda facultado para crear cuantos subcomités y grupos de trabajo
+2 estime necesarios o convenientes para llevar a cabo las investigaciones, estudios y demás
+3 funciones establecidas mediante esta Ley.
+4 Cada subcomité será presidido por al menos un miembro del Comité y tendrá las
+5 encomiendas y términos que determine el Comité.
+6 Los subcomités podrán especializarse en cualquiera de las materias comprendidas
+7 en esta Ley y solicitar la colaboración y el asesoramiento de funcionarios, exfuncionarios,
+8 profesionales, académicos, instituciones u otras personas o entidades con conocimiento
+9 o experiencia pertinente.
+10 Las personas que colaboren voluntariamente con un subcomité no adquirirán por
+11 tal razón la condición de miembros del Comité, funcionarios o empleados públicos y
+12 prestarán sus servicios sin remuneración.
+13 La creación de un subcomité no constituirá una delegación de las facultades
+14 decisionales del Comité.
+15 Todo informe, recomendación, anteproyecto de ley o conclusión de un subcomité
+16 deberá ser presentado al Comité para su consideración y aprobación.
+17 Los subcomités no podrán expedir por sí mismos citaciones o requerimientos
+18 compulsorios, pero podrán recomendar al Comité que los expida.
+19 Artículo 23. Informe de recomendaciones al comienzo de cada sesión ordinaria.
+20 Dentro de los primeros treinta (30) días de cada Sesión Ordinaria de la Asamblea
+21 Legislativa, el Comité presentará a la Gobernadora, al Presidente del Senado y al
+22 Presidente de la Cámara de Representantes un informe parcial sobre aquellos asuntos
+
+28
+1 que, conforme a sus investigaciones, estudios y trabajos, ameriten consideración
+2 legislativa para adelantar los propósitos de esta Ley.
+3 El Comité procurará acompañar sus recomendaciones con el texto completo de las
+4 medidas propuestas, memorandos explicativos, estimados fiscales, estudios técnicos y
+5 cualquier otra documentación que sustente y facilite su evaluación.
+6 Artículo 24. Informe anual de gestión y situación financiera.
+7 El Comité presentará anualmente a la Gobernadora, al Presidente del Senado y al
+8 Presidente de la Cámara de Representantes un informe general de gestión y situación
+9 financiera. Este informe será distinto del informe de recomendaciones legislativas
+10 dispuesto en el Artículo 23 y permitirá evaluar el desarrollo de los trabajos, las
+11 prioridades y el uso de los recursos del Comité.
+12 El informe anual contendrá, como mínimo:
+13 a. las investigaciones y estudios realizados o en progreso;
+14 b. las principales conclusiones alcanzadas;
+15 c. el progreso alcanzado en los estudios de reforma gubernamental y contributiva;
+16 d. las prioridades identificadas para el siguiente año;
+17 e. un estado de los recursos disponibles;
+18 f. la cantidad y procedencia de los fondos recibidos, incluyendo asignaciones
+19 legislativas, fondos federales, subvenciones y donativos privados;
+20 g. los desembolsos efectuados de cada fuente de financiamiento; y
+21 h. cualquier otra información que contribuya a evaluar la labor y situación
+22 financiera del Comité.
+
+29
+1 El Comité podrá presentar informes especiales en cualquier momento cuando la
+2 importancia o urgencia de un asunto así lo amerite.
+3 Artículo 25. Facilidades y apoyo de la Asamblea Legislativa.
+4 La Asamblea Legislativa facilitará al Comité, sin costo, un espacio adecuado
+5 dentro del Distrito Capitolino para la celebración de reuniones, recibir público, examinar
+6 documentos, mantener archivos y realizar sus funciones.
+7 Los Presidentes del Senado y de la Cámara de Representantes coordinarán la
+8 identificación de las instalaciones correspondientes.
+9 Sujeto a la disponibilidad de recursos, la Asamblea Legislativa podrá facilitar al
+10 Comité apoyo administrativo, tecnológico, documental, jurídico, fiscal y técnico.
+11 Cuando el Comité determine necesaria la contratación de servicios profesionales
+12 especializados, podrá solicitar a la Asamblea Legislativa que formalice la contratación
+13 correspondiente con cargo a los recursos asignados al Comité y conforme a las normas
+14 aplicables.
+15 Artículo 26. Asignación inicial y otras fuentes de financiamiento.
+16 Se asigna a la Superintendencia del Capitolio de Puerto Rico, para uso exclusivo
+17 del Comité y con cargo al Fondo General del Gobierno de Puerto Rico, la cantidad de un
+18 millón de dólares ($1,000,000) anuales para sufragar los gastos de establecimiento,
+19 operación y cumplimiento de las encomiendas establecidas en esta Ley. Esta asignación
+20 se efectuará anualmente durante todo el período en que el Comité permanezca vigente y
+21 en funciones.
+
+30
+1 Los fondos asignados permanecerán disponibles hasta ser utilizados para los
+2 propósitos aquí establecidos y no revertirán al Fondo General al finalizar el año fiscal.
+3 La administración, custodia, contabilidad y desembolso de la asignación se
+4 realizarán por conducto de las oficinas fiscales correspondientes a la Superintendencia
+5 del Capitolio de Puerto Rico.
+6 Además de esta asignación, se faculta al Comité, por conducto de la
+7 Superintendencia del Capitolio de Puerto Rico, como agente fiscal, para solicitar,
+8 gestionar, aceptar y recibir fondos federales, subvenciones, asignaciones, aportaciones,
+9 ayudas económicas y otras fuentes legítimas de financiamiento provenientes de
+10 entidades públicas o privadas de Puerto Rico, los Estados Unidos o el exterior.
+11 El Comité podrá preparar y presentar las solicitudes, propuestas y demás
+12 documentos necesarios para competir por dichos fondos, subvenciones o ayudas
+13 económicas.
+14 Todo recurso externo recibido al amparo de este Artículo se depositará en el Fondo
+15 Especial para Estudios y Planificación de la Transición hacia la Estadidad conforme a lo
+16 establecido en el Artículo 27 de esta Ley.
+17 Artículo 27. Fondo Especial y donativos.
+18 Se crea el “Fondo Especial para Estudios y Planificación de la Transición hacia la
+19 Estadidad”, en adelante denominado el “Fondo”, adscrito a la Superintendencia del
+20 Capitolio de Puerto Rico.
+21 Se autoriza a cualquier persona natural o jurídica, corporación, sociedad,
+22 asociación, fundación u otra entidad pública o privada a efectuar donativos monetarios
+
+31
+1 al Fondo. También se depositarán en este los fondos federales, subvenciones,
+2 asignaciones, aportaciones, ayudas económicas y demás recursos externos recibidos
+3 conforme al Artículo 26.
+4 Los recursos depositados en el Fondo se mantendrán separados de otros fondos
+5 de la Superintendencia del Capitolio y se utilizarán exclusivamente para las funciones,
+6 investigaciones, estudios, publicaciones y demás encomiendas establecidas mediante
+7 esta Ley.
+8 El Comité establecerá los mecanismos para recibir, contabilizar, custodiar,
+9 desembolsar y auditar los recursos del Fondo.
+10 Ninguna subvención, aportación, donativo o fuente de financiamiento podrá estar
+11 condicionada a que el Comité adopte una conclusión, recomendación, informe,
+12 anteproyecto, propuesta legislativa o posición determinada.
+13 La aceptación de recursos no conferirá al aportante o donante el derecho de
+14 participar en las deliberaciones, dirigir investigaciones, seleccionar materias objeto de
+15 estudio ni influir en las conclusiones o recomendaciones del Comité.
+16 Se mantendrá un registro público de los donativos recibidos en el cual constará,
+17 como mínimo, la identidad del donante, la cantidad recibida y la fecha del donativo, salvo
+18 información cuya divulgación esté prohibida por ley.
+19 Artículo 28. Interpretación.
+20 Esta Ley se interpretará de conformidad con sus propósitos de investigación y
+21 planificación, sin ampliar las facultades del Comité más allá de aquellas expresamente
+22 conferidas mediante sus disposiciones.
+
+32
+1 El Comité no tendrá autoridad para declarar unilateralmente a Puerto Rico como
+2 Estado, ejercer poderes reservados al Congreso de los Estados Unidos ni implantar por sí
+3 mecanismos que requieran actuación legislativa o ejecutiva a nivel estatal o federal.
+4 Artículo 29. Separabilidad.
+5 Si cualquier cláusula, párrafo, artículo, sección o parte de esta Ley fuera declarada
+6 nula o inconstitucional por un tribunal competente, la sentencia a tal efecto no afectará,
+7 perjudicará ni invalidará las restantes disposiciones de esta Ley.
+8 Artículo 30. Derecho de Puerto Rico a determinar su futuro estatus político;
+9 aplicación de PROMESA.
+10 Para propósitos de este Artículo, las investigaciones, estudios, informes y
+11 recomendaciones del Comité se considerarán actividades relacionadas con el ejercicio del
+12 derecho de Puerto Rico a determinar su futuro estatus político.
+13 Conforme a la Sección 402 de la Ley Pública 114-187, conocida como “Puerto Rico
+14 Oversight, Management, and Economic Stability Act” (PROMESA), ninguna disposición
+15 de dicha Ley podrá interpretarse o aplicarse de manera que restrinja el derecho de Puerto
+16 Rico a determinar su futuro estatus político.
+17 En consecuencia, ninguna disposición de PROMESA, Plan Fiscal, Presupuesto
+18 Certificado, determinación, directriz o actuación de la Junta de Supervisión y
+19 Administración Financiera podrá ser interpretada o aplicada de manera que tenga el
+20 efecto de impedir, paralizar, posponer, menoscabar o hacer inefectivas las
+21 investigaciones, estudios, informes, recomendaciones, propuestas o demás funciones
+22 conferidas al Comité mediante esta Ley.
+
+33
+1 Artículo 31. Vigencia.
+2 Esta Ley comenzará a regir inmediatamente después de su aprobación.
+3 La Gobernadora deberá someter los nombramientos iniciales de los cinco (5)
+4 miembros del Comité dentro de los noventa (90) días siguientes a la aprobación de esta
+5 Ley.
+6 Los Presidentes del Senado y de la Cámara de Representantes tomarán las
+7 medidas administrativas y fiscales necesarias para que el Comité pueda comenzar sus
+8 operaciones tan pronto sus miembros hayan sido debidamente nombrados y
+9 confirmados.
+10 La asignación inicial establecida en el Artículo 26 estará disponible desde la
+11 vigencia de esta Ley y permanecerá disponible hasta ser utilizada conforme a sus
+12 disposiciones.
