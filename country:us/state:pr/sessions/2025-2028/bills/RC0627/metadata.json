@@ -116,43 +116,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ricardo  R. Ocasio  Ramos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
       "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
-      "organization_id": null
-    },
-    {
-      "name": "V\u00edctor  L Par\u00e9s Otero",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
-      "organization_id": null
-    },
-    {
-      "name": "H\u00e9ctor E. Ferrer Santiago",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
       "organization_id": null
     },
     {
@@ -172,19 +140,27 @@
       "organization_id": null
     },
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
-      "organization_id": null
-    },
-    {
       "name": "Ram\u00f3n  A. Torres Cruz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eddie  Charbonier Chinea",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
+      "organization_id": null
+    },
+    {
+      "name": "V\u00edctor  L Par\u00e9s Otero",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     },
     {
@@ -196,11 +172,35 @@
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea",
+      "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ricardo  R. Ocasio  Ramos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

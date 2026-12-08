@@ -54,6 +54,30 @@
   ],
   "sponsorships": [
     {
+      "name": "Gretchen M. Hau",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Estrella   Mart\u00ednez Soto",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lilibeth  Rosas Vargas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
@@ -67,30 +91,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Lilibeth  Rosas Vargas",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Estrella   Mart\u00ednez Soto",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Gretchen M. Hau",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

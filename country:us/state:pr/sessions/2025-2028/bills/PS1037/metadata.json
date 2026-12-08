@@ -184,6 +184,14 @@
       "organization_id": null
     },
     {
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
@@ -197,14 +205,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jamie  Barlucea  Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {

@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  P\u00e9rez Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luis  P\u00e9rez Ortiz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

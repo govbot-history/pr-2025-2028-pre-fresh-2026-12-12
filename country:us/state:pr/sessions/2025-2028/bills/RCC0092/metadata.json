@@ -256,11 +256,11 @@
       "organization_id": null
     },
     {
-      "name": "Joel   Franqui Atiles",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     },
     {
@@ -272,11 +272,11 @@
       "organization_id": null
     },
     {
-      "name": "Edgar  Robles  Rivera",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

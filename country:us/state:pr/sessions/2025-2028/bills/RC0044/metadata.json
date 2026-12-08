@@ -196,14 +196,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Ensol  Rodr\u00edguez Torres",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
-      "organization_id": null
-    },
-    {
       "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
@@ -217,6 +209,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ensol  Rodr\u00edguez Torres",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     },
     {

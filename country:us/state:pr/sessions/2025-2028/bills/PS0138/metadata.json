@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Marially  Gonz\u00e1lez Huertas",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
-      "organization_id": null
-    },
-    {
       "name": "Joanne  Rodr\u00edguez Veve",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Joanne  Rodr\\u00edguez Veve\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Marially  Gonz\u00e1lez Huertas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     }
   ],

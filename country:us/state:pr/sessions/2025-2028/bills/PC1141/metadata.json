@@ -294,6 +294,14 @@
   ],
   "sponsorships": [
     {
+      "name": "F\u00e9lix E. Pacheco  Burgos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
@@ -307,14 +315,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "F\u00e9lix E. Pacheco  Burgos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     }
   ],

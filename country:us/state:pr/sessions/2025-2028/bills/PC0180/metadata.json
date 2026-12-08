@@ -208,6 +208,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Swanny  E. Vargas Laureano",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
+      "organization_id": null
+    },
+    {
       "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
@@ -221,14 +229,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Swanny  E. Vargas Laureano",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
       "organization_id": null
     }
   ],

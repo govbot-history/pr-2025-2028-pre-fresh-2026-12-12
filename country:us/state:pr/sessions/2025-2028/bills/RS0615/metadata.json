@@ -84,14 +84,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
@@ -105,6 +97,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Miembros   PNP\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas  Rivera Schatz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],
