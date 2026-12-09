@@ -368,19 +368,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Roxanna  I. Soto Aguil\u00fa",
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Wilmer  Reyes Berr\u00edos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -392,11 +384,11 @@
       "organization_id": null
     },
     {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     },
     {
@@ -405,6 +397,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Roxanna  I. Soto Aguil\u00fa",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roxanna  I. Soto Aguil\\u00fa\"}",
       "organization_id": null
     }
   ],

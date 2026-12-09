@@ -294,11 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -310,11 +310,11 @@
       "organization_id": null
     },
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     },
     {

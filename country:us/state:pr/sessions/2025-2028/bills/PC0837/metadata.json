@@ -66,11 +66,11 @@
   ],
   "sponsorships": [
     {
-      "name": "V\u00edctor  L Par\u00e9s Otero",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
@@ -82,11 +82,11 @@
       "organization_id": null
     },
     {
-      "name": "Miembros  PPD",
+      "name": "V\u00edctor  L Par\u00e9s Otero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD\"}",
+      "person_id": "~{\"name\": \"V\\u00edctor  L Par\\u00e9s Otero\"}",
       "organization_id": null
     }
   ],

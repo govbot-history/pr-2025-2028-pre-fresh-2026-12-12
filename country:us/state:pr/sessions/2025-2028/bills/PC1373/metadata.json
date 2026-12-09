@@ -194,179 +194,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
+      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Luis  P\u00e9rez Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Luis J. Jim\u00e9nez Torres",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ensol  Rodr\u00edguez Torres",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Axel  Roque Gracia",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jos\u00e9 E. Torres Zamora",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Joel   Franqui Atiles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
-      "organization_id": null
-    },
-    {
-      "name": "F\u00e9lix E. Pacheco  Burgos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jorge  Navarro  Su\u00e1rez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Elinette  Gonz\u00e1lez Aguayo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ricardo  R. Ocasio  Ramos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmen   Medina Calder\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel  Morey Noble",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Wanda   Del Valle Correa",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
+      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
       "organization_id": null
     },
     {
@@ -378,11 +210,35 @@
       "organization_id": null
     },
     {
-      "name": "Emilio   Carlo  Acosta",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tatiana  P\u00e9rez Ram\u00edrez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tatiana  P\\u00e9rez Ram\\u00edrez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mar\u00eda de Lourdes  Ramos  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Ramos  Rivera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luis J. Jim\u00e9nez Torres",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Luis J. Jim\\u00e9nez Torres\"}",
       "organization_id": null
     },
     {
@@ -394,43 +250,51 @@
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
+      "name": "Luis  P\u00e9rez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     },
     {
-      "name": "Edgar  Robles  Rivera",
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
+      "name": "\u00c1ngel  Morey Noble",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     },
     {
-      "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea",
+      "name": "Roberto J. L\u00f3pez Rom\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
+      "person_id": "~{\"name\": \"Roberto J. L\\u00f3pez Rom\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carmen   Medina Calder\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     },
     {
@@ -442,19 +306,19 @@
       "organization_id": null
     },
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n",
+      "name": "F\u00e9lix E. Pacheco  Burgos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
+      "person_id": "~{\"name\": \"F\\u00e9lix E. Pacheco  Burgos\"}",
       "organization_id": null
     },
     {
-      "name": "Fernando   Sanabria  Col\u00f3n",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     },
     {
@@ -466,11 +330,147 @@
       "organization_id": null
     },
     {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
+      "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elinette  Gonz\u00e1lez Aguayo",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Elinette  Gonz\\u00e1lez Aguayo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9 J. P\u00e9rez Cordero",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9 J. P\\u00e9rez Cordero\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wanda   Del Valle Correa",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wanda   Del Valle Correa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jorge  Navarro  Su\u00e1rez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jorge  Navarro  Su\\u00e1rez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9 E. Torres Zamora",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ricardo  R. Ocasio  Ramos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ricardo  R. Ocasio  Ramos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emilio   Carlo  Acosta",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wilson J. Rom\u00e1n L\u00f3pez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wilson J. Rom\\u00e1n L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eddie  Charbonier Chinea",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Fernando   Sanabria  Col\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

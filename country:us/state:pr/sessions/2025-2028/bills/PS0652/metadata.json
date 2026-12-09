@@ -300,11 +300,11 @@
       "organization_id": null
     },
     {
-      "name": "Thomas  Rivera Schatz",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     },
     {
@@ -324,11 +324,11 @@
       "organization_id": null
     },
     {
-      "name": "Ada   \u00c1lvarez Conde",
+      "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

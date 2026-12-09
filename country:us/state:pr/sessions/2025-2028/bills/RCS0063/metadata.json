@@ -166,11 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jeison  Rosa Ramos",
+      "name": "Marially  Gonz\u00e1lez Huertas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
       "organization_id": null
     },
     {
@@ -190,11 +190,11 @@
       "organization_id": null
     },
     {
-      "name": "Marially  Gonz\u00e1lez Huertas",
+      "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     }
   ],

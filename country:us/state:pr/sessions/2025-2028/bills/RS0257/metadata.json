@@ -146,6 +146,14 @@
       "organization_id": null
     },
     {
+      "name": "Wanda  Soto Tolentino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "organization_id": null
+    },
+    {
       "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
@@ -159,14 +167,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Migdalia   Padilla Alvelo\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Wanda  Soto Tolentino",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
       "organization_id": null
     }
   ],

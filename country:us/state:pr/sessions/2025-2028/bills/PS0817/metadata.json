@@ -200,11 +200,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jeison  Rosa Ramos",
+      "name": "Luis  D. Col\u00f3n  La Santa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
       "organization_id": null
     },
     {
@@ -216,11 +216,11 @@
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor  J. S\u00e1nchez \u00c1lvarez",
+      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  J. S\\u00e1nchez \\u00c1lvarez\"}",
+      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
       "organization_id": null
     },
     {
@@ -240,19 +240,11 @@
       "organization_id": null
     },
     {
-      "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
+      "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"H\\u00e9ctor  G. Gonz\\u00e1lez L\\u00f3pez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Luis  D. Col\u00f3n  La Santa",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     },
     {
@@ -269,6 +261,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel   Toledo L\\u00f3pez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "H\u00e9ctor  J. S\u00e1nchez \u00c1lvarez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"H\\u00e9ctor  J. S\\u00e1nchez \\u00c1lvarez\"}",
       "organization_id": null
     }
   ],

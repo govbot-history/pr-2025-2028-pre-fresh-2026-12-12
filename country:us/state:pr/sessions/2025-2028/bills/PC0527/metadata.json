@@ -188,11 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
+      "name": "Edgar  Robles  Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
       "organization_id": null
     },
     {
@@ -204,11 +204,11 @@
       "organization_id": null
     },
     {
-      "name": "Emilio   Carlo  Acosta",
+      "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel R. Pe\\u00f1a Ram\\u00edrez\"}",
       "organization_id": null
     },
     {
@@ -220,11 +220,11 @@
       "organization_id": null
     },
     {
-      "name": "Edgar  Robles  Rivera",
+      "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

@@ -208,11 +208,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     },
     {
@@ -224,11 +224,11 @@
       "organization_id": null
     },
     {
-      "name": "Estrella   Mart\u00ednez Soto",
+      "name": "Yashira M. Lebr\u00f3n  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
+      "person_id": "~{\"name\": \"Yashira M. Lebr\\u00f3n  Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

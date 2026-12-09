@@ -154,11 +154,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 A. Santiago Rivera",
+      "name": "Ada   \u00c1lvarez Conde",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera\"}",
+      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
       "organization_id": null
     },
     {
@@ -170,11 +170,11 @@
       "organization_id": null
     },
     {
-      "name": "Ada   \u00c1lvarez Conde",
+      "name": "Jos\u00e9 A. Santiago Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ada   \\u00c1lvarez Conde\"}",
+      "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera\"}",
       "organization_id": null
     }
   ],

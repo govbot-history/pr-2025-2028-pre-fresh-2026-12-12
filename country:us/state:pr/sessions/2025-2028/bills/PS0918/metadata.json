@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS0918",
-  "title": "Para derogar el Art\u00edculo 9 de la Ley N\u00fam. 166-1995, seg\u00fan enmendada, conocida como\n\u201cLey del Programa de Desarrollo Artesanal\u201d a los fines derogar su Junta Asesora; y\npara otros fines relacionados.",
+  "title": "Para enmendar los Art\u00edculos 3, 4, 5 y 8, derogar el Art\u00edculo 9, enmendar el Art\u00edculo 10 y renumerarlo como 9, renumerar los art\u00edculos 11 y 12 como 10 y 11, enmendar el Art\u00edculo 13 y renumerarlo como 12 y renumerar los art\u00edculos 14, 15, 16, 17 y 18 como 13, 14, 15, 16 y 17 de la Ley N\u00fam. 166-1995, seg\u00fan enmendada, conocida como \u201cLey del Programa de Desarrollo Artesanal\u201d, a los fines de derogar su Junta Asesora; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -294,19 +294,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros   PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Miembros   PNP\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas  Rivera Schatz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

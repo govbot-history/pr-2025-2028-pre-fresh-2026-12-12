@@ -294,6 +294,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Ram\u00f3n  A. Torres Cruz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tatiana  P\u00e9rez Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
@@ -307,14 +315,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ram\u00f3n  A. Torres Cruz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     }
   ],

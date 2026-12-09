@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC1397",
-  "title": "Para enmendar la Regla 37.2 de las Reglas de Procedimiento Civil para eliminar el inciso (q) y renumerar los incisos, (r ) y (s) como incisos (q) y (r), para enmendar la Regla 37.5 de las Reglas de Procedimiento Civil para eliminar el inciso (a) y renumerar los incisos (b) y (c) como incisos (a) y (b), y para enmendar la Regla 37.6 de las Reglas de Procedimiento Civil para disponer que la celebraci\u00f3n de una conferencia para considerar la transacci\u00f3n del caso debe ser celebrada por un juez distinto al que habr\u00e1 de celebrar el juicio en su fondo, y para otros fines relacionados.",
+  "title": "Para enmendar la Regla 37.2 de las Reglas de Procedimiento Civil de 2009 para eliminar el inciso (q) y renumerar los incisos (r) y (s) como incisos (q) y (r); enmendar la Regla 37.5 de las Reglas de Procedimiento Civil de 2009 para eliminar el inciso (a) y renumerar los incisos (b) y (c) como incisos (a) y (b); enmendar la Regla 37.6 de las Reglas de Procedimiento Civil  de 2009 para disponer que el tribunal podr\u00e1 ordenar, a solicitud conjunta de las partes, una conferencia sobre transacci\u00f3n que presidir\u00e1 un juez o jueza de igual jerarqu\u00eda, distinto de quien presidir\u00e1 el juicio en su fondo; encomendar al Poder Judicial la reglamentaci\u00f3n del procedimiento para asignar dichas conferencias; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -284,19 +284,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Miembros  PNP\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

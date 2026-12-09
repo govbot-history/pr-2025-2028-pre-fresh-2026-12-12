@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RCC0391",
-  "title": "Para conmemorar el Semiquincentenario de las Estados Unidos de Am\u00e9rica y solicitar al Presidente y al Congreso de las Estados Unidos la admisi\u00f3n de Puerto Rico coma Estado de la Uni\u00f3n; para requerir que copia de esta Resoluci\u00f3n Conjunta sea remitida al Presidente y al Congreso de las Estados Unidos de Am\u00e9rica; y para otros fines relacionados.",
+  "title": "Para conmemorar el Semiquincentenario de los Estados Unidos de Am\u00e9rica y solicitar al Presidente y al Congreso de los Estados Unidos la admisi\u00f3n de Puerto Rico como Estado de la Uni\u00f3n; para requerir que copia de esta Resoluci\u00f3n Conjunta sea remitida al Presidente y al Congreso de los Estados Unidos de Am\u00e9rica; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "joint resolution"
@@ -266,19 +266,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros  PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Miembros  PNP\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
       "organization_id": null
     }
   ],

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PS1411",
-  "title": "\u201cPara enmendar las Secciones 8 y 9 de la Ley N\u00fam. 139 de 26 de junio de 1968, seg\u00fan enmendada, conocida como \u201cLey de Beneficios por Incapacidad Temporal\u201d; enmendar los Art\u00edculos 1 y 12 de la Ley N\u00fam. 428 de 15 de mayo de 1950, seg\u00fan enmendada, conocida como \u201cLey del Seguro para Ch\u00f3feres y Otros Empleados\u201d, a los fines de consolidar y uniformar la fecha de radicaci\u00f3n de las planillas relacionadas con las contribuciones sobre los salarios pagados a los empleados, en cumplimiento con lo dispuesto en el Art\u00edculo 33 de la Ley N\u00fam. 65-2025; armonizar las disposiciones aplicables al pago de dichas contribuciones; y para otros fines relacionados.\u201d",
+  "title": "Para enmendar las Secciones 8 y 9 de la Ley N\u00fam. 139 de 26 de junio de 1968, seg\u00fan enmendada, conocida como \u201cLey de Beneficios por Incapacidad Temporal\u201d; enmendar los Art\u00edculos 1 y 12 de la Ley N\u00fam. 428 de 15 de mayo de 1950, seg\u00fan enmendada, a los fines de consolidar y uniformar la fecha de radicaci\u00f3n de las planillas relacionadas con las contribuciones sobre los salarios pagados a los empleados, en cumplimiento con lo dispuesto en el Art\u00edculo 33 de la Ley N\u00fam. 65-2025; armonizar las disposiciones aplicables al pago de dichas contribuciones; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -294,19 +294,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Miembros   PNP",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Miembros   PNP\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas  Rivera Schatz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

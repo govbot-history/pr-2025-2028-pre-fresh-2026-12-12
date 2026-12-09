@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC1393",
-  "title": "Para enmendar la Regla 60 de las Reglas de Procedimiento Civil de Puerto Rico de 2009, seg\u00fan enmendadas, a los fines de establecer que la devoluci\u00f3n al remitente de una notificaci\u00f3n-citaci\u00f3n enviada por correo certificado, aun cuando contenga una marca o anotaci\u00f3n postal de \u201cRefused\u201d, \u201cRechazada\u201d, \u201cNo aceptada\u201d o expresi\u00f3n an\u00e1loga, no constituye diligenciamiento v\u00e1lido, no acredita que la parte demandada conoci\u00f3 la demanda o el se\u00f1alamiento, no confiere jurisdicci\u00f3n sobre su persona y no podr\u00e1 servir de fundamento para anotarle la rebeld\u00eda ni dictar sentencia en su contra; aclarar que ninguna presunci\u00f3n probatoria sobre el recibo de correspondencia podr\u00e1 suplir el diligenciamiento requerido; disponer las alternativas procesales disponibles a la parte demandante, incluida la entrega personal, la conversi\u00f3n al procedimiento ordinario y, cuando proceda, el emplazamiento por edicto; salvaguardar el debido proceso de ley; y para otros fines relacionados.",
+  "title": "Para enmendar la Regla 60 de las Reglas de Procedimiento Civil de 2009, seg\u00fan enmendadas, a los fines de establecer que la devoluci\u00f3n al remitente de una notificaci\u00f3n-citaci\u00f3n enviada por correo certificado, aun cuando contenga una marca o anotaci\u00f3n postal de \u201cRefused\u201d, \u201cRechazada\u201d, \u201cNo aceptada\u201d o expresi\u00f3n an\u00e1loga, no constituye diligenciamiento v\u00e1lido, no acredita que la parte demandada conoci\u00f3 la demanda o el se\u00f1alamiento, no confiere jurisdicci\u00f3n sobre su persona y no podr\u00e1 servir de fundamento para anotarle la rebeld\u00eda ni dictar sentencia en su contra; aclarar que ninguna presunci\u00f3n probatoria sobre el recibo de correspondencia podr\u00e1 suplir el diligenciamiento requerido; disponer las alternativas procesales disponibles a la parte demandante, incluidos el reenv\u00edo por correo certificado a otra direcci\u00f3n de la parte demandada o la entrega personal, la conversi\u00f3n al procedimiento ordinario y, cuando proceda, el emplazamiento por edicto; salvaguardar el debido proceso de ley; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -284,19 +284,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP\"}",
-      "organization_id": null
-    },
-    {
       "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Miembros  PNP",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     }
   ],

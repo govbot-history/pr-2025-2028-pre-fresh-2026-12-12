@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "PC0871",
-  "title": "Para enmendar los Art\u00edculos 1, 4 y 7 de la Ley 266-2004, seg\u00fan enmendada, a los fines de aclarar los d\u00edas de la semana y el horario en que se pueden realizar excarcelaciones a las personas convictas por delitos de abuso sexual y abuso contra menores, establecer que el plazo de notificaci\u00f3n ser\u00e1 dentro de las veinticuatro (24) horas laborables de la excarcelaci\u00f3n, ordenar agilizar los procesos a trav\u00e9s del Sistema de Informaci\u00f3n de Justicia Criminal, realizar enmiendas t\u00e9cnicas al estatuto; establecer obligaciones adicionales para el Departamento de Justicia; y para otros fines relacionados.",
+  "title": "Para enmendar los Art\u00edculos 1, 4 y 7 de la Ley 266-2004, seg\u00fan enmendada, a los fines de establecer que el plazo de notificaci\u00f3n de la excarcelaci\u00f3n, de cambios de estatus y/o de informaci\u00f3n del ofensor ser\u00e1 dentro del pr\u00f3ximo d\u00eda laborable, ordenar agilizar los procesos a trav\u00e9s del Sistema de Informaci\u00f3n de Justicia Criminal, realizar enmiendas t\u00e9cnicas al estatuto; establecer obligaciones adicionales para el Departamento de Justicia; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -304,19 +304,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Miembros  PNP",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PNP\"}",
-      "organization_id": null
-    },
-    {
       "name": "Carlos  J. M\u00e9ndez N\u00fa\u00f1ez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Carlos  J. M\\u00e9ndez N\\u00fa\\u00f1ez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Miembros  PNP",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Miembros  PNP\"}",
       "organization_id": null
     }
   ],
