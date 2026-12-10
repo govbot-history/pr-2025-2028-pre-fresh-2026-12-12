@@ -240,11 +240,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Pedro  J. Santiago Guzm\u00e1n",
+      "name": "Roberto   Rivera Ruiz de Porras",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
+      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
       "organization_id": null
     },
     {
@@ -256,6 +256,14 @@
       "organization_id": null
     },
     {
+      "name": "Carmen   Medina Calder\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
       "classification": "primary",
       "entity_type": "person",
@@ -264,19 +272,11 @@
       "organization_id": null
     },
     {
-      "name": "Roberto   Rivera Ruiz de Porras",
+      "name": "Pedro  J. Santiago Guzm\u00e1n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmen   Medina Calder\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Pedro  J. Santiago Guzm\\u00e1n\"}",
       "organization_id": null
     }
   ],

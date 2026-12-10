@@ -294,59 +294,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Nelie  Lebr\u00f3n Robles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ensol  Rodr\u00edguez Torres",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Fernando   Sanabria  Col\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Gretchen M. Hau",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Edgar  Robles  Rivera",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
       "organization_id": null
     },
     {
@@ -358,11 +310,59 @@
       "organization_id": null
     },
     {
+      "name": "Fernando   Sanabria  Col\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Edgar  Robles  Rivera",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edgar  Robles  Rivera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ensol  Rodr\u00edguez Torres",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9   Hern\u00e1ndez  Concepci\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9   Hern\\u00e1ndez  Concepci\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelie  Lebr\u00f3n Robles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gretchen M. Hau",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

@@ -80,19 +80,19 @@
       "organization_id": null
     },
     {
-      "name": "Thomas  Rivera Schatz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jos\u00e9 A. Santiago Rivera",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 A. Santiago Rivera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas  Rivera Schatz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
       "organization_id": null
     }
   ],

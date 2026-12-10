@@ -188,19 +188,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau",
+      "name": "Axel  Roque Gracia",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Christian  Muriel S\u00e1nchez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {
@@ -220,11 +212,19 @@
       "organization_id": null
     },
     {
-      "name": "Axel  Roque Gracia",
+      "name": "Christian  Muriel S\u00e1nchez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
+      "person_id": "~{\"name\": \"Christian  Muriel S\\u00e1nchez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gretchen M. Hau",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

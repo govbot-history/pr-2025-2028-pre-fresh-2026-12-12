@@ -130,19 +130,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
       "name": "Omayra  M. Mart\u00ednez V\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Omayra  M. Mart\\u00ednez V\\u00e1zquez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Fernando   Sanabria  Col\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

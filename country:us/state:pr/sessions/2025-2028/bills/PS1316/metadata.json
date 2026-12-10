@@ -166,27 +166,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Wilmer  Reyes Berr\u00edos",
+      "name": "Brenda   P\u00e9rez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Rafael   Santos Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmelo  R\u00edos Santiago",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
+      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
       "organization_id": null
     },
     {
@@ -198,6 +182,22 @@
       "organization_id": null
     },
     {
+      "name": "Carmelo  R\u00edos Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wilmer  Reyes Berr\u00edos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "organization_id": null
+    },
+    {
       "name": "H\u00e9ctor  G. Gonz\u00e1lez L\u00f3pez",
       "classification": "primary",
       "entity_type": "person",
@@ -206,11 +206,11 @@
       "organization_id": null
     },
     {
-      "name": "Brenda   P\u00e9rez Soto",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     }
   ],

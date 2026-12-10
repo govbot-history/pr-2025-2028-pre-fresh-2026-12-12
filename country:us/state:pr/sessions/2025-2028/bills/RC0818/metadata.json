@@ -50,6 +50,16 @@
       "_processing": {
         "log_file_created": "2026-09-29T11:31:21Z"
       }
+    },
+    {
+      "description": "Reuni\u00f3n Ejecutiva:  Oficina de la Comisi\u00f3n",
+      "date": "2026-12-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T20:31:53Z"
+      }
     }
   ],
   "sponsorships": [
@@ -62,19 +72,19 @@
       "organization_id": null
     },
     {
-      "name": "Nelie  Lebr\u00f3n Robles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
-      "organization_id": null
-    },
-    {
       "name": "Adriana   Guti\u00e9rrez Col\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Adriana   Guti\\u00e9rrez Col\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nelie  Lebr\u00f3n Robles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nelie  Lebr\\u00f3n Robles\"}",
       "organization_id": null
     }
   ],
@@ -108,7 +118,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T11:31:21Z",
+    "logs_latest_update": "2026-12-10T20:31:53Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-12-07T17:27:48.956643Z"

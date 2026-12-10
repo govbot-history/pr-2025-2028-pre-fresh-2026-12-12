@@ -324,6 +324,16 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:19Z"
       }
+    },
+    {
+      "description": "Firmado por el Presidente de la C\u00e1mara",
+      "date": "2026-12-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T20:31:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -498,7 +508,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:19Z",
+    "logs_latest_update": "2026-12-10T20:31:52Z",
     "text_extraction_latest_update": "2026-12-07T17:26:38.398478Z"
   }
 }

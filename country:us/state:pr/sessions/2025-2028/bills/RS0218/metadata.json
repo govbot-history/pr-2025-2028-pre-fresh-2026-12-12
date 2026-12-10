@@ -158,14 +158,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Gregorio  Mat\u00edas  Rosario",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
-      "organization_id": null
-    },
-    {
       "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
@@ -179,6 +171,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gregorio  Mat\u00edas  Rosario",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gregorio  Mat\\u00edas  Rosario\"}",
       "organization_id": null
     }
   ],

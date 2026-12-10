@@ -64,19 +64,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Reinaldo   Figueroa  Acevedo",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
-      "organization_id": null
-    },
-    {
       "name": "Lilibeth  Rosas Vargas",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Reinaldo   Figueroa  Acevedo",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
       "organization_id": null
     }
   ],

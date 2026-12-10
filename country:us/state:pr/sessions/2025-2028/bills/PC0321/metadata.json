@@ -334,6 +334,22 @@
       "organization_id": null
     },
     {
+      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lisie J. Burgos Mu\u00f1iz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
       "classification": "primary",
       "entity_type": "person",
@@ -350,11 +366,11 @@
       "organization_id": null
     },
     {
-      "name": "Roberto   Rivera Ruiz de Porras",
+      "name": "Ensol  Rodr\u00edguez Torres",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
+      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
       "organization_id": null
     },
     {
@@ -366,43 +382,27 @@
       "organization_id": null
     },
     {
+      "name": "Roberto   Rivera Ruiz de Porras",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emilio   Carlo  Acosta",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Lisie J. Burgos Mu\u00f1iz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ensol  Rodr\u00edguez Torres",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ensol  Rodr\\u00edguez Torres\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmen   Medina Calder\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Vimarie  Pe\u00f1a D\u00e1vila",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
       "organization_id": null
     },
     {
@@ -414,11 +414,11 @@
       "organization_id": null
     },
     {
-      "name": "Emilio   Carlo  Acosta",
+      "name": "Carmen   Medina Calder\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "person_id": "~{\"name\": \"Carmen   Medina Calder\\u00f3n\"}",
       "organization_id": null
     },
     {

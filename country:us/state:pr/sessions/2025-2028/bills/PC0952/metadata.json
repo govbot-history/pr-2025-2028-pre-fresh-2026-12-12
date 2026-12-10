@@ -62,19 +62,19 @@
       "organization_id": null
     },
     {
-      "name": "Eddie  Charbonier Chinea",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
-      "organization_id": null
-    },
-    {
       "name": "Joel   Franqui Atiles",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eddie  Charbonier Chinea",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eddie  Charbonier Chinea\"}",
       "organization_id": null
     },
     {

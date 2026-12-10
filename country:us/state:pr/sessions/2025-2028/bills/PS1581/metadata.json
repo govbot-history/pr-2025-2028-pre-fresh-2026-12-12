@@ -76,6 +76,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Nitza  Moran Trinidad",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeison  Rosa Ramos",
       "classification": "primary",
       "entity_type": "person",
@@ -89,14 +97,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Nitza  Moran Trinidad",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
       "organization_id": null
     }
   ],

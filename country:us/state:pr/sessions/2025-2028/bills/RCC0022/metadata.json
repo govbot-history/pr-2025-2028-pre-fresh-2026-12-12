@@ -54,59 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
-      "organization_id": null
-    },
-    {
       "name": "H\u00e9ctor E. Ferrer Santiago",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"H\\u00e9ctor E. Ferrer Santiago\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Lilibeth  Rosas Vargas",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Ram\u00f3n  A. Torres Cruz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Domingo  J. Torres Garc\u00eda",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
-      "organization_id": null
-    },
-    {
-      "name": "\u00c1ngel  A. Fourquet Cordero",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Roberto   Rivera Ruiz de Porras",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
       "organization_id": null
     },
     {
@@ -118,11 +70,11 @@
       "organization_id": null
     },
     {
-      "name": "Sol Y. Higgins Cuadrado",
+      "name": "Estrella   Mart\u00ednez Soto",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
+      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
       "organization_id": null
     },
     {
@@ -134,6 +86,30 @@
       "organization_id": null
     },
     {
+      "name": "Roberto   Rivera Ruiz de Porras",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gretchen M. Hau",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Domingo  J. Torres Garc\u00eda",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
+      "organization_id": null
+    },
+    {
       "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
@@ -142,11 +118,27 @@
       "organization_id": null
     },
     {
-      "name": "Estrella   Mart\u00ednez Soto",
+      "name": "\u00c1ngel  A. Fourquet Cordero",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Estrella   Mart\\u00ednez Soto\"}",
+      "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sol Y. Higgins Cuadrado",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ram\u00f3n  A. Torres Cruz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ram\\u00f3n  A. Torres Cruz\"}",
       "organization_id": null
     },
     {
@@ -155,6 +147,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Swanny  E. Vargas Laureano\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lilibeth  Rosas Vargas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

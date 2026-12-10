@@ -196,6 +196,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeison  Rosa Ramos",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
+      "organization_id": null
+    },
+    {
       "name": "Thomas  Rivera Schatz",
       "classification": "primary",
       "entity_type": "person",
@@ -209,14 +217,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jeison  Rosa Ramos",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jeison  Rosa Ramos\"}",
       "organization_id": null
     },
     {

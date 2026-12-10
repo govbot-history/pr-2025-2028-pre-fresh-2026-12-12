@@ -62,14 +62,6 @@
       "organization_id": null
     },
     {
-      "name": "Emilio   Carlo  Acosta",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
-      "organization_id": null
-    },
-    {
       "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
@@ -83,6 +75,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emilio   Carlo  Acosta",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

@@ -54,14 +54,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Sol Y. Higgins Cuadrado",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
-      "organization_id": null
-    },
-    {
       "name": "Swanny  E. Vargas Laureano",
       "classification": "primary",
       "entity_type": "person",
@@ -70,11 +62,11 @@
       "organization_id": null
     },
     {
-      "name": "Lilibeth  Rosas Vargas",
+      "name": "Sol Y. Higgins Cuadrado",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
+      "person_id": "~{\"name\": \"Sol Y. Higgins Cuadrado\"}",
       "organization_id": null
     },
     {
@@ -91,6 +83,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"\\u00c1ngel  A. Fourquet Cordero\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lilibeth  Rosas Vargas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

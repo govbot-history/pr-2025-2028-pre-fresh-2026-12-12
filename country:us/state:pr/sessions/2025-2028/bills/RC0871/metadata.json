@@ -60,6 +60,40 @@
       "_processing": {
         "log_file_created": "2026-12-07T16:35:17Z"
       }
+    },
+    {
+      "description": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "date": "2026-12-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T20:31:54Z"
+      }
+    },
+    {
+      "description": "Entirillado del Informe",
+      "date": "2026-12-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T20:31:54Z"
+      }
+    },
+    {
+      "description": "Remitido a Comisi\u00f3n de Calendarios y Reglas Especiales de Debate de la C\u00e1mara",
+      "date": "2026-12-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T20:31:54Z"
+      }
     }
   ],
   "sponsorships": [
@@ -84,6 +118,28 @@
       ],
       "date": "2026-11-16",
       "classification": ""
+    },
+    {
+      "note": "1er Informe Comisi\u00f3n rendido con enmiendas",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/163015/RC0871-i.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    },
+    {
+      "note": "Entirillado del Informe",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/163015/RC0871-ee.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -102,7 +158,7 @@
     "division_id": "ocd-division/country:us/territory:pr"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:35:17Z",
+    "logs_latest_update": "2026-12-10T20:31:54Z",
     "text_extraction_unavailable": {
       "reason": "no_versions_found",
       "checked_at": "2026-12-07T18:03:38.358767Z"
