@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Lilibeth  Rosas Vargas",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
-      "organization_id": null
-    },
-    {
       "name": "Odalys  Gonz\u00e1lez Gonz\u00e1lez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Odalys  Gonz\\u00e1lez Gonz\\u00e1lez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lilibeth  Rosas Vargas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lilibeth  Rosas Vargas\"}",
       "organization_id": null
     }
   ],

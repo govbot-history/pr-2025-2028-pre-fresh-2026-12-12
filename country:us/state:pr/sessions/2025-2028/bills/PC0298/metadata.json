@@ -148,14 +148,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Joel   Franqui Atiles",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
-      "organization_id": null
-    },
-    {
       "name": "\u00c1ngel R. Pe\u00f1a Ram\u00edrez",
       "classification": "primary",
       "entity_type": "person",
@@ -177,6 +169,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Vimarie  Pe\\u00f1a D\\u00e1vila\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joel   Franqui Atiles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joel   Franqui Atiles\"}",
       "organization_id": null
     }
   ],

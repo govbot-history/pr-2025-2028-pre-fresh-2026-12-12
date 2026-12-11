@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Fernando   Sanabria  Col\u00f3n",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
-      "organization_id": null
-    },
-    {
       "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Fernando   Sanabria  Col\u00f3n",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fernando   Sanabria  Col\\u00f3n\"}",
       "organization_id": null
     }
   ],

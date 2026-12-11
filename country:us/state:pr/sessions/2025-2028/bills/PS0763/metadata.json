@@ -170,11 +170,11 @@
       "organization_id": null
     },
     {
-      "name": "Wanda  Soto Tolentino",
+      "name": "Rafael   Santos Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
       "organization_id": null
     },
     {
@@ -186,35 +186,19 @@
       "organization_id": null
     },
     {
+      "name": "Wanda  Soto Tolentino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wanda  Soto Tolentino\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nitza  Moran Trinidad",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Nitza  Moran Trinidad\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Carmelo  R\u00edos Santiago",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Brenda   P\u00e9rez Soto",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Jamie  Barlucea  Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
       "organization_id": null
     },
     {
@@ -226,11 +210,27 @@
       "organization_id": null
     },
     {
-      "name": "Rafael   Santos Ortiz",
+      "name": "Jamie  Barlucea  Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Rafael   Santos Ortiz\"}",
+      "person_id": "~{\"name\": \"Jamie  Barlucea  Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brenda   P\u00e9rez Soto",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brenda   P\\u00e9rez Soto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carmelo  R\u00edos Santiago",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carmelo  R\\u00edos Santiago\"}",
       "organization_id": null
     }
   ],

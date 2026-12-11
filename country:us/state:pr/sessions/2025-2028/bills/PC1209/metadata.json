@@ -386,19 +386,19 @@
       "organization_id": null
     },
     {
-      "name": "Luis  P\u00e9rez Ortiz",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
-      "organization_id": null
-    },
-    {
       "name": "Emilio   Carlo  Acosta",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luis  P\u00e9rez Ortiz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Luis  P\\u00e9rez Ortiz\"}",
       "organization_id": null
     }
   ],

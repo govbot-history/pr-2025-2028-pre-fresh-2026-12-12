@@ -304,19 +304,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Domingo  J. Torres Garc\u00eda",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Domingo  J. Torres Garc\\u00eda\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jos\u00e9 M. Varela  Fern\u00e1ndez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jos\\u00e9 M. Varela  Fern\\u00e1ndez\"}",
       "organization_id": null
     }
   ],

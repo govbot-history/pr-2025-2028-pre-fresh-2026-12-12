@@ -200,19 +200,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Emilio   Carlo  Acosta",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jos\u00e9 F. Aponte Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 F. Aponte Hern\\u00e1ndez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emilio   Carlo  Acosta",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Emilio   Carlo  Acosta\"}",
       "organization_id": null
     }
   ],

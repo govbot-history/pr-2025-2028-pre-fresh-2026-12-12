@@ -220,11 +220,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Joe   Col\u00f3n Rodr\u00edguez",
+      "name": "Jerry   Nieves Rosario",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
+      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
       "organization_id": null
     },
     {
@@ -236,11 +236,11 @@
       "organization_id": null
     },
     {
-      "name": "Jerry   Nieves Rosario",
+      "name": "Joe   Col\u00f3n Rodr\u00edguez",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerry   Nieves Rosario\"}",
+      "person_id": "~{\"name\": \"Joe   Col\\u00f3n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],

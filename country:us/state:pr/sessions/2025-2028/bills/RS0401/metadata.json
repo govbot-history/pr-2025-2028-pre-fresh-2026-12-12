@@ -72,11 +72,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Thomas  Rivera Schatz",
+      "name": "Miembros  PPD",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
+      "person_id": "~{\"name\": \"Miembros  PPD\"}",
       "organization_id": null
     },
     {
@@ -96,27 +96,27 @@
       "organization_id": null
     },
     {
-      "name": "Eliezer  Molina P\u00e9rez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Eliezer  Molina P\\u00e9rez\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Miembros  PPD",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Miembros  PPD\"}",
-      "organization_id": null
-    },
-    {
       "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas  Rivera Schatz",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas  Rivera Schatz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eliezer  Molina P\u00e9rez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eliezer  Molina P\\u00e9rez\"}",
       "organization_id": null
     }
   ],

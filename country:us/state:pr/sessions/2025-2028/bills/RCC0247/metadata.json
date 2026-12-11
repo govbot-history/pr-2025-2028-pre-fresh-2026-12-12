@@ -54,19 +54,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
-      "organization_id": null
-    },
-    {
       "name": "Gretchen M. Hau",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gabriel   Rodr\u00edguez  Aguil\u00f3",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gabriel   Rodr\\u00edguez  Aguil\\u00f3\"}",
       "organization_id": null
     }
   ],

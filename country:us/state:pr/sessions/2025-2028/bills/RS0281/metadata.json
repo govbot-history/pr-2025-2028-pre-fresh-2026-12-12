@@ -268,11 +268,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Luis  D. Col\u00f3n  La Santa",
+      "name": "Wilmer  Reyes Berr\u00edos",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
+      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
       "organization_id": null
     },
     {
@@ -284,11 +284,11 @@
       "organization_id": null
     },
     {
-      "name": "Wilmer  Reyes Berr\u00edos",
+      "name": "Luis  D. Col\u00f3n  La Santa",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Wilmer  Reyes Berr\\u00edos\"}",
+      "person_id": "~{\"name\": \"Luis  D. Col\\u00f3n  La Santa\"}",
       "organization_id": null
     },
     {

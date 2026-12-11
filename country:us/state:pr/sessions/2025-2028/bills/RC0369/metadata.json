@@ -152,19 +152,19 @@
   ],
   "sponsorships": [
     {
-      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
-      "organization_id": null
-    },
-    {
       "name": "Roberto   Rivera Ruiz de Porras",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sergio  E. Est\u00e9vez V\u00e9lez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sergio  E. Est\\u00e9vez V\\u00e9lez\"}",
       "organization_id": null
     }
   ],

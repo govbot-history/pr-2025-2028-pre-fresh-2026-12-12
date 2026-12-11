@@ -578,19 +578,19 @@
       "organization_id": null
     },
     {
-      "name": "Axel  Roque Gracia",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
-      "organization_id": null
-    },
-    {
       "name": "Jos\u00e9 E. Torres Zamora",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jos\\u00e9 E. Torres Zamora\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Axel  Roque Gracia",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Axel  Roque Gracia\"}",
       "organization_id": null
     },
     {

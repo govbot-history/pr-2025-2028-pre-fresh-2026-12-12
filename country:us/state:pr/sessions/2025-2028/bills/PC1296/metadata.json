@@ -54,11 +54,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Gretchen M. Hau",
+      "name": "Roberto   Rivera Ruiz de Porras",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
+      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
       "organization_id": null
     },
     {
@@ -70,19 +70,19 @@
       "organization_id": null
     },
     {
-      "name": "Roberto   Rivera Ruiz de Porras",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Roberto   Rivera Ruiz de Porras\"}",
-      "organization_id": null
-    },
-    {
       "name": "Reinaldo   Figueroa  Acevedo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Reinaldo   Figueroa  Acevedo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gretchen M. Hau",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Hau\"}",
       "organization_id": null
     }
   ],

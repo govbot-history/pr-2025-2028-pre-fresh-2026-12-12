@@ -64,11 +64,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
+      "name": "Luis J. Hern\u00e1ndez Ortiz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
+      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
       "organization_id": null
     },
     {
@@ -80,11 +80,11 @@
       "organization_id": null
     },
     {
-      "name": "Luis J. Hern\u00e1ndez Ortiz",
+      "name": "Mar\u00eda de Lourdes  Santiago Negr\u00f3n",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Luis J. Hern\\u00e1ndez Ortiz\"}",
+      "person_id": "~{\"name\": \"Mar\\u00eda de Lourdes  Santiago Negr\\u00f3n\"}",
       "organization_id": null
     }
   ],

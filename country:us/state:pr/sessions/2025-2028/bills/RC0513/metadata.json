@@ -224,19 +224,19 @@
   ],
   "sponsorships": [
     {
-      "name": "\u00c1ngel  Morey Noble",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
-      "organization_id": null
-    },
-    {
       "name": "Lisie J. Burgos Mu\u00f1iz",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Lisie J. Burgos Mu\\u00f1iz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "\u00c1ngel  Morey Noble",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"\\u00c1ngel  Morey Noble\"}",
       "organization_id": null
     }
   ],

@@ -398,6 +398,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Wanda  Soto Tolentino",
       "classification": "primary",
       "entity_type": "person",
@@ -411,14 +419,6 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Marially  Gonz\\u00e1lez Huertas\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Karen M. Rom\u00e1n Rodr\u00edguez",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Karen M. Rom\\u00e1n Rodr\\u00edguez\"}",
       "organization_id": null
     }
   ],
